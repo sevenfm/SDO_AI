@@ -2139,7 +2139,7 @@
 		<acidic>0</acidic>
 		<ignoreArmour>0</ignoreArmour>
 		<lockBustingPower>0</lockBustingPower>
-		<tracerEffect>0</tracerEffect>
+		<tracerEffect>1</tracerEffect>
 		<spreadPattern />
 		<temperatureModificator>0.0</temperatureModificator>
 		<PoisonPercentage>0</PoisonPercentage>
@@ -2287,7 +2287,7 @@
 		<acidic>0</acidic>
 		<ignoreArmour>0</ignoreArmour>
 		<lockBustingPower>0</lockBustingPower>
-		<tracerEffect>0</tracerEffect>
+		<tracerEffect>1</tracerEffect>
 		<spreadPattern />
 		<temperatureModificator>0.0</temperatureModificator>
 		<PoisonPercentage>0</PoisonPercentage>
@@ -2435,7 +2435,7 @@
 		<acidic>0</acidic>
 		<ignoreArmour>0</ignoreArmour>
 		<lockBustingPower>0</lockBustingPower>
-		<tracerEffect>0</tracerEffect>
+		<tracerEffect>1</tracerEffect>
 		<spreadPattern />
 		<temperatureModificator>0.0</temperatureModificator>
 		<PoisonPercentage>0</PoisonPercentage>

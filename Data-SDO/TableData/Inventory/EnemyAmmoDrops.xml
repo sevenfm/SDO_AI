@@ -161,7 +161,7 @@
 		<uiType>26</uiType>
 		<ubEnemyDropRate>50</ubEnemyDropRate>
 		<ubMilitiaDropRate>5</ubMilitiaDropRate>
-	</DROPITEM>	
+	</DROPITEM>
 	<DROPITEM>
 		<uiIndex>27</uiIndex>
 		<uiType>27</uiType>
@@ -407,5 +407,5 @@
 		<uiType>67</uiType>
 		<ubEnemyDropRate>50</ubEnemyDropRate>
 		<ubMilitiaDropRate>5</ubMilitiaDropRate>
-	</DROPITEM>		
+	</DROPITEM>
 </AMMODROPLIST>

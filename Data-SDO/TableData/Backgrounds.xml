@@ -167,7 +167,7 @@
 		<uiIndex>6</uiIndex>
 		<szName>Bodyguard</szName>
 		<szShortName>Bodyguard</szShortName>
-		<szDescription>Superbly trained, utterly loyal, and willing to pay the &#10;ultimate price. What more could a potential employer want?.</szDescription>
+		<szDescription>Superbly trained, utterly loyal, and willing to pay the &#10;ultimate price. What more could a potential employer want?</szDescription>
 		<ap_inventory>-10</ap_inventory>
 		<strength>1</strength>
 		<resistance_physical>3</resistance_physical>
@@ -269,7 +269,6 @@
 		<szShortName>Bomber</szShortName>
 		<szDescription>Wether you call them terrorists or freedom fighters often &#10;depends on your relation to those killed.</szDescription>
 		<explosives>6</explosives>
-		<increased_maxcth>2</increased_maxcth> 		
 		<breachingcharge>30</breachingcharge>		
 		<traplevel>1</traplevel>
 		<insurance>40</insurance>
@@ -397,7 +396,6 @@
 		<szDescription>Turned down by her big love, Buzz is currently filled with a lot of hatred  &#10;She chose the right job it seems.</szDescription>
 		<resistance_fear>10</resistance_fear>
 		<resistance_suppression>10</resistance_suppression>
-		<increased_maxcth>2</increased_maxcth> 		
 		<approach_friendly>-25</approach_friendly>
 		<approach_threaten>10</approach_threaten>
 		<no_male>1</no_male>
@@ -569,7 +567,7 @@
 	<BACKGROUND>
 		<uiIndex>35</uiIndex>
 		<szName>New Age Spiritualist</szName>
-		<szShortName>New Age Spiritualist</szShortName>
+		<szShortName>Spiritualist</szShortName>
 		<szDescription>Who needs an exam to be a practicing healer?</szDescription>
 		<speed_bandaging>10</speed_bandaging>              
 		<approach_friendly>10</approach_friendly>
@@ -945,7 +943,6 @@
 		<szShortName>Hitman</szShortName>
 		<szDescription>Nobody admits it, but the same governments that hunt him employ him.</szDescription>
 		<ap_height>6</ap_height>
-		<increased_maxcth>1</increased_maxcth>
 		<approach_friendly>-15</approach_friendly>
 		<approach_recruit>-10</approach_recruit>
 		<insurance>40</insurance>
@@ -1630,7 +1627,6 @@
 	<!-- Lora -->
 	<BACKGROUND>
 		<uiIndex>123</uiIndex>
-		<szName>Placeholder</szName>
 		<szName>B-Movie Star</szName>
         <szShortName>B-Movie Star</szShortName>
         <szDescription>Target of thrown popcorn in cinemas around the world, scoffed by critics &#10;yet adored by loyal fans.</szDescription>
@@ -2172,9 +2168,8 @@
 		<travel_foot>20</travel_foot>
 		<travel_car>10</travel_car>	
 		<resistance_fear>10</resistance_fear>			    
-        <camo>4</camo>  
+	        <camo>4</camo>  
 		<stealth>5</stealth> 
-		<increased_maxcth>2</increased_maxcth>	
 		<traplevel>1</traplevel> 
 		<no_male>1</no_male>
 		<no_female>1</no_female>		
@@ -2281,7 +2276,6 @@
 		<ap_tropical>4</ap_tropical>
 		<cth_blades>3</cth_blades>   
 		<camo>5</camo>
-        <increased_maxcth>2</increased_maxcth>	
         <spotter>10</spotter>	
 		<traplevel>1</traplevel>
 		<no_male>1</no_male>
@@ -2941,7 +2935,6 @@
 		<szShortName>Competitive Shooter</szShortName>
 		<szDescription>Some people display a knack for shooting, and a disturbing &#10;aggression against innocent paper bull's eyes.</szDescription>
 		<marksmanship>3</marksmanship>
-		<increased_maxcth>1</increased_maxcth>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -3101,7 +3094,7 @@
 		<uiIndex>247</uiIndex>
 		<szName>Priest</szName>
 		<szShortName>Priest</szShortName>
-		<szDescription>Many devout followers of any religion or cult area surprisingly&#10; violent and zealous if pushed in the right (or wrong) direction.</szDescription>
+		<szDescription>Many devout followers of any religion or cult area are surprisingly&#10; violent and zealous if pushed in the right (or wrong) direction.</szDescription>
 		<approach_recruit>10</approach_recruit>
 		<scrounging>1</scrounging>
 		<no_male>1</no_male>
@@ -3510,7 +3503,6 @@
     <szShortName>Competitive Shooter</szShortName>
     <szDescription>Some people display a knack for shooting, and a disturbing &#10;aggression against innocent paper bull's eyes.</szDescription>
     <marksmanship>3</marksmanship>
-    <increased_maxcth>1</increased_maxcth>
   </BACKGROUND>
   <BACKGROUND>
     <uiIndex>290</uiIndex>

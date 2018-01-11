@@ -25,7 +25,6 @@
 		GYELLOWSHIRT
 		WHITEVEST
 		PURPLESHIRT
-		BLUEVEST
 		BROWNVEST
 	
 	Possible pants:
@@ -42,31 +41,31 @@
 
 	<ENEMY_ADMIN>
 		<Vest>YELLOWVEST</Vest>
-		<Pants>TANPANTS</Pants>
+		<Pants>BLACKPANTS</Pants>
 	</ENEMY_ADMIN>
 
 	<ENEMY_TROOP>
-		<Vest>BROWNVEST</Vest>
-		<Pants>TANPANTS</Pants>
+		<Vest>GREENVEST</Vest>
+		<Pants>GREENPANTS</Pants>
 	</ENEMY_TROOP>
 
 	<ENEMY_ELITE>
-		<Vest>GREENVEST</Vest>
-		<Pants>GREENPANTS</Pants>
+		<Vest>greyVEST</Vest>
+		<Pants>BLACKPANTS</Pants>
 	</ENEMY_ELITE>
 
 	<MILITIA_ROOKIE>
-		<Vest>WHITEVEST</Vest>
-		<Pants>BLACKPANTS</Pants>
+		<Vest>GREENVEST</Vest>
+		<Pants>BEIGEPANTS</Pants>
 	</MILITIA_ROOKIE>
 
 	<MILITIA_REGULAR>
-		<Vest>BROWNVEST</Vest>
-		<Pants>BLACKPANTS</Pants>
+		<Vest>BLUEVEST</Vest>
+		<Pants>BLUEPANTS</Pants>
 	</MILITIA_REGULAR>
 
 	<MILITIA_ELITE>
-		<Vest>GYELLOWSHIRT</Vest>
+		<Vest>BLUEVEST</Vest>
 		<Pants>BLACKPANTS</Pants>
 	</MILITIA_ELITE>
 
