@@ -6665,12 +6665,12 @@
 		<Bipod>10</Bipod>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
-			<PercentHandling>20</PercentHandling>			
+			<PercentHandling>25</PercentHandling>			
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS>
-			<PercentHandling>-50</PercentHandling>
-			<PercentTargetTrackingSpeed>-40</PercentTargetTrackingSpeed>			
+			<PercentHandling>-25</PercentHandling>
+			<PercentTargetTrackingSpeed>-25</PercentTargetTrackingSpeed>			
 			<PercentMaxCounterForce>70</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>35</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>		
@@ -9308,6 +9308,7 @@
 		<Inseparable>1</Inseparable>
 		<PercentRangeBonus>25</PercentRangeBonus>
 		<PercentRecoilModifier>-10</PercentRecoilModifier>
+		<PercentAccuracyModifier>-25</PercentAccuracyModifier>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<overheatCooldownModificator>-0.15</overheatCooldownModificator>
 		<STAND_MODIFIERS>
@@ -60472,10 +60473,11 @@
 		<NotInEditor>1</NotInEditor>		
 		<Inseparable>1</Inseparable>
 		<Bipod>15</Bipod>
+		<PercentRecoilModifier>-25</PercentRecoilModifier>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentCap>-35</PercentCap>
-		    	<PercentHandling>75</PercentHandling>
+		    	<PercentHandling>50</PercentHandling>
 			<PercentCounterForceAccuracy>-35</PercentCounterForceAccuracy>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS>
@@ -60484,7 +60486,7 @@
 		<PRONE_MODIFIERS>
 			<PercentCap>0</PercentCap>
 		    	<PercentHandling>-50</PercentHandling>
-			<PercentTargetTrackingSpeed>-45</PercentTargetTrackingSpeed>
+			<PercentTargetTrackingSpeed>-25</PercentTargetTrackingSpeed>
 			<PercentMaxCounterForce>70</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>0</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
@@ -60518,12 +60520,12 @@
 		<Bipod>10</Bipod>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
-			<PercentHandling>20</PercentHandling>
+			<PercentHandling>25</PercentHandling>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS>
-			<PercentHandling>-75</PercentHandling>
-			<PercentTargetTrackingSpeed>-40</PercentTargetTrackingSpeed>			
+			<PercentHandling>-25</PercentHandling>
+			<PercentTargetTrackingSpeed>-25</PercentTargetTrackingSpeed>			
 			<PercentCounterForceAccuracy>35</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
 	</ITEM>
