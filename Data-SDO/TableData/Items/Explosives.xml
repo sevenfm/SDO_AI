@@ -1225,9 +1225,9 @@
 	<EXPLOSIVE>	<!-- OG-7V Fragmentation Grenade -->
 		<uiIndex>57</uiIndex>
 		<ubType>0</ubType>
-		<ubDamage>1</ubDamage>
+		<ubDamage>30</ubDamage>
 		<ubStunDamage>0</ubStunDamage>
-		<ubRadius>6</ubRadius>
+		<ubRadius>4</ubRadius>
 		<ubVolume>55</ubVolume>
 		<ubVolatility>1</ubVolatility>
 		<ubAnimationID>1</ubAnimationID>
