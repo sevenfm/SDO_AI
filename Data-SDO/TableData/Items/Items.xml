@@ -6662,6 +6662,7 @@
 		<Attachment>1</Attachment>
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
+		<ToHitBonus>-5</ToHitBonus>
 		<Bipod>10</Bipod>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
@@ -60472,7 +60473,8 @@
 		<HiddenAttachment>1</HiddenAttachment>
 		<NotInEditor>1</NotInEditor>		
 		<Inseparable>1</Inseparable>
-		<Bipod>15</Bipod>
+		<ToHitBonus>-10</ToHitBonus>
+		<Bipod>20</Bipod>
 		<PercentRecoilModifier>-25</PercentRecoilModifier>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
@@ -60517,6 +60519,7 @@
 		<HiddenAttachment>1</HiddenAttachment>
 		<NotInEditor>1</NotInEditor>		
 		<Inseparable>1</Inseparable>
+		<ToHitBonus>-5</ToHitBonus>
 		<Bipod>10</Bipod>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
