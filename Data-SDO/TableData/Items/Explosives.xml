@@ -130,7 +130,7 @@
 		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
-	<EXPLOSIVE>	<!--  -->
+	<EXPLOSIVE>	<!-- RDX -->
 		<uiIndex>5</uiIndex>
 		<ubType>0</ubType>
 		<ubDamage>90</ubDamage>

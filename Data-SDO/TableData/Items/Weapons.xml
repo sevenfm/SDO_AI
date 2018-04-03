@@ -2070,7 +2070,7 @@
 		<sReloadSound>100</sReloadSound>
 		<sLocknLoadSound>106</sLocknLoadSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>5</APsToReload>
+		<APsToReload>16</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>7</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
@@ -2658,7 +2658,7 @@
 		<MaxDistForMessyDeath>20</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
 		<ManualReloadSound>476</ManualReloadSound>
-		<nAccuracy>44</nAccuracy>
+		<nAccuracy>48</nAccuracy>
 		<ubAimLevels>5</ubAimLevels>
 		<Handling>18</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
@@ -4158,7 +4158,7 @@
 		<EasyUnjam>1</EasyUnjam>
 		<APsToReloadManually>28</APsToReloadManually>
 		<ManualReloadSound>477</ManualReloadSound>
-		<nAccuracy>46</nAccuracy>
+		<nAccuracy>55</nAccuracy>
 		<ubAimLevels>5</ubAimLevels>
 		<Handling>14</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
@@ -4233,7 +4233,7 @@
 		<MaxDistForMessyDeath>24</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
 		<ManualReloadSound>476</ManualReloadSound>
-		<nAccuracy>44</nAccuracy>
+		<nAccuracy>52</nAccuracy>
 		<ubAimLevels>5</ubAimLevels>
 		<Handling>14</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
@@ -4954,7 +4954,7 @@
 		<EasyUnjam>1</EasyUnjam>
 		<APsToReloadManually>28</APsToReloadManually>
 		<ManualReloadSound>477</ManualReloadSound>
-		<nAccuracy>46</nAccuracy>
+		<nAccuracy>55</nAccuracy>
 		<ubAimLevels>4</ubAimLevels>
 		<Handling>14</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
@@ -4991,7 +4991,7 @@
 		<EasyUnjam>1</EasyUnjam>
 		<APsToReloadManually>28</APsToReloadManually>
 		<ManualReloadSound>477</ManualReloadSound>
-		<nAccuracy>46</nAccuracy>
+		<nAccuracy>55</nAccuracy>
 		<ubAimLevels>5</ubAimLevels>
 		<Handling>14</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
@@ -5675,7 +5675,7 @@
 		<MaxDistForMessyDeath>24</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
 		<ManualReloadSound>479</ManualReloadSound>
-		<nAccuracy>44</nAccuracy>
+		<nAccuracy>48</nAccuracy>
 		<ubAimLevels>5</ubAimLevels>
 		<Handling>16</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
@@ -6659,7 +6659,7 @@
 		<EasyUnjam>1</EasyUnjam>
 		<APsToReloadManually>24</APsToReloadManually>
 		<ManualReloadSound>476</ManualReloadSound>
-		<nAccuracy>46</nAccuracy>
+		<nAccuracy>50</nAccuracy>
 		<ubAimLevels>5</ubAimLevels>
 		<Handling>16</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
@@ -7227,7 +7227,7 @@
 		<MaxDistForMessyDeath>22</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
 		<ManualReloadSound>476</ManualReloadSound>
-		<nAccuracy>44</nAccuracy>
+		<nAccuracy>48</nAccuracy>
 		<ubAimLevels>5</ubAimLevels>
 		<Handling>16</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
@@ -7741,7 +7741,7 @@
 		<EasyUnjam>1</EasyUnjam>
 		<APsToReloadManually>28</APsToReloadManually>
 		<ManualReloadSound>477</ManualReloadSound>
-		<nAccuracy>46</nAccuracy>
+		<nAccuracy>55</nAccuracy>
 		<ubAimLevels>5</ubAimLevels>
 		<Handling>14</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
@@ -9132,7 +9132,7 @@
 		<MaxDistForMessyDeath>16</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
 		<ManualReloadSound>476</ManualReloadSound>
-		<nAccuracy>42</nAccuracy>
+		<nAccuracy>46</nAccuracy>
 		<ubAimLevels>4</ubAimLevels>
 		<Handling>11</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
@@ -10322,7 +10322,7 @@
 		<MaxDistForMessyDeath>15</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
 		<ManualReloadSound>476</ManualReloadSound>
-		<nAccuracy>42</nAccuracy>
+		<nAccuracy>46</nAccuracy>
 		<ubAimLevels>5</ubAimLevels>
 		<Handling>12</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
@@ -10359,7 +10359,7 @@
 		<EasyUnjam>1</EasyUnjam>
 		<APsToReloadManually>12</APsToReloadManually>
 		<ManualReloadSound>476</ManualReloadSound>
-		<nAccuracy>44</nAccuracy>
+		<nAccuracy>48</nAccuracy>
 		<ubAimLevels>5</ubAimLevels>
 		<Handling>12</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
@@ -10398,7 +10398,7 @@
 		<EasyUnjam>1</EasyUnjam>
 		<APsToReloadManually>10</APsToReloadManually>
 		<ManualReloadSound>476</ManualReloadSound>
-		<nAccuracy>44</nAccuracy>
+		<nAccuracy>48</nAccuracy>
 		<ubAimLevels>5</ubAimLevels>
 		<Handling>11</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
@@ -14216,7 +14216,7 @@
 		<EasyUnjam>1</EasyUnjam>
 		<APsToReloadManually>28</APsToReloadManually>
 		<ManualReloadSound>476</ManualReloadSound>
-		<nAccuracy>45</nAccuracy>
+		<nAccuracy>54</nAccuracy>
 		<ubAimLevels>5</ubAimLevels>
 		<Handling>14</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
