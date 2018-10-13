@@ -1831,7 +1831,7 @@
 		<ubVerticalDegree>2</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
-	<EXPLOSIVE>	<!--  -->
+	<EXPLOSIVE>	<!-- Tripwire -->
 		<uiIndex>86</uiIndex>
 		<ubType>7</ubType>
 		<ubDamage>0</ubDamage>
@@ -1852,7 +1852,7 @@
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
-	<EXPLOSIVE>	<!--  -->
+	<EXPLOSIVE>	<!-- Tripwire Stun Grenade -->
 		<uiIndex>87</uiIndex>
 		<ubType>1</ubType>
 		<ubDamage>1</ubDamage>
