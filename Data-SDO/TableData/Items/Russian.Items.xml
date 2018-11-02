@@ -17026,10 +17026,10 @@
   </ITEM>
   <ITEM>
     <uiIndex>2128</uiIndex>
-    <szItemName>Минута 12x</szItemName>
-    <szLongItemName>1П21 Минута 12x</szLongItemName>
+    <szItemName>Минута 9x</szItemName>
+    <szLongItemName>1П21 Минута 9x</szLongItemName>
     <szItemDesc>Российский прицел с переменной кратностью увеличения для очень длинных дистанций огневого контакта. Этот прицел позволяет использовать открытые прицельные приспособления в случае острой необходимости.</szItemDesc>
-    <szBRName>1П21 Минута 4-12x</szBRName>
+    <szBRName>1П21 Минута 3-9x</szBRName>
     <szBRDesc>Этот прицел позволит вам достать самую удалённую цель из любой русской снайперской винтовки или тяжёлого пулемёта.</szBRDesc>
   </ITEM>
   <ITEM>
@@ -17290,16 +17290,16 @@
   </ITEM>
   <ITEM>
     <uiIndex>2161</uiIndex>
-    <szItemName>Минута 8x</szItemName>
-    <szLongItemName>1П21 Минута 8x</szLongItemName>
+    <szItemName>Минута 6x</szItemName>
+    <szLongItemName>1П21 Минута 6x</szLongItemName>
     <szItemDesc>Российский прицел с переменной кратностью увеличения для очень длинных дистанций огневого контакта. Этот прицел позволяет использовать открытые прицельные приспособления в случае острой необходимости.</szItemDesc>
     <szBRName>Не продаётся у Бобби Рея.</szBRName>
     <szBRDesc>Item Transformation Duplicate</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2162</uiIndex>
-    <szItemName>Минута 4x</szItemName>
-    <szLongItemName>1П21 Минута 4x</szLongItemName>
+    <szItemName>Минута 3x</szItemName>
+    <szLongItemName>1П21 Минута 3x</szLongItemName>
     <szItemDesc>Российский прицел с переменной кратностью увеличения для очень длинных дистанций огневого контакта. Этот прицел позволяет использовать открытые прицельные приспособления в случае острой необходимости.</szItemDesc>
     <szBRName>Не продаётся у Бобби Рея.</szBRName>
     <szBRDesc>Item Transformation Duplicate</szBRDesc>

@@ -60216,10 +60216,10 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>2128</uiIndex>
-		<szItemName>Minuta 12x</szItemName>
-		<szLongItemName>1P21 Minuta 12x</szLongItemName>
+		<szItemName>Minuta 9x</szItemName>
+		<szLongItemName>1P21 Minuta 9x</szLongItemName>
 		<szItemDesc>Russian sniper scope with variable magnification for very long ranges. The Scope sits off-center on the side mount, so you can access the iron sights in case of emergencies.</szItemDesc>
-		<szBRName>1P21 PO4-12x42 Minuta</szBRName>
+		<szBRName>1P21 3-9x42 Minuta</szBRName>
 		<szBRDesc>This monster of a scope lets you reach the farthest target with the russian sniper rifle or heavy machine gun of your choice.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<AttachmentClass>16</AttachmentClass>
@@ -60242,26 +60242,26 @@
 		<Attachment>1</Attachment>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<AimBonus>24</AimBonus>
-		<MinRangeForAimBonus>120</MinRangeForAimBonus>
-		<BurstToHitBonus>-48</BurstToHitBonus>
-		<AutoFireToHitBonus>-60</AutoFireToHitBonus>
+		<AimBonus>18</AimBonus>
+		<MinRangeForAimBonus>90</MinRangeForAimBonus>
+		<BurstToHitBonus>-36</BurstToHitBonus>
+		<AutoFireToHitBonus>-45</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-35</PercentReadyTimeAPReduction>
 		<PercentAPReduction>-40</PercentAPReduction>
-		<DayVisionRangeBonus>120</DayVisionRangeBonus>
-		<BrightLightVisionRangeBonus>120</BrightLightVisionRangeBonus>
+		<DayVisionRangeBonus>90</DayVisionRangeBonus>
+		<BrightLightVisionRangeBonus>90</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>95</PercentTunnelVision>
-		<ScopeMagFactor>12.0</ScopeMagFactor>
+		<ScopeMagFactor>9.0</ScopeMagFactor>
 		<ToHitBonus>-5</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>	
 		<usSpotting>35</usSpotting>			
 		<STAND_MODIFIERS>
 			<PercentCap>2</PercentCap>		
-			<PercentHandling>25</PercentHandling>
-			<PercentTargetTrackingSpeed>-32</PercentTargetTrackingSpeed>
-			<PercentDropCompensation>25</PercentDropCompensation>
-			<PercentCounterForceAccuracy>-120</PercentCounterForceAccuracy>			
+			<PercentHandling>20</PercentHandling>
+			<PercentTargetTrackingSpeed>-27</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>20</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-90</PercentCounterForceAccuracy>			
 			<AimLevels>3</AimLevels>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -61581,8 +61581,8 @@
 	</ITEM>	
 	<ITEM>
 		<uiIndex>2161</uiIndex>
-		<szItemName>Minuta 8x</szItemName>
-		<szLongItemName>1P21 Minuta 8x</szLongItemName>
+		<szItemName>Minuta 6x</szItemName>
+		<szLongItemName>1P21 Minuta 6x</szLongItemName>
 		<szItemDesc>Russian sniper scope with variable magnification for very long ranges. The Scope sits off-center on the side mount, so you can access the iron sights in case of emergencies.</szItemDesc>
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>Item Transformation Duplicate</szBRDesc>
@@ -61607,25 +61607,25 @@
 		<Attachment>1</Attachment>
 		<NotBuyable>1</NotBuyable>		
 		<HiddenAttachment>1</HiddenAttachment>		
-		<AimBonus>16</AimBonus>
-		<MinRangeForAimBonus>80</MinRangeForAimBonus>		
-		<BurstToHitBonus>-32</BurstToHitBonus>
-		<AutoFireToHitBonus>-40</AutoFireToHitBonus>
+		<AimBonus>12</AimBonus>
+		<MinRangeForAimBonus>60</MinRangeForAimBonus>		
+		<BurstToHitBonus>-24</BurstToHitBonus>
+		<AutoFireToHitBonus>-30</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-35</PercentReadyTimeAPReduction>
 		<PercentAPReduction>-30</PercentAPReduction>
-		<DayVisionRangeBonus>80</DayVisionRangeBonus>
-		<BrightLightVisionRangeBonus>80</BrightLightVisionRangeBonus>
-		<PercentTunnelVision>80</PercentTunnelVision>
-		<ScopeMagFactor>8.0</ScopeMagFactor>
+		<DayVisionRangeBonus>60</DayVisionRangeBonus>
+		<BrightLightVisionRangeBonus>60</BrightLightVisionRangeBonus>
+		<PercentTunnelVision>60</PercentTunnelVision>
+		<ScopeMagFactor>6.0</ScopeMagFactor>
 		<ToHitBonus>-5</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<usSpotting>20</usSpotting>			
 		<STAND_MODIFIERS>
 			<PercentCap>2</PercentCap>		
-			<PercentHandling>25</PercentHandling>
-			<PercentTargetTrackingSpeed>-27</PercentTargetTrackingSpeed>
-			<PercentDropCompensation>25</PercentDropCompensation>
-			<PercentCounterForceAccuracy>-80</PercentCounterForceAccuracy>			
+			<PercentHandling>20</PercentHandling>
+			<PercentTargetTrackingSpeed>-18</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>20</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>			
 			<AimLevels>3</AimLevels>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -61633,14 +61633,14 @@
 	</ITEM>	
 	<ITEM>
 		<uiIndex>2162</uiIndex>
-		<szItemName>Minuta 4x</szItemName>
-		<szLongItemName>1P21 Minuta 4x</szLongItemName>
+		<szItemName>Minuta 3x</szItemName>
+		<szLongItemName>1P21 Minuta 3x</szLongItemName>
 		<szItemDesc>Russian sniper scope with variable magnification for very long ranges. The Scope sits off-center on the side mount, so you can access the iron sights in case of emergencies.</szItemDesc>
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>Item Transformation Duplicate</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<AttachmentClass>16</AttachmentClass>
-        <nasAttachmentClass>16</nasAttachmentClass>
+        	<nasAttachmentClass>16</nasAttachmentClass>
 		<AttachmentPoint>131072</AttachmentPoint>
 		<AttachToPointAPCost>75</AttachToPointAPCost>
 		<ubGraphicType>5</ubGraphicType>
@@ -61659,24 +61659,24 @@
 		<NotBuyable>1</NotBuyable>
 		<Attachment>1</Attachment>
 		<HiddenAttachment>1</HiddenAttachment>		
-		<AimBonus>8</AimBonus>
-		<MinRangeForAimBonus>40</MinRangeForAimBonus>
-		<BurstToHitBonus>-16</BurstToHitBonus>
-		<AutoFireToHitBonus>-20</AutoFireToHitBonus>
-		<DayVisionRangeBonus>40</DayVisionRangeBonus>
-		<BrightLightVisionRangeBonus>40</BrightLightVisionRangeBonus>	
+		<AimBonus>6</AimBonus>
+		<MinRangeForAimBonus>30</MinRangeForAimBonus>
+		<BurstToHitBonus>-12</BurstToHitBonus>
+		<AutoFireToHitBonus>-15</AutoFireToHitBonus>
+		<DayVisionRangeBonus>30</DayVisionRangeBonus>
+		<BrightLightVisionRangeBonus>30</BrightLightVisionRangeBonus>	
 		<PercentReadyTimeAPReduction>-35</PercentReadyTimeAPReduction>
 		<PercentAPReduction>-20</PercentAPReduction>
-		<PercentTunnelVision>65</PercentTunnelVision>
-		<ScopeMagFactor>4.0</ScopeMagFactor>
+		<PercentTunnelVision>30</PercentTunnelVision>
+		<ScopeMagFactor>3.0</ScopeMagFactor>
 		<ToHitBonus>-5</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>		
 		<STAND_MODIFIERS>
 			<PercentCap>2</PercentCap>		
-			<PercentHandling>25</PercentHandling>
-			<PercentTargetTrackingSpeed>-27</PercentTargetTrackingSpeed>
-			<PercentDropCompensation>25</PercentDropCompensation>
-			<PercentCounterForceAccuracy>-80</PercentCounterForceAccuracy>			
+			<PercentHandling>20</PercentHandling>
+			<PercentTargetTrackingSpeed>-9</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>20</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>			
 			<AimLevels>3</AimLevels>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />

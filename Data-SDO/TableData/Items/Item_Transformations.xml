@@ -1830,48 +1830,48 @@
 		<usResult1>2161</usResult1>	
 		<usAPCost>75</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Magn. 8x</szMenuRowText>
-		<szTooltipText>Switch Scope Magnification to 8x (39+ Tiles).</szTooltipText>
+		<szMenuRowText>Magn. 6x</szMenuRowText>
+		<szTooltipText>Switch Scope Magnification to 6x.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2128</usItem>
 		<usResult1>2162</usResult1>	
 		<usAPCost>75</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Magn. 4x</szMenuRowText>
-		<szTooltipText>Switch Scope Magnification to 4x (20+ Tiles).</szTooltipText>
+		<szMenuRowText>Magn. 3x</szMenuRowText>
+		<szTooltipText>Switch Scope Magnification to 3x.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2161</usItem>
 		<usResult1>2128</usResult1>	
 		<usAPCost>75</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Magn. 12x</szMenuRowText>
-		<szTooltipText>Switch Scope Magnification to 12x (59+ Tiles).</szTooltipText>
+		<szMenuRowText>Magn. 9x</szMenuRowText>
+		<szTooltipText>Switch Scope Magnification to 9x.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2161</usItem>
 		<usResult1>2162</usResult1>	
 		<usAPCost>75</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Magn. 4x</szMenuRowText>
-		<szTooltipText>Switch Scope Magnification to 4x (20+ Tiles).</szTooltipText>
+		<szMenuRowText>Magn. 3x</szMenuRowText>
+		<szTooltipText>Switch Scope Magnification to 3x.</szTooltipText>
 	</TRANSFORM>		
 	<TRANSFORM>
 		<usItem>2162</usItem>
 		<usResult1>2128</usResult1>	
 		<usAPCost>75</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Magn. 12x</szMenuRowText>
-		<szTooltipText>Switch Scope Magnification to 12x (59+ Tiles).</szTooltipText>
+		<szMenuRowText>Magn. 9x</szMenuRowText>
+		<szTooltipText>Switch Scope Magnification to 9x.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2162</usItem>
 		<usResult1>2161</usResult1>	
 		<usAPCost>75</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Magn. 8x</szMenuRowText>
-		<szTooltipText>Switch Scope Magnification to 8x (39+ Tiles).</szTooltipText>
+		<szMenuRowText>Magn. 6x</szMenuRowText>
+		<szTooltipText>Switch Scope Magnification to 6x.</szTooltipText>
 	</TRANSFORM>		
 <!-- XM-25 Integral Scope Magnifications -->
 	<TRANSFORM>
