@@ -2342,20 +2342,23 @@
 	</BACKGROUND>
   <BACKGROUND>
 		<uiIndex>316</uiIndex>
-		<szName>Survivalist</szName>
-		<szShortName>Survivalist</szShortName>
-		<szDescription>Even in most extreme enviroments there will be always individuals that will survive and prevail.</szDescription>
+		<szName>Выживальщик</szName>
+		<szShortName>Выживальщик</szShortName>
+		<szDescription>Даже в самых экстремальных условиях всегда будут люди,
+которые выживут и победят.</szDescription>
 	</BACKGROUND>
   <BACKGROUND>
 		<uiIndex>317</uiIndex>
 		<szName>Navy SEAL</szName>
 		<szShortName>Navy SEAL</szShortName>
-		<szDescription>US special forces known for fast deployment and naval operations.</szDescription>
+		<szDescription>Специальные силы США, известные для быстрого развертывания
+и военно-морских операций.</szDescription>
 	</BACKGROUND>
   <BACKGROUND>
 		<uiIndex>318</uiIndex>
-		<szName>Spetsnaz Operative</szName>
-		<szShortName>Spetsnaz Operative</szShortName>
-		<szDescription>Russian special forces for operations deep in the enemy territory to strike at key structures/personnel.</szDescription>
+		<szName>Спецназ</szName>
+		<szShortName>Спецназ</szShortName>
+		<szDescription>Российские спецслужбы для операций на вражеской территории нанести удар
+по ключевым структурам / персоналу.</szDescription>
 	</BACKGROUND>
 </BACKGROUNDS>
