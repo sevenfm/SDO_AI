@@ -920,7 +920,6 @@
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
 		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>
-		<AvailableAttachmentPoint>32</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>524288</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>4194304</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>17179869184</AvailableAttachmentPoint>		
@@ -1311,7 +1310,7 @@
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
 		<AvailableAttachmentPoint>302892515329</AvailableAttachmentPoint>
-		<AvailableAttachmentPoint>504675837149184</AvailableAttachmentPoint>			
+		<AvailableAttachmentPoint>504675837149184</AvailableAttachmentPoint>
 		<ubClassIndex>26</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>26</ubGraphicNum>
@@ -2327,7 +2326,6 @@
 		<DefaultAttachment>2137</DefaultAttachment>
 		<DefaultAttachment>2166</DefaultAttachment>		
 		<FingerPrintID>1</FingerPrintID>
-		<ProjectionFactor>1.7</ProjectionFactor>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>45.0</DirtIncreaseFactor>
@@ -2642,7 +2640,6 @@
 		<DefaultAttachment>2137</DefaultAttachment>	
 		<DefaultAttachment>2166</DefaultAttachment>		
 		<FingerPrintID>1</FingerPrintID>
-		<ProjectionFactor>1.7</ProjectionFactor>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>45.0</DirtIncreaseFactor>
@@ -7479,7 +7476,6 @@
 		<CamoBonus>-5</CamoBonus>
 		<UrbanCamoBonus>-5</UrbanCamoBonus>
 		<DesertCamoBonus>-5</DesertCamoBonus>		
-		<ProjectionFactor>1.4</ProjectionFactor>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -19581,9 +19577,10 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>385</AvailableAttachmentPoint>
-		<AvailableAttachmentPoint>96993280</AvailableAttachmentPoint>		
-		<AvailableAttachmentPoint>213305255788544</AvailableAttachmentPoint>		
+		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>96993280</AvailableAttachmentPoint> -->
+		<AvailableAttachmentPoint>29884416</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>213305255788544</AvailableAttachmentPoint>				
 		<ubClassIndex>659</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>100</ubGraphicNum>
@@ -19623,7 +19620,8 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>385</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>262144</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>96993280</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>8589934592</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>213305255788544</AvailableAttachmentPoint>		
@@ -20166,7 +20164,6 @@
 		<ToHitBonus>20</ToHitBonus>
 		<BestLaserRange>110</BestLaserRange>
 		<DefaultAttachment>2103</DefaultAttachment>		
-		<ProjectionFactor>1.5</ProjectionFactor>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>45.0</DirtIncreaseFactor>
@@ -23393,7 +23390,6 @@
 		<DayVisionRangeBonus>40</DayVisionRangeBonus>
 		<BrightLightVisionRangeBonus>40</BrightLightVisionRangeBonus>	
 		<ScopeMagFactor>4.0</ScopeMagFactor>
-		<ProjectionFactor>1.6</ProjectionFactor>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>45.0</DirtIncreaseFactor>
@@ -29401,7 +29397,6 @@
 		<ToHitBonus>15</ToHitBonus>
 		<BestLaserRange>400</BestLaserRange>
 		<DefaultAttachment>2166</DefaultAttachment>
-		<ProjectionFactor>1.7</ProjectionFactor>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>45.0</DirtIncreaseFactor>
@@ -30551,7 +30546,6 @@
 		<BrightLightVisionRangeBonus>0</BrightLightVisionRangeBonus>			
 		<PercentTunnelVision>25</PercentTunnelVision>
 		<ScopeMagFactor>1.0</ScopeMagFactor>
-		<ProjectionFactor>2.2</ProjectionFactor>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>
 		<STAND_MODIFIERS>
@@ -30640,7 +30634,6 @@
 		<DesertCamoBonus>-7</DesertCamoBonus>
 		<SnowCamoBonus>-7</SnowCamoBonus>
 		<ScopeMagFactor>1.0</ScopeMagFactor>
-		<ProjectionFactor>2.5</ProjectionFactor>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>		
 			<PercentTargetTrackingSpeed>35</PercentTargetTrackingSpeed>
@@ -30681,7 +30674,6 @@
 		<CamoBonus>-2</CamoBonus>
 		<UrbanCamoBonus>-2</UrbanCamoBonus>
 		<DesertCamoBonus>-2</DesertCamoBonus>
-		<ProjectionFactor>1.8</ProjectionFactor>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -30719,7 +30711,6 @@
 		<CamoBonus>-5</CamoBonus>
 		<UrbanCamoBonus>-5</UrbanCamoBonus>
 		<DesertCamoBonus>-5</DesertCamoBonus>
-		<ProjectionFactor>1.8</ProjectionFactor>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS />
@@ -32459,7 +32450,6 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>20</ToHitBonus>
 		<BestLaserRange>120</BestLaserRange>
-		<ProjectionFactor>1.6</ProjectionFactor>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -50190,7 +50180,6 @@
 		<UrbanCamoBonus>-5</UrbanCamoBonus>
 		<DesertCamoBonus>-5</DesertCamoBonus>
 		<NeedsBatteries>1</NeedsBatteries>		
-		<ProjectionFactor>1.8</ProjectionFactor>
 		<FlashLightRange>19</FlashLightRange>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>		
 		<STAND_MODIFIERS />
@@ -59996,7 +59985,6 @@
 		<SnowCamoBonus>-4</SnowCamoBonus>
 		<PercentTunnelVision>10</PercentTunnelVision>
 		<ScopeMagFactor>1.0</ScopeMagFactor>
-		<ProjectionFactor>2.2</ProjectionFactor>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>
 		<STAND_MODIFIERS>
@@ -60315,7 +60303,6 @@
 		<CamoBonus>-2</CamoBonus>
 		<UrbanCamoBonus>-2</UrbanCamoBonus>
 		<DesertCamoBonus>-2</DesertCamoBonus>
-		<ProjectionFactor>1.7</ProjectionFactor>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -60690,7 +60677,6 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>20</ToHitBonus>
 		<BestLaserRange>120</BestLaserRange>
-		<ProjectionFactor>1.6</ProjectionFactor>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS />
@@ -60729,7 +60715,6 @@
 		<Electronic>1</Electronic>
 		<ToHitBonus>20</ToHitBonus>
 		<BestLaserRange>120</BestLaserRange>
-		<ProjectionFactor>1.6</ProjectionFactor>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<FlashLightRange>14</FlashLightRange>		
 		<STAND_MODIFIERS />
@@ -70582,7 +70567,6 @@
 		<ToHitBonus>20</ToHitBonus>
 		<BestLaserRange>110</BestLaserRange>
 		<DefaultAttachment>2103</DefaultAttachment>		
-		<ProjectionFactor>1.5</ProjectionFactor>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>45.0</DirtIncreaseFactor>

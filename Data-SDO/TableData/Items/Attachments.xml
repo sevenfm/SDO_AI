@@ -8130,7 +8130,12 @@
 		<attachmentIndex>1181</attachmentIndex>
 		<itemIndex>1193</itemIndex>
 		<APCost>64</APCost>
-	</ATTACHMENT>		
+	</ATTACHMENT>
+	<ATTACHMENT>
+		<attachmentIndex>1182</attachmentIndex>
+		<itemIndex>17</itemIndex>
+		<APCost>64</APCost>
+	</ATTACHMENT>
 	<ATTACHMENT>
 		<attachmentIndex>1182</attachmentIndex>
 		<itemIndex>693</itemIndex>
@@ -8765,7 +8770,17 @@
 		<attachmentIndex>2112</attachmentIndex>
 		<itemIndex>774</itemIndex>
 		<APCost>64</APCost>
-	</ATTACHMENT>		
+	</ATTACHMENT>
+	<ATTACHMENT>
+		<attachmentIndex>2113</attachmentIndex>
+		<itemIndex>659</itemIndex>
+		<APCost>64</APCost>
+	</ATTACHMENT>
+	<ATTACHMENT>
+		<attachmentIndex>2113</attachmentIndex>
+		<itemIndex>660</itemIndex>
+		<APCost>64</APCost>
+	</ATTACHMENT>
 	<ATTACHMENT>
 		<attachmentIndex>2114</attachmentIndex>
 		<itemIndex>28</itemIndex>
@@ -8919,6 +8934,26 @@
 	<ATTACHMENT>
 		<attachmentIndex>2136</attachmentIndex>
 		<itemIndex>2581</itemIndex>
+		<APCost>64</APCost>
+	</ATTACHMENT>
+	<ATTACHMENT>
+		<attachmentIndex>2141</attachmentIndex>
+		<itemIndex>659</itemIndex>
+		<APCost>64</APCost>
+	</ATTACHMENT>
+	<ATTACHMENT>
+		<attachmentIndex>2142</attachmentIndex>
+		<itemIndex>659</itemIndex>
+		<APCost>64</APCost>
+	</ATTACHMENT>
+	<ATTACHMENT>
+		<attachmentIndex>2141</attachmentIndex>
+		<itemIndex>660</itemIndex>
+		<APCost>64</APCost>
+	</ATTACHMENT>
+	<ATTACHMENT>
+		<attachmentIndex>2142</attachmentIndex>
+		<itemIndex>660</itemIndex>
 		<APCost>64</APCost>
 	</ATTACHMENT>
 	<ATTACHMENT>
