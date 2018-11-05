@@ -650,8 +650,10 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>2202533915</AvailableAttachmentPoint>
-		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>		
+<!--		<AvailableAttachmentPoint>2202533915</AvailableAttachmentPoint>			-->
+		<AvailableAttachmentPoint>2202533889</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>		-->
+		<AvailableAttachmentPoint>213305255788544</AvailableAttachmentPoint>
 		<ubClassIndex>11</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>11</ubGraphicNum>
@@ -879,7 +881,8 @@
 		<AvailableAttachmentPoint>524289</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>4194304</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>16777216</AvailableAttachmentPoint>		
-		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>			
+<!--		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>		-->
+		<AvailableAttachmentPoint>213305256312833</AvailableAttachmentPoint>
 		<ubClassIndex>16</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>16</ubGraphicNum>
@@ -1784,7 +1787,7 @@
 		<nasAttachmentClass>262144</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<AttachmentPoint>17179869184</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>	
+		<AttachToPointAPCost>64</AttachToPointAPCost>	
 		<ubClassIndex>37</ubClassIndex>
 		<ubCursor>4</ubCursor>
 		<ubGraphicType>1</ubGraphicType>
@@ -5857,7 +5860,7 @@
 		<nasAttachmentClass>134217728</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<AttachmentPoint>144115188075855872</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>			
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>22</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>81</ubGraphicNum>
@@ -6593,7 +6596,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>8192</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>171</ubGraphicNum>
 		<ubWeight>5</ubWeight>
@@ -6644,7 +6647,7 @@
 		<AttachmentClass>1</AttachmentClass>
 		<nasAttachmentClass>512</nasAttachmentClass>
 		<AttachmentPoint>8589934592</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>69</ubGraphicNum>
 		<ubWeight>5</ubWeight>
@@ -6661,6 +6664,7 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>-5</ToHitBonus>
 		<Bipod>10</Bipod>
+		<AimBonus>5</AimBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentHandling>25</PercentHandling>			
@@ -7454,7 +7458,7 @@
 		<AttachmentClass>4</AttachmentClass>
 		<nasAttachmentClass>4</nasAttachmentClass>
 		<AttachmentPoint>524288</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>51</ubGraphicNum>
 		<ubWeight>1</ubWeight>
@@ -7555,7 +7559,7 @@
 		<AttachmentClass>2</AttachmentClass>
 		<nasAttachmentClass>2</nasAttachmentClass>
 		<AttachmentPoint>536870912</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>90</ubGraphicNum>
 		<ubWeight>6</ubWeight>
@@ -9201,7 +9205,7 @@
 		<usItemClass>268435456</usItemClass>
 		<nasAttachmentClass>128</nasAttachmentClass>
 		<AttachmentPoint>2199023255552</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>33</ubGraphicNum>
 		<ubWeight>1</ubWeight>
@@ -9286,7 +9290,7 @@
 		<AttachmentClass>262144</AttachmentClass>
 		<nasAttachmentClass>2</nasAttachmentClass>
 		<AttachmentPoint>16777216</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>134</ubGraphicNum>
 		<ubWeight>5</ubWeight>
@@ -10438,7 +10442,8 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>27</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>27</AvailableAttachmentPoint>		-->
+		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>55050240</AvailableAttachmentPoint>	
 		<AvailableAttachmentPoint>213305255788544</AvailableAttachmentPoint>			
 		<ubClassIndex>345</ubClassIndex>
@@ -16891,7 +16896,7 @@
 		<nasAttachmentClass>262144</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<AttachmentPoint>17179869184</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>				
+		<AttachToPointAPCost>64</AttachToPointAPCost>				
 		<ubClassIndex>594</ubClassIndex>
 		<ubCursor>4</ubCursor>
 		<ubGraphicType>1</ubGraphicType>
@@ -17258,7 +17263,8 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>55050243</AvailableAttachmentPoint>		
+<!--		<AvailableAttachmentPoint>55050243</AvailableAttachmentPoint>		-->
+		<AvailableAttachmentPoint>55050241</AvailableAttachmentPoint>
 		<ubClassIndex>604</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>150</ubGraphicNum>
@@ -18268,7 +18274,8 @@
 		<nasLayoutClass>1</nasLayoutClass>
 		<AvailableAttachmentPoint>524289</AvailableAttachmentPoint>	
 		<AvailableAttachmentPoint>2147483648</AvailableAttachmentPoint>
-		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>			
+<!--		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>		-->
+		<AvailableAttachmentPoint>213305256312833</AvailableAttachmentPoint>
 		<ubClassIndex>628</ubClassIndex>		
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>203</ubGraphicNum>
@@ -21391,7 +21398,8 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>213305256312859</AvailableAttachmentPoint>		
+<!--		<AvailableAttachmentPoint>213305256312859</AvailableAttachmentPoint>		-->
+		<AvailableAttachmentPoint>213305256312833</AvailableAttachmentPoint>
 		<ubClassIndex>702</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>130</ubGraphicNum>
@@ -22361,7 +22369,8 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>213305256312859</AvailableAttachmentPoint>		
+<!--		<AvailableAttachmentPoint>213305256312859</AvailableAttachmentPoint>		-->
+		<AvailableAttachmentPoint>213305256312833</AvailableAttachmentPoint>
 		<ubClassIndex>725</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>202</ubGraphicNum>
@@ -22873,8 +22882,10 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>4350017563</AvailableAttachmentPoint>	
-		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>		
+<!--		<AvailableAttachmentPoint>4350017563</AvailableAttachmentPoint>			-->
+<!--		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>		-->
+		<AvailableAttachmentPoint>4350017537</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>213305255788544</AvailableAttachmentPoint>
 		<ubClassIndex>737</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>107</ubGraphicNum>
@@ -23933,8 +23944,10 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>2202533915</AvailableAttachmentPoint>
-		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>			
+<!--		<AvailableAttachmentPoint>2202533915</AvailableAttachmentPoint>			-->
+		<AvailableAttachmentPoint>2202533889</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>		-->
+		<AvailableAttachmentPoint>213305256312833</AvailableAttachmentPoint>
 		<ubClassIndex>761</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicType>4</ubGraphicType>
@@ -24455,7 +24468,8 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>			
-		<AvailableAttachmentPoint>213305256312859</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>213305256312859</AvailableAttachmentPoint>	-->
+		<AvailableAttachmentPoint>213305256312833</AvailableAttachmentPoint>
 		<ubClassIndex>773</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>279</ubGraphicNum>
@@ -26830,7 +26844,7 @@
 		<nasAttachmentClass>134217728</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<AttachmentPoint>144115188075855872</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>		
+		<AttachToPointAPCost>64</AttachToPointAPCost>		
 		<ubClassIndex>91</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>191</ubGraphicNum>
@@ -29123,7 +29137,7 @@
 		<nasAttachmentClass>512</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<AttachmentPoint>68719476736</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>902</ubClassIndex>
 		<ubCursor>20</ubCursor>
 		<ubGraphicNum>39</ubGraphicNum>
@@ -29206,7 +29220,7 @@
 		<nasAttachmentClass>512</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<AttachmentPoint>274877906944</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>904</ubClassIndex>
 		<ubCursor>20</ubCursor>
 		<ubGraphicNum>143</ubGraphicNum>
@@ -29254,7 +29268,7 @@
 		<nasAttachmentClass>512</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<AttachmentPoint>137438953472</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>905</ubClassIndex>
 		<ubCursor>20</ubCursor>
 		<ubGraphicNum>257</ubGraphicNum>
@@ -29897,7 +29911,7 @@
 		<nasAttachmentClass>512</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<AttachmentPoint>4503599627370496</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>921</ubClassIndex>
 		<ubCursor>20</ubCursor>
 		<ubGraphicType>1</ubGraphicType>
@@ -30514,7 +30528,7 @@
 		<AttachmentClass>12</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>
 		<AttachmentPoint>32768</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>694</ubGraphicNum>
 		<ubWeight>3</ubWeight>
@@ -30567,7 +30581,7 @@
 		<AttachmentClass>4097</AttachmentClass>
 		<nasAttachmentClass>512</nasAttachmentClass>
 		<AttachmentPoint>34359738368</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>693</ubGraphicNum>
 		<ubWeight>2</ubWeight>
@@ -30609,7 +30623,7 @@
 		<AttachmentClass>12</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>
 		<AttachmentPoint>268435456</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>564</ubGraphicNum>
 		<ubWeight>10</ubWeight>
@@ -30652,7 +30666,7 @@
 		<AttachmentClass>4</AttachmentClass>
 		<nasAttachmentClass>4</nasAttachmentClass>
 		<AttachmentPoint>2097152</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>565</ubGraphicNum>
 		<ubWeight>3</ubWeight>
@@ -30690,7 +30704,7 @@
 		<AttachmentClass>4</AttachmentClass>
 		<nasAttachmentClass>4</nasAttachmentClass>
 		<AttachmentPoint>2097152</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicNum>341</ubGraphicNum>
 		<ubWeight>4</ubWeight>
 		<ubPerPocket>2</ubPerPocket>
@@ -32061,7 +32075,7 @@
 		<AttachmentClass>64</AttachmentClass>
 		<nasAttachmentClass>64</nasAttachmentClass>
 		<AttachmentPoint>8796093022208</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicNum>300</ubGraphicNum>
 		<ubWeight>1</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
@@ -32105,7 +32119,7 @@
 		<AttachmentClass>8</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>
 		<AttachmentPoint>65536</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>556</ubGraphicNum>
 		<ubWeight>4</ubWeight>
@@ -32147,7 +32161,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>	
 		<AttachmentPoint>65536</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>554</ubGraphicNum>
 		<ubWeight>6</ubWeight>
@@ -32199,7 +32213,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>
 		<AttachmentPoint>131072</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>555</ubGraphicNum>
 		<ubWeight>10</ubWeight>
@@ -32251,7 +32265,7 @@
 		<AttachmentClass>64</AttachmentClass>
 		<nasAttachmentClass>64</nasAttachmentClass>
 		<AttachmentPoint>17592186044416</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>161</ubGraphicNum>
 		<ubWeight>1</ubWeight>
@@ -32299,7 +32313,7 @@
 		<AttachmentClass>64</AttachmentClass>
 		<nasAttachmentClass>64</nasAttachmentClass>
 		<AttachmentPoint>4398046511104</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>162</ubGraphicNum>
 		<ubWeight>1</ubWeight>
@@ -32347,7 +32361,7 @@
 		<AttachmentClass>2</AttachmentClass>
 		<nasAttachmentClass>2</nasAttachmentClass>
 		<AttachmentPoint>4194304</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>149</ubGraphicNum>
 		<ubWeight>2</ubWeight>
@@ -32380,7 +32394,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>1024</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>155</ubGraphicNum>
 		<ubWeight>5</ubWeight>
@@ -32430,7 +32444,7 @@
 		<AttachmentClass>4</AttachmentClass>
 		<nasAttachmentClass>4</nasAttachmentClass>
 		<AttachmentPoint>1048576</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>179</ubGraphicNum>
 		<ubWeight>2</ubWeight>
@@ -32466,7 +32480,7 @@
 		<AttachmentClass>8</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>
 		<AttachmentPoint>2</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>156</ubGraphicNum>
 		<ubWeight>1</ubWeight>
@@ -32507,7 +32521,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>4096</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>4</ubGraphicNum>
 		<ubWeight>4</ubWeight>
@@ -32558,7 +32572,7 @@
 		<AttachmentClass>32</AttachmentClass>
 		<nasAttachmentClass>32</nasAttachmentClass>
 		<AttachmentPoint>281474976710656</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>234</ubGraphicNum>
 		<ubWeight>3</ubWeight>
@@ -32590,7 +32604,7 @@
 		<AttachmentClass>32</AttachmentClass>
 		<nasAttachmentClass>32</nasAttachmentClass>
 		<AttachmentPoint>562949953421312</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>235</ubGraphicNum>
 		<ubWeight>2</ubWeight>
@@ -32655,7 +32669,7 @@
 		<AttachmentClass>4096</AttachmentClass>
 		<nasAttachmentClass>512</nasAttachmentClass>
 		<AttachmentPoint>2147483648</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>228</ubGraphicNum>
 		<ubWeight>1</ubWeight>
@@ -33083,7 +33097,7 @@
 		<AttachmentClass>256</AttachmentClass>
 		<nasAttachmentClass>256</nasAttachmentClass>
 		<AttachmentPoint>1099511627776</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicNum>160</ubGraphicNum>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>97</ItemSize>
@@ -33173,7 +33187,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>16</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>525</ubGraphicNum>
 		<ubWeight>2</ubWeight>
@@ -33217,7 +33231,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>1024</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>545</ubGraphicNum>
 		<ubWeight>4</ubWeight>
@@ -38115,7 +38129,8 @@
 		<nasLayoutClass>1</nasLayoutClass>
 		<AvailableAttachmentPoint>524289</AvailableAttachmentPoint>	
 		<AvailableAttachmentPoint>4294967296</AvailableAttachmentPoint>
-		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>			
+<!--		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>		-->
+		<AvailableAttachmentPoint>213305256312833</AvailableAttachmentPoint>
 		<ubClassIndex>1178</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>329</ubGraphicNum>
@@ -38346,7 +38361,7 @@
 		<AttachmentClass>4194304</AttachmentClass>		
 		<nasAttachmentClass>16</nasAttachmentClass>
 		<AttachmentPoint>4</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>724</ubGraphicNum>
 		<ubPerPocket>4</ubPerPocket>
@@ -38384,7 +38399,7 @@
 		<nasAttachmentClass>268435456</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<AttachmentPoint>288230376151711744</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>			
+		<AttachToPointAPCost>64</AttachToPointAPCost>			
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>720</ubGraphicNum>
 		<ubWeight>3</ubWeight>
@@ -38654,6 +38669,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
+		<SciFi>1</SciFi>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_ROF>600</BR_ROF>
 		<DefaultAttachment>1011</DefaultAttachment>
@@ -39754,7 +39770,7 @@
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<TwoHanded>1</TwoHanded>
-		<SciFi>1</SciFi>	
+		<SciFi>1</SciFi>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -42166,7 +42182,7 @@
 		<AttachmentClass>2</AttachmentClass>
 		<nasAttachmentClass>2</nasAttachmentClass>
 		<AttachmentPoint>1073741824</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicNum>365</ubGraphicNum>
 		<ubWeight>2</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
@@ -42198,7 +42214,7 @@
 		<AttachmentClass>2</AttachmentClass>
 		<nasAttachmentClass>2</nasAttachmentClass>
 		<AttachmentPoint>1073741824</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicNum>365</ubGraphicNum>
 		<ubWeight>2</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
@@ -42230,7 +42246,7 @@
 		<AttachmentClass>2</AttachmentClass>
 		<nasAttachmentClass>2</nasAttachmentClass>
 		<AttachmentPoint>1073741824</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicNum>365</ubGraphicNum>
 		<ubWeight>2</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
@@ -47174,7 +47190,7 @@
 		<nasAttachmentClass>512</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<AttachmentPoint>549755813888</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>		
+		<AttachToPointAPCost>64</AttachToPointAPCost>		
 		<ubClassIndex>1522</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>369</ubGraphicNum>
@@ -50159,7 +50175,7 @@
 		<AttachmentClass>4</AttachmentClass>
 		<nasAttachmentClass>4</nasAttachmentClass>
 		<AttachmentPoint>2097152</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>		
+		<AttachToPointAPCost>64</AttachToPointAPCost>		
 		<ubGraphicNum>341</ubGraphicNum>
 		<ubWeight>4</ubWeight>
 		<ubPerPocket>2</ubPerPocket>
@@ -50197,7 +50213,7 @@
 		<nasAttachmentClass>4</nasAttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
 		<AttachmentPoint>140737488355328</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>		
+		<AttachToPointAPCost>64</AttachToPointAPCost>		
 		<ubCursor>2</ubCursor>
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>44</ubGraphicNum>
@@ -50240,7 +50256,7 @@
 		<nasAttachmentClass>4</nasAttachmentClass>		
 		<nasLayoutClass>1</nasLayoutClass>
 		<AttachmentPoint>140737488355328</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>		
+		<AttachToPointAPCost>64</AttachToPointAPCost>		
 		<ubCursor>2</ubCursor>
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>44</ubGraphicNum>
@@ -50547,7 +50563,7 @@
 		<nasAttachmentClass>8388608</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>32</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>202</ubGraphicNum>
@@ -50607,7 +50623,7 @@
 		<nasAttachmentClass>8388608</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>34</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>200</ubGraphicNum>
@@ -50639,7 +50655,7 @@
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>35</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>190</ubGraphicNum>
@@ -50703,7 +50719,7 @@
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>36</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>192</ubGraphicNum>
@@ -50751,7 +50767,7 @@
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>37</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>189</ubGraphicNum>
@@ -50815,7 +50831,7 @@
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>38</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>195</ubGraphicNum>
@@ -50847,7 +50863,7 @@
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>39</ubClassIndex>
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>34</ubGraphicNum>
@@ -50895,7 +50911,7 @@
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>40</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>177</ubGraphicNum>
@@ -51019,7 +51035,7 @@
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>42</ubClassIndex>
 		<ubGraphicType>7</ubGraphicType>
 		<ubGraphicNum>21</ubGraphicNum>
@@ -51083,7 +51099,7 @@
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>43</ubClassIndex>
 		<ubGraphicType>7</ubGraphicType>
 		<ubGraphicNum>38</ubGraphicNum>
@@ -51115,7 +51131,7 @@
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>44</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>194</ubGraphicNum>
@@ -51179,7 +51195,7 @@
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>45</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>199</ubGraphicNum>
@@ -51211,7 +51227,7 @@
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>46</ubClassIndex>
 		<ubGraphicType>7</ubGraphicType>
 		<ubGraphicNum>39</ubGraphicNum>
@@ -51259,7 +51275,7 @@
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>47</ubClassIndex>
 		<ubGraphicType>7</ubGraphicType>
 		<ubGraphicNum>20</ubGraphicNum>
@@ -51355,7 +51371,7 @@
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>48</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>176</ubGraphicNum>
@@ -51419,7 +51435,7 @@
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>49</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>213</ubGraphicNum>
@@ -51451,7 +51467,7 @@
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>50</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>214</ubGraphicNum>
@@ -51574,7 +51590,7 @@
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>52</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>215</ubGraphicNum>
@@ -51608,7 +51624,7 @@
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>53</ubClassIndex>
 		<ubGraphicType>7</ubGraphicType>
 		<ubGraphicNum>19</ubGraphicNum>
@@ -58604,7 +58620,7 @@
 		<nasAttachmentClass>512</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<AttachmentPoint>549755813888</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>		
+		<AttachToPointAPCost>64</AttachToPointAPCost>		
 		<ubClassIndex>2084</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicType>5</ubGraphicType>
@@ -59389,7 +59405,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>32</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>0</ubGraphicNum>		
 		<ubWeight>2</ubWeight>
@@ -59435,7 +59451,7 @@
 		<AttachmentClass>8</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>
 		<AttachmentPoint>65536</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>10</ubGraphicNum>
 		<ubWeight>5</ubWeight>
@@ -59477,7 +59493,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>131072</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>11</ubGraphicNum>
 		<ubWeight>8</ubWeight>
@@ -59529,7 +59545,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>65536</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>12</ubGraphicNum>
 		<ubWeight>6</ubWeight>
@@ -59582,7 +59598,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>268435456</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>13</ubGraphicNum>
 		<ubWeight>4</ubWeight>
@@ -59631,7 +59647,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>256</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>7</ubGraphicType>
 		<ubGraphicNum>0</ubGraphicNum>	
 		<ubWeight>4</ubWeight>
@@ -59679,7 +59695,7 @@
 		<AttachmentClass>8</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>128</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>15</ubGraphicNum>
 		<ubWeight>1</ubWeight>
@@ -59803,7 +59819,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>2048</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>1</ubGraphicNum>
 		<ubWeight>5</ubWeight>
@@ -59854,7 +59870,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>	
 		<AttachmentPoint>1024</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>18</ubGraphicNum>
 		<ubWeight>6</ubWeight>
@@ -59904,7 +59920,7 @@
 		<AttachmentClass>8</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>1024</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>18</ubGraphicNum>
 		<ubWeight>6</ubWeight>
@@ -59954,7 +59970,7 @@
 		<AttachmentClass>12</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>
 		<AttachmentPoint>32768</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>19</ubGraphicNum>
 		<ubWeight>3</ubWeight>
@@ -60006,7 +60022,7 @@
 		<AttachmentClass>8</AttachmentClass>	
 		<nasAttachmentClass>16</nasAttachmentClass>
 		<AttachmentPoint>64</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>		
+		<AttachToPointAPCost>64</AttachToPointAPCost>		
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>20</ubGraphicNum>
 		<ubWeight>3</ubWeight>
@@ -60048,7 +60064,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>512</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>		
+		<AttachToPointAPCost>64</AttachToPointAPCost>		
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>21</ubGraphicNum>
 		<ubWeight>6</ubWeight>
@@ -60097,7 +60113,7 @@
 		<AttachmentClass>8</AttachmentClass>		
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>512</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>		
+		<AttachToPointAPCost>64</AttachToPointAPCost>		
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>2</ubGraphicNum>	
 		<ubPerPocket>4</ubPerPocket>
@@ -60129,7 +60145,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>2048</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>		
+		<AttachToPointAPCost>64</AttachToPointAPCost>		
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>22</ubGraphicNum>
 		<ubWeight>6</ubWeight>
@@ -60181,7 +60197,7 @@
 		<AttachmentClass>8</AttachmentClass>		
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>2048</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>		
+		<AttachToPointAPCost>64</AttachToPointAPCost>		
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>2</ubGraphicNum>	
 		<ubPerPocket>4</ubPerPocket>
@@ -60213,7 +60229,7 @@
 		<AttachmentClass>16</AttachmentClass>
 	        <nasAttachmentClass>16</nasAttachmentClass>
 		<AttachmentPoint>131072</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>23</ubGraphicNum>
 		<ubWeight>10</ubWeight>
@@ -60282,7 +60298,7 @@
 		<AttachmentClass>4</AttachmentClass>
 		<nasAttachmentClass>4</nasAttachmentClass>
 		<AttachmentPoint>262144</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>		
+		<AttachToPointAPCost>64</AttachToPointAPCost>		
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>28</ubGraphicNum>
 		<ubWeight>2</ubWeight>
@@ -60319,7 +60335,7 @@
 		<AttachmentClass>2</AttachmentClass>
 		<nasAttachmentClass>2</nasAttachmentClass>
 		<AttachmentPoint>8388608</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>24</ubGraphicNum>
 		<ubWeight>1</ubWeight>
@@ -60358,7 +60374,7 @@
 		<AttachmentClass>2</AttachmentClass>
 		<nasAttachmentClass>2</nasAttachmentClass>
 		<AttachmentPoint>1073741824</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>25</ubGraphicNum>
 		<ubWeight>5</ubWeight>
@@ -60457,6 +60473,7 @@
 		<Inseparable>1</Inseparable>
 		<ToHitBonus>-10</ToHitBonus>
 		<Bipod>20</Bipod>
+		<AimBonus>10</AimBonus>
 		<PercentRecoilModifier>-25</PercentRecoilModifier>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
@@ -60609,7 +60626,7 @@
 		<AttachmentClass>64</AttachmentClass>
 		<nasAttachmentClass>64</nasAttachmentClass>
 		<AttachmentPoint>35184372088832</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>161</ubGraphicNum>
 		<ubWeight>1</ubWeight>
@@ -60657,7 +60674,7 @@
 		<AttachmentClass>4</AttachmentClass>
 		<nasAttachmentClass>4</nasAttachmentClass>
 		<AttachmentPoint>1048576</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>27</ubGraphicNum>
 		<ubWeight>2</ubWeight>
@@ -60694,7 +60711,7 @@
 		<AttachmentClass>4</AttachmentClass>
 		<nasAttachmentClass>4</nasAttachmentClass>
 		<AttachmentPoint>1048576</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>27</ubGraphicNum>
 		<ubWeight>2</ubWeight>
@@ -60732,7 +60749,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>65536</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>42</ubGraphicNum>
 		<ubWeight>20</ubWeight>
@@ -60787,7 +60804,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>65536</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>43</ubGraphicNum>
 		<ubWeight>21</ubWeight>
@@ -60842,7 +60859,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>256</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>44</ubGraphicNum>
 		<ubWeight>34</ubWeight>
@@ -60898,7 +60915,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>256</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>45</ubGraphicNum>
 		<ubWeight>18</ubWeight>
@@ -60956,7 +60973,7 @@
 		<AttachmentClass>4</AttachmentClass>		
 		<nasAttachmentClass>8</nasAttachmentClass>	
 		<AttachmentPoint>16384</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>		
+		<AttachToPointAPCost>64</AttachToPointAPCost>		
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>46</ubGraphicNum>
 		<ubWeight>8</ubWeight>
@@ -61059,7 +61076,7 @@
 		<AttachmentClass>64</AttachmentClass>
 		<nasAttachmentClass>64</nasAttachmentClass>
 		<AttachmentPoint>1152921504606846976</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>161</ubGraphicNum>
 		<ubWeight>1</ubWeight>
@@ -61155,7 +61172,7 @@
 		<AttachmentClass>4097</AttachmentClass>
 		<nasAttachmentClass>512</nasAttachmentClass>
 		<AttachmentPoint>34359738368</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>11</ubGraphicNum>
 		<ubWeight>2</ubWeight>
@@ -61196,7 +61213,7 @@
 		<usItemClass>268435456</usItemClass>		
 		<nasAttachmentClass>8</nasAttachmentClass>
 		<AttachmentPoint>1024</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>		
+		<AttachToPointAPCost>64</AttachToPointAPCost>		
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>20</ubGraphicNum>
 		<ubWeight>3</ubWeight>
@@ -61236,7 +61253,7 @@
 		<AttachmentClass>256</AttachmentClass>
 		<nasAttachmentClass>256</nasAttachmentClass>
 		<AttachmentPoint>9223372036854775808</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>		
+		<AttachToPointAPCost>64</AttachToPointAPCost>		
 		<ubGraphicNum>160</ubGraphicNum>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>97</ItemSize>
@@ -61270,7 +61287,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>4096</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>4</ubGraphicNum>
 		<ubWeight>4</ubWeight>
@@ -61321,7 +61338,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>131072</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>250</ubGraphicNum>
 		<ubWeight>13</ubWeight>
@@ -61374,7 +61391,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>131072</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>250</ubGraphicNum>
 		<ubWeight>13</ubWeight>
@@ -61426,7 +61443,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>131072</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>250</ubGraphicNum>
 		<ubWeight>13</ubWeight>
@@ -61476,7 +61493,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>8192</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>171</ubGraphicNum>
 		<ubWeight>5</ubWeight>
@@ -61526,7 +61543,7 @@
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
 		<AttachmentPoint>8192</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>171</ubGraphicNum>
 		<ubWeight>5</ubWeight>
@@ -61575,7 +61592,7 @@
 		<AttachmentClass>16</AttachmentClass>
         	<nasAttachmentClass>16</nasAttachmentClass>
 		<AttachmentPoint>131072</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>23</ubGraphicNum>
 		<ubWeight>10</ubWeight>
@@ -61627,7 +61644,7 @@
 		<AttachmentClass>16</AttachmentClass>
         	<nasAttachmentClass>16</nasAttachmentClass>
 		<AttachmentPoint>131072</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>23</ubGraphicNum>
 		<ubWeight>10</ubWeight>
@@ -61815,7 +61832,7 @@
 		<usItemClass>268435456</usItemClass>
 		<nasAttachmentClass>8</nasAttachmentClass>
 		<AttachmentPoint>8</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>156</ubGraphicNum>
 		<ubWeight>1</ubWeight>
@@ -64405,7 +64422,7 @@
 		<nasAttachmentClass>67108864</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<AttachmentPoint>36028797018963968</AttachmentPoint>
-		<AttachToPointAPCost>75</AttachToPointAPCost>		
+		<AttachToPointAPCost>64</AttachToPointAPCost>		
 		<ubClassIndex>207</ubClassIndex>
 		<ubGraphicType>7</ubGraphicType>
 		<ubGraphicNum>27</ubGraphicNum>
@@ -65571,7 +65588,7 @@
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>81</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>196</ubGraphicNum>
@@ -65603,7 +65620,7 @@
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>82</ubClassIndex>
 		<ubGraphicType>7</ubGraphicType>
 		<ubGraphicNum>40</ubGraphicNum>
@@ -65635,7 +65652,7 @@
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>83</ubClassIndex>
 		<ubGraphicType>7</ubGraphicType>
 		<ubGraphicNum>22</ubGraphicNum>
@@ -65667,7 +65684,7 @@
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
 		<AttachmentPoint>576460752303423488</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubClassIndex>84</ubClassIndex>
 		<ubGraphicType>7</ubGraphicType>
 		<ubGraphicNum>23</ubGraphicNum>
@@ -68044,7 +68061,8 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>55050243</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>55050243</AvailableAttachmentPoint>		-->
+		<AvailableAttachmentPoint>55050241</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>4294967296</AvailableAttachmentPoint>				
 		<ubClassIndex>2403</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -69743,7 +69761,8 @@
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
 		<AvailableAttachmentPoint>524289</AvailableAttachmentPoint>	
-		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>			
+<!--		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>		-->
+		<AvailableAttachmentPoint>213305256312833</AvailableAttachmentPoint>
 		<ubClassIndex>2443</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicType>4</ubGraphicType>
@@ -69786,7 +69805,8 @@
 		<nasLayoutClass>1</nasLayoutClass>
 		<AvailableAttachmentPoint>524289</AvailableAttachmentPoint>	
 		<AvailableAttachmentPoint>2147483648</AvailableAttachmentPoint>
-		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>	
+<!--		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>	-->
+		<AvailableAttachmentPoint>213305256312833</AvailableAttachmentPoint>
 		<ubClassIndex>2444</ubClassIndex>		
 		<ubCursor>3</ubCursor>
 		<ubGraphicType>4</ubGraphicType>
@@ -69827,7 +69847,8 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>27</AvailableAttachmentPoint>				
+<!--		<AvailableAttachmentPoint>27</AvailableAttachmentPoint>		-->
+		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>213305255788544</AvailableAttachmentPoint>			
 		<ubClassIndex>2445</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -69959,7 +69980,8 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>27</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>27</AvailableAttachmentPoint>		-->
+		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>55050240</AvailableAttachmentPoint>	
 		<AvailableAttachmentPoint>213305255788544</AvailableAttachmentPoint>			
 		<ubClassIndex>2448</ubClassIndex>
@@ -70004,7 +70026,8 @@
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
 		<AvailableAttachmentPoint>2202533915</AvailableAttachmentPoint>
-		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>			
+<!--		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>		-->
+		<AvailableAttachmentPoint>213305256312833</AvailableAttachmentPoint>
 		<ubClassIndex>2449</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicType>4</ubGraphicType>
@@ -70499,7 +70522,8 @@
 		<AvailableAttachmentPoint>524289</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>4194304</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>16777216</AvailableAttachmentPoint>		
-		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>			
+<!--		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>		-->
+		<AvailableAttachmentPoint>213305256312833</AvailableAttachmentPoint>
 		<ubClassIndex>2460</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicType>4</ubGraphicType>
@@ -82479,7 +82503,7 @@
 		<nasAttachmentClass>32</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>		
 		<AttachmentPoint>2305843009213693952</AttachmentPoint>
-		<AttachToPointAPCost>150</AttachToPointAPCost>		
+		<AttachToPointAPCost>64</AttachToPointAPCost>		
 		<ubGraphicType>5</ubGraphicType>		
 		<ubGraphicNum>65</ubGraphicNum>
 		<ubWeight>20</ubWeight>
