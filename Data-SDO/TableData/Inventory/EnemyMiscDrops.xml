@@ -1,78 +1,78 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <MISCDROPLIST>
-	<DROPITEM>
+	<DROPITEM>	<!-- IC_BLADE -->
 		<uiIndex>0</uiIndex>
 		<usItemClass>4</usItemClass>
 		<ubEnemyDropRate>15</ubEnemyDropRate>
 		<ubMilitiaDropRate>2</ubMilitiaDropRate>
 	</DROPITEM>
-	<DROPITEM>
+	<DROPITEM>	<!-- IC_THROWING_KNIFE -->
 		<uiIndex>1</uiIndex>
 		<usItemClass>8</usItemClass>
 		<ubEnemyDropRate>15</ubEnemyDropRate>
 		<ubMilitiaDropRate>2</ubMilitiaDropRate>
 	</DROPITEM>
-	<DROPITEM>
+	<DROPITEM>	<!-- IC_LAUNCHER -->
 		<uiIndex>2</uiIndex>
 		<usItemClass>16</usItemClass>
 		<ubEnemyDropRate>15</ubEnemyDropRate>
 		<ubMilitiaDropRate>2</ubMilitiaDropRate>
 	</DROPITEM>
-	<DROPITEM>
+	<DROPITEM> 	<!-- IC_TENTACLES -->
 		<uiIndex>3</uiIndex>
 		<usItemClass>32</usItemClass>
 		<ubEnemyDropRate>15</ubEnemyDropRate>
 		<ubMilitiaDropRate>2</ubMilitiaDropRate>
 	</DROPITEM>
-	<DROPITEM>
+	<DROPITEM>	<!-- IC_THROWN -->
 		<uiIndex>4</uiIndex>
 		<usItemClass>64</usItemClass>
 		<ubEnemyDropRate>15</ubEnemyDropRate>
 		<ubMilitiaDropRate>2</ubMilitiaDropRate>
 	</DROPITEM>
-	<DROPITEM>
+	<DROPITEM>	<!-- IC_PUNCH -->
 		<uiIndex>5</uiIndex>
 		<usItemClass>128</usItemClass>
 		<ubEnemyDropRate>15</ubEnemyDropRate>
 		<ubMilitiaDropRate>2</ubMilitiaDropRate>
 	</DROPITEM>
-	<DROPITEM>
+	<DROPITEM>	<!-- IC_MEDKIT -->
 		<uiIndex>6</uiIndex>
 		<usItemClass>4096</usItemClass>
 		<ubEnemyDropRate>15</ubEnemyDropRate>
 		<ubMilitiaDropRate>2</ubMilitiaDropRate>
 	</DROPITEM>
-	<DROPITEM>
+	<DROPITEM>	<!-- IC_KIT -->
 		<uiIndex>7</uiIndex>
 		<usItemClass>8192</usItemClass>
 		<ubEnemyDropRate>15</ubEnemyDropRate>
 		<ubMilitiaDropRate>2</ubMilitiaDropRate>
 	</DROPITEM>
-	<DROPITEM>
+	<DROPITEM>	<!-- IC_FACE -->
 		<uiIndex>8</uiIndex>
 		<usItemClass>32768</usItemClass>
 		<ubEnemyDropRate>15</ubEnemyDropRate>
 		<ubMilitiaDropRate>2</ubMilitiaDropRate>
 	</DROPITEM>
-	<DROPITEM>
+	<DROPITEM>	<!-- IC_KEY -->
 		<uiIndex>9</uiIndex>
 		<usItemClass>65536</usItemClass>
-		<ubEnemyDropRate>50</ubEnemyDropRate>
+		<ubEnemyDropRate>100</ubEnemyDropRate>
 		<ubMilitiaDropRate>2</ubMilitiaDropRate>
 	</DROPITEM>
-	<DROPITEM>
+	<DROPITEM>	<!-- IC_LBEGEAR -->
 		<uiIndex>10</uiIndex>
 		<usItemClass>131072</usItemClass>
 		<ubEnemyDropRate>15</ubEnemyDropRate>
 		<ubMilitiaDropRate>2</ubMilitiaDropRate>
 	</DROPITEM>
-	<DROPITEM>
+	<DROPITEM>	<!-- IC_MISC -->
 		<uiIndex>11</uiIndex>
 		<usItemClass>268435456</usItemClass>
 		<ubEnemyDropRate>15</ubEnemyDropRate>
 		<ubMilitiaDropRate>2</ubMilitiaDropRate>
 	</DROPITEM>
-	<DROPITEM>
+	<DROPITEM>	<!-- IC_MONEY -->
 		<uiIndex>12</uiIndex>
 		<usItemClass>536870912</usItemClass>
 		<ubEnemyDropRate>15</ubEnemyDropRate>

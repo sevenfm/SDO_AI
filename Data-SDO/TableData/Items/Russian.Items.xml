@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <ITEMLIST>
   <ITEM>
     <uiIndex>0</uiIndex>
@@ -1658,10 +1658,10 @@
   </ITEM>
   <ITEM>
     <uiIndex>207</uiIndex>
-    <szItemName>Глушитель</szItemName>
-    <szLongItemName>Пистолетный глушитель</szLongItemName>
+    <szItemName>ПБС пистолет</szItemName>
+    <szLongItemName>Глушитель для пистолета</szLongItemName>
     <szItemDesc>Легкий и компактный глушитель, подходящий к большинству пистолетов и пистолет-пулеметам.</szItemDesc>
-    <szBRName>Пистолетный глушитель</szBRName>
+    <szBRName>Глушитель для пистолета</szBRName>
     <szBRDesc>Этот глушитель идеально подходит как для полевых заданий, так и для операций внутри зданий. Легкая и компактная конструкция глушителя подходит к большинству пистолетов и пистолет-пулеметам.</szBRDesc>
   </ITEM>
   <ITEM>
@@ -1938,10 +1938,10 @@
 	</ITEM>
   <ITEM>
     <uiIndex>242</uiIndex>
-    <szItemName>Пульт ДУ</szItemName>
-    <szLongItemName>Пульт управления запалом</szLongItemName>
+    <szItemName>Пульт ДП</szItemName>
+    <szLongItemName>Пульт дистанционного подрыва</szLongItemName>
     <szItemDesc>Если на пакет со взрывчаткой установить детонатор дистанционного срабатывания, он не взорвется, пока вы не нажмете на кнопку этого пульта управления.</szItemDesc>
-    <szBRName>Пульт ДУ</szBRName>
+    <szBRName>Пульт ДП</szBRName>
     <szBRDesc>Обязательное оборудование любого сапера. Если вы установили на взрывчатку детонатор дистанционного срабатывания, будьте уверены, взрыв произойдет лишь когда вы этого захотите. Все, что нужно - это нажать кнопку на пульте.</szBRDesc>
   </ITEM>
   <ITEM>
@@ -4738,10 +4738,10 @@
   </ITEM>
   <ITEM>
    <uiIndex>592</uiIndex>
-    <szItemName>Сн. глушитель</szItemName>
+    <szItemName>ПБС снайпер</szItemName>
     <szLongItemName>Глушитель для снайперской винтовки</szLongItemName>
     <szItemDesc>Впечатляющих размеров глушитель. Можно установить на некоторые снайперские винтовки калибров: 7,62 мм, 5,45 мм, 5,56 мм. Чтобы получить максимальный результат, используйте специальные пули дозвуковой скорости.</szItemDesc>
-    <szBRName>Глушитель сн. винтовки</szBRName>
+    <szBRName>Глушитель для снайперской винтовки</szBRName>
     <szBRDesc>Очень большой по размерам глушитель. Его можно установить на некоторые снайперские винтовки калибров: 7,62 мм, 5,45 мм, 5,56 мм. Чтобы получить максимальный результат, используйте специальные патроны с дозвуковой скоростью пули.</szBRDesc>
   </ITEM>
   <ITEM>
@@ -6156,9 +6156,9 @@
     <uiIndex>769</uiIndex>
     <szItemName>C7CT</szItemName>
     <szLongItemName>ColtCanada C7CT</szLongItemName>
-    <szItemDesc>Параснайперская винтовка, созданная на базе C7. В стандартной комплектации идет с интегрированными сошками и шумоподавителем.</szItemDesc>
+    <szItemDesc>Параснайперская винтовка, созданная на базе C7. В стандартной комплектации идет с интегрированными сошками, шумоподавителем и 5х кратным прицелом.</szItemDesc>
     <szBRName>ColtCanada C7CT</szBRName>
-    <szBRDesc>Параснайперская винтовка C7 "Custom Tactical" предназначена для наблюдателя, работающего со снайпером в паре. Укомплектована оптическим прицелом с 7х приближением.</szBRDesc>
+    <szBRDesc>Параснайперская винтовка C7 "Custom Tactical" предназначена для наблюдателя, работающего со снайпером в паре. Укомплектована сошками, шумоподавителем и 5х кратным прицелом.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>770</uiIndex>
@@ -7082,18 +7082,18 @@
   </ITEM>
   <ITEM>
     <uiIndex>885</uiIndex>
-    <szItemName>Сетка Mk.I</szItemName>
-    <szLongItemName>Камуфляжная сетка Mk.I</szLongItemName>
+    <szItemName>Сетка "Пустыня"</szItemName>
+    <szLongItemName>Камуфляжная сетка "Пустыня"</szLongItemName>
     <szItemDesc>Эта камуфляжная сетка сделает вашу каску менее заметной.</szItemDesc>
-    <szBRName>Камуфл. сетка Mk.I</szBRName>
+    <szBRName>Камуфл. сетка "Пустыня"</szBRName>
     <szBRDesc>Ярко сверкающие каски ушли в историю! Эта камуфляжная сетка отлично скроет вашу каску.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>886</uiIndex>
-    <szItemName>Сетка Mk.II</szItemName>
-    <szLongItemName>Камуфляжная сетка Mk.II</szLongItemName>
+    <szItemName>Сетка "Лес"</szItemName>
+    <szLongItemName>Камуфляжная сетка "Лес"</szLongItemName>
     <szItemDesc>Эта камуфляжная сетка сделает вашу каску менее заметной. На ней есть дополнительные ремешки, которые позволят вам закрепить на каске ветки с листьями и другую растительность для лучшей маскировки.</szItemDesc>
-    <szBRName>Камуфл. сетка Mk.II</szBRName>
+    <szBRName>Камуфл. сетка "Лес"</szBRName>
     <szBRDesc>Сделайте из вашей головы клумбу! Эти ремешки помогут закрепить на каске любую растительность, созданную матерью природой.</szBRDesc>
   </ITEM>
   <ITEM>
@@ -8098,10 +8098,10 @@
   </ITEM>
   <ITEM>
      <uiIndex>1012</uiIndex>
-    <szItemName>Глушитель</szItemName>
+    <szItemName>ПБС автомат</szItemName>
     <szLongItemName>Глушитель для штурмовой винтовки</szLongItemName>
     <szItemDesc>Достаточно большой глушитель, его можно установить на большинство карабинов и штурмовых винтовок. И хотя он гасит звук выстрела и вспышку, результат оставляет желать лучшего.</szItemDesc>
-    <szBRName>Глушитель шт. винтовки</szBRName>
+    <szBRName>Глушитель для штурмовой винтовки</szBRName>
     <szBRDesc>Устанавливается на большинство карабинов и штурмовых винтовок. Однако он не гасит звук выстрела на 100 процентов. Для лучшего гашения звука выстрела используйте патроны с ослабленным зарядом или с дозвуковой скоростью пули.</szBRDesc>
   </ITEM>
   <ITEM>
@@ -12186,10 +12186,10 @@
   </ITEM>
   <ITEM>
     <uiIndex>1523</uiIndex>
-    <szItemName>M18 "Клеймор"</szItemName>
-    <szLongItemName>M18 "Клеймор"</szLongItemName>
-    <szItemDesc>M18 "Клеймор" - мина направленного действия. Может быть активирована дистанционным взрывателем, растяжкой или просто использоваться как обычная мина.</szItemDesc>
-    <szBRName>M18 "Клеймор"</szBRName>
+    <szItemName>M18 "Claymore"</szItemName>
+    <szLongItemName>M18 "Claymore"</szLongItemName>
+    <szItemDesc>M18 "Claymore" - мина направленного действия. Может быть активирована дистанционным взрывателем, растяжкой или просто использоваться как обычная мина.</szItemDesc>
+    <szBRName>M18 "Claymore"</szBRName>
     <szBRDesc>Устраивайте засады при помощи растяжек и этих крошек. Будьте осторожны при выборе направления при установке. Также может быть взорвана дистанционно.</szBRDesc>
   </ITEM>
   <ITEM>
@@ -16842,16 +16842,16 @@
   </ITEM>
   <ITEM>
     <uiIndex>2105</uiIndex>
-    <szItemName>Запасной прицел</szItemName>
-    <szLongItemName>Запасной открытый прицел</szLongItemName>
+    <szItemName>Откидной прицел</szItemName>
+    <szLongItemName>Откидной прицел</szLongItemName>
     <szItemDesc>Самый точный прицел открытого типа, который тем не менее закрывает обзор стрелку, затрудняя удержание на мушке быстродвижущейся цели. Его целик может быть приподнят в боевое положение, если другие прицелы на оружии не используются.</szItemDesc>
     <szBRName>Не продаётся у Бобби Рея.</szBRName>
     <szBRDesc>Для большинства винтовок с точками крепления в виде планок Пикатинни.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2106</uiIndex>
-    <szItemName>Запасной прицел</szItemName>
-    <szLongItemName>Запасной прицел, в боевом положении</szLongItemName>
+    <szItemName>Откидной прицел</szItemName>
+    <szLongItemName>Откидной прицел, в боевом положении</szLongItemName>
     <szItemDesc>Самый точный прицел открытого типа, который тем не менее закрывает обзор стрелку, затрудняя удержание на мушке быстродвижущейся цели. В любой момент его можно сложить вниз для использования других прицельных приспособлений.</szItemDesc>
     <szBRName>Не продаётся у Бобби Рея.</szBRName>
     <szBRDesc>Для большинства винтовок с точками крепления в виде планок Пикатинни.</szBRDesc>
@@ -16922,7 +16922,7 @@
   </ITEM>
   <ITEM>
     <uiIndex>2115</uiIndex>
-    <szItemName>Elcan 4x</szItemName>
+    <szItemName>Elcan C79 4x</szItemName>
     <szLongItemName>Elcan C79 4x</szLongItemName>
     <szItemDesc>Боевой прицел с увеличением 4x, предназначенный для самых типичных дистнаций огневого контакта современной пехоты.</szItemDesc>
     <szBRName>Elcan C79 4x</szBRName>
@@ -16946,8 +16946,8 @@
   </ITEM>
   <ITEM>
     <uiIndex>2118</uiIndex>
-    <szItemName>Колиматор G36</szItemName>
-    <szLongItemName>Колиматор G36</szLongItemName>
+    <szItemName>Коллиматор G36</szItemName>
+    <szLongItemName>Коллиматор G36</szLongItemName>
     <szItemDesc>Встроенный рефлекторный прицел для семейства винтовок G36.</szItemDesc>
     <szBRName>Не продаётся у Бобби Рея.</szBRName>
     <szBRDesc>Встроенный рефлекторный прицел для семейства винтовок G36.</szBRDesc>
@@ -16962,16 +16962,16 @@
   </ITEM>
   <ITEM>
     <uiIndex>2120</uiIndex>
-    <szItemName>ELCAN 4x</szItemName>
-    <szLongItemName>Прицел ELCAN 4x двойного назначения</szLongItemName>
+    <szItemName>Elcan Dual 4x</szItemName>
+    <szLongItemName>Прицел Elcan 4x двойного назначения</szLongItemName>
     <szItemDesc>Увеличение прицела ELCAN Specter может быть легко переведёно из режима 4x в режим 1,5x для ближнего боя и обратно одним движением рычага.</szItemDesc>
-    <szBRName>Прицел ELCAN 4x</szBRName>
+    <szBRName>Прицел Elcan 4x</szBRName>
     <szBRDesc>Увеличение прицела ELCAN Specter может быть легко переведёно из режима 4x в режим 1,5x для ближнего боя и обратно одним движением рычага.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2121</uiIndex>
-    <szItemName>Прицел ELCAN 1,5x</szItemName>
-    <szLongItemName>Прицел ELCAN 1,5x двойного назначения</szLongItemName>
+    <szItemName>Elcan Dual 1,5x</szItemName>
+    <szLongItemName>Прицел Elcan 1,5x двойного назначения</szLongItemName>
     <szItemDesc>Увеличение прицела ELCAN Specter может быть легко переведёно из режима 4x в режим 1,5x для ближнего боя и обратно одним движением рычага.</szItemDesc>
     <szBRName>Не продаётся у Бобби Рея.</szBRName>
     <szBRDesc>Не продаётся у Бобби Рея.</szBRDesc>
@@ -16986,11 +16986,11 @@
   </ITEM>
   <ITEM>
     <uiIndex>2123</uiIndex>
-    <szItemName>Голо-прицел</szItemName>
+    <szItemName>Голографический</szItemName>
     <szLongItemName>Голографический прицел</szLongItemName>
-    <szItemDesc>Высокотехнологический голографический прицел, который допускает установку за собой других прицелов кратности 3x или 6x.</szItemDesc>
+    <szItemDesc>Высокотехнологический голографический прицел, который допускает установку оптики Magnifier кратности 3x или 6x вместе с собой.</szItemDesc>
     <szBRName>Голографический прицел</szBRName>
-    <szBRDesc>Этот рефлекторный прицел имеет органы управления сбоку и может быть использован совместно с другими прицелами 3x или 6x кратности.</szBRDesc>
+    <szBRDesc>Этот рефлекторный прицел имеет органы управления сбоку и может быть использован совместно с оптикой Magnifier кратности 3x или 6x.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2124</uiIndex>
@@ -17058,10 +17058,10 @@
   </ITEM>
   <ITEM>
     <uiIndex>2132</uiIndex>
-    <szItemName>Г. для ружей</szItemName>
-    <szLongItemName>Глушитель для ружей</szLongItemName>
+    <szItemName>ПБС дробовик</szItemName>
+    <szLongItemName>Глушитель для дробовика</szLongItemName>
     <szItemDesc>Большой глушитель, который можно установить на большинство дробовиков может слегка уменьшить отдачу и вспышку выстрела. Однако, не ожидайте от него чудес.</szItemDesc>
-    <szBRName>Глушитель для ружей</szBRName>
+    <szBRName>Глушитель для дробовика</szBRName>
     <szBRDesc>Большой глушитель, который можно установить на большинство дробовиков может слегка уменьшить отдачу и вспышку выстрела. Однако, не ожидайте от него чудес.</szBRDesc>
   </ITEM>
   <ITEM>
@@ -18202,18 +18202,18 @@
   </ITEM>
   <ITEM>
     <uiIndex>2275</uiIndex>
-    <szItemName>Защитная форма</szItemName>
-    <szLongItemName>Лесная защитная униформа</szLongItemName>
+    <szItemName>Униформа лес</szItemName>
+    <szLongItemName>Униформа камуфляж лес</szLongItemName>
     <szItemDesc>Эта военная форма даст вам некоторую маскировку на лесистой местности, однако она не обеспечивает бронезащиты.</szItemDesc>
-    <szBRName>Лесная защитная униформа</szBRName>
+    <szBRName>Униформа камуфляж лес</szBRName>
     <szBRDesc>Даже не имея бронезащиты вам не стоит пренебрегать возможностью раствориться на фоне окружающей среды.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2276</uiIndex>
-    <szItemName>Защитные брюки</szItemName>
-    <szLongItemName>Лесные защитные брюки</szLongItemName>
+    <szItemName>Штаны лес</szItemName>
+    <szLongItemName>Штаны камуфляж лес</szLongItemName>
     <szItemDesc>Эти военные брюки дадут вам некоторую маскировку на лесистой местности, однако они не обеспечат бронезащиты.</szItemDesc>
-    <szBRName>Лесные защитные брюки</szBRName>
+    <szBRName>Штаны камуфляж лес</szBRName>
     <szBRDesc>Даже не имея бронезащиты вам не стоит пренебрегать возможностью раствориться на фоне окружающей среды.</szBRDesc>
   </ITEM>
   <ITEM>

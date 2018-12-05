@@ -26,12 +26,12 @@
 9 - Flame
 10 - Molotov Flame
 11 - Flashbang -->
-	<EXPLOSIVE>
+	<EXPLOSIVE>	<!-- Stun Grenade -->
 		<uiIndex>0</uiIndex>
 		<ubType>1</ubType>
 		<ubDamage>1</ubDamage>
 		<ubStunDamage>140</ubStunDamage>
-		<ubRadius>3</ubRadius>
+		<ubRadius>2</ubRadius>
 		<ubVolume>10</ubVolume>
 		<ubVolatility>0</ubVolatility>
 		<ubAnimationID>4</ubAnimationID>
@@ -340,7 +340,7 @@
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
-	<EXPLOSIVE>	<!--  -->
+	<EXPLOSIVE>	<!-- Break Light -->
 		<uiIndex>15</uiIndex>
 		<ubType>4</ubType>
 		<ubDamage>0</ubDamage>
@@ -379,7 +379,7 @@
 		<ubFragDamage>5</ubFragDamage>
 		<ubFragRange>40</ubFragRange>
 		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!--  -->
@@ -403,12 +403,12 @@
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
-	<EXPLOSIVE>	<!--  -->
+	<EXPLOSIVE>	<!-- 40mm Stun -->
 		<uiIndex>18</uiIndex>
 		<ubType>1</ubType>
 		<ubDamage>1</ubDamage>
 		<ubStunDamage>140</ubStunDamage>
-		<ubRadius>4</ubRadius>
+		<ubRadius>2</ubRadius>
 		<ubVolume>0</ubVolume>
 		<ubVolatility>1</ubVolatility>
 		<ubAnimationID>4</ubAnimationID>
@@ -445,7 +445,7 @@
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.50</bIndoorModifier>
 	</EXPLOSIVE>
-	<EXPLOSIVE>	<!--  -->
+	<EXPLOSIVE>	<!-- Smoke Grenade -->
 		<uiIndex>20</uiIndex>
 		<ubType>6</ubType>
 		<ubDamage>0</ubDamage>
@@ -466,7 +466,7 @@
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.50</bIndoorModifier>
 	</EXPLOSIVE>
-	<EXPLOSIVE>	<!--  -->
+	<EXPLOSIVE>	<!-- Struct Ignite -->
 		<uiIndex>21</uiIndex>
 		<ubType>0</ubType>
 		<ubDamage>60</ubDamage>
@@ -736,7 +736,7 @@
 		<ubFragDamage>5</ubFragDamage>
 		<ubFragRange>50</ubFragRange>
 		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!--  -->
@@ -781,12 +781,12 @@
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.50</bIndoorModifier>
 	</EXPLOSIVE>
-	<EXPLOSIVE>	<!--  -->
+	<EXPLOSIVE>	<!-- 20mm Non-Lethal -->
 		<uiIndex>36</uiIndex>
 		<ubType>1</ubType>
 		<ubDamage>1</ubDamage>
 		<ubStunDamage>120</ubStunDamage>
-		<ubRadius>2</ubRadius>
+		<ubRadius>1</ubRadius>
 		<ubVolume>0</ubVolume>
 		<ubVolatility>1</ubVolatility>
 		<ubAnimationID>4</ubAnimationID>
@@ -862,7 +862,7 @@
 		<ubFragDamage>3</ubFragDamage>
 		<ubFragRange>30</ubFragRange>
 		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!--  -->
@@ -928,12 +928,12 @@
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>	
-	<EXPLOSIVE>	<!--  -->
+	<EXPLOSIVE>	<!-- 25mm Non-Lethal -->
 		<uiIndex>43</uiIndex>
 		<ubType>1</ubType>
 		<ubDamage>1</ubDamage>
 		<ubStunDamage>140</ubStunDamage>
-		<ubRadius>3</ubRadius>
+		<ubRadius>1</ubRadius>
 		<ubVolume>40</ubVolume>
 		<ubVolatility>1</ubVolatility>
 		<ubAnimationID>4</ubAnimationID>
@@ -988,7 +988,7 @@
 		<ubFragDamage>4</ubFragDamage>
 		<ubFragRange>40</ubFragRange>
 		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!--  -->
@@ -1054,12 +1054,12 @@
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.50</bIndoorModifier>
 	</EXPLOSIVE>
-	<EXPLOSIVE>	<!--  -->
+	<EXPLOSIVE>	<!-- Stun Cylinder -->
 		<uiIndex>49</uiIndex>
 		<ubType>1</ubType>
 		<ubDamage>1</ubDamage>
 		<ubStunDamage>140</ubStunDamage>
-		<ubRadius>4</ubRadius>
+		<ubRadius>2</ubRadius>
 		<ubVolume>0</ubVolume>
 		<ubVolatility>1</ubVolatility>
 		<ubAnimationID>4</ubAnimationID>
@@ -1180,12 +1180,12 @@
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.50</bIndoorModifier>
 	</EXPLOSIVE>
-	<EXPLOSIVE>	<!--  -->
+	<EXPLOSIVE>	<!-- 43mm Stun -->
 		<uiIndex>55</uiIndex>
 		<ubType>1</ubType>
 		<ubDamage>1</ubDamage>
 		<ubStunDamage>150</ubStunDamage>
-		<ubRadius>4</ubRadius>
+		<ubRadius>2</ubRadius>
 		<ubVolume>0</ubVolume>
 		<ubVolatility>1</ubVolatility>
 		<ubAnimationID>4</ubAnimationID>
@@ -1240,7 +1240,7 @@
 		<ubFragDamage>6</ubFragDamage>
 		<ubFragRange>100</ubFragRange>
 		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- PG-7V HEAT Grenade -->	
@@ -1324,7 +1324,7 @@
 		<ubFragDamage>5</ubFragDamage>
 		<ubFragRange>40</ubFragRange>
 		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- VOG-25P 40mm Jumping Grenade -->
@@ -1345,7 +1345,7 @@
 		<ubFragDamage>5</ubFragDamage>
 		<ubFragRange>50</ubFragRange>
 		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!--  -->
@@ -1387,7 +1387,7 @@
 		<ubFragDamage>4</ubFragDamage>
 		<ubFragRange>40</ubFragRange>
 		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!--  -->
@@ -1474,12 +1474,12 @@
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.75</bIndoorModifier>			
 	</EXPLOSIVE>
-	<EXPLOSIVE>	<!--  -->
+	<EXPLOSIVE>	<!-- 40mm MS Stun -->
 		<uiIndex>69</uiIndex>
 		<ubType>1</ubType>
 		<ubDamage>1</ubDamage>
 		<ubStunDamage>140</ubStunDamage>
-		<ubRadius>4</ubRadius>
+		<ubRadius>2</ubRadius>
 		<ubVolume>0</ubVolume>
 		<ubVolatility>1</ubVolatility>
 		<ubAnimationID>4</ubAnimationID>
@@ -1600,12 +1600,12 @@
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.25</bIndoorModifier>		
 	</EXPLOSIVE>
-	<EXPLOSIVE>	<!--  -->
+	<EXPLOSIVE>	<!-- Flashbang Grenade -->
 		<uiIndex>75</uiIndex>
 		<ubType>9</ubType>
 		<ubDamage>2</ubDamage>
-		<ubStunDamage>100</ubStunDamage>
-		<ubRadius>4</ubRadius>
+		<ubStunDamage>60</ubStunDamage>
+		<ubRadius>6</ubRadius>
 		<ubVolume>80</ubVolume>
 		<ubVolatility>1</ubVolatility>
 		<ubAnimationID>11</ubAnimationID>
@@ -1619,7 +1619,7 @@
 		<ubFragRange>0</ubFragRange>
 		<ubHorizontalDegree>0</ubHorizontalDegree>
 		<ubVerticalDegree>0</ubVerticalDegree>
-		<bIndoorModifier>0.50</bIndoorModifier>		
+		<bIndoorModifier>0.5</bIndoorModifier>		
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!--  -->
 		<uiIndex>76</uiIndex>
@@ -1747,12 +1747,12 @@
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.50</bIndoorModifier>
 	</EXPLOSIVE>
-	<EXPLOSIVE>	<!--  -->
+	<EXPLOSIVE>	<!-- 43mm Stun -->
 		<uiIndex>82</uiIndex>
 		<ubType>1</ubType>
 		<ubDamage>1</ubDamage>
 		<ubStunDamage>150</ubStunDamage>
-		<ubRadius>4</ubRadius>
+		<ubRadius>2</ubRadius>
 		<ubVolume>0</ubVolume>
 		<ubVolatility>1</ubVolatility>
 		<ubAnimationID>4</ubAnimationID>
@@ -1828,7 +1828,7 @@
 		<ubFragDamage>22</ubFragDamage>
 		<ubFragRange>100</ubFragRange>
 		<ubHorizontalDegree>60</ubHorizontalDegree>
-		<ubVerticalDegree>2</ubVerticalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- Tripwire -->
@@ -1857,7 +1857,7 @@
 		<ubType>1</ubType>
 		<ubDamage>1</ubDamage>
 		<ubStunDamage>140</ubStunDamage>
-		<ubRadius>3</ubRadius>
+		<ubRadius>2</ubRadius>
 		<ubVolume>10</ubVolume>
 		<ubVolatility>1</ubVolatility>
 		<ubAnimationID>4</ubAnimationID>
@@ -1954,7 +1954,7 @@
 		<ubFragDamage>5</ubFragDamage>
 		<ubFragRange>100</ubFragRange>
 		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!--  -->
@@ -2101,7 +2101,7 @@
 		<ubFragDamage>3</ubFragDamage>
 		<ubFragRange>40</ubFragRange>
 		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!--  -->
@@ -2167,12 +2167,12 @@
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>		
-	<EXPLOSIVE>	<!--  -->
+	<EXPLOSIVE>	<!-- 40mm Flashbang -->
 		<uiIndex>102</uiIndex>
 		<ubType>9</ubType>
 		<ubDamage>2</ubDamage>
-		<ubStunDamage>100</ubStunDamage>
-		<ubRadius>5</ubRadius>
+		<ubStunDamage>50</ubStunDamage>
+		<ubRadius>4</ubRadius>
 		<ubVolume>80</ubVolume>
 		<ubVolatility>1</ubVolatility>
 		<ubAnimationID>11</ubAnimationID>
@@ -2186,7 +2186,7 @@
 		<ubFragRange>0</ubFragRange>
 		<ubHorizontalDegree>0</ubHorizontalDegree>
 		<ubVerticalDegree>0</ubVerticalDegree>
-		<bIndoorModifier>0.50</bIndoorModifier>		
+		<bIndoorModifier>0.5</bIndoorModifier>		
 	</EXPLOSIVE>	
 	<EXPLOSIVE>	<!--  -->
 		<uiIndex>103</uiIndex>
@@ -2230,11 +2230,11 @@
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.50</bIndoorModifier>		
 	</EXPLOSIVE>	
-	<EXPLOSIVE>	<!--  -->
+	<EXPLOSIVE>	<!-- 43mm Flashbang -->
 		<uiIndex>105</uiIndex>
 		<ubType>9</ubType>
 		<ubDamage>2</ubDamage>
-		<ubStunDamage>125</ubStunDamage>
+		<ubStunDamage>55</ubStunDamage>
 		<ubRadius>5</ubRadius>
 		<ubVolume>80</ubVolume>
 		<ubVolatility>1</ubVolatility>
@@ -2249,9 +2249,9 @@
 		<ubFragRange>0</ubFragRange>
 		<ubHorizontalDegree>0</ubHorizontalDegree>
 		<ubVerticalDegree>0</ubVerticalDegree>
-		<bIndoorModifier>0.50</bIndoorModifier>		
+		<bIndoorModifier>0.5</bIndoorModifier>		
 	</EXPLOSIVE>	
-	<EXPLOSIVE>	<!--  -->
+	<EXPLOSIVE>	<!-- Shotgun Incendiary -->
 		<uiIndex>106</uiIndex>
 		<ubType>1</ubType>
 		<ubDamage>1</ubDamage>
