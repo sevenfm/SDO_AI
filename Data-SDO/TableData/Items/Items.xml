@@ -1626,7 +1626,7 @@
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
 		<SciFi>1</SciFi>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>240</BR_ROF>
 		<DefaultAttachment>1029</DefaultAttachment>
@@ -2199,8 +2199,8 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
-		<BR_NewInventory>2</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_NewInventory>1</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<BR_ROF>10</BR_ROF>
 		<RocketLauncher>1</RocketLauncher>
 		<SingleShotRocketLauncher>1</SingleShotRocketLauncher>
@@ -4590,8 +4590,8 @@
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
-		<BR_NewInventory>2</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_NewInventory>1</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -4809,6 +4809,8 @@
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<GLGrenade>1</GLGrenade>
+		<Directional>0</Directional>
+<!--		<ItemFlag>262144</ItemFlag>	-->
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -9949,7 +9951,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>880</BR_ROF>
 		<PercentNoiseReduction>85</PercentNoiseReduction>
@@ -10443,7 +10445,7 @@
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
 <!--		<AvailableAttachmentPoint>27</AvailableAttachmentPoint>		-->
-		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>3</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>55050240</AvailableAttachmentPoint>	
 		<AvailableAttachmentPoint>213305255788544</AvailableAttachmentPoint>			
 		<ubClassIndex>345</ubClassIndex>
@@ -17782,7 +17784,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>600</BR_ROF>
 		<PercentAPReduction>5</PercentAPReduction>		
@@ -17828,7 +17830,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>800</BR_ROF>
 		<PercentNoiseReduction>85</PercentNoiseReduction>
@@ -19647,7 +19649,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>750</BR_ROF>
 		<DefaultAttachment>2100</DefaultAttachment>	
@@ -19849,11 +19851,12 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>2048</AvailableAttachmentPoint>		
-		<AvailableAttachmentPoint>17179869184</AvailableAttachmentPoint>		
-		<AvailableAttachmentPoint>549755813888</AvailableAttachmentPoint>		
-		<AvailableAttachmentPoint>17592186044416</AvailableAttachmentPoint>	
-		<AvailableAttachmentPoint>9223585524746864577</AvailableAttachmentPoint>			
+		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>2048</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>17179869184</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>549755813888</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>17592186044416</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>9223585524746864577</AvailableAttachmentPoint>
 		<ubClassIndex>665</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>72</ubGraphicNum>
@@ -19892,6 +19895,7 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
+		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>	
 		<AvailableAttachmentPoint>17592186044416</AvailableAttachmentPoint>	
 		<AvailableAttachmentPoint>9223585524746864577</AvailableAttachmentPoint>		
 		<ubClassIndex>666</ubClassIndex>
@@ -19976,6 +19980,7 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
+		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>	
 		<AvailableAttachmentPoint>2048</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>17179869184</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>549755813888</AvailableAttachmentPoint>			
@@ -23923,7 +23928,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>20</BR_ROF>
 		<DefaultAttachment>2105</DefaultAttachment>
@@ -23946,6 +23951,7 @@
 		<nasLayoutClass>1</nasLayoutClass>
 <!--		<AvailableAttachmentPoint>2202533915</AvailableAttachmentPoint>			-->
 		<AvailableAttachmentPoint>2202533889</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>2</AvailableAttachmentPoint>
 <!--		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>		-->
 		<AvailableAttachmentPoint>213305256312833</AvailableAttachmentPoint>
 		<ubClassIndex>761</ubClassIndex>
@@ -25435,7 +25441,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_ROF>550</BR_ROF>
 		<DefaultAttachment>2105</DefaultAttachment>			
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -25472,7 +25478,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>550</BR_ROF>
 		<DefaultAttachment>2104</DefaultAttachment>	
@@ -25515,7 +25521,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_ROF>550</BR_ROF>
 		<DefaultAttachment>2105</DefaultAttachment>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -29650,7 +29656,7 @@
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
 		<Unaerodynamic>1</Unaerodynamic>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>10</BR_ROF>
 		<RocketLauncher>1</RocketLauncher>
@@ -29696,7 +29702,7 @@
 		<TwoHanded>1</TwoHanded>
 		<Unaerodynamic>1</Unaerodynamic>
 		<BR_NewInventory>1</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<BR_ROF>10</BR_ROF>
 		<RocketLauncher>1</RocketLauncher>
 		<Bipod>10</Bipod>		
@@ -29743,8 +29749,8 @@
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
 		<Unaerodynamic>1</Unaerodynamic>
-		<BR_NewInventory>2</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_NewInventory>1</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<BR_ROF>10</BR_ROF>
 		<RocketLauncher>1</RocketLauncher>
 		<SingleShotRocketLauncher>1</SingleShotRocketLauncher>
@@ -29784,7 +29790,7 @@
 		<TwoHanded>1</TwoHanded>
 		<Unaerodynamic>1</Unaerodynamic>
 		<BR_NewInventory>1</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<BR_ROF>10</BR_ROF>
 		<RocketLauncher>1</RocketLauncher>
 		<SingleShotRocketLauncher>1</SingleShotRocketLauncher>
@@ -29825,7 +29831,7 @@
 		<BlockIronSight>1</BlockIronSight>		
 		<Unaerodynamic>1</Unaerodynamic>
 		<BR_NewInventory>1</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<BR_ROF>10</BR_ROF>
 		<RocketLauncher>1</RocketLauncher>
 		<AimBonus>6</AimBonus>
@@ -30413,7 +30419,7 @@
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
 		<BR_NewInventory>1</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<Flare>1</Flare>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
@@ -30447,7 +30453,7 @@
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
 		<BR_NewInventory>1</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -30757,7 +30763,7 @@
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
 		<BR_NewInventory>1</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -31466,8 +31472,8 @@
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Electronic>1</Electronic>
-		<BR_NewInventory>2</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_NewInventory>1</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<PercentRangeBonus>-25</PercentRangeBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -31500,7 +31506,7 @@
 		<Sinks>1</Sinks>
 		<Electronic>1</Electronic>
 		<BR_NewInventory>1</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -31532,7 +31538,7 @@
 		<Sinks>1</Sinks>
 		<Electronic>1</Electronic>
 		<BR_NewInventory>1</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<PercentRangeBonus>-50</PercentRangeBonus>	
 		<PercentAccuracyModifier>-20</PercentAccuracyModifier>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -31554,7 +31560,7 @@
 		<ubCursor>6</ubCursor>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>200</ubGraphicNum>
-		<ubWeight>8</ubWeight>
+		<ubWeight>7</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>91</ItemSize>
 		<usPrice>50</usPrice>
@@ -31610,7 +31616,7 @@
 		<nasAttachmentClass>1024</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<ubClassIndex>62</ubClassIndex>
-		<ItemFlag>262144</ItemFlag>		
+		<ItemFlag>262144</ItemFlag>
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>233</ubGraphicNum>
 		<ubWeight>2</ubWeight>
@@ -34238,7 +34244,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>750</BR_ROF>
 		<DefaultAttachment>2105</DefaultAttachment>			
@@ -44781,7 +44787,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -44805,7 +44811,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<PercentRangeBonus>-25</PercentRangeBonus>
 		<PercentAccuracyModifier>-15</PercentAccuracyModifier>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -45433,7 +45439,7 @@
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<SciFi>1</SciFi>		
-		<BR_NewInventory>2</BR_NewInventory>		
+		<BR_NewInventory>1</BR_NewInventory>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -45515,7 +45521,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -45539,7 +45545,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>4</BR_NewInventory>
+		<BR_NewInventory>2</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -45565,7 +45571,7 @@
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<SciFi>1</SciFi>	
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -45612,7 +45618,7 @@
 		<ubCoolness>10</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -45636,7 +45642,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -45660,7 +45666,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<PercentNoiseReduction>40</PercentNoiseReduction>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -45687,7 +45693,7 @@
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<SciFi>1</SciFi>	
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<PercentNoiseReduction>40</PercentNoiseReduction>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -45844,7 +45850,7 @@
 		<ubCoolness>10</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -46191,7 +46197,7 @@
 		<ubCoolness>10</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -46628,7 +46634,7 @@
 		<ubCoolness>5</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -46652,7 +46658,7 @@
 		<ubCoolness>5</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -46820,7 +46826,7 @@
 		<ubCoolness>3</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -46844,7 +46850,7 @@
 		<ubCoolness>3</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -46868,7 +46874,7 @@
 		<ubCoolness>7</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -46892,7 +46898,7 @@
 		<ubCoolness>7</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>4</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -46964,7 +46970,7 @@
 		<ubCoolness>10</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<PercentNoiseReduction>40</PercentNoiseReduction>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -47149,7 +47155,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -47173,7 +47179,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -51757,7 +51763,7 @@
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
 		<BR_NewInventory>1</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -57561,7 +57567,7 @@
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
 		<Unaerodynamic>1</Unaerodynamic>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>10</BR_ROF>
 		<RocketLauncher>1</RocketLauncher>		
@@ -57838,7 +57844,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>550</BR_ROF>
 		<DefaultAttachment>1007</DefaultAttachment>		
@@ -57876,7 +57882,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>550</BR_ROF>
 		<DefaultAttachment>2105</DefaultAttachment>	
@@ -57920,7 +57926,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>550</BR_ROF>
 		<DefaultAttachment>2105</DefaultAttachment>	
@@ -58183,7 +58189,7 @@
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
 		<SciFi>1</SciFi>		
-		<BR_NewInventory>4</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_ROF>850</BR_ROF>
 		<DefaultAttachment>2100</DefaultAttachment>	
 		<DefaultAttachment>2131</DefaultAttachment>	
@@ -58322,7 +58328,7 @@
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
 		<SciFi>1</SciFi>		
-		<BR_NewInventory>4</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_ROF>850</BR_ROF>
 		<DefaultAttachment>2100</DefaultAttachment>	
 		<DefaultAttachment>2131</DefaultAttachment>			
@@ -58812,7 +58818,7 @@
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
 		<Unaerodynamic>1</Unaerodynamic>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>1000</BR_ROF>
 		<DefaultAttachment>2103</DefaultAttachment>
@@ -60642,7 +60648,7 @@
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>-5</ToHitBonus>
 		<MagSizeBonus>74</MagSizeBonus>
@@ -62120,7 +62126,7 @@
 		<Sinks>1</Sinks>
 		<Electronic>1</Electronic>
 		<BR_NewInventory>1</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -62152,7 +62158,7 @@
 		<Sinks>1</Sinks>
 		<Electronic>1</Electronic>
 		<BR_NewInventory>1</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -62460,7 +62466,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>6</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -62484,7 +62490,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>4</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -62508,7 +62514,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BulletSpeedBonus>-10</BulletSpeedBonus>
 		<BurstToHitBonus>2</BurstToHitBonus>
 		<AutoFireToHitBonus>6</AutoFireToHitBonus>
@@ -62536,7 +62542,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<RangeBonus>60</RangeBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -62561,7 +62567,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<PercentNoiseReduction>40</PercentNoiseReduction>
 		<PercentRangeBonus>-15</PercentRangeBonus>
 		<BulletSpeedBonus>-15</BulletSpeedBonus>		
@@ -62590,7 +62596,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<PercentNoiseReduction>40</PercentNoiseReduction>
 		<PercentRangeBonus>-15</PercentRangeBonus>
 		<BulletSpeedBonus>-15</BulletSpeedBonus>		
@@ -63927,7 +63933,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS />
@@ -63952,7 +63958,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<RangeBonus>60</RangeBonus>
 		<PercentAccuracyModifier>10</PercentAccuracyModifier>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65780,7 +65786,7 @@
 		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<barrel>1</barrel>
 		<usOverheatingCooldownFactor>120.0</usOverheatingCooldownFactor>
@@ -69981,7 +69987,7 @@
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
 <!--		<AvailableAttachmentPoint>27</AvailableAttachmentPoint>		-->
-		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>3</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>55050240</AvailableAttachmentPoint>	
 		<AvailableAttachmentPoint>213305255788544</AvailableAttachmentPoint>			
 		<ubClassIndex>2448</ubClassIndex>
@@ -70025,7 +70031,9 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>2202533915</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>2202533915</AvailableAttachmentPoint>			-->
+		<AvailableAttachmentPoint>2202533889</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>2</AvailableAttachmentPoint>
 <!--		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>		-->
 		<AvailableAttachmentPoint>213305256312833</AvailableAttachmentPoint>
 		<ubClassIndex>2449</ubClassIndex>
@@ -71755,8 +71763,9 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>		
-		<AvailableAttachmentPoint>17592186044416</AvailableAttachmentPoint>	
-		<AvailableAttachmentPoint>9223585524746864577</AvailableAttachmentPoint>				
+		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>	
+		<AvailableAttachmentPoint>17592186044416</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>9223585524746864577</AvailableAttachmentPoint>
 		<ubClassIndex>2487</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicType>4</ubGraphicType>
@@ -73187,6 +73196,7 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
+		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>2048</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>17179869184</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>549755813888</AvailableAttachmentPoint>		
@@ -76044,6 +76054,7 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
+		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>	
 		<AvailableAttachmentPoint>2048</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>17179869184</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>549755813888</AvailableAttachmentPoint>			
