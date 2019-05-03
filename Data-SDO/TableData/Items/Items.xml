@@ -5655,7 +5655,7 @@
 		<AimBonus>-1</AimBonus>
 		<UrbanCamoBonus>4</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>
-		<HearingRangeBonus>-5</HearingRangeBonus>		
+		<HearingRangeBonus>-3</HearingRangeBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -5688,7 +5688,7 @@
 		<CamoBonus>2</CamoBonus>
 		<DesertCamoBonus>3</DesertCamoBonus>
 		<StealthBonus>-5</StealthBonus>
-		<HearingRangeBonus>-5</HearingRangeBonus>		
+		<HearingRangeBonus>-3</HearingRangeBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -5720,7 +5720,7 @@
 		<CamoBonus>2</CamoBonus>
 		<DesertCamoBonus>3</DesertCamoBonus>
 		<StealthBonus>-5</StealthBonus>
-		<HearingRangeBonus>-5</HearingRangeBonus>		
+		<HearingRangeBonus>-3</HearingRangeBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -5751,7 +5751,7 @@
 		<CamoBonus>2</CamoBonus>
 		<DesertCamoBonus>3</DesertCamoBonus>
 		<StealthBonus>-5</StealthBonus>
-		<HearingRangeBonus>-5</HearingRangeBonus>		
+		<HearingRangeBonus>-3</HearingRangeBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -5784,7 +5784,7 @@
 		<AimBonus>-1</AimBonus>
 		<UrbanCamoBonus>6</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>
-		<HearingRangeBonus>-5</HearingRangeBonus>		
+		<HearingRangeBonus>-3</HearingRangeBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -5815,7 +5815,7 @@
 		<AimBonus>-1</AimBonus>
 		<UrbanCamoBonus>6</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>
-		<HearingRangeBonus>-5</HearingRangeBonus>		
+		<HearingRangeBonus>-3</HearingRangeBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -5845,7 +5845,7 @@
 		<NotBuyable>1</NotBuyable>
 		<UrbanCamoBonus>6</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>
-		<HearingRangeBonus>-5</HearingRangeBonus>		
+		<HearingRangeBonus>-3</HearingRangeBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -8789,7 +8789,7 @@
 		<DefaultAttachment>2306</DefaultAttachment>		
 		<UrbanCamoBonus>2</UrbanCamoBonus>
 		<StealthBonus>5</StealthBonus>	
-		<HearingRangeBonus>-5</HearingRangeBonus>
+		<HearingRangeBonus>-2</HearingRangeBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -9093,7 +9093,7 @@
 		<CamoBonus>3</CamoBonus>
 		<DesertCamoBonus>1</DesertCamoBonus>
 		<StealthBonus>-5</StealthBonus>
-		<HearingRangeBonus>-5</HearingRangeBonus>		
+		<HearingRangeBonus>-3</HearingRangeBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -25685,7 +25685,7 @@
 		<AimBonus>-1</AimBonus>
 		<UrbanCamoBonus>6</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>
-		<HearingRangeBonus>-5</HearingRangeBonus>		
+		<HearingRangeBonus>-3</HearingRangeBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -26013,7 +26013,7 @@
 		<CamoBonus>3</CamoBonus>
 		<DesertCamoBonus>2</DesertCamoBonus>
 		<StealthBonus>-5</StealthBonus>
-		<HearingRangeBonus>-5</HearingRangeBonus>		
+		<HearingRangeBonus>-3</HearingRangeBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -26112,7 +26112,7 @@
 		<AimBonus>-1</AimBonus>
 		<UrbanCamoBonus>6</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>
-		<HearingRangeBonus>-5</HearingRangeBonus>		
+		<HearingRangeBonus>-3</HearingRangeBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -26397,7 +26397,7 @@
 		<CamoBonus>3</CamoBonus>
 		<DesertCamoBonus>2</DesertCamoBonus>
 		<StealthBonus>-5</StealthBonus>
-		<HearingRangeBonus>-5</HearingRangeBonus>		
+		<HearingRangeBonus>-3</HearingRangeBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -26489,7 +26489,7 @@
 		<NotBuyable>1</NotBuyable>
 		<UrbanCamoBonus>6</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>
-		<HearingRangeBonus>-5</HearingRangeBonus>		
+		<HearingRangeBonus>-3</HearingRangeBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -26772,7 +26772,7 @@
 		<CamoBonus>3</CamoBonus>
 		<DesertCamoBonus>2</DesertCamoBonus>
 		<StealthBonus>-5</StealthBonus>
-		<HearingRangeBonus>-5</HearingRangeBonus>		
+		<HearingRangeBonus>-3</HearingRangeBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -51666,13 +51666,13 @@
 		<ubWeight>85</ubWeight>
 		<ItemSize>124</ItemSize>
 		<usPrice>1500</usPrice>
-		<ubCoolness>3</ubCoolness>
+		<ubCoolness>4</ubCoolness>
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
-        <Sinks>1</Sinks>
+        	<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<Electronic>1</Electronic>
 		<BR_NewInventory>2</BR_NewInventory>
@@ -51700,7 +51700,7 @@
 		<ubPerPocket>6</ubPerPocket>
 		<ItemSize>84</ItemSize>
 		<usPrice>200</usPrice>
-		<ubCoolness>3</ubCoolness>
+		<ubCoolness>4</ubCoolness>
 		<Damageable>1</Damageable>
 		<Attachment>1</Attachment>
 		<Electronic>1</Electronic>
@@ -64794,7 +64794,7 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<CamoBonus>6</CamoBonus>
 		<DesertCamoBonus>6</DesertCamoBonus>		
-		<HearingRangeBonus>-5</HearingRangeBonus>		
+		<HearingRangeBonus>-1</HearingRangeBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -65480,7 +65480,7 @@
 		<Repairable>1</Repairable>
 		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
-        <Sinks>1</Sinks>
+        	<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<Electronic>1</Electronic>
 		<BR_NewInventory>2</BR_NewInventory>

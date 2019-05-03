@@ -1658,7 +1658,7 @@
   </ITEM>
   <ITEM>
     <uiIndex>207</uiIndex>
-    <szItemName>ПБС пистолет</szItemName>
+    <szItemName>Глушитель пистолет</szItemName>
     <szLongItemName>Глушитель для пистолета</szLongItemName>
     <szItemDesc>Легкий и компактный глушитель, подходящий к большинству пистолетов и пистолет-пулеметам.</szItemDesc>
     <szBRName>Глушитель для пистолета</szBRName>
@@ -2282,10 +2282,10 @@
   </ITEM>
   <ITEM>
     <uiIndex>285</uiIndex>
-    <szItemName>Шляпа</szItemName>
-    <szLongItemName>Шляпа</szLongItemName>
+    <szItemName>Лесная шляпа</szItemName>
+    <szLongItemName>Лесная шляпа</szLongItemName>
     <szItemDesc>Отличная шляпа защитной окраски, хорошая замена раскаленной на солнце каске.</szItemDesc>
-    <szBRName>Шляпа</szBRName>
+    <szBRName>Лесная шляпа</szBRName>
     <szBRDesc>Такая же, как вы видели по ТВ! Это та самая шляпа, которую Дикий Билл носил в субботних утренних комиксах "ДжиАй Джо". Ну ладно, пускай не совсем такая, но все равно прикольная.</szBRDesc>
   </ITEM>
   <ITEM>
@@ -4738,7 +4738,7 @@
   </ITEM>
   <ITEM>
    <uiIndex>592</uiIndex>
-    <szItemName>ПБС снайпер</szItemName>
+    <szItemName>Глушитель снайпер</szItemName>
     <szLongItemName>Глушитель для снайперской винтовки</szLongItemName>
     <szItemDesc>Впечатляющих размеров глушитель. Можно установить на некоторые снайперские винтовки калибров: 7,62 мм, 5,45 мм, 5,56 мм. Чтобы получить максимальный результат, используйте специальные пули дозвуковой скорости.</szItemDesc>
     <szBRName>Глушитель для снайперской винтовки</szBRName>
@@ -8098,7 +8098,7 @@
   </ITEM>
   <ITEM>
      <uiIndex>1012</uiIndex>
-    <szItemName>ПБС автомат</szItemName>
+    <szItemName>Глушитель автомат</szItemName>
     <szLongItemName>Глушитель для штурмовой винтовки</szLongItemName>
     <szItemDesc>Достаточно большой глушитель, его можно установить на большинство карабинов и штурмовых винтовок. И хотя он гасит звук выстрела и вспышку, результат оставляет желать лучшего.</szItemDesc>
     <szBRName>Глушитель для штурмовой винтовки</szBRName>
@@ -16986,7 +16986,7 @@
   </ITEM>
   <ITEM>
     <uiIndex>2123</uiIndex>
-    <szItemName>Голографический</szItemName>
+    <szItemName>Голограф. прицел</szItemName>
     <szLongItemName>Голографический прицел</szLongItemName>
     <szItemDesc>Высокотехнологический голографический прицел, который допускает установку оптики Magnifier кратности 3x или 6x вместе с собой.</szItemDesc>
     <szBRName>Голографический прицел</szBRName>
@@ -17058,7 +17058,7 @@
   </ITEM>
   <ITEM>
     <uiIndex>2132</uiIndex>
-    <szItemName>ПБС дробовик</szItemName>
+    <szItemName>Глушитель дробовик</szItemName>
     <szLongItemName>Глушитель для дробовика</szLongItemName>
     <szItemDesc>Большой глушитель, который можно установить на большинство дробовиков может слегка уменьшить отдачу и вспышку выстрела. Однако, не ожидайте от него чудес.</szItemDesc>
     <szBRName>Глушитель для дробовика</szBRName>
@@ -17226,9 +17226,9 @@
   </ITEM>
   <ITEM>
     <uiIndex>2153</uiIndex>
-    <szItemName>Голо-прицел"</szItemName>
+    <szItemName>Голограф. прицел"</szItemName>
     <szLongItemName>Голографический прицел"</szLongItemName>
-    <szItemDesc>Высокотехнологический голографический прицел, который допускает установку за собой других прицелов кратности 3x или 6x.</szItemDesc>
+    <szItemDesc>Высокотехнологический голографический прицел, который допускает установку оптики Magnifier кратности 3x или 6x вместе с собой.</szItemDesc>
     <szBRName>Не продаётся у Бобби Рея.</szBRName>
     <szBRDesc>Для использования совместно с Magnifier.</szBRDesc>
   </ITEM>

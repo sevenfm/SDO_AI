@@ -214,11 +214,11 @@
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
-	<EXPLOSIVE>     <!--  -->
+	<EXPLOSIVE>     <!-- 60mm Mortar Shell -->
 		<uiIndex>9</uiIndex>
 		<ubType>0</ubType>
-		<ubDamage>70</ubDamage>
-		<ubStunDamage>22</ubStunDamage>
+		<ubDamage>40</ubDamage>
+		<ubStunDamage>25</ubStunDamage>
 		<ubRadius>6</ubRadius>
 		<ubVolume>50</ubVolume>
 		<ubVolatility>2</ubVolatility>
@@ -227,12 +227,12 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>1</ubMagSize>
 		<fExplodeOnImpact>1</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
+		<usNumFragments>200</usNumFragments>
 		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
+		<ubFragDamage>6</ubFragDamage>
+		<ubFragRange>120</ubFragRange>
 		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<ubVerticalDegree>10</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- Land Mine -->	
