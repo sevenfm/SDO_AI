@@ -14364,7 +14364,7 @@
 		<ubImpact>37</ubImpact>
 		<ubDeadliness>25</ubDeadliness>
 		<bAccuracy>5</bAccuracy>
-		<ubMagSize>30</ubMagSize>
+		<ubMagSize>20</ubMagSize>
 		<usRange>255</usRange>
 		<usReloadDelay>200</usReloadDelay>
 		<BurstAniDelay>40</BurstAniDelay>
@@ -24940,7 +24940,7 @@
 		<ubImpact>37</ubImpact>
 		<ubDeadliness>25</ubDeadliness>
 		<bAccuracy>5</bAccuracy>
-		<ubMagSize>30</ubMagSize>
+		<ubMagSize>20</ubMagSize>
 		<usRange>255</usRange>
 		<usReloadDelay>200</usReloadDelay>
 		<BurstAniDelay>40</BurstAniDelay>
