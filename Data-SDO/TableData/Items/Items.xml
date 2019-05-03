@@ -6630,13 +6630,23 @@
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>
 		<usSpotting>35</usSpotting>			
 		<STAND_MODIFIERS>		
-			<PercentHandling>20</PercentHandling>
+			<PercentHandling>110</PercentHandling>
 			<PercentTargetTrackingSpeed>-20</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>25</PercentDropCompensation>
 			<AimLevels>3</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>65</PercentHandling>
+			<PercentTargetTrackingSpeed>-20</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>25</PercentDropCompensation>
+			<AimLevels>3</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>20</PercentHandling>
+			<PercentTargetTrackingSpeed>-20</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>25</PercentDropCompensation>
+			<AimLevels>3</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>209</uiIndex>
@@ -23410,11 +23420,20 @@
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>45.0</DirtIncreaseFactor>
 		<STAND_MODIFIERS>
+			<PercentHandling>40</PercentHandling>
 			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />		
+		<CROUCH_MODIFIERS>
+			<PercentHandling>20</PercentHandling>
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>0</PercentHandling>
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>		
 	<ITEM>
 		<uiIndex>749</uiIndex>
@@ -24333,10 +24352,17 @@
 		<DamageChance>9</DamageChance>
 		<DirtIncreaseFactor>90.0</DirtIncreaseFactor>
 		<STAND_MODIFIERS>
+			<PercentHandling>50</PercentHandling>
 			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>25</PercentHandling>
+			<AimLevels>1</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>0</PercentHandling>
+			<AimLevels>1</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>		
 	<ITEM>
 		<uiIndex>770</uiIndex>
@@ -32199,14 +32225,28 @@
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
 			<PercentCap>2</PercentCap>		
-			<PercentHandling>15</PercentHandling>
+			<PercentHandling>55</PercentHandling>
 			<PercentTargetTrackingSpeed>-12</PercentTargetTrackingSpeed>			
 			<PercentDropCompensation>15</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentCap>2</PercentCap>		
+			<PercentHandling>35</PercentHandling>
+			<PercentTargetTrackingSpeed>-12</PercentTargetTrackingSpeed>			
+			<PercentDropCompensation>15</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentCap>2</PercentCap>		
+			<PercentHandling>15</PercentHandling>
+			<PercentTargetTrackingSpeed>-12</PercentTargetTrackingSpeed>			
+			<PercentDropCompensation>15</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>	
 	<ITEM>
 		<uiIndex>1000</uiIndex>
@@ -32251,14 +32291,28 @@
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
 			<PercentCap>2</PercentCap>		
-			<PercentHandling>20</PercentHandling>
+			<PercentHandling>80</PercentHandling>
 			<PercentTargetTrackingSpeed>-22</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>15</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>
 			<AimLevels>2</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentCap>2</PercentCap>		
+			<PercentHandling>50</PercentHandling>
+			<PercentTargetTrackingSpeed>-22</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>15</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>
+			<AimLevels>2</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentCap>2</PercentCap>		
+			<PercentHandling>20</PercentHandling>
+			<PercentTargetTrackingSpeed>-22</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>15</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>
+			<AimLevels>2</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>		
 	<ITEM>
 		<uiIndex>1001</uiIndex>
@@ -32432,12 +32486,23 @@
 		<ToHitBonus>-5</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>		
 		<STAND_MODIFIERS>		
+			<PercentHandling>40</PercentHandling>
 			<PercentDropCompensation>10</PercentDropCompensation>			
 			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>20</PercentHandling>
+			<PercentDropCompensation>10</PercentDropCompensation>			
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>0</PercentHandling>
+			<PercentDropCompensation>10</PercentDropCompensation>			
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>1005</uiIndex>
@@ -32558,14 +32623,26 @@
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>	
 		<usSpotting>20</usSpotting>		
 		<STAND_MODIFIERS>		
-			<PercentHandling>15</PercentHandling>
+			<PercentHandling>85</PercentHandling>
 			<PercentTargetTrackingSpeed>-15</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>20</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-70</PercentCounterForceAccuracy>
 			<AimLevels>2</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>50</PercentHandling>
+			<PercentTargetTrackingSpeed>-15</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>20</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-70</PercentCounterForceAccuracy>
+			<AimLevels>2</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>15</PercentHandling>
+			<PercentTargetTrackingSpeed>-15</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>20</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-70</PercentCounterForceAccuracy>
+			<AimLevels>2</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>1008</uiIndex>
@@ -33220,11 +33297,20 @@
 		<ToHitBonus>-5</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>			
+			<PercentHandling>20</PercentHandling>
 			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-			<AimLevels>1</AimLevels>			
+			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>10</PercentHandling>
+			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>0</PercentHandling>
+			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>1030</uiIndex>
@@ -33267,13 +33353,24 @@
 		<ScopeMagFactor>4.0</ScopeMagFactor>
 		<ToHitBonus>-5</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>		
-		<STAND_MODIFIERS>		
+		<STAND_MODIFIERS>
+			<PercentHandling>40</PercentHandling>
 			<PercentDropCompensation>10</PercentDropCompensation>			
 			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>20</PercentHandling>
+			<PercentDropCompensation>10</PercentDropCompensation>			
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>0</PercentHandling>
+			<PercentDropCompensation>10</PercentDropCompensation>			
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>1031</uiIndex>
@@ -38250,13 +38347,27 @@
 		<STAND_MODIFIERS>
 			<PercentBase>1</PercentBase>		
 			<PercentCap>1</PercentCap>		
-			<PercentHandling>15</PercentHandling>
+			<PercentHandling>65</PercentHandling>
 			<PercentTargetTrackingSpeed>-15</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>15</PercentDropCompensation>
 			<AimLevels>2</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentBase>1</PercentBase>		
+			<PercentCap>1</PercentCap>		
+			<PercentHandling>40</PercentHandling>
+			<PercentTargetTrackingSpeed>-15</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>15</PercentDropCompensation>
+			<AimLevels>2</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentBase>1</PercentBase>		
+			<PercentCap>1</PercentCap>		
+			<PercentHandling>15</PercentHandling>
+			<PercentTargetTrackingSpeed>-15</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>15</PercentDropCompensation>
+			<AimLevels>2</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>1181</uiIndex>
@@ -38299,14 +38410,28 @@
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
 			<PercentCap>2</PercentCap>		
-			<PercentHandling>15</PercentHandling>
+			<PercentHandling>55</PercentHandling>
 			<PercentTargetTrackingSpeed>-12</PercentTargetTrackingSpeed>			
 			<PercentDropCompensation>15</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentCap>2</PercentCap>		
+			<PercentHandling>35</PercentHandling>
+			<PercentTargetTrackingSpeed>-12</PercentTargetTrackingSpeed>			
+			<PercentDropCompensation>15</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentCap>2</PercentCap>		
+			<PercentHandling>15</PercentHandling>
+			<PercentTargetTrackingSpeed>-12</PercentTargetTrackingSpeed>			
+			<PercentDropCompensation>15</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>1182</uiIndex>
@@ -38348,13 +38473,27 @@
 		<STAND_MODIFIERS>
 			<PercentBase>1</PercentBase>		
 			<PercentCap>1</PercentCap>		
-			<PercentHandling>15</PercentHandling>
+			<PercentHandling>55</PercentHandling>
 			<PercentTargetTrackingSpeed>-12</PercentTargetTrackingSpeed>				
 			<PercentDropCompensation>10</PercentDropCompensation>
 			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentBase>1</PercentBase>		
+			<PercentCap>1</PercentCap>		
+			<PercentHandling>35</PercentHandling>
+			<PercentTargetTrackingSpeed>-12</PercentTargetTrackingSpeed>				
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<AimLevels>1</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentBase>1</PercentBase>		
+			<PercentCap>1</PercentCap>		
+			<PercentHandling>15</PercentHandling>
+			<PercentTargetTrackingSpeed>-12</PercentTargetTrackingSpeed>				
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<AimLevels>1</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>1183</uiIndex>
@@ -59438,13 +59577,24 @@
 		<ScopeMagFactor>3.0</ScopeMagFactor>
 		<ToHitBonus>-5</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>		
+		<STAND_MODIFIERS>
+			<PercentHandling>30</PercentHandling>		
 			<PercentDropCompensation>10</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>				
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>15</PercentHandling>		
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>0</PercentHandling>		
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>2111</uiIndex>
@@ -59531,14 +59681,28 @@
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
 			<PercentCap>2</PercentCap>		
-			<PercentHandling>20</PercentHandling>
+			<PercentHandling>90</PercentHandling>
 			<PercentTargetTrackingSpeed>-22</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>20</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-70</PercentCounterForceAccuracy>			
 			<AimLevels>2</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentCap>2</PercentCap>		
+			<PercentHandling>55</PercentHandling>
+			<PercentTargetTrackingSpeed>-22</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>20</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-70</PercentCounterForceAccuracy>			
+			<AimLevels>2</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentCap>2</PercentCap>		
+			<PercentHandling>20</PercentHandling>
+			<PercentTargetTrackingSpeed>-22</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>20</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-70</PercentCounterForceAccuracy>			
+			<AimLevels>2</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>	
 	<ITEM>
 		<uiIndex>2113</uiIndex>
@@ -59584,14 +59748,28 @@
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
 			<PercentCap>2</PercentCap>		
-			<PercentHandling>5</PercentHandling>
+			<PercentHandling>40</PercentHandling>
 			<PercentTargetTrackingSpeed>-12</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>10</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-35</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentCap>2</PercentCap>		
+			<PercentHandling>22</PercentHandling>
+			<PercentTargetTrackingSpeed>-12</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-35</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentCap>2</PercentCap>		
+			<PercentHandling>5</PercentHandling>
+			<PercentTargetTrackingSpeed>-12</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-35</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>2114</uiIndex>
@@ -59634,13 +59812,23 @@
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>		
-			<PercentHandling>10</PercentHandling>		
+			<PercentHandling>50</PercentHandling>		
 			<PercentDropCompensation>10</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>30</PercentHandling>		
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>10</PercentHandling>		
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>2115</uiIndex>
@@ -59682,13 +59870,24 @@
 		<ToHitBonus>-5</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
-		<STAND_MODIFIERS>			
+		<STAND_MODIFIERS>
+			<PercentHandling>40</PercentHandling>			
 			<PercentDropCompensation>10</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>20</PercentHandling>			
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>0</PercentHandling>			
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>2116</uiIndex>
@@ -59771,12 +59970,23 @@
 		<ToHitBonus>-5</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
+			<PercentHandling>35</PercentHandling>
 			<PercentDropCompensation>10</PercentDropCompensation>		
 			<PercentCounterForceAccuracy>-35</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>17</PercentHandling>
+			<PercentDropCompensation>10</PercentDropCompensation>		
+			<PercentCounterForceAccuracy>-35</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>0</PercentHandling>
+			<PercentDropCompensation>10</PercentDropCompensation>		
+			<PercentCounterForceAccuracy>-35</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>2118</uiIndex>
@@ -59856,14 +60066,26 @@
 		<ToHitBonus>-5</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>		
-			<PercentHandling>5</PercentHandling>
+			<PercentHandling>60</PercentHandling>
 			<PercentTargetTrackingSpeed>-5</PercentTargetTrackingSpeed>			
 			<PercentDropCompensation>10</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-55</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>32</PercentHandling>
+			<PercentTargetTrackingSpeed>-5</PercentTargetTrackingSpeed>			
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-55</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>5</PercentHandling>
+			<PercentTargetTrackingSpeed>-5</PercentTargetTrackingSpeed>			
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-55</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>2120</uiIndex>
@@ -59908,12 +60130,23 @@
 		<ToHitBonus>-5</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>				
+			<PercentHandling>40</PercentHandling>
 			<PercentDropCompensation>10</PercentDropCompensation>			
 			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>20</PercentHandling>
+			<PercentDropCompensation>10</PercentDropCompensation>			
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>0</PercentHandling>
+			<PercentDropCompensation>10</PercentDropCompensation>			
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>2121</uiIndex>
@@ -59959,11 +60192,20 @@
 		<ToHitBonus>-5</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
+			<PercentHandling>15</PercentHandling>
 			<PercentBase>10</PercentBase>			
 			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>			
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>7</PercentHandling>
+			<PercentBase>10</PercentBase>			
+			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>			
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>0</PercentHandling>
+			<PercentBase>10</PercentBase>			
+			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>			
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>2122</uiIndex>
@@ -60100,13 +60342,24 @@
 		<ScopeMagFactor>3.2</ScopeMagFactor>
 		<ToHitBonus>-5</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>			
+		<STAND_MODIFIERS>
+			<PercentHandling>32</PercentHandling>
 			<PercentDropCompensation>10</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>16</PercentHandling>
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>0</PercentHandling>
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
+			<AimLevels>1</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>	
 	<ITEM>
 		<uiIndex>2125</uiIndex>
@@ -60183,14 +60436,26 @@
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>		
-			<PercentHandling>5</PercentHandling>
+			<PercentHandling>65</PercentHandling>
 			<PercentTargetTrackingSpeed>-5</PercentTargetTrackingSpeed>			
 			<PercentDropCompensation>10</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>
 			<AimLevels>2</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>35</PercentHandling>
+			<PercentTargetTrackingSpeed>-5</PercentTargetTrackingSpeed>			
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>
+			<AimLevels>2</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>5</PercentHandling>
+			<PercentTargetTrackingSpeed>-5</PercentTargetTrackingSpeed>			
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>
+			<AimLevels>2</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>2127</uiIndex>
@@ -60268,14 +60533,28 @@
 		<usSpotting>35</usSpotting>			
 		<STAND_MODIFIERS>
 			<PercentCap>2</PercentCap>		
-			<PercentHandling>20</PercentHandling>
+			<PercentHandling>110</PercentHandling>
 			<PercentTargetTrackingSpeed>-27</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>20</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-90</PercentCounterForceAccuracy>			
 			<AimLevels>3</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentCap>2</PercentCap>		
+			<PercentHandling>65</PercentHandling>
+			<PercentTargetTrackingSpeed>-27</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>20</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-90</PercentCounterForceAccuracy>			
+			<AimLevels>3</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentCap>2</PercentCap>		
+			<PercentHandling>20</PercentHandling>
+			<PercentTargetTrackingSpeed>-27</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>20</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-90</PercentCounterForceAccuracy>			
+			<AimLevels>3</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>2129</uiIndex>
@@ -60790,14 +61069,30 @@
 		<STAND_MODIFIERS>
 			<PercentBase>-6</PercentBase>		
 			<PercentCap>-4</PercentCap>
-			<PercentHandling>25</PercentHandling>
+			<PercentHandling>60</PercentHandling>
 			<PercentTargetTrackingSpeed>-27</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>10</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-35</PercentCounterForceAccuracy>
 			<AimLevels>2</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentBase>-6</PercentBase>		
+			<PercentCap>-4</PercentCap>
+			<PercentHandling>45</PercentHandling>
+			<PercentTargetTrackingSpeed>-27</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-35</PercentCounterForceAccuracy>
+			<AimLevels>2</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentBase>-6</PercentBase>		
+			<PercentCap>-4</PercentCap>
+			<PercentHandling>25</PercentHandling>
+			<PercentTargetTrackingSpeed>-27</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-35</PercentCounterForceAccuracy>
+			<AimLevels>2</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>2142</uiIndex>
@@ -60845,14 +61140,30 @@
 		<STAND_MODIFIERS>
 			<PercentBase>-6</PercentBase>		
 			<PercentCap>-2</PercentCap>
-			<PercentHandling>20</PercentHandling>
+			<PercentHandling>50</PercentHandling>
 			<PercentTargetTrackingSpeed>-17</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>10</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
 			<AimLevels>2</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentBase>-6</PercentBase>		
+			<PercentCap>-2</PercentCap>
+			<PercentHandling>35</PercentHandling>
+			<PercentTargetTrackingSpeed>-17</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
+			<AimLevels>2</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentBase>-6</PercentBase>		
+			<PercentCap>-2</PercentCap>
+			<PercentHandling>20</PercentHandling>
+			<PercentTargetTrackingSpeed>-17</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
+			<AimLevels>2</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>2143</uiIndex>
@@ -60901,14 +61212,30 @@
 		<STAND_MODIFIERS>
 			<PercentBase>-6</PercentBase>		
 			<PercentCap>-5</PercentCap>
-			<PercentHandling>20</PercentHandling>
+			<PercentHandling>60</PercentHandling>
 			<PercentTargetTrackingSpeed>-10</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>10</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
 			<AimLevels>2</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentBase>-6</PercentBase>		
+			<PercentCap>-5</PercentCap>
+			<PercentHandling>40</PercentHandling>
+			<PercentTargetTrackingSpeed>-10</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
+			<AimLevels>2</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentBase>-6</PercentBase>		
+			<PercentCap>-5</PercentCap>
+			<PercentHandling>20</PercentHandling>
+			<PercentTargetTrackingSpeed>-10</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
+			<AimLevels>2</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>2144</uiIndex>
@@ -60959,14 +61286,30 @@
 		<STAND_MODIFIERS>
 			<PercentBase>-4</PercentBase>		
 			<PercentCap>-3</PercentCap>
-			<PercentHandling>15</PercentHandling>
+			<PercentHandling>53</PercentHandling>
 			<PercentTargetTrackingSpeed>-5</PercentTargetTrackingSpeed>			
 			<PercentDropCompensation>10</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
 			<AimLevels>2</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentBase>-4</PercentBase>		
+			<PercentCap>-3</PercentCap>
+			<PercentHandling>34</PercentHandling>
+			<PercentTargetTrackingSpeed>-5</PercentTargetTrackingSpeed>			
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
+			<AimLevels>2</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentBase>-4</PercentBase>		
+			<PercentCap>-3</PercentCap>
+			<PercentHandling>15</PercentHandling>
+			<PercentTargetTrackingSpeed>-5</PercentTargetTrackingSpeed>			
+			<PercentDropCompensation>10</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
+			<AimLevels>2</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>2145</uiIndex>
@@ -61324,14 +61667,26 @@
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>
 		<usSpotting>15</usSpotting>			
 		<STAND_MODIFIERS>		
-			<PercentHandling>15</PercentHandling>
+			<PercentHandling>65</PercentHandling>
 			<PercentTargetTrackingSpeed>-10</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>20</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-50</PercentCounterForceAccuracy>
 			<AimLevels>2</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>40</PercentHandling>
+			<PercentTargetTrackingSpeed>-10</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>20</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-50</PercentCounterForceAccuracy>
+			<AimLevels>2</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>15</PercentHandling>
+			<PercentTargetTrackingSpeed>-10</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>20</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-50</PercentCounterForceAccuracy>
+			<AimLevels>2</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>2156</uiIndex>
@@ -61377,14 +61732,28 @@
 		<usSpotting>40</usSpotting>			
 		<STAND_MODIFIERS>	
 			<PercentCap>2</PercentCap>		
-			<PercentHandling>20</PercentHandling>
+			<PercentHandling>120</PercentHandling>
 			<PercentTargetTrackingSpeed>-37</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>30</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-100</PercentCounterForceAccuracy>			
 			<AimLevels>3</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentCap>2</PercentCap>		
+			<PercentHandling>70</PercentHandling>
+			<PercentTargetTrackingSpeed>-37</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>30</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-100</PercentCounterForceAccuracy>			
+			<AimLevels>3</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentCap>2</PercentCap>		
+			<PercentHandling>20</PercentHandling>
+			<PercentTargetTrackingSpeed>-37</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>30</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-100</PercentCounterForceAccuracy>			
+			<AimLevels>3</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>	
 	<ITEM>
 		<uiIndex>2157</uiIndex>
@@ -61429,14 +61798,26 @@
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>
 		<usSpotting>20</usSpotting>			
 		<STAND_MODIFIERS>		
-			<PercentHandling>20</PercentHandling>
+			<PercentHandling>80</PercentHandling>
 			<PercentTargetTrackingSpeed>-22</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>30</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>			
 			<AimLevels>3</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>50</PercentHandling>
+			<PercentTargetTrackingSpeed>-22</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>30</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>			
+			<AimLevels>3</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>20</PercentHandling>
+			<PercentTargetTrackingSpeed>-22</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>30</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>			
+			<AimLevels>3</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>	
 	<ITEM>
 		<uiIndex>2158</uiIndex>
@@ -61479,14 +61860,26 @@
 		<ToHitBonus>-5</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>		
 		<STAND_MODIFIERS>		
-			<PercentHandling>20</PercentHandling>
+			<PercentHandling>50</PercentHandling>
 			<PercentTargetTrackingSpeed>-17</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>30</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>			
 			<AimLevels>3</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>35</PercentHandling>
+			<PercentTargetTrackingSpeed>-17</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>30</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>			
+			<AimLevels>3</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>20</PercentHandling>
+			<PercentTargetTrackingSpeed>-17</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>30</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>			
+			<AimLevels>3</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>	
 	<ITEM>
 		<uiIndex>2159</uiIndex>
@@ -61530,13 +61923,23 @@
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<usSpotting>20</usSpotting>			
 		<STAND_MODIFIERS>		
-			<PercentHandling>20</PercentHandling>
+			<PercentHandling>80</PercentHandling>
 			<PercentTargetTrackingSpeed>-10</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>25</PercentDropCompensation>
 			<AimLevels>3</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>50</PercentHandling>
+			<PercentTargetTrackingSpeed>-10</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>25</PercentDropCompensation>
+			<AimLevels>3</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>20</PercentHandling>
+			<PercentTargetTrackingSpeed>-10</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>25</PercentDropCompensation>
+			<AimLevels>3</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>2160</uiIndex>
@@ -61579,13 +61982,23 @@
 		<ToHitBonus>-5</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>		
 		<STAND_MODIFIERS>		
-			<PercentHandling>20</PercentHandling>
+			<PercentHandling>50</PercentHandling>
 			<PercentTargetTrackingSpeed>-5</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>25</PercentDropCompensation>
 			<AimLevels>3</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>35</PercentHandling>
+			<PercentTargetTrackingSpeed>-5</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>25</PercentDropCompensation>
+			<AimLevels>3</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>20</PercentHandling>
+			<PercentTargetTrackingSpeed>-5</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>25</PercentDropCompensation>
+			<AimLevels>3</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>	
 	<ITEM>
 		<uiIndex>2161</uiIndex>
@@ -61630,14 +62043,28 @@
 		<usSpotting>20</usSpotting>			
 		<STAND_MODIFIERS>
 			<PercentCap>2</PercentCap>		
-			<PercentHandling>20</PercentHandling>
+			<PercentHandling>80</PercentHandling>
 			<PercentTargetTrackingSpeed>-18</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>20</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>			
 			<AimLevels>3</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentCap>2</PercentCap>		
+			<PercentHandling>50</PercentHandling>
+			<PercentTargetTrackingSpeed>-18</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>20</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>			
+			<AimLevels>3</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentCap>2</PercentCap>		
+			<PercentHandling>20</PercentHandling>
+			<PercentTargetTrackingSpeed>-18</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>20</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>			
+			<AimLevels>3</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>	
 	<ITEM>
 		<uiIndex>2162</uiIndex>
@@ -61681,14 +62108,28 @@
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>		
 		<STAND_MODIFIERS>
 			<PercentCap>2</PercentCap>		
-			<PercentHandling>20</PercentHandling>
+			<PercentHandling>50</PercentHandling>
 			<PercentTargetTrackingSpeed>-9</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>20</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>			
 			<AimLevels>3</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentCap>2</PercentCap>		
+			<PercentHandling>35</PercentHandling>
+			<PercentTargetTrackingSpeed>-9</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>20</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>			
+			<AimLevels>3</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentCap>2</PercentCap>		
+			<PercentHandling>20</PercentHandling>
+			<PercentTargetTrackingSpeed>-9</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>20</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>			
+			<AimLevels>3</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>	
 	<ITEM>
 		<uiIndex>2163</uiIndex>
@@ -61739,12 +62180,23 @@
 		<ToHitBonus>-5</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
+			<PercentHandling>20</PercentHandling>
 			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>15</PercentDropCompensation>
 			<AimLevels>1</AimLevels>			
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>10</PercentHandling>
+			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>15</PercentDropCompensation>
+			<AimLevels>1</AimLevels>			
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>0</PercentHandling>
+			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>15</PercentDropCompensation>
+			<AimLevels>1</AimLevels>			
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>2165</uiIndex>
@@ -61780,12 +62232,23 @@
 		<ToHitBonus>-5</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
+			<PercentHandling>40</PercentHandling>
 			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>15</PercentDropCompensation>
 			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>20</PercentHandling>
+			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>15</PercentDropCompensation>
+			<AimLevels>1</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>0</PercentHandling>
+			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>15</PercentDropCompensation>
+			<AimLevels>1</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>2166</uiIndex>
@@ -61821,12 +62284,23 @@
 		<ToHitBonus>-5</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
+			<PercentHandling>60</PercentHandling>
 			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>15</PercentDropCompensation>
 			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<CROUCH_MODIFIERS>
+			<PercentHandling>30</PercentHandling>
+			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>15</PercentDropCompensation>
+			<AimLevels>1</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>0</PercentHandling>
+			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>15</PercentDropCompensation>
+			<AimLevels>1</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>2167</uiIndex>
