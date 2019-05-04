@@ -40659,7 +40659,8 @@
 		<usItemClass>1024</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<ubClassIndex>335</ubClassIndex>
-		<ubGraphicType>3</ubGraphicType>		
+		<ubGraphicType>1</ubGraphicType>
+		<ubGraphicNum>732</ubGraphicNum>
 		<ubWeight>500</ubWeight>
 		<ItemSize>127</ItemSize>
 		<usPrice>70000</usPrice>
