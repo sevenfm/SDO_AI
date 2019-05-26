@@ -550,7 +550,7 @@
 		<DamageChance>12</DamageChance>
 		<DirtIncreaseFactor>55.0</DirtIncreaseFactor>
 		<STAND_MODIFIERS>		
-			<PercentHandling>0</PercentHandling>				
+			<PercentHandling>0</PercentHandling>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS>
@@ -778,7 +778,7 @@
 		<uiIndex>14</uiIndex>
 		<szItemName>AKS-74U</szItemName>
 		<szLongItemName>AKS-74U</szLongItemName>
-		<szItemDesc>Commonly used by the Russian Spetsnaz, the muzzle flash from this SMG's short barrel has singed many an eyebrow.</szItemDesc>
+		<szItemDesc>Commonly used by the Russian Spetsnaz, the muzzle flash from this SMG's short barrel has singed many an eyebrow. Can be field repaired.</szItemDesc>
 		<szBRName>AKS-74U</szBRName>
 		<szBRDesc>Russian in origin, this sub-machine gun is a shorter version of the AK-74. It's a combat intensive weapon with a bulbous muzzle attachment to compensate for firing 5.45mm Soviet rifle cartridges in a much shorter barrel.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -916,7 +916,7 @@
 		<uiIndex>17</uiIndex>
 		<szItemName>SKS</szItemName>
 		<szLongItemName>SKS</szLongItemName>
-		<szItemDesc>This extremely common semi-automatic carbine weapon has seen action in  almost every Communist country in the world.</szItemDesc>
+		<szItemDesc>This extremely common semi-automatic carbine weapon has seen action in  almost every Communist country in the world. Can be field repaired.</szItemDesc>
 		<szBRName>SKS</szBRName>
 		<szBRDesc>The Simonov self-loading SKS automatic rifle has a simple design and is easy to operate. Developed during WWII, it was later distributed to most Warsaw Pact members. Its only weak spot: it's a little heavy for its cartridge.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -959,7 +959,7 @@
 		<uiIndex>18</uiIndex>
 		<szItemName>SVD</szItemName>
 		<szLongItemName>Dragunov SVD</szLongItemName>
-		<szItemDesc>Reach out and touch someone the Russian Army way. This rifle has struck more than fear into the hearts of officers worldwide.</szItemDesc>
+		<szItemDesc>Reach out and touch someone the Russian Army way. This rifle has struck more than fear into the hearts of officers worldwide. Can be field repaired.</szItemDesc>
 		<szBRName>Dragunov SVD</szBRName>
 		<szBRDesc>This Russian sniping rifle is known for its accuracy. Standard issues with the rifle are the PSO-1 telescope sight and the image-intensifying NSPU-3 night sight.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -1265,7 +1265,7 @@
 		<uiIndex>25</uiIndex>
 		<szItemName>AK-74</szItemName>
 		<szLongItemName>AK-74</szLongItemName>
-		<szItemDesc>This rifle is destined to become one of Russia's greatest exports, second only to tactical nuclear warheads.</szItemDesc>
+		<szItemDesc>This rifle is destined to become one of Russia's greatest exports, second only to tactical nuclear warheads. Can be field repaired.</szItemDesc>
 		<szBRName>AK-74</szBRName>
 		<szBRDesc>Used as the Soviet infantry's standard automatic rifle, the AK-74 is a smaller caliber version of the AKM. While highly efficient and steady, with minimal recoil, it can be nasty to bystanders, as muzzle gases are diverted sideways.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -1306,7 +1306,7 @@
 		<uiIndex>26</uiIndex>
 		<szItemName>AKM</szItemName>
 		<szLongItemName>AKM</szLongItemName>
-		<szItemDesc>The AKM is the newest version of the infamous AK-47. This line of rifles has been used in Vietnam, Afghanistan, and many passenger jets.</szItemDesc>
+		<szItemDesc>The AKM is the newest version of the infamous AK-47. This line of rifles has been used in Vietnam, Afghanistan, and many passenger jets. Can be field repaired.</szItemDesc>
 		<szBRName>AKM</szBRName>
 		<szBRDesc>As the modernized version of the AK-47 automatic rifle, it was one of the best and most widely distributed Soviet weapons. Designed for mass production, you'll find one of these automatic rifles slung over every frugal mercenary's shoulder.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -1689,7 +1689,7 @@
 		<uiIndex>35</uiIndex>
 		<szItemName>RPK-74</szItemName>
 		<szLongItemName>RPK-74</szLongItemName>
-		<szItemDesc>The latest Russian squad support weapon is this light machine gun. It brings new meaning to the concept of 'spray and pray.' The barrel is not quick-detachable.</szItemDesc>
+		<szItemDesc>The latest Russian squad support weapon is this light machine gun. It brings new meaning to the concept of 'spray and pray.' The barrel is not quick-detachable. Can be field repaired.</szItemDesc>
 		<szBRName>RPK-74</szBRName>
 		<szBRDesc>This Russian squad light automatic machine gun is simply a heavy-barreled version of the AK74 rifle. Its only drawback is that it tends to shoot the rifling out of its barrel within 5,000 rounds. The barrel is not quick-detachable.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -1798,7 +1798,7 @@
 		<usPrice>100</usPrice>
 		<ubCoolness>2</ubCoolness>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
@@ -2278,7 +2278,7 @@
 		<ubCoolness>3</ubCoolness>
 		<bRepairEase>3</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
@@ -2590,7 +2590,7 @@
 		<ubCoolness>1</ubCoolness>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -8988,7 +8988,7 @@
 		<bReliability>2</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
@@ -9025,7 +9025,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
@@ -9061,7 +9061,7 @@
 		<bReliability>-1</bReliability>
 		<bRepairEase>4</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
@@ -9936,7 +9936,7 @@
 		<uiIndex>333</uiIndex>
 		<szItemName>VSS</szItemName>
 		<szLongItemName>VSS Vintorez</szLongItemName>
-		<szItemDesc>This silent sniper rifle from Russia fires heavy 9mm bullets at subsonic speeds and apparently can pierce all types of body armor at over 400 meters.</szItemDesc>
+		<szItemDesc>This silent sniper rifle from Russia fires heavy 9mm bullets at subsonic speeds and apparently can pierce all types of body armor at over 400 meters. Can be field repaired.</szItemDesc>
 		<szBRName>VSS Vintorez</szBRName>
 		<szBRDesc>This silent sniper rifle from Russia fires heavy 9mm bullets at subsonic speeds and apparently can pierce all types of body armor at over 400 meters.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -10233,7 +10233,7 @@
 		<uiIndex>340</uiIndex>
 		<szItemName>Saiga 12K</szItemName>
 		<szLongItemName>Saiga 12K</szLongItemName>
-		<szItemDesc>A wall of buckshot as fast as you can pull the trigger, ideal for home defense and tense family gatherings.</szItemDesc>
+		<szItemDesc>A wall of buckshot as fast as you can pull the trigger, ideal for home defense and tense family gatherings. Can be field repaired.</szItemDesc>
 		<szBRName>Saiga 12K</szBRName>
 		<szBRDesc>Modeled after the AK-47, the Saiga is a well designed and affordable semi-automatic shotgun with a host of personal defense and tactical applications.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -10538,7 +10538,7 @@
 		<uiIndex>347</uiIndex>
 		<szItemName>AK-47</szItemName>
 		<szLongItemName>AK-47</szLongItemName>
-		<szItemDesc>Often copied, but never truly duplicated, Mikhail Kalashnikov's gift to the world has kept on giving for more than half a century of armed conflict.</szItemDesc>
+		<szItemDesc>Often copied, but never truly duplicated, Mikhail Kalashnikov's gift to the world has kept on giving for more than half a century of armed conflict. Can be field repaired.</szItemDesc>
 		<szBRName>AK-47</szBRName>
 		<szBRDesc>Universally known and respected amongst assault rifles.  Get yours today!</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -16882,7 +16882,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
@@ -16919,7 +16919,7 @@
 		<usPrice>130</usPrice>
 		<ubCoolness>2</ubCoolness>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
@@ -16960,7 +16960,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -17062,7 +17062,7 @@
 		<bReliability>-2</bReliability>
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
@@ -17094,7 +17094,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
@@ -17125,7 +17125,7 @@
 		<ubCoolness>4</ubCoolness>
 		<bReliability>2</bReliability>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
@@ -17186,7 +17186,7 @@
 		<uiIndex>602</uiIndex>
 		<szItemName>AEK-971</szItemName>
 		<szLongItemName>AEK-971</szLongItemName>
-		<szItemDesc>A relatively recent Russian manufactured AK variant.  This model fires 5.45mm rounds.</szItemDesc>
+		<szItemDesc>A relatively recent Russian manufactured AK variant.  This model fires 5.45mm rounds. Can be field repaired.</szItemDesc>
 		<szBRName>AEK-971</szBRName>
 		<szBRDesc>Reckoned to be 15-20% more accurate than the AK-74 by some shooters. Discerning mercenaries should give this assault rifle a try.  This model fires 5.45mm rounds.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -17227,7 +17227,7 @@
 		<uiIndex>603</uiIndex>
 		<szItemName>AEK-973</szItemName>
 		<szLongItemName>AEK-973</szLongItemName>
-		<szItemDesc>A relatively recent Russian manufactured AK variant.  This model fires 7.62mm WP rounds.</szItemDesc>
+		<szItemDesc>A relatively recent Russian manufactured AK variant.  This model fires 7.62mm WP rounds. Can be field repaired.</szItemDesc>
 		<szBRName>AEK-973</szBRName>
 		<szBRDesc>Reckoned to be 15-20% more accurate than the AK-74 by some shooters. Give this new assault rifle a try.  This model fires 7.62mm WP rounds.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -17358,7 +17358,7 @@
 		<uiIndex>606</uiIndex>
 		<szItemName>AK-102</szItemName>
 		<szLongItemName>AK-102</szLongItemName>
-		<szItemDesc>An AK-clone; this carbine was designed for export to other nations.</szItemDesc>
+		<szItemDesc>An AK-clone; this carbine was designed for export to other nations. Can be field repaired.</szItemDesc>
 		<szBRName>AK-102</szBRName>
 		<szBRDesc>While not as compact as the AKS-74U, this carbine's marginally longer barrel offers better performance. Included is a NPZ Universal Mount with Rails.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -17400,7 +17400,7 @@
 		<uiIndex>607</uiIndex>
 		<szItemName>AK-103</szItemName>
 		<szLongItemName>AK-103</szLongItemName>
-		<szItemDesc>More powerful than its predecessor AK-74, this rifle employs many of today's new technologies. Long live the AK-47!</szItemDesc>
+		<szItemDesc>More powerful than its predecessor AK-74, this rifle employs many of today's new technologies. Long live the AK-47! Can be field repaired.</szItemDesc>
 		<szBRName>AK-103</szBRName>
 		<szBRDesc>Back to the future... The return of the 7.62mm cartridges.  More powerful than its predecessor AK-74, this rifle employs many of today's new technologies. Long live the AK-47! Included is a NPZ Universal Mount with Rails.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -17442,7 +17442,7 @@
 		<uiIndex>608</uiIndex>
 		<szItemName>AK-104</szItemName>
 		<szLongItemName>AK-104</szLongItemName>
-		<szItemDesc>From the AK-100 line of clones, the AK-104 carbine is chambered for 7.62 WP.</szItemDesc>
+		<szItemDesc>From the AK-100 line of clones, the AK-104 carbine is chambered for 7.62 WP. Can be field repaired.</szItemDesc>
 		<szBRName>AK-104</szBRName>
 		<szBRDesc>Exported from Izhevsk straight to the regional/sectarian conflict of your choice. Included is a NPZ Universal Mount with Rails.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -17483,7 +17483,7 @@
 		<uiIndex>609</uiIndex>
 		<szItemName>AK-105</szItemName>
 		<szLongItemName>AK-105</szLongItemName>
-		<szItemDesc>This AK-100 variant fires the 5.45x39mm cartridge.</szItemDesc>
+		<szItemDesc>This AK-100 variant fires the 5.45x39mm cartridge. Can be field repaired.</szItemDesc>
 		<szBRName>AK-105</szBRName>
 		<szBRDesc>The world just could not do without another Avtomat-Kalashnikova carbine, this time in 5.45mm. Included is a NPZ Universal Mount with Rails.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -17525,7 +17525,7 @@
 		<uiIndex>610</uiIndex>
 		<szItemName>AK-107</szItemName>
 		<szLongItemName>AK-107</szLongItemName>
-		<szItemDesc>One of the new Alexandrov-Kalashnikovs on the market, this AR is lean, mean, reliable, and accurate. What more do you want, really?</szItemDesc>
+		<szItemDesc>One of the new Alexandrov-Kalashnikovs on the market, this AR is lean, mean, reliable, and accurate. What more do you want, really? Can be field repaired.</szItemDesc>
 		<szBRName>AK-107</szBRName>
 		<szBRDesc>This addition to the new Alexandrov-Kalashnikov family features an impressive rate of fire, sliding tangent rear sights with a U notch, and a fearsome black phosphate finish. Included is a NPZ Universal Mount with Rails.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -17566,7 +17566,7 @@
 		<uiIndex>611</uiIndex>
 		<szItemName>AK-108</szItemName>
 		<szLongItemName>AK-108</szLongItemName>
-		<szItemDesc>The 5.56x45 has finally invaded Russia. Like the Beatles in 1962, it's new, but it's popular. The AK-108 is a NATO standard Alexandrov-Kalashnikov . Go figure.</szItemDesc>
+		<szItemDesc>The 5.56x45 has finally invaded Russia. Like the Beatles in 1962, it's new, but it's popular. The AK-108 is a NATO standard Alexandrov-Kalashnikov . Go figure. Can be field repaired.</szItemDesc>
 		<szBRName>AK-108</szBRName>
 		<szBRDesc>Who says Russians can't use NATO ammunition? Not the Russians! The AK-108 is built for the 5.56mm round, and performs admirably with it's new partner. Included is a NPZ Universal Mount with Rails.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -17605,7 +17605,7 @@
 		<uiIndex>612</uiIndex>
 		<szItemName>AKMS</szItemName>
 		<szLongItemName>AKMS</szLongItemName>
-		<szItemDesc>Variant of the standard AKM. While making the gun more maneuverable, the folding wire stock is not as stable or comfortable as standard wooden furniture.</szItemDesc>
+		<szItemDesc>Variant of the standard AKM. While making the gun more maneuverable, the folding wire stock is not as stable or comfortable as standard wooden furniture. Can be field repaired.</szItemDesc>
 		<szBRName>AKMS</szBRName>
 		<szBRDesc>This version of the AKM comes with a spiffy folding stock. About as comfortable to put against your shoulder as a lawnmower blade, it's compact size still makes it ideal for paratroopers, mechanized infantry, and anyone wearing a trenchcoat.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -17645,7 +17645,7 @@
 		<uiIndex>613</uiIndex>
 		<szItemName>AKS-47</szItemName>
 		<szLongItemName>AKS-47</szLongItemName>
-		<szItemDesc>Originally developed for use by APC crews, this AK-47 variant sports a downward folding stock for when swinging space is at a premium.</szItemDesc>
+		<szItemDesc>Originally developed for use by APC crews, this AK-47 variant sports a downward folding stock for when swinging space is at a premium. Can be field repaired.</szItemDesc>
 		<szBRName>AKS-47</szBRName>
 		<szBRDesc>Designed for portability and versatility with BMP APC's in mind, this AK is the Russian equivalent to a walkman: trendy for its time, practical, and a cause of hearing loss.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -17685,7 +17685,7 @@
 		<uiIndex>614</uiIndex>
 		<szItemName>AKS-74</szItemName>
 		<szLongItemName>AKS-74</szLongItemName>
-		<szItemDesc>Successor to the AKS-47, this select fire rifle is chambered for 5.45mm rounds and is known for its noise and large muzzle flash.</szItemDesc>
+		<szItemDesc>Successor to the AKS-47, this select fire rifle is chambered for 5.45mm rounds and is known for its noise and large muzzle flash. Can be field repaired.</szItemDesc>
 		<szBRName>AKS-74</szBRName>
 		<szBRDesc>If the AKS-47 was a Walkman, this baby is an iPod. The modernized 5.45mm version of the rereleased classic comes in just as many colors as its MP3 companion, but is decidedly harder to dance with. That is, of course, unless you're an Islamic Fundamentalist.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -17725,7 +17725,7 @@
 		<uiIndex>615</uiIndex>
 		<szItemName>AMD-65M</szItemName>
 		<szLongItemName>AMD-65M</szLongItemName>
-		<szItemDesc>This AK copy is not the most stable firing platform, but the forward grip gives you some extra control when it's time to rock and roll.</szItemDesc>
+		<szItemDesc>This AK copy is not the most stable firing platform, but the forward grip gives you some extra control when it's time to rock and roll. Can be field repaired.</szItemDesc>
 		<szBRName>AMD-65M</szBRName>
 		<szBRDesc>Despite being devoid of the trademark wood, this gun begs the question: "Does the world really need another Kaloshnikov knockoff?" Our answer is an emphatic "Yes".</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -17770,7 +17770,7 @@
 		<uiIndex>616</uiIndex>
 		<szItemName>AN-94</szItemName>
 		<szLongItemName>AN-94 "Abakan"</szLongItemName>
-		<szItemDesc>The new AN-94 Abakan design enables the gun to "pulse", firing a very fast two bullet burst before the recoil affects the user.</szItemDesc>
+		<szItemDesc>The new AN-94 Abakan design enables the gun to "pulse", firing a very fast two bullet burst before the recoil affects the user. Can be field repaired.</szItemDesc>
 		<szBRName>AN-94 "Abakan"</szBRName>
 		<szBRDesc>This weapon was designed by Gennadiy Nikonov. Another leap forward in gun making, you can be sure to see it soon on a hijacked airliner near you.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -17814,7 +17814,7 @@
 		<uiIndex>617</uiIndex>
 		<szItemName>AS Val</szItemName>
 		<szLongItemName>AS Val</szLongItemName>
-		<szItemDesc>The Val assault rifle's integral supressor enables the user to hose down a room full of enemies in utter and deadly silence.</szItemDesc>
+		<szItemDesc>The Val assault rifle's integral supressor enables the user to hose down a room full of enemies in utter and deadly silence. Can be field repaired.</szItemDesc>
 		<szBRName>AS Val</szBRName>
 		<szBRDesc>The tactical applications of a silenced assault weapon are limited only by the imagination (and moral inclinations) of the user.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -17905,7 +17905,7 @@
 		<uiIndex>619</uiIndex>
 		<szItemName>Veresk</szItemName>
 		<szLongItemName>SR-2M Veresk )-|</szLongItemName>
-		<szItemDesc>In use with Russian elite law-enforcement units, this SMG fires the same armor-piercing round as the Gyurza pistol.</szItemDesc>
+		<szItemDesc>In use with Russian elite law-enforcement units, this SMG fires the same armor-piercing round as the Gyurza pistol. Can be field repaired.</szItemDesc>
 		<szBRName>SR-2M Veresk</szBRName>
 		<szBRDesc>This SMG is small and light enough for easy carrying, yet fires the powerful 9x21mm round. 30rnd mags available now!</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -18195,7 +18195,7 @@
 		<uiIndex>626</uiIndex>
 		<szItemName>Bizon 2-07</szItemName>
 		<szLongItemName>Bizon 2-07</szLongItemName>
-		<szItemDesc>This Bizon SMG is chambered to accept 7.62 Tokarev box magazines.</szItemDesc>
+		<szItemDesc>This Bizon SMG is chambered to accept 7.62 Tokarev box magazines. Can be field repaired.</szItemDesc>
 		<szBRName>Bizon 2-07</szBRName>
 		<szBRDesc>Variety is the spice of life, try out the SMG in its 7.62 Tk variant.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -19590,7 +19590,7 @@
 		<uiIndex>659</uiIndex>
 		<szItemName>Groza OC-14</szItemName>
 		<szLongItemName>Groza OC-14</szLongItemName>
-		<szItemDesc>A bull-pup design of the AKS-74U in 7.62mm WP.  This particular variant has a built-in GP-25 grenade launcher.</szItemDesc>
+		<szItemDesc>A bull-pup design of the AKS-74U in 7.62mm WP.  This particular variant has a built-in GP-25 grenade launcher. Can be field repaired.</szItemDesc>
 		<szBRName>Groza OC-14</szBRName>
 		<szBRDesc>The Groza is a neat little weapon, but not recommended for lefties due the placement of its cocking handle, selector switch and ejection port.  This variant comes with an integral GP-25 40mm grenade launcher.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -19633,7 +19633,7 @@
 		<uiIndex>660</uiIndex>
 		<szItemName>Groza 14-4A</szItemName>
 		<szLongItemName>Groza OC-14-4A-01</szLongItemName>
-		<szItemDesc>Putting a silencer on this already subsonic rifle can help you keep a low profile and stay stylish in any urban combat enviroment.</szItemDesc>
+		<szItemDesc>Putting a silencer on this already subsonic rifle can help you keep a low profile and stay stylish in any urban combat enviroment. Can be field repaired.</szItemDesc>
 		<szBRName>Groza OC-14-4A-01</szBRName>
 		<szBRDesc>Putting a silencer on this already subsonic rifle can help you keep a low profile and stay stylish in any urban combat enviroment. Fires 9x39mm Subsonic ammo that is highly armor effective.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -20872,7 +20872,7 @@
 		<uiIndex>689</uiIndex>
 		<szItemName>PM</szItemName>
 		<szLongItemName>Makarov PM</szLongItemName>
-		<szItemDesc>The Makarov PM is a post-WW2 Soviet Army pistol, and while it's not the most powerful weapon around, it's still fairly reliable.</szItemDesc>
+		<szItemDesc>The Makarov PM is a post-WW2 Soviet Army pistol, and while it's not the most powerful weapon around, it's still fairly reliable. Can be field repaired.</szItemDesc>
 		<szBRName>Makarov PM</szBRName>
 		<szBRDesc>The Makarov PM (Pistolet Makarova) evolved from the post-WW2 Soviet Army requirements for a new pistol: more compact, more safe and with greater stopping power than the then-standard Tokarev TT-33 pistol.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -20913,7 +20913,7 @@
 		<uiIndex>690</uiIndex>
 		<szItemName>PMM</szItemName>
 		<szLongItemName>Makarov PMM</szLongItemName>
-		<szItemDesc>A modified version of the Makarov PM, developed during the 1990's.</szItemDesc>
+		<szItemDesc>A modified version of the Makarov PM, developed during the 1990's. Can be field repaired.</szItemDesc>
 		<szBRName>Makarov PMM</szBRName>
 		<szBRDesc>A modified version of the Makarov PM, developed during the 1990's.  This model attempts to address the original's deficiences: small clip size and low stopping power.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -21074,7 +21074,7 @@
 		<uiIndex>694</uiIndex>
 		<szItemName>MP-133</szItemName>
 		<szLongItemName>Baikal MP-133</szLongItemName>
-		<szItemDesc>Versatile pump-action shotgun manufactured by the Russian arms company Baikal.</szItemDesc>
+		<szItemDesc>Versatile pump-action shotgun manufactured by the Russian arms company Baikal. Can be field repaired.</szItemDesc>
 		<szBRName>Baikal MP-133</szBRName>
 		<szBRDesc>For decades, Baikal has been designing and producing excellent shotguns.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -21116,7 +21116,7 @@
 		<uiIndex>695</uiIndex>
 		<szItemName>Varjag</szItemName>
 		<szLongItemName>MP-445 Varjag</szLongItemName>
-		<szItemDesc>One of the newest handgun models in use in the Russian military, the Varjag features a frame made from super strong thermosetting plastic material.</szItemDesc>
+		<szItemDesc>One of the newest handgun models in use in the Russian military, the Varjag features a frame made from super strong thermosetting plastic material. Can be field repaired.</szItemDesc>
 		<szBRName>MP-445 Varjag</szBRName>
 		<szBRDesc>One of the newest handgun models in use in the Russian military, the Varjag features a frame made from super strong thermosetting plastic material.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -21200,7 +21200,7 @@
 		<uiIndex>697</uiIndex>
 		<szItemName>OSV-96</szItemName>
 		<szLongItemName>OSV-96</szLongItemName>
-		<szItemDesc>This Russian monstrosity is a counter-sniper/antimaterial rifle.  At nearly 2m in length, this rifle is also useful for polevaulting.</szItemDesc>
+		<szItemDesc>This Russian monstrosity is a counter-sniper/antimaterial rifle.  At nearly 2m in length, this rifle is also useful for polevaulting. Can be field repaired.</szItemDesc>
 		<szBRName>OSV-96</szBRName>
 		<szBRDesc>This Russian monstrosity is a counter-sniper/antimaterial rifle.  At nearly 2m in length, this rifle is also useful for polevaulting.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -21278,7 +21278,7 @@
 		<uiIndex>699</uiIndex>
 		<szItemName>Pecheneg</szItemName>
 		<szLongItemName>Pecheneg</szLongItemName>
-		<szItemDesc>The Pecheneg machine gun is an upgraded PKM.  It's currently in limited production and has been issued on trial basis for some Russian troops in Chechnya. The barrel is not quick-detachable.</szItemDesc>
+		<szItemDesc>The Pecheneg machine gun is an upgraded PKM.  It's currently in limited production and has been issued on trial basis for some Russian troops in Chechnya. The barrel is not quick-detachable. Can be field repaired.</szItemDesc>
 		<szBRName>Pecheneg</szBRName>
 		<szBRDesc>An upgraded PKM, the Pecheneg is slightly lighter and has a higher rate of fire. The barrel is not quick-detachable.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -21322,7 +21322,7 @@
 		<uiIndex>700</uiIndex>
 		<szItemName>PKM</szItemName>
 		<szLongItemName>PKM</szLongItemName>
-		<szItemDesc>The PKM is the Russian eqvivalent of the US M60.  It's a universal MG that fires the heavy Russian 7.62x54mm round instead of the 7.62x39mm WP.</szItemDesc>
+		<szItemDesc>The PKM is the Russian eqvivalent of the US M60.  It's a universal MG that fires the heavy Russian 7.62x54mm round instead of the 7.62x39mm WP. Can be field repaired.</szItemDesc>
 		<szBRName>PKM</szBRName>
 		<szBRDesc>Around since the 1960s, the PKM is one of the most famous Russian MGs and is used all over the world.  Now you have the chance to show your enemies that old school Soviet weapons are still superior!</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -21364,7 +21364,7 @@
 		<uiIndex>701</uiIndex>
 		<szItemName>PP-93</szItemName>
 		<szLongItemName>PP-93 )-|</szLongItemName>
-		<szItemDesc>Smoother than fine vodka, the PP-93 is a favorite among Russian police and security forces.</szItemDesc>
+		<szItemDesc>Smoother than fine vodka, the PP-93 is a favorite among Russian police and security forces. Can be field repaired.</szItemDesc>
 		<szBRName>PP-93</szBRName>
 		<szBRDesc>A true machine-pistol, the PP-93 offers compact concealability in a slim, stamped metal package.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -21407,7 +21407,7 @@
 		<uiIndex>702</uiIndex>
 		<szItemName>PPsh-41</szItemName>
 		<szLongItemName>PPsh-41</szLongItemName>
-		<szItemDesc>Feared and respected among SMGs for its range and rate of fire, the PPsh is the tommy gun's hulking Eastern cousin.</szItemDesc>
+		<szItemDesc>Feared and respected among SMGs for its range and rate of fire, the PPsh is the tommy gun's hulking Eastern cousin. Can be field repaired.</szItemDesc>
 		<szBRName>PPsh-41</szBRName>
 		<szBRDesc>Known as the "Burp-gun" for the sound produced by its high cyclic rate, the PPsh-41 belches death at 900rpm.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -21447,7 +21447,7 @@
 		<uiIndex>703</uiIndex>
 		<szItemName>PSM</szItemName>
 		<szLongItemName>PSM</szLongItemName>
-		<szItemDesc>Designed as a backup weapon for Soviet officers, the PSM is an ultra-light, ultra-fast weapon with low to moderate stopping power.</szItemDesc>
+		<szItemDesc>Designed as a backup weapon for Soviet officers, the PSM is an ultra-light, ultra-fast weapon with low to moderate stopping power. Can be field repaired.</szItemDesc>
 		<szBRName>PSM</szBRName>
 		<szBRDesc>The PSM was designed in 1970s as a self-defence firearm for top commanders in the Soviet armed forces.  It is an ultra-light, ultra-fast weapon with low stopping power.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -21533,7 +21533,7 @@
 		<uiIndex>705</uiIndex>
 		<szItemName>RPD</szItemName>
 		<szLongItemName>RPD</szLongItemName>
-		<szItemDesc>Throughout its mass-production, the Russian made RPD underwent four model revisions, none of which included a select fire mode. The barrel is not quick-detachable.</szItemDesc>
+		<szItemDesc>Throughout its mass-production, the Russian made RPD underwent four model revisions, none of which included a select fire mode. The barrel is not quick-detachable. Can be field repaired.</szItemDesc>
 		<szBRName>RPD</szBRName>
 		<szBRDesc>Its full-auto bark has been heard in nearly every corner of the globe. If you need a squad automatic, look no further. The barrel is not quick-detachable.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -21575,7 +21575,7 @@
 		<uiIndex>706</uiIndex>
 		<szItemName>RPK</szItemName>
 		<szLongItemName>RPK</szLongItemName>
-		<szItemDesc>Another product of Mikhail Kalashnikov, from Russia with love. The barrel is not quick-detachable.</szItemDesc>
+		<szItemDesc>Another product of Mikhail Kalashnikov, from Russia with love. The barrel is not quick-detachable. Can be field repaired.</szItemDesc>
 		<szBRName>RPK</szBRName>
 		<szBRDesc>The RPK is essentially an AK-47 with a heavier barrel and stock. It can empty a 30 round magazine or a 75 round drum at 600rpm. The barrel is not quick-detachable.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -21662,7 +21662,7 @@
 		<uiIndex>708</uiIndex>
 		<szItemName>SA vz.58</szItemName>
 		<szLongItemName>SA vz.58</szLongItemName>
-		<szItemDesc>Those crazy Czechs and their designations. This time, under their term for SMG there hides a full-power assault rifle.</szItemDesc>
+		<szItemDesc>Those crazy Czechs and their designations. This time, under their term for SMG there hides a full-power assault rifle. Can be field repaired.</szItemDesc>
 		<szBRName>SA vz.58</szBRName>
 		<szBRDesc>In case you want a 7.62mm WP assault rifle, reconsider your decision to get a cheap AK clone made in someone's backyard. Take this Czech rifle instead, it may cost a bit more, but it also offers higher quality.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -22295,7 +22295,7 @@
 		<uiIndex>723</uiIndex>
 		<szItemName>Gyurza</szItemName>
 		<szLongItemName>SR-1 Gyurza</szLongItemName>
-		<szItemDesc>The 9x21mm round used by this Makarov clone was specially designed to pierce Kevlar AND Titanium plates at 100 meters.</szItemDesc>
+		<szItemDesc>The 9x21mm round used by this Makarov clone was specially designed to pierce Kevlar AND Titanium plates at 100 meters. Can be field repaired.</szItemDesc>
 		<szBRName>SR-1 Gyurza</szBRName>
 		<szBRDesc>The 9x21mm round used by this Makarov clone was specially designed to pierce Kevlar AND Titanium plates at 100 meters.  This long forgotten Russian Pistole is now the side arm of choice for the Russian Federation.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -22336,7 +22336,7 @@
 		<uiIndex>724</uiIndex>
 		<szItemName>Stechkin APS</szItemName>
 		<szLongItemName>Stechkin APS</szLongItemName>
-		<szItemDesc>Designed in the 1950s, the APS is not the most accurate weapon, but is still one of the fastest machine pistols around today.</szItemDesc>
+		<szItemDesc>Designed in the 1950s, the APS is not the most accurate weapon, but is still one of the fastest machine pistols around today. Can be field repaired.</szItemDesc>
 		<szBRName>Stechkin APS</szBRName>
 		<szBRDesc>The APS is surprisingly fast for a weapon of its size, and is invaluable in mopping up any messes from when sh*t hits the fan.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -22726,7 +22726,7 @@
 		<uiIndex>733</uiIndex>
 		<szItemName>SV-98</szItemName>
 		<szLongItemName>SV-98</szLongItemName>
-		<szItemDesc>A new Russian military sniper rifle intended for elite units. Maintenance on the barrel is important on this one!</szItemDesc>
+		<szItemDesc>A new Russian military sniper rifle intended for elite units. Maintenance on the barrel is important on this one! Can be field repaired.</szItemDesc>
 		<szBRName>SV-98</szBRName>
 		<szBRDesc>We were able to get a few of these new Russian sniper rifles. Please state if you want a wooden or fiberglass stock.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -22772,7 +22772,7 @@
 		<uiIndex>734</uiIndex>
 		<szItemName>SVDS</szItemName>
 		<szLongItemName>Dragunov SVDS</szLongItemName>
-		<szItemDesc>This quintessential Russian sniper rifle has proven its worth on battlefields all over the globe.</szItemDesc>
+		<szItemDesc>This quintessential Russian sniper rifle has proven its worth on battlefields all over the globe. Can be field repaired.</szItemDesc>
 		<szBRName>Dragunov SVDS</szBRName>
 		<szBRDesc>The Dragunov has been deadly in the hands of snipers for nearly 40 years.  The SVDS is the smaller, but heavier, cousin of the SVD.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -22809,7 +22809,7 @@
 		<uiIndex>735</uiIndex>
 		<szItemName>SVU</szItemName>
 		<szLongItemName>SVU</szLongItemName>
-		<szItemDesc>The Snaiperskaya Vintovka Ukorochennay, Short Sniper Rifle is a shortened variant of the famous Dragunov sniper rifle with bull-pup configuration.</szItemDesc>
+		<szItemDesc>The Snaiperskaya Vintovka Ukorochennay, Short Sniper Rifle is a shortened variant of the famous Dragunov sniper rifle with bull-pup configuration. Can be field repaired.</szItemDesc>
 		<szBRName>SVU</szBRName>
 		<szBRDesc>This rifle is more compact and has somewhat shorter effective range than the SVD. It's also more silent since the muzzle also has a flash hider and noise decreaser.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -22934,7 +22934,7 @@
 		<uiIndex>738</uiIndex>
 		<szItemName>TT-33</szItemName>
 		<szLongItemName>Tokarev TT-33</szLongItemName>
-		<szItemDesc>Developed in the late 1920's, this pistol was the official side arm of the Red Army in WW2.</szItemDesc>
+		<szItemDesc>Developed in the late 1920's, this pistol was the official side arm of the Red Army in WW2. Can be field repaired.</szItemDesc>
 		<szBRName>Tokarev TT-33</szBRName>
 		<szBRDesc>Developed in the late 1920's, this pistol was the official side arm of the Red Army in WW2.  For its time, the TT was a formidable weapon, with good penetration and range.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -22975,7 +22975,7 @@
 		<uiIndex>739</uiIndex>
 		<szItemName>UDAR</szItemName>
 		<szLongItemName>U-94S UDAR</szLongItemName>
-		<szItemDesc>The large caliber Udar revolver is commonly used by private security agencies and other organisations involved in special missions.</szItemDesc>
+		<szItemDesc>The large caliber Udar revolver is commonly used by private security agencies and other organisations involved in special missions. Can be field repaired.</szItemDesc>
 		<szBRName>U-94S UDAR</szBRName>
 		<szBRDesc>A large caliber (12.5 mm) revolver with high stopping power, used by private security forces and on special operations.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -23106,7 +23106,7 @@
 		<uiIndex>742</uiIndex>
 		<szItemName>M76</szItemName>
 		<szLongItemName>Valmet M76</szLongItemName>
-		<szItemDesc>The Valmet M76 is almost an identical copy of the Rk 62, a high quality AK-47 clone that was developed for the Finnish Defence Forces.</szItemDesc>
+		<szItemDesc>The Valmet M76 is almost an identical copy of the Rk 62, a high quality AK-47 clone that was developed for the Finnish Defence Forces. Can be field repaired.</szItemDesc>
 		<szBRName>Valmet M76</szBRName>
 		<szBRDesc>This Valmet M76 made from high quality steel and plastic parts is one of the best AK-47 assault rifle variants in the world.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -23235,7 +23235,7 @@
 		<uiIndex>745</uiIndex>
 		<szItemName>VSk-94</szItemName>
 		<szLongItemName>VSk-94</szLongItemName>
-		<szItemDesc>Cheaper, lower quality cousin of the VSS Vintorez, this silenced gun can still be your best friend in any situation requiring stealth, firepower, and attitude.</szItemDesc>
+		<szItemDesc>Cheaper, lower quality cousin of the VSS Vintorez, this silenced gun can still be your best friend in any situation requiring stealth, firepower, and attitude. Can be field repaired.</szItemDesc>
 		<szBRName>VSk-94</szBRName>
 		<szBRDesc>This silenced sniper rifle is made by a company known for manufacturing aircraft cannons and anti-tank missiles. Who could ask for anything more? Oh, and did we mention it can go full auto?</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -23631,7 +23631,7 @@
 		<uiIndex>753</uiIndex>
 		<szItemName>Zastava</szItemName>
 		<szLongItemName>Zastava M76</szLongItemName>
-		<szItemDesc>A Serbian conversion of the classic AK-47, a semiautomatic sniper rifle that is relatively accurate, yet antiquated.</szItemDesc>
+		<szItemDesc>A Serbian conversion of the classic AK-47, a semiautomatic sniper rifle that is relatively accurate, yet antiquated. Can be field repaired.</szItemDesc>
 		<szBRName>Zastava M76</szBRName>
 		<szBRDesc>A Serbian conversion of the classic AK-47, a semiautomatic sniper rifle that is relatively accurate, yet antiquated.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -23671,7 +23671,7 @@
 		<uiIndex>754</uiIndex>
 		<szItemName>MP-233B</szItemName>
 		<szLongItemName>Baikal MP-233B</szLongItemName>
-		<szItemDesc>Russian made over-and-under double barreled shotgun.</szItemDesc>
+		<szItemDesc>Russian made over-and-under double barreled shotgun. Can be field repaired.</szItemDesc>
 		<szBRName>Baikal MP-233B</szBRName>
 		<szBRDesc>One of the many finely produced sporting shotguns on the market from Baikal.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -24533,7 +24533,7 @@
 		<uiIndex>774</uiIndex>
 		<szItemName>VSSK</szItemName>
 		<szLongItemName>VSSK Vychlop</szLongItemName>
-		<szItemDesc>A very special sniper rifle that comes with integral silencer, integral bipod, and fires subsonic AP ammunition.</szItemDesc>
+		<szItemDesc>A very special sniper rifle that comes with integral silencer, integral bipod, and fires subsonic AP ammunition. Can be field repaired.</szItemDesc>
 		<szBRName>VSSK Vychlop</szBRName>
 		<szBRDesc>Quite new on the market, the Russian Vychlop (which means 'Exhaust') coughs up something more substantial (and more deadly) than carbon monoxide. Comes with integral bipod plus PKS-07 Scope.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -24996,7 +24996,7 @@
 		<uiIndex>785</uiIndex>
 		<szItemName>AKMSU</szItemName>
 		<szLongItemName>AKMSU</szLongItemName>
-		<szItemDesc>Variant of the AKMS, which is a variant of the standard AKM. Was made shorter for special units and paratroopers. U-shaped buttplate of folding stock allows folding/unfolding while a magazine is inserted.</szItemDesc>
+		<szItemDesc>Variant of the AKMS, which is a variant of the standard AKM. Was made shorter for special units and paratroopers. U-shaped buttplate of folding stock allows folding/unfolding while a magazine is inserted. Can be field repaired.</szItemDesc>
 		<szBRName>AKMSU</szBRName>
 		<szBRDesc>This even more shortened variant of the AKM comes with a folding stock that allows folding/unfolding while a magazine is in the gun. It was developed for paratroopers and special units, and is quite functional despite the rather unusual foregrip.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -34045,7 +34045,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
@@ -43090,7 +43090,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -43280,7 +43280,7 @@
 		<bReliability>-1</bReliability>
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -44219,7 +44219,7 @@
 		<ubCoolness>2</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -44243,9 +44243,9 @@
 		<ubCoolness>1</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
-        <RangeBonus>30</RangeBonus>
-        <usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<BR_NewInventory>1</BR_NewInventory>
+        	<RangeBonus>30</RangeBonus>
+        	<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -44454,7 +44454,7 @@
 		<ubCoolness>4</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -44508,7 +44508,7 @@
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<SciFi>1</SciFi>	
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -44532,7 +44532,7 @@
 		<ubCoolness>4</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<RangeBonus>35</RangeBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -44630,7 +44630,7 @@
 		<ubCoolness>4</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -44656,7 +44656,7 @@
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<SciFi>1</SciFi>	
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -44680,7 +44680,7 @@
 		<ubCoolness>3</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<RangeBonus>35</RangeBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -44778,7 +44778,7 @@
 		<ubCoolness>4</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -44804,7 +44804,7 @@
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<SciFi>1</SciFi>	
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -44879,7 +44879,7 @@
 		<bReliability>-3</bReliability>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -45217,7 +45217,7 @@
 		<ubCoolness>5</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -45241,7 +45241,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<RangeBonus>60</RangeBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -45400,7 +45400,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -45452,7 +45452,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<RangeBonus>60</RangeBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -45553,7 +45553,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<RangeBonus>50</RangeBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -45966,7 +45966,7 @@
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<SciFi>1</SciFi>	
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -46086,7 +46086,7 @@
 		<ubCoolness>2</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -46182,7 +46182,7 @@
 		<ubCoolness>3</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -46206,7 +46206,7 @@
 		<ubCoolness>4</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<RangeBonus>35</RangeBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -46233,7 +46233,7 @@
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<SciFi>1</SciFi>	
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -46312,7 +46312,7 @@
 		<ubCoolness>7</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<RangeBonus>60</RangeBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -46433,7 +46433,7 @@
 		<ubCoolness>4</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -46459,7 +46459,7 @@
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<SciFi>1</SciFi>	
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -46555,7 +46555,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -46581,7 +46581,7 @@
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<SciFi>1</SciFi>	
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -46605,7 +46605,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<RangeBonus>35</RangeBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -46654,7 +46654,7 @@
 		<ubCoolness>5</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -46678,7 +46678,7 @@
 		<ubCoolness>7</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -50454,7 +50454,7 @@
 		<bReliability>-3</bReliability>
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
@@ -50484,7 +50484,7 @@
 		<ubCoolness>3</ubCoolness>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
@@ -58163,7 +58163,7 @@
 		<uiIndex>2071</uiIndex>
 		<szItemName>PPK-12</szItemName>
 		<szLongItemName>PPK-12</szLongItemName>
-		<szItemDesc>The PPK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock and improved ergonomics. This version can fire overpressured armor-piercing 7N31 9x19mm ammunition.</szItemDesc>
+		<szItemDesc>The PPK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock and improved ergonomics. This version can fire overpressured armor-piercing 7N31 9x19mm ammunition. Can be field repaired.</szItemDesc>
 		<szBRName>PPK-12</szBRName>
 		<szBRDesc>Fresh from prototype state, the submachine gun version of the AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock and improved ergonomics.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -58214,7 +58214,7 @@
 		<uiIndex>2072</uiIndex>
 		<szItemName>AK-12U</szItemName>
 		<szLongItemName>AK-12U 5.45</szLongItemName>
-		<szItemDesc>The AK-12U combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock, improved ergonomics and interchangeable barrel lengths and calibers. This version fires 5.45x39mmm from a 50-round quad stack magazine.</szItemDesc>
+		<szItemDesc>The AK-12U combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock, improved ergonomics and interchangeable barrel lengths and calibers. This version fires 5.45x39mmm from a 50-round quad stack magazine. Can be field repaired.</szItemDesc>
 		<szBRName>AK-12U 5.45</szBRName>
 		<szBRDesc>Fresh from prototype state, the 5.45x39mm shortened variant of the AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock, improved ergonomics and interchangeable barrel lengths and calibers.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -58259,7 +58259,7 @@
 		<uiIndex>2073</uiIndex>
 		<szItemName>AK-12U</szItemName>
 		<szLongItemName>AK-12U 7.62</szLongItemName>
-		<szItemDesc>Fresh from prototype state, the 7.62x39mm shortened variant of the AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock, improved ergonomics and interchangeable barrel lengths and calibers.</szItemDesc>
+		<szItemDesc>Fresh from prototype state, the 7.62x39mm shortened variant of the AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock, improved ergonomics and interchangeable barrel lengths and calibers. Can be field repaired.</szItemDesc>
 		<szBRName>AK-12U 7.62</szBRName>
 		<szBRDesc>Fresh from prototype state, the 7.62x39mm shortened variant of the AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock, improved ergonomics and interchangeable barrel lengths and calibers.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -58305,7 +58305,7 @@
 		<uiIndex>2074</uiIndex>
 		<szItemName>AK-12U</szItemName>
 		<szLongItemName>AK-12U SPC</szLongItemName>
-		<szItemDesc>Fresh from prototype state, the 9x39mm shortened variant of the AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock, improved ergonomics and interchangeable barrel lengths and calibers.</szItemDesc>
+		<szItemDesc>Fresh from prototype state, the 9x39mm shortened variant of the AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock, improved ergonomics and interchangeable barrel lengths and calibers. Can be field repaired.</szItemDesc>
 		<szBRName>AK-12U SPC</szBRName>
 		<szBRDesc>Fresh from prototype state, the 9x39mm shortened variant of the AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock, improved ergonomics and interchangeable barrel lengths and calibers.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -58350,7 +58350,7 @@
 		<uiIndex>2075</uiIndex>
 		<szItemName>AK-12</szItemName>
 		<szLongItemName>AK-12 5.45</szLongItemName>
-		<szItemDesc>The AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock, improved ergonomics and interchangeable barrel lengths and calibers. This version fires 5.45x39mmm from a 50-round quad stack magazine.</szItemDesc>
+		<szItemDesc>The AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock, improved ergonomics and interchangeable barrel lengths and calibers. This version fires 5.45x39mmm from a 50-round quad stack magazine. Can be field repaired.</szItemDesc>
 		<szBRName>AK-12 5.45</szBRName>
 		<szBRDesc>Fresh from prototype state, the 5.45x39mmm variant of the AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock, improved ergonomics and interchangeable barrel lengths and calibers.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -58396,7 +58396,7 @@
 		<uiIndex>2076</uiIndex>
 		<szItemName>AK-12</szItemName>
 		<szLongItemName>AK-12 7.62</szLongItemName>
-		<szItemDesc>Fresh from prototype state, the 7.62x39mm variant of the AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock, improved ergonomics and interchangeable barrel lengths and calibers.</szItemDesc>
+		<szItemDesc>Fresh from prototype state, the 7.62x39mm variant of the AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock, improved ergonomics and interchangeable barrel lengths and calibers. Can be field repaired.</szItemDesc>
 		<szBRName>AK-12 7.62</szBRName>
 		<szBRDesc>Fresh from prototype state, the 7.62x39mm variant of the AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock, improved ergonomics and interchangeable barrel lengths and calibers.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -58443,7 +58443,7 @@
 		<uiIndex>2077</uiIndex>
 		<szItemName>AK-12</szItemName>
 		<szLongItemName>AK-12 SPC</szLongItemName>
-		<szItemDesc>Fresh from prototype state, the 9x39mm variant of the AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock, improved ergonomics and interchangeable barrel lengths and calibers.</szItemDesc>
+		<szItemDesc>Fresh from prototype state, the 9x39mm variant of the AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock, improved ergonomics and interchangeable barrel lengths and calibers. Can be field repaired.</szItemDesc>
 		<szBRName>AK-12 SPC</szBRName>
 		<szBRDesc>Fresh from prototype state, the 9x39mm variant of the AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock, improved ergonomics and interchangeable barrel lengths and calibers.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -58489,7 +58489,7 @@
 		<uiIndex>2078</uiIndex>
 		<szItemName>AK-12</szItemName>
 		<szLongItemName>AK-12 12/76</szLongItemName>
-		<szItemDesc>Fresh from prototype state, the semi-automatic shotgun version of the AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock and improved ergonomics.</szItemDesc>
+		<szItemDesc>Fresh from prototype state, the semi-automatic shotgun version of the AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock and improved ergonomics. Can be field repaired.</szItemDesc>
 		<szBRName>AK-12 12/76</szBRName>
 		<szBRDesc>Fresh from prototype state, the semi-automatic shotgun version of the AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock and improved ergonomics.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -58535,7 +58535,7 @@
 		<uiIndex>2079</uiIndex>
 		<szItemName>RPK-12</szItemName>
 		<szLongItemName>RPK-12</szLongItemName>
-		<szItemDesc>The RPK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock and improved ergonomics. This version fires from a 5.45x39mm 95-shot drum.</szItemDesc>
+		<szItemDesc>The RPK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock and improved ergonomics. This version fires from a 5.45x39mm 95-shot drum. Can be field repaired.</szItemDesc>
 		<szBRName>RPK-12</szBRName>
 		<szBRDesc>Fresh from prototype state, the light machine gun version of the AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock and improved ergonomics.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -58584,7 +58584,7 @@
 		<uiIndex>2080</uiIndex>
 		<szItemName>SVK-12</szItemName>
 		<szLongItemName>SVK-12</szLongItemName>
-		<szItemDesc>The SVK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock and improved ergonomics. This version uses 10-shot dragunov magazines.</szItemDesc>
+		<szItemDesc>The SVK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock and improved ergonomics. This version uses 10-shot dragunov magazines. Can be field repaired.</szItemDesc>
 		<szBRName>SVK-12</szBRName>
 		<szBRDesc>Fresh from prototype state, the designated marksman rifle version of the AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock and improved ergonomics.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -59025,7 +59025,7 @@
 		<uiIndex>2090</uiIndex>
 		<szItemName>AK-74M</szItemName>
 		<szLongItemName>AK-74M</szLongItemName>
-		<szItemDesc>The current standard issue rifle of the Russian Army, a slightly improved version of the old AK-74.</szItemDesc>
+		<szItemDesc>The current standard issue rifle of the Russian Army, a slightly improved version of the old AK-74. Can be field repaired.</szItemDesc>
 		<szBRName>AK-74M</szBRName>
 		<szBRDesc>Modernized version of the old AK-74, featuring a side-folding stock, a standardized side-mount bracket and polymer furniture.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -67730,7 +67730,7 @@
 		<uiIndex>2368</uiIndex>
 		<szItemName>AK-102</szItemName>
 		<szLongItemName>AK-102</szLongItemName>
-		<szItemDesc>An AK-clone; this carbine was designed for export to other nations.</szItemDesc>
+		<szItemDesc>An AK-clone; this carbine was designed for export to other nations. Can be field repaired.</szItemDesc>
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>Western Optics.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -67771,7 +67771,7 @@
 		<uiIndex>2369</uiIndex>
 		<szItemName>AK-103</szItemName>
 		<szLongItemName>AK-103</szLongItemName>
-		<szItemDesc>More powerful than its predecessor AK-74, this rifle employs many of today's new technologies. Long live the AK-47!</szItemDesc>
+		<szItemDesc>More powerful than its predecessor AK-74, this rifle employs many of today's new technologies. Long live the AK-47! Can be field repaired.</szItemDesc>
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>Western Optics.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -67812,7 +67812,7 @@
 		<uiIndex>2370</uiIndex>
 		<szItemName>AK-104</szItemName>
 		<szLongItemName>AK-104</szLongItemName>
-		<szItemDesc>From the AK-100 line of clones, the AK-104 carbine is chambered for 7.62 WP.</szItemDesc>
+		<szItemDesc>From the AK-100 line of clones, the AK-104 carbine is chambered for 7.62 WP. Can be field repaired.</szItemDesc>
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>Western Optics.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -67853,7 +67853,7 @@
 		<uiIndex>2371</uiIndex>
 		<szItemName>AK-105</szItemName>
 		<szLongItemName>AK-105</szLongItemName>
-		<szItemDesc>This AK-100 variant fires the 5.45x39mm cartridge.</szItemDesc>
+		<szItemDesc>This AK-100 variant fires the 5.45x39mm cartridge. Can be field repaired.</szItemDesc>
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>Western Optics.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -67895,7 +67895,7 @@
 		<uiIndex>2372</uiIndex>
 		<szItemName>AK-107</szItemName>
 		<szLongItemName>AK-107</szLongItemName>
-		<szItemDesc>One of the new Alexandrov-Kalashnikovs on the market, this AR is lean, mean, reliable, and accurate. What more do you want, really?</szItemDesc>
+		<szItemDesc>One of the new Alexandrov-Kalashnikovs on the market, this AR is lean, mean, reliable, and accurate. What more do you want, really? Can be field repaired.</szItemDesc>
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>Western Optics.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -67934,7 +67934,7 @@
 		<uiIndex>2373</uiIndex>
 		<szItemName>AK-108</szItemName>
 		<szLongItemName>AK-108</szLongItemName>
-		<szItemDesc>The 5.56x45 has finally invaded Russia. Like the Beatles in 1962, it's new, but it's popular. The AK-108 is a NATO standard Alexandrov-Kalashnikov . Go figure.</szItemDesc>
+		<szItemDesc>The 5.56x45 has finally invaded Russia. Like the Beatles in 1962, it's new, but it's popular. The AK-108 is a NATO standard Alexandrov-Kalashnikov . Go figure. Can be field repaired.</szItemDesc>
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>Western Optics.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -68457,7 +68457,7 @@
 	<ITEM>
 		<uiIndex>2401</uiIndex>
 		<szItemName>AEK-919K</szItemName>
-		<szLongItemName>AEK-919K "Kashtan"</szLongItemName>
+		<szLongItemName>AEK-919K "Kashtan" Can be field repaired.</szLongItemName>
 		<szItemDesc>9x18mm Makarov SMG in use with Russian special forces and police.</szItemDesc>
 		<szBRName>AEK-919K "Kashtan"</szBRName>
 		<szBRDesc>Compact and solid SMG has an extending stock for faster draw time.</szBRDesc>
@@ -68497,7 +68497,7 @@
 		<uiIndex>2402</uiIndex>
 		<szItemName>PP-93</szItemName>
 		<szLongItemName>PP-93</szLongItemName>
-		<szItemDesc>Smoother than fine vodka, the PP-93 is a favorite among Russian police and security forces.</szItemDesc>
+		<szItemDesc>Smoother than fine vodka, the PP-93 is a favorite among Russian police and security forces. Can be field repaired.</szItemDesc>
 		<szBRName>PP-93</szBRName>
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
@@ -68820,7 +68820,7 @@
 		<uiIndex>2410</uiIndex>
 		<szItemName>PP-2000</szItemName>
 		<szLongItemName>PP-2000</szLongItemName>
-		<szItemDesc>This machine pistol surely won't win in a beauty contest, but it is constructed sturdy enough to withstand even the pressure of 7N31 ammunition and the trigger guard can act as hand grip.</szItemDesc>
+		<szItemDesc>This machine pistol surely won't win in a beauty contest, but it is constructed sturdy enough to withstand even the pressure of 7N31 ammunition and the trigger guard can act as hand grip. Can be field repaired.</szItemDesc>
 		<szBRName>PP-2000</szBRName>
 		<szBRDesc>This machine pistol surely won't win in a beauty contest, but it is constructed sturdy enough to withstand even the pressure of 7N31 ammunition and the trigger guard can act as hand grip.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -68903,7 +68903,7 @@
 		<uiIndex>2412</uiIndex>
 		<szItemName>Veresk</szItemName>
 		<szLongItemName>SR-2M Veresk</szLongItemName>
-		<szItemDesc>In use with Russian elite law-enforcement units, this SMG fires the same armor-piercing round as the Gyurza pistol.</szItemDesc>
+		<szItemDesc>In use with Russian elite law-enforcement units, this SMG fires the same armor-piercing round as the Gyurza pistol. Can be field repaired.</szItemDesc>
 		<szBRName>SR-2M Veresk</szBRName>
 		<szBRDesc>This SMG is small and light enough for easy carrying, yet fires the powerful 9x21mm round. 30rnd mags available now!</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -68988,7 +68988,7 @@
 		<uiIndex>2414</uiIndex>
 		<szItemName>MP-233B</szItemName>
 		<szLongItemName>Baikal MP-233B</szLongItemName>
-		<szItemDesc>Russian made over-and-under double barreled shotgun.</szItemDesc>
+		<szItemDesc>Russian made over-and-under double barreled shotgun. Can be field repaired.</szItemDesc>
 		<szBRName>Baikal MP-233B</szBRName>
 		<szBRDesc>One of the many finely produced sporting shotguns on the market from Baikal.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -69757,7 +69757,7 @@
 		<uiIndex>2432</uiIndex>
 		<szItemName>MP-133</szItemName>
 		<szLongItemName>Baikal MP-133</szLongItemName>
-		<szItemDesc>Versatile pump-action shotgun manufactured by the Russian arms company Baikal.</szItemDesc>
+		<szItemDesc>Versatile pump-action shotgun manufactured by the Russian arms company Baikal. Can be field repaired.</szItemDesc>
 		<szBRName>Baikal MP-133</szBRName>
 		<szBRDesc>For decades, Baikal has been designing and producing excellent shotguns.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -71913,7 +71913,7 @@
 		<uiIndex>2480</uiIndex>
 		<szItemName>AK-102</szItemName>
 		<szLongItemName>AK-102</szLongItemName>
-		<szItemDesc>An AK-clone; this carbine was designed for export to other nations.</szItemDesc>
+		<szItemDesc>An AK-clone; this carbine was designed for export to other nations. Can be field repaired.</szItemDesc>
 		<szBRName>AK-102</szBRName>
 		<szBRDesc>While not as compact as the AKS-74U, this carbine's marginally longer barrel offers better performance. Included is a NPZ Universal Mount with Rails.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -72005,7 +72005,7 @@
 		<uiIndex>2482</uiIndex>
 		<szItemName>AK-102</szItemName>
 		<szLongItemName>AK-102</szLongItemName>
-		<szItemDesc>An AK-clone; this carbine was designed for export to other nations.</szItemDesc>
+		<szItemDesc>An AK-clone; this carbine was designed for export to other nations. Can be field repaired.</szItemDesc>
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>Western Optics.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -72365,7 +72365,7 @@
 		<uiIndex>2490</uiIndex>
 		<szItemName>AK-105</szItemName>
 		<szLongItemName>AK-105</szLongItemName>
-		<szItemDesc>This AK-100 variant fires the 5.45x39mm cartridge.</szItemDesc>
+		<szItemDesc>This AK-100 variant fires the 5.45x39mm cartridge. Can be field repaired.</szItemDesc>
 		<szBRName>AK-105</szBRName>
 		<szBRDesc>The world just could not do without another Avtomat-Kalashnikova carbine, this time in 5.45mm. Included is a NPZ Universal Mount with Rails.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -72459,7 +72459,7 @@
 		<uiIndex>2492</uiIndex>
 		<szItemName>AK-105</szItemName>
 		<szLongItemName>AK-105</szLongItemName>
-		<szItemDesc>This AK-100 variant fires the 5.45x39mm cartridge.</szItemDesc>
+		<szItemDesc>This AK-100 variant fires the 5.45x39mm cartridge. Can be field repaired.</szItemDesc>
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>Western Optics.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -72648,7 +72648,7 @@
 		<uiIndex>2496</uiIndex>
 		<szItemName>AK-104</szItemName>
 		<szLongItemName>AK-104</szLongItemName>
-		<szItemDesc>From the AK-100 line of clones, the AK-104 carbine is chambered for 7.62 WP.</szItemDesc>
+		<szItemDesc>From the AK-100 line of clones, the AK-104 carbine is chambered for 7.62 WP. Can be field repaired.</szItemDesc>
 		<szBRName>AK-104</szBRName>
 		<szBRDesc>Exported from Izhevsk straight to the regional/sectarian conflict of your choice. Included is a NPZ Universal Mount with Rails.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -72740,7 +72740,7 @@
 		<uiIndex>2498</uiIndex>
 		<szItemName>AK-104</szItemName>
 		<szLongItemName>AK-104</szLongItemName>
-		<szItemDesc>From the AK-100 line of clones, the AK-104 carbine is chambered for 7.62 WP.</szItemDesc>
+		<szItemDesc>From the AK-100 line of clones, the AK-104 carbine is chambered for 7.62 WP. Can be field repaired.</szItemDesc>
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>Western Optics.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -73888,7 +73888,7 @@
 		<uiIndex>2524</uiIndex>
 		<szItemName>AK-108</szItemName>
 		<szLongItemName>AK-108</szLongItemName>
-		<szItemDesc>The 5.56x45 has finally invaded Russia. Like the Beatles in 1962, it's new, but it's popular. The AK-108 is a NATO standard Alexandrov-Kalashnikov . Go figure.</szItemDesc>
+		<szItemDesc>The 5.56x45 has finally invaded Russia. Like the Beatles in 1962, it's new, but it's popular. The AK-108 is a NATO standard Alexandrov-Kalashnikov . Go figure. Can be field repaired.</szItemDesc>
 		<szBRName>AK-108</szBRName>
 		<szBRDesc>Who says Russians can't use NATO ammunition? Not the Russians! The AK-108 is built for the 5.56mm round, and performs admirably with it's new partner. Included is a NPZ Universal Mount with Rails.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -73978,7 +73978,7 @@
 		<uiIndex>2526</uiIndex>
 		<szItemName>AK-108</szItemName>
 		<szLongItemName>AK-108</szLongItemName>
-		<szItemDesc>The 5.56x45 has finally invaded Russia. Like the Beatles in 1962, it's new, but it's popular. The AK-108 is a NATO standard Alexandrov-Kalashnikov . Go figure.</szItemDesc>
+		<szItemDesc>The 5.56x45 has finally invaded Russia. Like the Beatles in 1962, it's new, but it's popular. The AK-108 is a NATO standard Alexandrov-Kalashnikov . Go figure. Can be field repaired.</szItemDesc>
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>Western Optics.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -74480,7 +74480,7 @@
 		<uiIndex>2537</uiIndex>
 		<szItemName>AK-107</szItemName>
 		<szLongItemName>AK-107</szLongItemName>
-		<szItemDesc>One of the new Alexandrov-Kalashnikovs on the market, this AR is lean, mean, reliable, and accurate. What more do you want, really?</szItemDesc>
+		<szItemDesc>One of the new Alexandrov-Kalashnikovs on the market, this AR is lean, mean, reliable, and accurate. What more do you want, really? Can be field repaired.</szItemDesc>
 		<szBRName>AK-107</szBRName>
 		<szBRDesc>This addition to the new Alexandrov-Kalashnikov family features an impressive rate of fire, sliding tangent rear sights with a U notch, and a fearsome black phosphate finish. Included is a NPZ Universal Mount with Rails.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -74572,7 +74572,7 @@
 		<uiIndex>2539</uiIndex>
 		<szItemName>AK-107</szItemName>
 		<szLongItemName>AK-107</szLongItemName>
-		<szItemDesc>One of the new Alexandrov-Kalashnikovs on the market, this AR is lean, mean, reliable, and accurate. What more do you want, really?</szItemDesc>
+		<szItemDesc>One of the new Alexandrov-Kalashnikovs on the market, this AR is lean, mean, reliable, and accurate. What more do you want, really? Can be field repaired.</szItemDesc>
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>Western Optics.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -74753,7 +74753,7 @@
 		<uiIndex>2543</uiIndex>
 		<szItemName>AMD-65M</szItemName>
 		<szLongItemName>AMD-65M</szLongItemName>
-		<szItemDesc>This AK copy is not the most stable firing platform, but the forward grip gives you some extra control when it's time to rock and roll.</szItemDesc>
+		<szItemDesc>This AK copy is not the most stable firing platform, but the forward grip gives you some extra control when it's time to rock and roll. Can be field repaired.</szItemDesc>
 		<szBRName>AMD-65M</szBRName>
 		<szBRDesc>Despite being devoid of the trademark wood, this gun begs the question: "Does the world really need another Kaloshnikov knockoff?" Our answer is an emphatic "Yes".</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -75015,7 +75015,7 @@
 		<uiIndex>2549</uiIndex>
 		<szItemName>AK-103</szItemName>
 		<szLongItemName>AK-103</szLongItemName>
-		<szItemDesc>More powerful than its predecessor AK-74, this rifle employs many of today's new technologies. Long live the AK-47!</szItemDesc>
+		<szItemDesc>More powerful than its predecessor AK-74, this rifle employs many of today's new technologies. Long live the AK-47! Can be field repaired.</szItemDesc>
 		<szBRName>AK-103</szBRName>
 		<szBRDesc>Back to the future... The return of the 7.62mm cartridges.  More powerful than its predecessor AK-74, this rifle employs many of today's new technologies. Long live the AK-47! Included is a NPZ Universal Mount with Rails.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -75107,7 +75107,7 @@
 		<uiIndex>2551</uiIndex>
 		<szItemName>AK-103</szItemName>
 		<szLongItemName>AK-103</szLongItemName>
-		<szItemDesc>More powerful than its predecessor AK-74, this rifle employs many of today's new technologies. Long live the AK-47!</szItemDesc>
+		<szItemDesc>More powerful than its predecessor AK-74, this rifle employs many of today's new technologies. Long live the AK-47! Can be field repaired.</szItemDesc>
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>Western Optics.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -76889,7 +76889,7 @@
 		<uiIndex>2591</uiIndex>
 		<szItemName>RPKS-74</szItemName>
 		<szLongItemName>RPKS-74</szLongItemName>
-		<szItemDesc>The latest Russian squad support weapon is this light machine gun. It brings new meaning to the concept of 'spray and pray.' The barrel is not quick-detachable.</szItemDesc>
+		<szItemDesc>The latest Russian squad support weapon is this light machine gun. It brings new meaning to the concept of 'spray and pray.' The barrel is not quick-detachable. Can be field repaired.</szItemDesc>
 		<szBRName>RPKS-74</szBRName>
 		<szBRDesc>This Russian squad light automatic machine gun is simply a heavy-barreled version of the AK74 rifle. Its only drawback is that it tends to shoot the rifling out of its barrel within 5,000 rounds. The barrel is not quick-detachable.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -77157,7 +77157,7 @@
 		<uiIndex>2597</uiIndex>
 		<szItemName>Pecheneg</szItemName>
 		<szLongItemName>Pecheneg</szLongItemName>
-		<szItemDesc>The Pecheneg machine gun is an upgraded PKM.  It's currently in limited production and has been issued on trial basis for some Russian troops in Chechnya. The barrel is not quick-detachable.</szItemDesc>
+		<szItemDesc>The Pecheneg machine gun is an upgraded PKM.  It's currently in limited production and has been issued on trial basis for some Russian troops in Chechnya. The barrel is not quick-detachable. Can be field repaired.</szItemDesc>
 		<szBRName>Pecheneg</szBRName>
 		<szBRDesc>An upgraded PKM, the Pecheneg is slightly lighter and has a higher rate of fire. The barrel is not quick-detachable.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -77335,7 +77335,7 @@
 		<uiIndex>2601</uiIndex>
 		<szItemName>PKM</szItemName>
 		<szLongItemName>PKM</szLongItemName>
-		<szItemDesc>The PKM is the Russian eqvivalent of the US M60.  It's a universal MG that fires the heavy Russian 7.62x54mm round instead of the 7.62x39mm WP.</szItemDesc>
+		<szItemDesc>The PKM is the Russian eqvivalent of the US M60.  It's a universal MG that fires the heavy Russian 7.62x54mm round instead of the 7.62x39mm WP. Can be field repaired.</szItemDesc>
 		<szBRName>PKM</szBRName>
 		<szBRDesc>Around since the 1960s, the PKM is one of the most famous Russian MGs and is used all over the world.  Now you have the chance to show your enemies that old school Soviet weapons are still superior!</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -77505,7 +77505,7 @@
 		<uiIndex>2605</uiIndex>
 		<szItemName>SKS</szItemName>
 		<szLongItemName>SKS</szLongItemName>
-		<szItemDesc>This extremely common semi-automatic carbine weapon has seen action in  almost every Communist country in the world.</szItemDesc>
+		<szItemDesc>This extremely common semi-automatic carbine weapon has seen action in  almost every Communist country in the world. Can be field repaired.</szItemDesc>
 		<szBRName>SKS</szBRName>
 		<szBRDesc>The Simonov self-loading SKS automatic rifle has a simple design and is easy to operate. Developed during WWII, it was later distributed to most Warsaw Pact members. Its only weak spot: it's a little heavy for its cartridge.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -82408,7 +82408,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>5</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<RangeBonus>50</RangeBonus>
 		<PercentAccuracyModifier>10</PercentAccuracyModifier>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>

@@ -43,8 +43,8 @@
 		<ubFragType>0</ubFragType>
 		<ubFragDamage>0</ubFragDamage>
 		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>360</ubHorizontalDegree>
-		<ubVerticalDegree>180</ubVerticalDegree>
+		<ubHorizontalDegree>0</ubHorizontalDegree>
+		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.50</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!--  -->
@@ -1869,8 +1869,8 @@
 		<ubFragType>0</ubFragType>
 		<ubFragDamage>0</ubFragDamage>
 		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>360</ubHorizontalDegree>
-		<ubVerticalDegree>180</ubVerticalDegree>
+		<ubHorizontalDegree>0</ubHorizontalDegree>
+		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.50</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!--  -->

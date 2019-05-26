@@ -14481,7 +14481,7 @@
 		<szWeaponName>AK-12 SPC</szWeaponName>
 		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
-		<ubCalibre>10</ubCalibre>
+		<ubCalibre>18</ubCalibre>
 		<ubReadyTime>15</ubReadyTime>
 		<ubShotsPer4Turns>12.95</ubShotsPer4Turns>
 		<ubShotsPerBurst>3</ubShotsPerBurst>
@@ -25060,7 +25060,7 @@
 		<szWeaponName>AK-12 SPC )-|</szWeaponName>
 		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
-		<ubCalibre>10</ubCalibre>
+		<ubCalibre>18</ubCalibre>
 		<ubReadyTime>15</ubReadyTime>
 		<ubShotsPer4Turns>12.95</ubShotsPer4Turns>
 		<ubShotsPerBurst>3</ubShotsPerBurst>

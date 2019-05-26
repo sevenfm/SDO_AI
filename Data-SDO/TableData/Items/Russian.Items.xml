@@ -754,10 +754,10 @@
   </ITEM>
   <ITEM>
     <uiIndex>94</uiIndex>
-    <szItemName>5.45x39мм маг, 30 FMJ</szItemName>
-    <szLongItemName>5.45x39мм магазин, 30 FMJ</szLongItemName>
+    <szItemName>5.56x45мм маг, 30 FMJ</szItemName>
+    <szLongItemName>5.56x45мм магазин, 30 FMJ</szLongItemName>
     <szItemDesc>Эти 30 стандартных НАТОвских патрона имеют бронебойную пулю, которая запросто пробивает легкую броню и, разворачиваясь в тканях, наносит необычно большие для такого мелкого калибра повреждения.</szItemDesc>
-    <szBRName>5.45x39мм маг, 30 FMJ</szBRName>
+    <szBRName>5.56x45мм маг, 30 FMJ</szBRName>
     <szBRDesc>Магазин на 30 стандартных патронов калибра 5,56мм НАТО. Стальной сердечник пули пробивает любую, ну, почти любую броню на сегодняшний день.</szBRDesc>
   </ITEM>
   <ITEM>
@@ -2434,7 +2434,7 @@
   </ITEM>
   <ITEM>
     <uiIndex>304</uiIndex>
-    <szItemName>Изолента</szItemName>
+    <szItemName>Скотч</szItemName>
     <szLongItemName>Клейкая лента</szLongItemName>
     <szItemDesc>Катушка плотной серой пятисантиметровой клейкой ленты. Такой лентой удобно заделывать дырки и прочно скреплять предметы.</szItemDesc>
     <szBRName>Клейкая лента</szBRName>

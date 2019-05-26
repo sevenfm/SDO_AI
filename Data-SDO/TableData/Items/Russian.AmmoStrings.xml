@@ -12,8 +12,8 @@
 	</AMMO>
 	<AMMO>
 		<uiIndex>2</uiIndex>
-		<AmmoCaliber>9x19мм</AmmoCaliber>
-		<BRCaliber>9x19мм</BRCaliber>
+		<AmmoCaliber>9x19mm</AmmoCaliber>
+		<BRCaliber>9x19mm</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>3</uiIndex>
@@ -27,8 +27,8 @@
 	</AMMO>
 	<AMMO>
 		<uiIndex>5</uiIndex>
-		<AmmoCaliber>12 калибр</AmmoCaliber>
-		<BRCaliber>12 калибр</BRCaliber>
+		<AmmoCaliber>12 gauge</AmmoCaliber>
+		<BRCaliber>12 gauge</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>6</uiIndex>
@@ -37,33 +37,33 @@
 	</AMMO>
 	<AMMO>
 		<uiIndex>7</uiIndex>
-		<AmmoCaliber>5.45x39мм</AmmoCaliber>
-		<BRCaliber>5.45x39мм</BRCaliber>
+		<AmmoCaliber>5.45x39mm</AmmoCaliber>
+		<BRCaliber>5.45x39mm</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>8</uiIndex>
-		<AmmoCaliber>5.56x45мм</AmmoCaliber>
-		<BRCaliber>5.56x45мм</BRCaliber>
+		<AmmoCaliber>5.56x45mm</AmmoCaliber>
+		<BRCaliber>5.56x45mm</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>9</uiIndex>
-		<AmmoCaliber>7.62x51мм</AmmoCaliber>
-		<BRCaliber>7.62x51мм</BRCaliber>
+		<AmmoCaliber>7.62x51mm</AmmoCaliber>
+		<BRCaliber>7.62x51mm</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>10</uiIndex>
-		<AmmoCaliber>7.62x39мм</AmmoCaliber>
-		<BRCaliber>7.62x39мм</BRCaliber>
+		<AmmoCaliber>7.62x39mm</AmmoCaliber>
+		<BRCaliber>7.62x39mm</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>11</uiIndex>
-		<AmmoCaliber>4.7x33мм</AmmoCaliber>
-		<BRCaliber>4.7x33мм</BRCaliber>
+		<AmmoCaliber>4.7x33mm</AmmoCaliber>
+		<BRCaliber>4.7x33mm</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>12</uiIndex>
-		<AmmoCaliber>5.7x28мм</AmmoCaliber>
-		<BRCaliber>5.7x28мм</BRCaliber>
+		<AmmoCaliber>5.7x28mm</AmmoCaliber>
+		<BRCaliber>5.7x28mm</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>13</uiIndex>
@@ -72,18 +72,18 @@
 	</AMMO>
 	<AMMO>
 		<uiIndex>14</uiIndex>
-		<AmmoCaliber>Ракета</AmmoCaliber>
-		<BRCaliber>Ракета</BRCaliber>
+		<AmmoCaliber>Rocket</AmmoCaliber>
+		<BRCaliber>Rocket</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>15</uiIndex>
-		<AmmoCaliber>Дротик</AmmoCaliber>
-		<BRCaliber>Дротик</BRCaliber>
+		<AmmoCaliber>Dart</AmmoCaliber>
+		<BRCaliber>Dart</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>16</uiIndex>
-		<AmmoCaliber>Пламя</AmmoCaliber>
-		<BRCaliber>Пламя</BRCaliber>
+		<AmmoCaliber>flame</AmmoCaliber>
+		<BRCaliber>flame</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>17</uiIndex>
@@ -92,28 +92,28 @@
 	</AMMO>
 	<AMMO>
 		<uiIndex>18</uiIndex>
-		<AmmoCaliber>9x39мм</AmmoCaliber>
-		<BRCaliber>9x39мм</BRCaliber>
+		<AmmoCaliber>9x39mm</AmmoCaliber>
+		<BRCaliber>9x39mm</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>19</uiIndex>
-		<AmmoCaliber>4.6x30мм</AmmoCaliber>
-		<BRCaliber>4.6x30мм</BRCaliber>
+		<AmmoCaliber>4.6x30mm</AmmoCaliber>
+		<BRCaliber>4.6x30mm</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>20</uiIndex>
-		<AmmoCaliber>7.62x25мм</AmmoCaliber>
-		<BRCaliber>7.62x25мм</BRCaliber>
+		<AmmoCaliber>7.62x25mm</AmmoCaliber>
+		<BRCaliber>7.62x25mm</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>21</uiIndex>
-		<AmmoCaliber>12.7мм</AmmoCaliber>
-		<BRCaliber>12.7мм</BRCaliber>
+		<AmmoCaliber>12.7mm</AmmoCaliber>
+		<BRCaliber>12.7mm</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>22</uiIndex>
-		<AmmoCaliber>9x18мм</AmmoCaliber>
-		<BRCaliber>9x18мм</BRCaliber>
+		<AmmoCaliber>9x18mm</AmmoCaliber>
+		<BRCaliber>9x18mm</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>23</uiIndex>
@@ -137,18 +137,18 @@
 	</AMMO>
 	<AMMO>
 		<uiIndex>27</uiIndex>
-		<AmmoCaliber>10мм</AmmoCaliber>
-		<BRCaliber>10мм</BRCaliber>
+		<AmmoCaliber>10mm</AmmoCaliber>
+		<BRCaliber>10mm</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>28</uiIndex>
-		<AmmoCaliber>12.3x50мм</AmmoCaliber>
-		<BRCaliber>12.3x50мм</BRCaliber>
+		<AmmoCaliber>12.3x50mm</AmmoCaliber>
+		<BRCaliber>12.3x50mm</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>29</uiIndex>
-		<AmmoCaliber>9x21мм</AmmoCaliber>
-		<BRCaliber>9x21мм</BRCaliber>
+		<AmmoCaliber>9x21mm</AmmoCaliber>
+		<BRCaliber>9x21mm</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>30</uiIndex>
@@ -157,23 +157,23 @@
 	</AMMO>
 	<AMMO>
 		<uiIndex>31</uiIndex>
-		<AmmoCaliber>9мм СП-5</AmmoCaliber>
-		<BRCaliber>9мм СП-5</BRCaliber>
+		<AmmoCaliber>9mm SP-5</AmmoCaliber>
+		<BRCaliber>9mm SP-5</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>32</uiIndex>
-		<AmmoCaliber>9мм СП-6</AmmoCaliber>
-		<BRCaliber>9мм СП-6</BRCaliber>
+		<AmmoCaliber>9mm SP-6</AmmoCaliber>
+		<BRCaliber>9mm SP-6</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>33</uiIndex>
-		<AmmoCaliber>5.45x18мм</AmmoCaliber>
-		<BRCaliber>5.45x18мм</BRCaliber>
+		<AmmoCaliber>5.45x18mm</AmmoCaliber>
+		<BRCaliber>5.45x18mm</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>34</uiIndex>
-		<AmmoCaliber>9мм MS</AmmoCaliber>
-		<BRCaliber>9мм MS</BRCaliber>
+		<AmmoCaliber>9mm MS</AmmoCaliber>
+		<BRCaliber>9mm MS</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>35</uiIndex>
@@ -202,23 +202,23 @@
 	</AMMO>
 	<AMMO>
 		<uiIndex>40</uiIndex>
-		<AmmoCaliber>7.92x57мм</AmmoCaliber>
-		<BRCaliber>7.92x57мм</BRCaliber>
+		<AmmoCaliber>7.92x57mm</AmmoCaliber>
+		<BRCaliber>7.92x57mm</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>41</uiIndex>
-		<AmmoCaliber>12.7x55мм Sub</AmmoCaliber>
-		<BRCaliber>12.7x55мм</BRCaliber>
+		<AmmoCaliber>12.7x55mm Sub</AmmoCaliber>
+		<BRCaliber>12.7x55mm</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>42</uiIndex>
-		<AmmoCaliber>6.8x43мм SPC</AmmoCaliber>
-		<BRCaliber>6.8x43мм</BRCaliber>
+		<AmmoCaliber>6.8x43mm SPC</AmmoCaliber>
+		<BRCaliber>6.8x43mm</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>43</uiIndex>
-		<AmmoCaliber>5.56x45мм SCF</AmmoCaliber>
-		<BRCaliber>5.56мм SCF</BRCaliber>
+		<AmmoCaliber>5.56x45mm SCF</AmmoCaliber>
+		<BRCaliber>5.56mm SCF</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>44</uiIndex>
@@ -237,37 +237,37 @@
 	</AMMO>
 	<AMMO>
 		<uiIndex>47</uiIndex>
-		<AmmoCaliber>6x35мм</AmmoCaliber>
-		<BRCaliber>6x35мм</BRCaliber>
+		<AmmoCaliber>6x35mm</AmmoCaliber>
+		<BRCaliber>6x35mm</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>48</uiIndex>
-		<AmmoCaliber>Пушечное ядро</AmmoCaliber>
-		<BRCaliber>Пушечное ядро</BRCaliber>
+		<AmmoCaliber>Cannon Ball</AmmoCaliber>
+		<BRCaliber>Cannon Ball</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>49</uiIndex>
-		<AmmoCaliber>Перцовый аэрозоль</AmmoCaliber>
-		<BRCaliber>Перцовый аэрозоль</BRCaliber>
+		<AmmoCaliber>Pepper Spray</AmmoCaliber>
+		<BRCaliber>Pepper Spray</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>50</uiIndex>
-		<AmmoCaliber>25x40мм Airburst</AmmoCaliber>
-		<BRCaliber>25x40мм AB</BRCaliber>
+		<AmmoCaliber>25x40mm Airburst</AmmoCaliber>
+		<BRCaliber>25x40mm AB</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>51</uiIndex>
-		<AmmoCaliber>20мм Airburst</AmmoCaliber>
-		<BRCaliber>20мм AB</BRCaliber>
+		<AmmoCaliber>20mm Airburst</AmmoCaliber>
+		<BRCaliber>20mm AB</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>52</uiIndex>
-		<AmmoCaliber>6.5x38мм</AmmoCaliber>
-		<BRCaliber>6.5x38мм</BRCaliber>
+		<AmmoCaliber>6.5x38mm</AmmoCaliber>
+		<BRCaliber>6.5x38mm</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>53</uiIndex>
-		<AmmoCaliber>7.62x35мм</AmmoCaliber>
-		<BRCaliber>7.62x35мм</BRCaliber>
+		<AmmoCaliber>7.62x35mm</AmmoCaliber>
+		<BRCaliber>7.62x35mm</BRCaliber>
 	</AMMO>		
 </AMMOLIST>
