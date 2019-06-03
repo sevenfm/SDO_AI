@@ -47534,7 +47534,7 @@
 		<uiIndex>1528</uiIndex>
 		<szItemName>Stun Mine</szItemName>
 		<szLongItemName>Boobytrap - Stun Grenade</szLongItemName>
-		<szItemDesc>This standard stun grenade has been rigged with tripwire, resulting in a simple, although quite effective, makeshift mine.</szItemDesc>
+		<szItemDesc>This standard stun grenade has been rigged with string, resulting in a simple, although quite effective, makeshift mine.</szItemDesc>
 		<szBRName>Boobytrap - Stun Grenade</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>512</usItemClass>
@@ -47566,7 +47566,7 @@
 		<uiIndex>1529</uiIndex>
 		<szItemName>Tear Gas Mine</szItemName>
 		<szLongItemName>Boobytrap - Tear Gas Grenade</szLongItemName>
-		<szItemDesc>This standard tear gas grenade has been rigged with tripwire, resulting in a simple, although quite effective, makeshift mine.</szItemDesc>
+		<szItemDesc>This standard tear gas grenade has been rigged with string, resulting in a simple, although quite effective, makeshift mine.</szItemDesc>
 		<szBRName>Boobytrap - Tear Gas Grenade</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>512</usItemClass>
@@ -47598,7 +47598,7 @@
 		<uiIndex>1530</uiIndex>
 		<szItemName>Mustard Gas Mine</szItemName>
 		<szLongItemName>Boobytrap - Mustard Gas Grenade</szLongItemName>
-		<szItemDesc>This standard mustard gas grenade has been rigged with tripwire, resulting in a simple, although quite effective, makeshift mine.</szItemDesc>
+		<szItemDesc>This standard mustard gas grenade has been rigged with string, resulting in a simple, although quite effective, makeshift mine.</szItemDesc>
 		<szBRName>Boobytrap - Mustard Gas Grenade</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>512</usItemClass>
@@ -47630,7 +47630,7 @@
 		<uiIndex>1531</uiIndex>
 		<szItemName>Mini Mine</szItemName>
 		<szLongItemName>Boobytrap - Mini Grenade</szLongItemName>
-		<szItemDesc>This standard mini grenade has been rigged with tripwire, resulting in a simple, although quite effective, makeshift mine.</szItemDesc>
+		<szItemDesc>This standard mini grenade has been rigged with string, resulting in a simple, although quite effective, makeshift mine.</szItemDesc>
 		<szBRName>Boobytrap - Mini Grenade</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>512</usItemClass>
@@ -47662,7 +47662,7 @@
 		<uiIndex>1532</uiIndex>
 		<szItemName>Mk2 Mine</szItemName>
 		<szLongItemName>Boobytrap - Mk2 Grenade</szLongItemName>
-		<szItemDesc>This standard MK2 grenade has been rigged with tripwire, resulting in a simple, although quite effective, makeshift mine.</szItemDesc>
+		<szItemDesc>This standard MK2 grenade has been rigged with string, resulting in a simple, although quite effective, makeshift mine.</szItemDesc>
 		<szBRName>Boobytrap - Mk2 Grenade</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>512</usItemClass>
@@ -47694,7 +47694,7 @@
 		<uiIndex>1533</uiIndex>
 		<szItemName>Flare Mine</szItemName>
 		<szLongItemName>Boobytrap - Emergency Flare</szLongItemName>
-		<szItemDesc>This emergency flare has been rigged with tripwire, resulting in a simple, although quite effective, makeshift mine.</szItemDesc>
+		<szItemDesc>This emergency flare has been rigged with string, resulting in a simple, although quite effective, makeshift mine.</szItemDesc>
 		<szBRName>Boobytrap - Emergency Flare</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>512</usItemClass>
@@ -47724,7 +47724,7 @@
 		<uiIndex>1534</uiIndex>
 		<szItemName>Smoke Mine</szItemName>
 		<szLongItemName>Boobytrap - Smoke Grenade</szLongItemName>
-		<szItemDesc>This smoke grenade has been rigged with tripwire, resulting in a simple, although quite effective, makeshift mine.</szItemDesc>
+		<szItemDesc>This smoke grenade has been rigged with string, resulting in a simple, although quite effective, makeshift mine.</szItemDesc>
 		<szBRName>Boobytrap - Smoke Grenade</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>512</usItemClass>

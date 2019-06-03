@@ -1254,69 +1254,71 @@
 		<szMenuRowText>Transform tripwire</szMenuRowText>
 		<szTooltipText>Make tripwire stackable.</szTooltipText>
 	</TRANSFORM>	
+<!-- remove string from boobytrap -->
 	<TRANSFORM>
 		<usItem>1528</usItem>
 		<usResult1>131</usResult1>
-		<usResult2>1524</usResult2>
+		<usResult2>311</usResult2>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
-		<szMenuRowText>Remove tripwire</szMenuRowText>
-		<szTooltipText>Remove tripwire from stun grenade.</szTooltipText>
+		<szMenuRowText>Remove string</szMenuRowText>
+		<szTooltipText>Remove string from stun grenade.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1529</usItem>
 		<usResult1>132</usResult1>
-		<usResult2>1524</usResult2>
+		<usResult2>311</usResult2>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
-		<szMenuRowText>Remove tripwire</szMenuRowText>
-		<szTooltipText>Remove tripwire from tear gas grenade.</szTooltipText>
+		<szMenuRowText>Remove string</szMenuRowText>
+		<szTooltipText>Remove string from tear gas grenade.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1530</usItem>
 		<usResult1>133</usResult1>
-		<usResult2>1524</usResult2>
+		<usResult2>311</usResult2>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
-		<szMenuRowText>Remove tripwire</szMenuRowText>
-		<szTooltipText>Remove tripwire from mustard gas grenade.</szTooltipText>
+		<szMenuRowText>Remove string</szMenuRowText>
+		<szTooltipText>Remove string from mustard gas grenade.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1531</usItem>
 		<usResult1>134</usResult1>
-		<usResult2>1524</usResult2>
+		<usResult2>311</usResult2>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
-		<szMenuRowText>Remove tripwire</szMenuRowText>
-		<szTooltipText>Remove tripwire from mini grenade.</szTooltipText>
+		<szMenuRowText>Remove string</szMenuRowText>
+		<szTooltipText>Remove string from mini grenade.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1532</usItem>
 		<usResult1>135</usResult1>
-		<usResult2>1524</usResult2>
+		<usResult2>311</usResult2>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
-		<szMenuRowText>Remove tripwire</szMenuRowText>
-		<szTooltipText>Remove tripwire from MK2 grenade.</szTooltipText>
+		<szMenuRowText>Remove string</szMenuRowText>
+		<szTooltipText>Remove string from Mk2 grenade.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1533</usItem>
 		<usResult1>1189</usResult1>
-		<usResult2>1524</usResult2>
+		<usResult2>311</usResult2>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
-		<szMenuRowText>Remove tripwire</szMenuRowText>
-		<szTooltipText>Remove tripwire from emergency flare.</szTooltipText>
+		<szMenuRowText>Remove string</szMenuRowText>
+		<szTooltipText>Remove string from emergency flare.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1534</usItem>
 		<usResult1>151</usResult1>
-		<usResult2>1524</usResult2>
+		<usResult2>311</usResult2>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
-		<szMenuRowText>Remove tripwire</szMenuRowText>
-		<szTooltipText>Remove tripwire from smoke grenade.</szTooltipText>
+		<szMenuRowText>Remove string</szMenuRowText>
+		<szTooltipText>Remove string from smoke grenade.</szTooltipText>
 	</TRANSFORM>
+<!-- empty sandbag -->
 	<TRANSFORM>
 		<usItem>1541</usItem>
 		<usResult1>1540</usResult1>
