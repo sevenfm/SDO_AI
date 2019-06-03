@@ -6625,7 +6625,7 @@
 		<BrightLightVisionRangeBonus>90</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>90</PercentTunnelVision>
 		<ScopeMagFactor>9.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-18</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>
 		<usSpotting>35</usSpotting>			
@@ -23405,8 +23405,6 @@
 		<BR_ROF>750</BR_ROF>
 		<BurstToHitBonus>-16</BurstToHitBonus>
 		<AutoFireToHitBonus>-20</AutoFireToHitBonus>
-		<ToHitBonus>15</ToHitBonus>
-		<BestLaserRange>220</BestLaserRange>
 		<AimBonus>8</AimBonus>	
 		<MinRangeForAimBonus>40</MinRangeForAimBonus>		
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
@@ -23416,6 +23414,7 @@
 		<DayVisionRangeBonus>40</DayVisionRangeBonus>
 		<BrightLightVisionRangeBonus>40</BrightLightVisionRangeBonus>	
 		<ScopeMagFactor>4.0</ScopeMagFactor>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>45.0</DirtIncreaseFactor>
@@ -24346,7 +24345,7 @@
 		<BrightLightVisionRangeBonus>50</BrightLightVisionRangeBonus>		
 		<PercentTunnelVision>65</PercentTunnelVision>
 		<ScopeMagFactor>5.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-10</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<overheatCooldownModificator>-0.2</overheatCooldownModificator>	
 		<DamageChance>9</DamageChance>
@@ -29692,7 +29691,7 @@
 		<DayVisionRangeBonus>0</DayVisionRangeBonus>
 		<BrightLightVisionRangeBonus>0</BrightLightVisionRangeBonus>	
 		<ScopeMagFactor>2.7</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-6</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>65.0</DirtIncreaseFactor>
@@ -29738,6 +29737,7 @@
 		<DayVisionRangeBonus>0</DayVisionRangeBonus>
 		<BrightLightVisionRangeBonus>0</BrightLightVisionRangeBonus>	
 		<ScopeMagFactor>2.7</ScopeMagFactor>		
+		<ToHitBonus>-6</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>65.0</DirtIncreaseFactor>
@@ -29866,6 +29866,7 @@
 		<DayVisionRangeBonus>0</DayVisionRangeBonus>
 		<BrightLightVisionRangeBonus>0</BrightLightVisionRangeBonus>	
 		<ScopeMagFactor>2.8</ScopeMagFactor>
+		<ToHitBonus>-6</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>65.0</DirtIncreaseFactor>
@@ -32220,7 +32221,7 @@
 		<PercentAPReduction>-20</PercentAPReduction>
 		<PercentTunnelVision>65</PercentTunnelVision>
 		<ScopeMagFactor>4.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -32286,7 +32287,7 @@
 		<BrightLightVisionRangeBonus>60</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>55</PercentTunnelVision>
 		<ScopeMagFactor>6.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-12</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -32483,7 +32484,7 @@
 		<PercentAPReduction>-15</PercentAPReduction>		
 		<PercentTunnelVision>50</PercentTunnelVision>
 		<ScopeMagFactor>4.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>		
 		<STAND_MODIFIERS>		
 			<PercentHandling>40</PercentHandling>
@@ -32618,7 +32619,7 @@
 		<BrightLightVisionRangeBonus>70</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>80</PercentTunnelVision>
 		<ScopeMagFactor>7.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-14</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>	
 		<usSpotting>20</usSpotting>		
@@ -33351,7 +33352,7 @@
 		<DefaultAttachment>2337</DefaultAttachment>		
 		<PercentTunnelVision>50</PercentTunnelVision>
 		<ScopeMagFactor>4.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>		
 		<STAND_MODIFIERS>
 			<PercentHandling>40</PercentHandling>
@@ -38341,7 +38342,7 @@
 		<BrightLightVisionRangeBonus>50</BrightLightVisionRangeBonus>	
 		<PercentTunnelVision>75</PercentTunnelVision>
 		<ScopeMagFactor>5.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-10</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -38405,7 +38406,7 @@
 		<PercentAPReduction>-20</PercentAPReduction>
 		<PercentTunnelVision>65</PercentTunnelVision>
 		<ScopeMagFactor>4.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -38468,7 +38469,7 @@
 		<PercentAPReduction>-20</PercentAPReduction>
 		<PercentTunnelVision>65</PercentTunnelVision>		
 		<ScopeMagFactor>4.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>1</PercentBase>		
@@ -47434,7 +47435,7 @@
 		<TripWire>1</TripWire>
 		<HiddenAddon>1</HiddenAddon>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<usActionItemFlag>17</usActionItemFlag> <!-- net 1, lvl 1-->		
+		<usActionItemFlag>17</usActionItemFlag> <!-- net 1, lvl 1-->
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -47531,10 +47532,10 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1528</uiIndex>
-		<szItemName>Tripwire Stun Grenade</szItemName>
-		<szLongItemName>Tripwire Stun Grenade</szLongItemName>
+		<szItemName>Stun Mine</szItemName>
+		<szLongItemName>Boobytrap - Stun Grenade</szLongItemName>
 		<szItemDesc>This standard stun grenade has been rigged with tripwire, resulting in a simple, although quite effective, makeshift mine.</szItemDesc>
-		<szBRName>Tripwire Stun Grenade</szBRName>
+		<szBRName>Boobytrap - Stun Grenade</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>512</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
@@ -47563,10 +47564,10 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1529</uiIndex>
-		<szItemName>Tripwire Tear Gas</szItemName>
-		<szLongItemName>Tripwire Tear Gas Grenade</szLongItemName>
+		<szItemName>Tear Gas Mine</szItemName>
+		<szLongItemName>Boobytrap - Tear Gas Grenade</szLongItemName>
 		<szItemDesc>This standard tear gas grenade has been rigged with tripwire, resulting in a simple, although quite effective, makeshift mine.</szItemDesc>
-		<szBRName>Tripwire Tear Gas Grenade</szBRName>
+		<szBRName>Boobytrap - Tear Gas Grenade</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>512</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
@@ -47595,10 +47596,10 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1530</uiIndex>
-		<szItemName>Tripwire Mustard Gas</szItemName>
-		<szLongItemName>Tripwire Mustard Gas Grenade</szLongItemName>
+		<szItemName>Mustard Gas Mine</szItemName>
+		<szLongItemName>Boobytrap - Mustard Gas Grenade</szLongItemName>
 		<szItemDesc>This standard mustard gas grenade has been rigged with tripwire, resulting in a simple, although quite effective, makeshift mine.</szItemDesc>
-		<szBRName>Tripwire Mustard Gas Grenade</szBRName>
+		<szBRName>Boobytrap - Mustard Gas Grenade</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>512</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
@@ -47627,10 +47628,10 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1531</uiIndex>
-		<szItemName>Tripwire Mini Grenade</szItemName>
-		<szLongItemName>Tripwire Mini Grenade</szLongItemName>
+		<szItemName>Mini Mine</szItemName>
+		<szLongItemName>Boobytrap - Mini Grenade</szLongItemName>
 		<szItemDesc>This standard mini grenade has been rigged with tripwire, resulting in a simple, although quite effective, makeshift mine.</szItemDesc>
-		<szBRName>Tripwire Mini Grenade</szBRName>
+		<szBRName>Boobytrap - Mini Grenade</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>512</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
@@ -47659,10 +47660,10 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1532</uiIndex>
-		<szItemName>Tripwire Grenade</szItemName>
-		<szLongItemName>Tripwire Grenade Mine</szLongItemName>
+		<szItemName>Mk2 Mine</szItemName>
+		<szLongItemName>Boobytrap - Mk2 Grenade</szLongItemName>
 		<szItemDesc>This standard MK2 grenade has been rigged with tripwire, resulting in a simple, although quite effective, makeshift mine.</szItemDesc>
-		<szBRName>Tripwire Grenade</szBRName>
+		<szBRName>Boobytrap - Mk2 Grenade</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>512</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
@@ -47691,10 +47692,10 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1533</uiIndex>
-		<szItemName>Tripwire Flare</szItemName>
-		<szLongItemName>Tripwire Emergency Flare</szLongItemName>
+		<szItemName>Flare Mine</szItemName>
+		<szLongItemName>Boobytrap - Emergency Flare</szLongItemName>
 		<szItemDesc>This emergency flare has been rigged with tripwire, resulting in a simple, although quite effective, makeshift mine.</szItemDesc>
-		<szBRName>Tripwire Emergency Flare</szBRName>
+		<szBRName>Boobytrap - Emergency Flare</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>512</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
@@ -47721,10 +47722,10 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1534</uiIndex>
-		<szItemName>Tripwire Smoke Grenade</szItemName>
-		<szLongItemName>Tripwire Smoke Grenade</szLongItemName>
+		<szItemName>Smoke Mine</szItemName>
+		<szLongItemName>Boobytrap - Smoke Grenade</szLongItemName>
 		<szItemDesc>This smoke grenade has been rigged with tripwire, resulting in a simple, although quite effective, makeshift mine.</szItemDesc>
-		<szBRName>Tripwire Smoke Grenade</szBRName>
+		<szBRName>Boobytrap - Smoke Grenade</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>512</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
@@ -59576,7 +59577,7 @@
 		<PercentAPReduction>-5</PercentAPReduction>		
 		<PercentTunnelVision>25</PercentTunnelVision>
 		<ScopeMagFactor>3.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-6</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentHandling>30</PercentHandling>		
@@ -59677,7 +59678,7 @@
 		<BrightLightVisionRangeBonus>70</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>80</PercentTunnelVision>
 		<ScopeMagFactor>7.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-14</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -59744,7 +59745,7 @@
 		<BrightLightVisionRangeBonus>35</BrightLightVisionRangeBonus>	
 		<PercentTunnelVision>40</PercentTunnelVision>
 		<ScopeMagFactor>3.5</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-7</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -59809,7 +59810,7 @@
 		<PercentAPReduction>-15</PercentAPReduction>		
 		<PercentTunnelVision>65</PercentTunnelVision>
 		<ScopeMagFactor>4.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>		
@@ -59868,7 +59869,7 @@
 		<PercentAPReduction>-10</PercentAPReduction>	
 		<PercentTunnelVision>60</PercentTunnelVision>
 		<ScopeMagFactor>4.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -59968,7 +59969,7 @@
 		<DefaultAttachment>2118</DefaultAttachment>				
 		<PercentTunnelVision>50</PercentTunnelVision>
 		<ScopeMagFactor>3.5</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-7</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentHandling>35</PercentHandling>
@@ -60064,7 +60065,7 @@
 		<BrightLightVisionRangeBonus>55</BrightLightVisionRangeBonus>	
 		<PercentTunnelVision>65</PercentTunnelVision>
 		<ScopeMagFactor>5.5</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-11</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>		
 			<PercentHandling>60</PercentHandling>
@@ -60128,7 +60129,7 @@
 		<DefaultAttachment>2337</DefaultAttachment>			
 		<PercentTunnelVision>35</PercentTunnelVision>
 		<ScopeMagFactor>4.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>				
 			<PercentHandling>40</PercentHandling>
@@ -60341,7 +60342,7 @@
 		<PercentAPReduction>-10</PercentAPReduction>		
 		<PercentTunnelVision>35</PercentTunnelVision>
 		<ScopeMagFactor>3.2</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-7</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentHandling>32</PercentHandling>
@@ -60433,7 +60434,7 @@
 		<BrightLightVisionRangeBonus>60</BrightLightVisionRangeBonus>	
 		<PercentTunnelVision>50</PercentTunnelVision>
 		<ScopeMagFactor>6.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-12</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>		
@@ -60528,7 +60529,7 @@
 		<BrightLightVisionRangeBonus>90</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>95</PercentTunnelVision>
 		<ScopeMagFactor>9.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-18</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>	
 		<usSpotting>35</usSpotting>			
@@ -61064,7 +61065,7 @@
 		<BrightLightVisionRangeBonus>-10</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>90</PercentTunnelVision>
 		<ScopeMagFactor>3.5</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-7</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -61135,7 +61136,7 @@
 		<BrightLightVisionRangeBonus>-5</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>75</PercentTunnelVision>
 		<ScopeMagFactor>3.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-6</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -61207,7 +61208,7 @@
 		<BrightLightVisionRangeBonus>-10</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>90</PercentTunnelVision>
 		<ScopeMagFactor>4.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -61281,7 +61282,7 @@
 		<BrightLightVisionRangeBonus>-5</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>80</PercentTunnelVision>
 		<ScopeMagFactor>3.8</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -61663,7 +61664,7 @@
 		<BrightLightVisionRangeBonus>50</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>70</PercentTunnelVision>
 		<ScopeMagFactor>5.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-10</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>
 		<usSpotting>15</usSpotting>			
@@ -61727,7 +61728,7 @@
 		<BrightLightVisionRangeBonus>100</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>95</PercentTunnelVision>
 		<ScopeMagFactor>10.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-20</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>
 		<usSpotting>40</usSpotting>			
@@ -61794,7 +61795,7 @@
 		<BrightLightVisionRangeBonus>60</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>55</PercentTunnelVision>
 		<ScopeMagFactor>6.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-12</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>
 		<usSpotting>20</usSpotting>			
@@ -61858,7 +61859,7 @@
 		<PercentAPReduction>-15</PercentAPReduction>
 		<PercentTunnelVision>40</PercentTunnelVision>
 		<ScopeMagFactor>3.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-6</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>		
 		<STAND_MODIFIERS>		
 			<PercentHandling>50</PercentHandling>
@@ -61920,7 +61921,7 @@
 		<BrightLightVisionRangeBonus>60</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>75</PercentTunnelVision>
 		<ScopeMagFactor>6.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-12</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<usSpotting>20</usSpotting>			
 		<STAND_MODIFIERS>		
@@ -61980,7 +61981,7 @@
 		<PercentAPReduction>-10</PercentAPReduction>
 		<PercentTunnelVision>40</PercentTunnelVision>
 		<ScopeMagFactor>3.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-6</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>		
 		<STAND_MODIFIERS>		
 			<PercentHandling>50</PercentHandling>
@@ -62039,7 +62040,7 @@
 		<BrightLightVisionRangeBonus>60</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>60</PercentTunnelVision>
 		<ScopeMagFactor>6.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-12</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<usSpotting>20</usSpotting>			
 		<STAND_MODIFIERS>
@@ -62105,7 +62106,7 @@
 		<PercentAPReduction>-20</PercentAPReduction>
 		<PercentTunnelVision>30</PercentTunnelVision>
 		<ScopeMagFactor>3.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-6</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>		
 		<STAND_MODIFIERS>
 			<PercentCap>2</PercentCap>		
@@ -62230,7 +62231,7 @@
 		<PercentAPReduction>-10</PercentAPReduction>
 		<PercentTunnelVision>50</PercentTunnelVision>
 		<ScopeMagFactor>4.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentHandling>40</PercentHandling>
@@ -62282,7 +62283,7 @@
 		<BrightLightVisionRangeBonus>60</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>60</PercentTunnelVision>
 		<ScopeMagFactor>6.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-12</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentHandling>60</PercentHandling>
