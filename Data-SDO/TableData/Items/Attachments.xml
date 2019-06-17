@@ -8122,6 +8122,16 @@
 		<APCost>64</APCost>
 	</ATTACHMENT>
 	<ATTACHMENT>
+		<attachmentIndex>1182</attachmentIndex>
+		<itemIndex>2605</itemIndex>
+		<APCost>64</APCost>
+	</ATTACHMENT>
+	<ATTACHMENT>
+		<attachmentIndex>1182</attachmentIndex>
+		<itemIndex>2606</itemIndex>
+		<APCost>64</APCost>
+	</ATTACHMENT>
+	<ATTACHMENT>
 		<attachmentIndex>1183</attachmentIndex>
 		<itemIndex>1193</itemIndex>
 		<APCost>15</APCost>
