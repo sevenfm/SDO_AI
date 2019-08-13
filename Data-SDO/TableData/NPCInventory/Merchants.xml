@@ -182,7 +182,7 @@ uiFlags must be of
     <ubTypeOfArmsDealer>0</ubTypeOfArmsDealer>
     <iInitialCash>15000</iInitialCash>
     <uiFlags>1342177280</uiFlags>
-    <dailyIncrement>15000</dailyIncrement>
+    <dailyIncrement>3000</dailyIncrement>
     <dailyMaximum>15000</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
@@ -203,7 +203,7 @@ uiFlags must be of
     <ubTypeOfArmsDealer>0</ubTypeOfArmsDealer>
     <iInitialCash>5000</iInitialCash>
     <uiFlags>1342177280</uiFlags>
-    <dailyIncrement>5000</dailyIncrement>
+    <dailyIncrement>1000</dailyIncrement>
     <dailyMaximum>5000</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
@@ -224,7 +224,7 @@ uiFlags must be of
     <ubTypeOfArmsDealer>0</ubTypeOfArmsDealer>
     <iInitialCash>1500</iInitialCash>
     <uiFlags>402653184</uiFlags>
-    <dailyIncrement>1500</dailyIncrement>
+    <dailyIncrement>300</dailyIncrement>
     <dailyMaximum>1500</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
@@ -245,7 +245,7 @@ uiFlags must be of
     <ubTypeOfArmsDealer>0</ubTypeOfArmsDealer>
     <iInitialCash>2500</iInitialCash>
     <uiFlags>402653184</uiFlags>
-    <dailyIncrement>2500</dailyIncrement>
+    <dailyIncrement>500</dailyIncrement>
     <dailyMaximum>2500</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
@@ -266,7 +266,7 @@ uiFlags must be of
     <ubTypeOfArmsDealer>0</ubTypeOfArmsDealer>
     <iInitialCash>3000</iInitialCash>
     <uiFlags>268435456</uiFlags>
-    <dailyIncrement>3000</dailyIncrement>
+    <dailyIncrement>600</dailyIncrement>
     <dailyMaximum>3000</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
@@ -287,7 +287,7 @@ uiFlags must be of
     <ubTypeOfArmsDealer>1</ubTypeOfArmsDealer>
     <iInitialCash>5000</iInitialCash>
     <uiFlags>268435456</uiFlags>
-    <dailyIncrement>5000</dailyIncrement>
+    <dailyIncrement>1000</dailyIncrement>
     <dailyMaximum>5000</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>3</minCoolness>
@@ -308,7 +308,7 @@ uiFlags must be of
     <ubTypeOfArmsDealer>1</ubTypeOfArmsDealer>
     <iInitialCash>3000</iInitialCash>
     <uiFlags>268435456</uiFlags>
-    <dailyIncrement>3000</dailyIncrement>
+    <dailyIncrement>600</dailyIncrement>
     <dailyMaximum>3000</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
@@ -329,7 +329,7 @@ uiFlags must be of
     <ubTypeOfArmsDealer>1</ubTypeOfArmsDealer>
     <iInitialCash>3000</iInitialCash>
     <uiFlags>268435456</uiFlags>
-    <dailyIncrement>3000</dailyIncrement>
+    <dailyIncrement>600</dailyIncrement>
     <dailyMaximum>3000</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
@@ -350,7 +350,7 @@ uiFlags must be of
     <ubTypeOfArmsDealer>1</ubTypeOfArmsDealer>
     <iInitialCash>500</iInitialCash>
     <uiFlags>536870912</uiFlags>
-    <dailyIncrement>500</dailyIncrement>
+    <dailyIncrement>100</dailyIncrement>
     <dailyMaximum>500</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
@@ -371,7 +371,7 @@ uiFlags must be of
     <ubTypeOfArmsDealer>1</ubTypeOfArmsDealer>
     <iInitialCash>250</iInitialCash>
     <uiFlags>536870912</uiFlags>
-    <dailyIncrement>250</dailyIncrement>
+    <dailyIncrement>50</dailyIncrement>
     <dailyMaximum>250</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
@@ -392,7 +392,7 @@ uiFlags must be of
     <ubTypeOfArmsDealer>1</ubTypeOfArmsDealer>
     <iInitialCash>250</iInitialCash>
     <uiFlags>536870912</uiFlags>
-    <dailyIncrement>250</dailyIncrement>
+    <dailyIncrement>50</dailyIncrement>
     <dailyMaximum>250</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
@@ -413,7 +413,7 @@ uiFlags must be of
     <ubTypeOfArmsDealer>1</ubTypeOfArmsDealer>
     <iInitialCash>250</iInitialCash>
     <uiFlags>536870912</uiFlags>
-    <dailyIncrement>250</dailyIncrement>
+    <dailyIncrement>50</dailyIncrement>
     <dailyMaximum>250</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
@@ -434,7 +434,7 @@ uiFlags must be of
     <ubTypeOfArmsDealer>1</ubTypeOfArmsDealer>
     <iInitialCash>250</iInitialCash>
     <uiFlags>536870912</uiFlags>
-    <dailyIncrement>250</dailyIncrement>
+    <dailyIncrement>50</dailyIncrement>
     <dailyMaximum>250</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
@@ -455,7 +455,7 @@ uiFlags must be of
     <ubTypeOfArmsDealer>2</ubTypeOfArmsDealer>
     <iInitialCash>10000</iInitialCash>
     <uiFlags>2415919104</uiFlags>
-    <dailyIncrement>10000</dailyIncrement>
+    <dailyIncrement>2000</dailyIncrement>
     <dailyMaximum>10000</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
@@ -476,7 +476,7 @@ uiFlags must be of
     <ubTypeOfArmsDealer>3</ubTypeOfArmsDealer>
     <iInitialCash>1500</iInitialCash>
     <uiFlags>2415919104</uiFlags>
-    <dailyIncrement>1500</dailyIncrement>
+    <dailyIncrement>300</dailyIncrement>
     <dailyMaximum>1500</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
@@ -497,7 +497,7 @@ uiFlags must be of
     <ubTypeOfArmsDealer>3</ubTypeOfArmsDealer>
     <iInitialCash>1000</iInitialCash>
     <uiFlags>2415919104</uiFlags>
-    <dailyIncrement>1000</dailyIncrement>
+    <dailyIncrement>200</dailyIncrement>
     <dailyMaximum>1000</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
@@ -518,7 +518,7 @@ uiFlags must be of
     <ubTypeOfArmsDealer>3</ubTypeOfArmsDealer>
     <iInitialCash>1000</iInitialCash>
     <uiFlags>2415919104</uiFlags>
-    <dailyIncrement>1000</dailyIncrement>
+    <dailyIncrement>200</dailyIncrement>
     <dailyMaximum>1000</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
@@ -539,7 +539,7 @@ uiFlags must be of
     <ubTypeOfArmsDealer>1</ubTypeOfArmsDealer>
     <iInitialCash>500</iInitialCash>
     <uiFlags>536870912</uiFlags>
-    <dailyIncrement>500</dailyIncrement>
+    <dailyIncrement>100</dailyIncrement>
     <dailyMaximum>500</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
@@ -560,7 +560,7 @@ uiFlags must be of
     <ubTypeOfArmsDealer>1</ubTypeOfArmsDealer>
     <iInitialCash>500</iInitialCash>
     <uiFlags>536870912</uiFlags>
-    <dailyIncrement>500</dailyIncrement>
+    <dailyIncrement>100</dailyIncrement>
     <dailyMaximum>500</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
@@ -581,7 +581,7 @@ uiFlags must be of
     <ubTypeOfArmsDealer>0</ubTypeOfArmsDealer>
     <iInitialCash>800</iInitialCash>
     <uiFlags>268435456</uiFlags>
-    <dailyIncrement>800</dailyIncrement>
+    <dailyIncrement>160</dailyIncrement>
     <dailyMaximum>800</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
@@ -602,7 +602,7 @@ uiFlags must be of
     <ubTypeOfArmsDealer>1</ubTypeOfArmsDealer>
     <iInitialCash>100</iInitialCash>
     <uiFlags>536870912</uiFlags>
-    <dailyIncrement>100</dailyIncrement>
+    <dailyIncrement>20</dailyIncrement>
     <dailyMaximum>100</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
@@ -623,7 +623,7 @@ uiFlags must be of
     <ubTypeOfArmsDealer>0</ubTypeOfArmsDealer>
     <iInitialCash>800</iInitialCash>
     <uiFlags>268435456</uiFlags>
-    <dailyIncrement>800</dailyIncrement>
+    <dailyIncrement>160</dailyIncrement>
     <dailyMaximum>800</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>

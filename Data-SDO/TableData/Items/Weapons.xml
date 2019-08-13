@@ -1727,7 +1727,7 @@
 		<uiIndex>49</uiIndex>
 		<szWeaponName>Knuckle Dusters</szWeaponName>
 		<ubWeaponClass>6</ubWeaponClass>
-		<ubShotsPer4Turns>15</ubShotsPer4Turns>
+		<ubShotsPer4Turns>12</ubShotsPer4Turns>
 		<ubBurstPenalty>0</ubBurstPenalty>
 		<ubImpact>14</ubImpact>
 		<ubDeadliness>1</ubDeadliness>

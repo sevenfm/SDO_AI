@@ -47,7 +47,7 @@
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.50</bIndoorModifier>
 	</EXPLOSIVE>
-	<EXPLOSIVE>	<!--  -->
+	<EXPLOSIVE>	<!-- Tear gas -->
 		<uiIndex>1</uiIndex>
 		<ubType>2</ubType>
 		<ubDamage>0</ubDamage>
@@ -68,7 +68,7 @@
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
-	<EXPLOSIVE>	<!--  -->
+	<EXPLOSIVE>	<!-- Mustard gas -->
 		<uiIndex>2</uiIndex>
 		<ubType>3</ubType>
 		<ubDamage>15</ubDamage>
