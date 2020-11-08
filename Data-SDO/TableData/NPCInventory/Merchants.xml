@@ -208,7 +208,7 @@ uiFlags must be of
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
-    <addToCoolness>0</addToCoolness>
+    <addToCoolness>1</addToCoolness>
     <coolnessProgressRate>10</coolnessProgressRate>
     <daysDelayMin>1</daysDelayMin>
     <daysDelayMax>2</daysDelayMax>
@@ -231,8 +231,8 @@ uiFlags must be of
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
     <coolnessProgressRate>10</coolnessProgressRate>
-    <daysDelayMin>1</daysDelayMin>
-    <daysDelayMax>2</daysDelayMax>
+    <daysDelayMin>2</daysDelayMin>
+    <daysDelayMax>3</daysDelayMax>
     <useBRSetting>0</useBRSetting>
     <allInventoryAlwaysAvailable>0</allInventoryAlwaysAvailable>
 	</MERCHANT>
@@ -252,8 +252,8 @@ uiFlags must be of
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
     <coolnessProgressRate>10</coolnessProgressRate>
-    <daysDelayMin>1</daysDelayMin>
-    <daysDelayMax>2</daysDelayMax>
+    <daysDelayMin>3</daysDelayMin>
+    <daysDelayMax>7</daysDelayMax>
     <useBRSetting>0</useBRSetting>
     <allInventoryAlwaysAvailable>1</allInventoryAlwaysAvailable>
 	</MERCHANT>
@@ -273,8 +273,8 @@ uiFlags must be of
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
     <coolnessProgressRate>10</coolnessProgressRate>
-    <daysDelayMin>1</daysDelayMin>
-    <daysDelayMax>2</daysDelayMax>
+    <daysDelayMin>3</daysDelayMin>
+    <daysDelayMax>7</daysDelayMax>
     <useBRSetting>0</useBRSetting>
     <allInventoryAlwaysAvailable>1</allInventoryAlwaysAvailable>
 	</MERCHANT>
@@ -294,8 +294,8 @@ uiFlags must be of
     <maxCoolness>10</maxCoolness>
     <addToCoolness>1</addToCoolness>
     <coolnessProgressRate>10</coolnessProgressRate>
-    <daysDelayMin>2</daysDelayMin>
-    <daysDelayMax>3</daysDelayMax>
+    <daysDelayMin>3</daysDelayMin>
+    <daysDelayMax>7</daysDelayMax>
     <useBRSetting>0</useBRSetting>
     <allInventoryAlwaysAvailable>0</allInventoryAlwaysAvailable>
 	</MERCHANT>
@@ -313,10 +313,10 @@ uiFlags must be of
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
-    <addToCoolness>0</addToCoolness>
+    <addToCoolness>1</addToCoolness>
     <coolnessProgressRate>10</coolnessProgressRate>
-    <daysDelayMin>1</daysDelayMin>
-    <daysDelayMax>2</daysDelayMax>
+    <daysDelayMin>3</daysDelayMin>
+    <daysDelayMax>7</daysDelayMax>
     <useBRSetting>0</useBRSetting>
     <allInventoryAlwaysAvailable>1</allInventoryAlwaysAvailable>
 	</MERCHANT>
@@ -334,10 +334,10 @@ uiFlags must be of
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
-    <addToCoolness>0</addToCoolness>
+    <addToCoolness>1</addToCoolness>
     <coolnessProgressRate>10</coolnessProgressRate>
-    <daysDelayMin>1</daysDelayMin>
-    <daysDelayMax>2</daysDelayMax>
+    <daysDelayMin>3</daysDelayMin>
+    <daysDelayMax>7</daysDelayMax>
     <useBRSetting>0</useBRSetting>
     <allInventoryAlwaysAvailable>1</allInventoryAlwaysAvailable>
 	</MERCHANT>
@@ -462,8 +462,8 @@ uiFlags must be of
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
     <coolnessProgressRate>10</coolnessProgressRate>
-    <daysDelayMin>1</daysDelayMin>
-    <daysDelayMax>2</daysDelayMax>
+    <daysDelayMin>3</daysDelayMin>
+    <daysDelayMax>7</daysDelayMax>
     <useBRSetting>0</useBRSetting>
     <allInventoryAlwaysAvailable>1</allInventoryAlwaysAvailable>
 	</MERCHANT>
@@ -483,8 +483,8 @@ uiFlags must be of
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
     <coolnessProgressRate>10</coolnessProgressRate>
-    <daysDelayMin>1</daysDelayMin>
-    <daysDelayMax>2</daysDelayMax>
+    <daysDelayMin>3</daysDelayMin>
+    <daysDelayMax>4</daysDelayMax>
     <useBRSetting>0</useBRSetting>
     <allInventoryAlwaysAvailable>1</allInventoryAlwaysAvailable>
 	</MERCHANT>
@@ -504,8 +504,8 @@ uiFlags must be of
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
     <coolnessProgressRate>10</coolnessProgressRate>
-    <daysDelayMin>1</daysDelayMin>
-    <daysDelayMax>2</daysDelayMax>
+    <daysDelayMin>3</daysDelayMin>
+    <daysDelayMax>4</daysDelayMax>
     <useBRSetting>0</useBRSetting>
     <allInventoryAlwaysAvailable>1</allInventoryAlwaysAvailable>
 	</MERCHANT>
@@ -525,8 +525,8 @@ uiFlags must be of
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
     <coolnessProgressRate>10</coolnessProgressRate>
-    <daysDelayMin>1</daysDelayMin>
-    <daysDelayMax>2</daysDelayMax>
+    <daysDelayMin>3</daysDelayMin>
+    <daysDelayMax>4</daysDelayMax>
     <useBRSetting>0</useBRSetting>
     <allInventoryAlwaysAvailable>1</allInventoryAlwaysAvailable>
 	</MERCHANT>
@@ -588,8 +588,8 @@ uiFlags must be of
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
     <coolnessProgressRate>10</coolnessProgressRate>
-    <daysDelayMin>1</daysDelayMin>
-    <daysDelayMax>2</daysDelayMax>
+    <daysDelayMin>3</daysDelayMin>
+    <daysDelayMax>4</daysDelayMax>
     <useBRSetting>0</useBRSetting>
     <allInventoryAlwaysAvailable>1</allInventoryAlwaysAvailable>
 	</MERCHANT>
@@ -609,8 +609,8 @@ uiFlags must be of
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
     <coolnessProgressRate>10</coolnessProgressRate>
-    <daysDelayMin>1</daysDelayMin>
-    <daysDelayMax>2</daysDelayMax>
+    <daysDelayMin>3</daysDelayMin>
+    <daysDelayMax>4</daysDelayMax>
     <useBRSetting>0</useBRSetting>
     <allInventoryAlwaysAvailable>1</allInventoryAlwaysAvailable>
 	</MERCHANT>

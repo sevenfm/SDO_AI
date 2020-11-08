@@ -148,6 +148,8 @@
 		<pIndex>1</pIndex>
 		<pName>Gun Sling</pName>
 		<pSilhouette>5</pSilhouette>
+<!--		<pRestriction>4114</pRestriction>		gun + launcher + med kit	-->
+		<pRestriction>268439570</pRestriction>	<!-- 	gun + launcher + med kit + misc(discarded law)	-->
 		<ItemCapacityPerSize12>1</ItemCapacityPerSize12>
 		<ItemCapacityPerSize13>1</ItemCapacityPerSize13>
 		<ItemCapacityPerSize14>1</ItemCapacityPerSize14>
@@ -186,6 +188,7 @@
 		<ItemCapacityPerSize47>1</ItemCapacityPerSize47>
 		<ItemCapacityPerSize48>1</ItemCapacityPerSize48>
 		<ItemCapacityPerSize49>1</ItemCapacityPerSize49>
+		<ItemCapacityPerSize50>0</ItemCapacityPerSize50>
 		<ItemCapacityPerSize57>1</ItemCapacityPerSize57>
 		<ItemCapacityPerSize108>2</ItemCapacityPerSize108>
 	        <ItemCapacityPerSize118>1</ItemCapacityPerSize118>		
@@ -464,6 +467,7 @@
 		<pIndex>26</pIndex>
 		<pName>Oversized Gun</pName>
 		<pSilhouette>26</pSilhouette>
+<!--		<pRestriction>18</pRestriction>		-->
 		<pType>3</pType>
 		<ItemCapacityPerSize0>4</ItemCapacityPerSize0>
 		<ItemCapacityPerSize1>4</ItemCapacityPerSize1>
@@ -854,6 +858,7 @@
 		<pIndex>30</pIndex>
 		<pName>Lrg Combat Pack</pName>
 		<pSilhouette>30</pSilhouette>
+<!--		<pRestriction>18</pRestriction>	-->
 		<pType>3</pType>
 		<ItemCapacityPerSize0>3</ItemCapacityPerSize0>
 		<ItemCapacityPerSize1>3</ItemCapacityPerSize1>
@@ -1009,6 +1014,7 @@
 		<ItemCapacityPerSize114>2</ItemCapacityPerSize114>	
 		<ItemCapacityPerSize115>3</ItemCapacityPerSize115>	
 		<ItemCapacityPerSize116>1</ItemCapacityPerSize116>		
+		<ItemCapacityPerSize118>1</ItemCapacityPerSize118>
 		<ItemCapacityPerSize122>2</ItemCapacityPerSize122>				
 	</POCKET>	
 	<POCKET>
@@ -1268,6 +1274,7 @@
 		<pIndex>43</pIndex>
 		<pName>Gun Sling</pName>
 		<pSilhouette>43</pSilhouette>
+<!--		<pRestriction>18</pRestriction>		-->
 		<pType>3</pType>
 		<ItemCapacityPerSize12>1</ItemCapacityPerSize12>
 		<ItemCapacityPerSize13>1</ItemCapacityPerSize13>
@@ -1299,9 +1306,9 @@
 		<ItemCapacityPerSize43>1</ItemCapacityPerSize43>
 		<ItemCapacityPerSize44>1</ItemCapacityPerSize44>
 		<ItemCapacityPerSize45>1</ItemCapacityPerSize45>				
-        <ItemCapacityPerSize46>1</ItemCapacityPerSize46>		
+        	<ItemCapacityPerSize46>1</ItemCapacityPerSize46>		
 		<ItemCapacityPerSize57>1</ItemCapacityPerSize57>
-        <ItemCapacityPerSize118>1</ItemCapacityPerSize118>		
+        	<ItemCapacityPerSize118>1</ItemCapacityPerSize118>		
 	</POCKET>
 	<POCKET>
 		<pIndex>44</pIndex>

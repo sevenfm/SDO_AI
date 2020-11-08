@@ -2427,7 +2427,7 @@ VehicleArmourType:  uiIndex from TableData\Items.xml
 		<ShortName>Hummer</ShortName>
 		<MvtTypes>1</MvtTypes>
 		<StiFaceIcon>INTERFACE\Hummer.sti</StiFaceIcon>
-		<SeatingCapacities>5</SeatingCapacities>
+		<SeatingCapacities>4</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
 		<VehicleArmourType>167</VehicleArmourType>
@@ -2443,7 +2443,7 @@ VehicleArmourType:  uiIndex from TableData\Items.xml
 		<ShortName>Eldor.</ShortName>
 		<MvtTypes>1</MvtTypes>
 		<StiFaceIcon>INTERFACE\eldorado.sti</StiFaceIcon>
-		<SeatingCapacities>5</SeatingCapacities>
+		<SeatingCapacities>4</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
 		<VehicleArmourType>164</VehicleArmourType>
@@ -2476,7 +2476,7 @@ VehicleArmourType:  uiIndex from TableData\Items.xml
 		<ShortName>Heli</ShortName>	
 		<MvtTypes>4</MvtTypes>
 		<StiFaceIcon></StiFaceIcon>
-		<SeatingCapacities>10</SeatingCapacities>
+		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
 		<VehicleArmourType>164</VehicleArmourType>

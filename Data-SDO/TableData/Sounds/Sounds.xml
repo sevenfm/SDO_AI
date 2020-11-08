@@ -501,4 +501,17 @@
 	<SOUND>SOUNDS\WEAPONS\RIFLE SILENCER.ogg</SOUND>
 	<SOUND>SOUNDS\WEAPONS\Misc\hedgetrimmer.ogg</SOUND>
 	<SOUND>SOUNDS\roof_collapse_1.wav</SOUND>
+	<SOUND>SOUNDS\roof_collapse_2.wav</SOUND>
+	<SOUND>SOUNDS\dummy.ogg</SOUND>
+	<SOUND>Sounds\Explosion\MiniGrenade.ogg</SOUND>
+	<SOUND>Sounds\Explosion\Flame.ogg</SOUND>
+	<SOUND>Sounds\Explosion\Incendiary.ogg</SOUND>
+	<SOUND>Sounds\Explosion\Flare.ogg</SOUND>
+	<SOUND>Sounds\Explosion\Grenade.ogg</SOUND>
+	<SOUND>Sounds\Explosion\Grenade_40mm.ogg</SOUND>
+	<SOUND>Sounds\Explosion\Grenade_VOG25.ogg</SOUND>
+	<SOUND>Sounds\Explosion\MINE1.ogg</SOUND>
+	<SOUND>Sounds\Explosion\MINE2.ogg</SOUND>
+	<SOUND>Sounds\Explosion\Mortar.ogg</SOUND>
+	<SOUND>Sounds\Explosion\Signal Mine.ogg</SOUND>
 </SOUNDLIST>

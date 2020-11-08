@@ -12,4 +12,8 @@
     <id>2</id>
     <name>Pepper Spray</name>
   </AmmoFlag>
+  <AmmoFlag>
+    <id>8</id>
+    <name>Smoke</name>
+  </AmmoFlag>
 </JA2Data>

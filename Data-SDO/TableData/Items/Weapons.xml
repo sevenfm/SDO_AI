@@ -557,7 +557,7 @@
 		<ubShotsPer4Turns>15.82</ubShotsPer4Turns>
 		<ubBurstPenalty>8</ubBurstPenalty>
 		<ubBulletSpeed>22</ubBulletSpeed>
-		<ubImpact>29</ubImpact>
+		<ubImpact>27</ubImpact>
 		<ubDeadliness>25</ubDeadliness>
 		<bAccuracy>5</bAccuracy>
 		<ubMagSize>30</ubMagSize>
@@ -699,7 +699,7 @@
 		<ManualReloadSound>476</ManualReloadSound>
 		<nAccuracy>58</nAccuracy>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>10</Handling>
+		<Handling>11</Handling>
 		<usOverheatingJamThreshold>3800</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>4500</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>70</usOverheatingSingleShotTemperature>
@@ -895,7 +895,7 @@
 		<bRecoilX>3</bRecoilX>
 		<bRecoilY>8</bRecoilY>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>11</Handling>
+		<Handling>10</Handling>
 		<usOverheatingJamThreshold>4550</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>5300</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>70</usOverheatingSingleShotTemperature>
@@ -2284,7 +2284,7 @@
 		<ubDeadliness>17</ubDeadliness>
 		<bAccuracy>4</bAccuracy>
 		<ubMagSize>50</ubMagSize>
-		<usRange>240</usRange>
+		<usRange>220</usRange>
 		<usReloadDelay>200</usReloadDelay>
 		<BurstAniDelay>100</BurstAniDelay>
 		<ubAttackVolume>50</ubAttackVolume>
@@ -2581,7 +2581,7 @@
 		<sLocknLoadSound>108</sLocknLoadSound>
 		<SilencedSound>386</SilencedSound>
 		<bBurstAP>11</bBurstAP>
-		<bAutofireShotsPerFiveAP>4</bAutofireShotsPerFiveAP>
+		<bAutofireShotsPerFiveAP>3</bAutofireShotsPerFiveAP>
 		<APsToReload>25</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>8</MaxDistForMessyDeath>
@@ -2591,7 +2591,7 @@
 		<bRecoilX>3</bRecoilX>
 		<bRecoilY>10.5</bRecoilY>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>11</Handling>
+		<Handling>10</Handling>
 		<usOverheatingJamThreshold>7000</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>6000</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>65</usOverheatingSingleShotTemperature>
@@ -6909,7 +6909,7 @@
 		<ubShotsPer4Turns>30.92</ubShotsPer4Turns>
 		<ubBurstPenalty>0</ubBurstPenalty>
 		<ubBulletSpeed>21</ubBulletSpeed>
-		<ubImpact>19</ubImpact>
+		<ubImpact>20</ubImpact>
 		<ubDeadliness>11</ubDeadliness>
 		<bAccuracy>0</bAccuracy>
 		<ubMagSize>8</ubMagSize>
@@ -7949,7 +7949,7 @@
 		<bRecoilX>2</bRecoilX>
 		<bRecoilY>9</bRecoilY>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>9</Handling>
+		<Handling>8</Handling>
 		<usOverheatingJamThreshold>6000</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>5000</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>70</usOverheatingSingleShotTemperature>
@@ -9100,7 +9100,7 @@
 		<bRecoilX>3</bRecoilX>
 		<bRecoilY>10</bRecoilY>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>10</Handling>
+		<Handling>11</Handling>
 		<usOverheatingJamThreshold>3300</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>5000</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>70</usOverheatingSingleShotTemperature>
@@ -11917,8 +11917,9 @@
 		<ubWeaponType>4</ubWeaponType>
 		<ubCalibre>50</ubCalibre>
 		<ubReadyTime>21</ubReadyTime>
+		<ubShotsPerBurst>0</ubShotsPerBurst>
 		<ubShotsPer4Turns>15.15</ubShotsPer4Turns>
-		<ubBurstPenalty>0</ubBurstPenalty>
+		<ubBurstPenalty>40</ubBurstPenalty>
 		<ubBulletSpeed>30</ubBulletSpeed>
 		<ubImpact>1</ubImpact>
 		<ubDeadliness>65</ubDeadliness>
@@ -11934,6 +11935,7 @@
 		<sReloadSound>102</sReloadSound>
 		<sLocknLoadSound>108</sLocknLoadSound>
 		<SilencedSound>157</SilencedSound>
+		<bBurstAP>25</bBurstAP>
 		<APsToReload>58</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>9</MaxDistForMessyDeath>
@@ -13674,7 +13676,7 @@
 		<uiIndex>1579</uiIndex>
 		<szWeaponName>Garotte</szWeaponName>
 		<ubWeaponClass>6</ubWeaponClass>
-		<ubShotsPer4Turns>4</ubShotsPer4Turns>
+		<ubShotsPer4Turns>6</ubShotsPer4Turns>
 		<ubBurstPenalty>0</ubBurstPenalty>
 		<ubImpact>10</ubImpact>
 		<ubDeadliness>1</ubDeadliness>
@@ -14676,7 +14678,7 @@
 		<ubCalibre>2</ubCalibre>
 		<ubReadyTime>6</ubReadyTime>
 		<ubShotsPer4Turns>16.55</ubShotsPer4Turns>
-		<ubBurstPenalty>12</ubBurstPenalty>
+		<ubBurstPenalty>17</ubBurstPenalty>
 		<ubBulletSpeed>22</ubBulletSpeed>
 		<ubImpact>26</ubImpact>
 		<ubDeadliness>19</ubDeadliness>
@@ -14697,11 +14699,11 @@
 		<APsToReload>27</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>7</MaxDistForMessyDeath>
-		<AutoPenalty>12</AutoPenalty>
+		<AutoPenalty>17</AutoPenalty>
 		<ManualReloadSound>476</ManualReloadSound>
 		<nAccuracy>14</nAccuracy>
 		<bRecoilX>5</bRecoilX>
-		<bRecoilY>11</bRecoilY>
+		<bRecoilY>16</bRecoilY>
 		<ubAimLevels>4</ubAimLevels>
 		<Handling>13</Handling>
 		<usOverheatingJamThreshold>3600</usOverheatingJamThreshold>
@@ -16454,7 +16456,7 @@
 		<ubCalibre>2</ubCalibre>
 		<ubReadyTime>9</ubReadyTime>
 		<ubShotsPer4Turns>16.55</ubShotsPer4Turns>
-		<ubBurstPenalty>17</ubBurstPenalty>
+		<ubBurstPenalty>12</ubBurstPenalty>
 		<ubBulletSpeed>22</ubBulletSpeed>
 		<ubImpact>26</ubImpact>
 		<ubDeadliness>19</ubDeadliness>
@@ -16475,11 +16477,11 @@
 		<APsToReload>27</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>7</MaxDistForMessyDeath>
-		<AutoPenalty>17</AutoPenalty>
+		<AutoPenalty>12</AutoPenalty>
 		<ManualReloadSound>476</ManualReloadSound>
 		<nAccuracy>14</nAccuracy>
 		<bRecoilX>5</bRecoilX>
-		<bRecoilY>16</bRecoilY>
+		<bRecoilY>11</bRecoilY>
 		<ubAimLevels>4</ubAimLevels>
 		<Handling>11</Handling>
 		<usOverheatingJamThreshold>3600</usOverheatingJamThreshold>
@@ -19444,7 +19446,7 @@
 		<bRecoilX>2</bRecoilX>
 		<bRecoilY>9</bRecoilY>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>9</Handling>
+		<Handling>8</Handling>
 		<usOverheatingJamThreshold>6000</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>5000</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>70</usOverheatingSingleShotTemperature>
@@ -19588,7 +19590,7 @@
 		<ubShotsPer4Turns>15.82</ubShotsPer4Turns>
 		<ubBurstPenalty>8</ubBurstPenalty>
 		<ubBulletSpeed>22</ubBulletSpeed>
-		<ubImpact>29</ubImpact>
+		<ubImpact>27</ubImpact>
 		<ubDeadliness>25</ubDeadliness>
 		<bAccuracy>5</bAccuracy>
 		<ubMagSize>30</ubMagSize>
@@ -24444,7 +24446,7 @@
 		<ManualReloadSound>476</ManualReloadSound>
 		<nAccuracy>58</nAccuracy>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>10</Handling>
+		<Handling>11</Handling>
 		<usOverheatingJamThreshold>3800</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>4500</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>70</usOverheatingSingleShotTemperature>
@@ -24479,7 +24481,7 @@
 		<ManualReloadSound>476</ManualReloadSound>
 		<nAccuracy>58</nAccuracy>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>10</Handling>
+		<Handling>11</Handling>
 		<usOverheatingJamThreshold>3800</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>4500</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>70</usOverheatingSingleShotTemperature>

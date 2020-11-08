@@ -1,47 +1,41 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ARMOURLIST>
-<!-- Flak Jacket -->
-	<ARMOUR>
+	<ARMOUR>	<!-- Flak Jacket -->
 		<uiIndex>0</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
 		<ubProtection>15</ubProtection>
 		<ubCoverage>70</ubCoverage>
 		<ubDegradePercent>25</ubDegradePercent>
 	</ARMOUR>
-<!-- Treated Flak Jacket -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Treated Flak Jacket -->	
 		<uiIndex>1</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
 		<ubProtection>17</ubProtection>
 		<ubCoverage>70</ubCoverage>
 		<ubDegradePercent>20</ubDegradePercent>
 	</ARMOUR>
-<!-- Coated Flak Jacket -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Coated Flak Jacket -->	
 		<uiIndex>2</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
 		<ubProtection>19</ubProtection>
 		<ubCoverage>70</ubCoverage>
 		<ubDegradePercent>15</ubDegradePercent>
 	</ARMOUR>
-<!-- Kevlar Vest -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Kevlar Vest -->	
 		<uiIndex>3</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
 		<ubProtection>20</ubProtection>
 		<ubCoverage>75</ubCoverage>
 		<ubDegradePercent>15</ubDegradePercent>
 	</ARMOUR>
-<!-- Treated Kevlar Vest -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Treated Kevlar Vest -->	
 		<uiIndex>4</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
 		<ubProtection>22</ubProtection>
 		<ubCoverage>75</ubCoverage>
 		<ubDegradePercent>11</ubDegradePercent>
 	</ARMOUR>
-<!-- Coated Kevlar Vest -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Coated Kevlar Vest -->	
 		<uiIndex>5</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
 		<ubProtection>24</ubProtection>
@@ -69,80 +63,70 @@
 		<ubCoverage>85</ubCoverage>
 		<ubDegradePercent>7</ubDegradePercent>
 	</ARMOUR>
-<!-- Kevlar Leggings -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Kevlar Leggings -->	
 		<uiIndex>9</uiIndex>
 		<ubArmourClass>2</ubArmourClass>
 		<ubProtection>18</ubProtection>
 		<ubCoverage>70</ubCoverage>
 		<ubDegradePercent>15</ubDegradePercent>
 	</ARMOUR>
-<!-- Treated Kevlar Leggings -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Treated Kevlar Leggings -->	
 		<uiIndex>10</uiIndex>
 		<ubArmourClass>2</ubArmourClass>
 		<ubProtection>20</ubProtection>
 		<ubCoverage>70</ubCoverage>
 		<ubDegradePercent>11</ubDegradePercent>
 	</ARMOUR>
-<!-- Coated Kevlar Leggings -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Coated Kevlar Leggings -->	
 		<uiIndex>11</uiIndex>
 		<ubArmourClass>2</ubArmourClass>
 		<ubProtection>22</ubProtection>
 		<ubCoverage>70</ubCoverage>
 		<ubDegradePercent>8</ubDegradePercent>
 	</ARMOUR>
-<!-- Spectra Leggings -->		
-	<ARMOUR>
+	<ARMOUR>	<!-- Spectra Leggings -->		
 		<uiIndex>12</uiIndex>
 		<ubArmourClass>2</ubArmourClass>
 		<ubProtection>23</ubProtection>
 		<ubCoverage>90</ubCoverage>
 		<ubDegradePercent>13</ubDegradePercent>
 	</ARMOUR>
-<!-- Treated Spectra Leggings -->		
-	<ARMOUR>
+	<ARMOUR>	<!-- Treated Spectra Leggings -->		
 		<uiIndex>13</uiIndex>
 		<ubArmourClass>2</ubArmourClass>
 		<ubProtection>25</ubProtection>
 		<ubCoverage>90</ubCoverage>
 		<ubDegradePercent>10</ubDegradePercent>
 	</ARMOUR>
-<!-- Coated Spectra Leggings -->		
-	<ARMOUR>
+	<ARMOUR>	<!-- Coated Spectra Leggings -->		
 		<uiIndex>14</uiIndex>
 		<ubArmourClass>2</ubArmourClass>
 		<ubProtection>27</ubProtection>
 		<ubCoverage>90</ubCoverage>
 		<ubDegradePercent>7</ubDegradePercent>
 	</ARMOUR>
-<!-- Steel Helmet -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Steel Helmet -->	
 		<uiIndex>15</uiIndex>
 		<ubArmourClass>0</ubArmourClass>
 		<ubProtection>15</ubProtection>
 		<ubCoverage>50</ubCoverage>
 		<ubDegradePercent>5</ubDegradePercent>
 	</ARMOUR>
-<!-- Kevlar Helmet -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Kevlar Helmet -->	
 		<uiIndex>16</uiIndex>
 		<ubArmourClass>0</ubArmourClass>
 		<ubProtection>18</ubProtection>
 		<ubCoverage>55</ubCoverage>
 		<ubDegradePercent>20</ubDegradePercent>
 	</ARMOUR>
-<!-- Treated Kevlar Helmet -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Treated Kevlar Helmet -->	
 		<uiIndex>17</uiIndex>
 		<ubArmourClass>0</ubArmourClass>
 		<ubProtection>20</ubProtection>
 		<ubCoverage>55</ubCoverage>
 		<ubDegradePercent>15</ubDegradePercent>
 	</ARMOUR>
-<!-- Coated Kevlar Helmet -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Coated Kevlar Helmet -->	
 		<uiIndex>18</uiIndex>
 		<ubArmourClass>0</ubArmourClass>
 		<ubProtection>22</ubProtection>
@@ -163,7 +147,7 @@
 		<ubCoverage>55</ubCoverage>
 		<ubDegradePercent>11</ubDegradePercent>
 	</ARMOUR>
-	<ARMOUR>
+	<ARMOUR>	<!-- Ceramic Plates -->
 		<uiIndex>21</uiIndex>
 		<ubArmourClass>0</ubArmourClass>
 		<ubProtection>27</ubProtection>
@@ -212,24 +196,21 @@
 		<ubCoverage>95</ubCoverage>
 		<ubDegradePercent>25</ubDegradePercent>
 	</ARMOUR>
-<!-- Leather &amp; Kevlar Jacket -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Leather &amp; Kevlar Jacket -->	
 		<uiIndex>28</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
 		<ubProtection>20</ubProtection>
 		<ubCoverage>75</ubCoverage>
 		<ubDegradePercent>20</ubDegradePercent>
 	</ARMOUR>
-<!-- Treated Leather &amp; Kevlar Jacket -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Treated Leather &amp; Kevlar Jacket -->	
 		<uiIndex>29</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
 		<ubProtection>22</ubProtection>
 		<ubCoverage>75</ubCoverage>
 		<ubDegradePercent>18</ubDegradePercent>
 	</ARMOUR>
-<!-- Coated Leather &amp; Kevlar Jacket -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Coated Leather &amp; Kevlar Jacket -->	
 		<uiIndex>30</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
 		<ubProtection>24</ubProtection>
@@ -264,24 +245,21 @@
 		<ubCoverage>99</ubCoverage>
 		<ubDegradePercent>25</ubDegradePercent>
 	</ARMOUR>
-<!-- Guardian Vest -->		
-	<ARMOUR>
+	<ARMOUR>	<!-- Guardian Vest -->
 		<uiIndex>35</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
 		<ubProtection>30</ubProtection>
 		<ubCoverage>85</ubCoverage>
 		<ubDegradePercent>15</ubDegradePercent>
 	</ARMOUR>
-<!-- Treated Guardian Vest -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Treated Guardian Vest -->	
 		<uiIndex>36</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
 		<ubProtection>32</ubProtection>
 		<ubCoverage>85</ubCoverage>
 		<ubDegradePercent>11</ubDegradePercent>
 	</ARMOUR>
-<!-- Coated Guardian Vest -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Coated Guardian Vest -->	
 		<uiIndex>37</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
 		<ubProtection>35</ubProtection>
@@ -309,8 +287,7 @@
 		<ubCoverage>85</ubCoverage>
 		<ubDegradePercent>25</ubDegradePercent>
 	</ARMOUR>
-<!-- Field Uniform -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Field Uniform -->	
 		<uiIndex>41</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
 		<ubProtection>18</ubProtection>
@@ -373,24 +350,21 @@
 		<ubCoverage>99</ubCoverage>
 		<ubDegradePercent>25</ubDegradePercent>
 	</ARMOUR>
-<!-- SWAT Helmet -->		
-	<ARMOUR>
+	<ARMOUR>	<!-- SWAT Helmet -->		
 		<uiIndex>50</uiIndex>
 		<ubArmourClass>0</ubArmourClass>
 		<ubProtection>23</ubProtection>
 		<ubCoverage>60</ubCoverage>
 		<ubDegradePercent>20</ubDegradePercent>
 	</ARMOUR>
-<!-- SWAT Leggings -->		
-	<ARMOUR>
+	<ARMOUR>	<!-- SWAT Leggings -->
 		<uiIndex>51</uiIndex>
 		<ubArmourClass>2</ubArmourClass>
 		<ubProtection>23</ubProtection>
 		<ubCoverage>80</ubCoverage>
 		<ubDegradePercent>15</ubDegradePercent>
 	</ARMOUR>
-<!-- SWAT Vest -->		
-	<ARMOUR>
+	<ARMOUR>	<!-- SWAT Vest -->
 		<uiIndex>52</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
 		<ubProtection>25</ubProtection>
@@ -404,8 +378,7 @@
 		<ubCoverage>99</ubCoverage>
 		<ubDegradePercent>25</ubDegradePercent>
 	</ARMOUR>
-<!-- Camo Steel Helmet -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Camo Steel Helmet -->
 		<uiIndex>54</uiIndex>
 		<ubArmourClass>0</ubArmourClass>
 		<ubProtection>15</ubProtection>
@@ -475,24 +448,21 @@
 		<ubCoverage>95</ubCoverage>
 		<ubDegradePercent>5</ubDegradePercent>
 	</ARMOUR>
-<!-- Twaron Helmet -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Twaron Helmet -->	
 		<uiIndex>64</uiIndex>
 		<ubArmourClass>0</ubArmourClass>
 		<ubProtection>21</ubProtection>
 		<ubCoverage>55</ubCoverage>
 		<ubDegradePercent>20</ubDegradePercent>
 	</ARMOUR>
-<!-- Twaron Leggings -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Twaron Leggings -->
 		<uiIndex>65</uiIndex>
 		<ubArmourClass>2</ubArmourClass>
 		<ubProtection>21</ubProtection>
 		<ubCoverage>75</ubCoverage>
 		<ubDegradePercent>15</ubDegradePercent>
 	</ARMOUR>
-<!-- Twaron Vest -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Twaron Vest -->
 		<uiIndex>66</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
 		<ubProtection>23</ubProtection>
@@ -562,24 +532,21 @@
 		<ubCoverage>90</ubCoverage>
 		<ubDegradePercent>11</ubDegradePercent>
 	</ARMOUR>
-<!-- Treated Twaron Helmet -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Treated Twaron Helmet -->	
 		<uiIndex>76</uiIndex>
 		<ubArmourClass>0</ubArmourClass>
 		<ubProtection>23</ubProtection>
 		<ubCoverage>55</ubCoverage>
 		<ubDegradePercent>15</ubDegradePercent>
 	</ARMOUR>
-<!-- Treated Twaron Leggings -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Treated Twaron Leggings -->	
 		<uiIndex>77</uiIndex>
 		<ubArmourClass>2</ubArmourClass>
 		<ubProtection>23</ubProtection>
 		<ubCoverage>75</ubCoverage>
 		<ubDegradePercent>11</ubDegradePercent>
 	</ARMOUR>
-<!-- Treated Twaron Vest -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Treated Twaron Vest -->	
 		<uiIndex>78</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
 		<ubProtection>25</ubProtection>
@@ -649,31 +616,28 @@
 		<ubCoverage>90</ubCoverage>
 		<ubDegradePercent>8</ubDegradePercent>
 	</ARMOUR>
-<!-- Coated Twaron Helmet -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Coated Twaron Helmet -->	
 		<uiIndex>88</uiIndex>
 		<ubArmourClass>0</ubArmourClass>
 		<ubProtection>25</ubProtection>
 		<ubCoverage>55</ubCoverage>
 		<ubDegradePercent>10</ubDegradePercent>
 	</ARMOUR>
-<!-- Coated Twaron Leggings -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Coated Twaron Leggings -->	
 		<uiIndex>89</uiIndex>
 		<ubArmourClass>2</ubArmourClass>
 		<ubProtection>25</ubProtection>
 		<ubCoverage>75</ubCoverage>
 		<ubDegradePercent>8</ubDegradePercent>
 	</ARMOUR>
-<!-- Coated Twaron Vest -->	
-	<ARMOUR>
+	<ARMOUR>	<!-- Coated Twaron Vest -->	
 		<uiIndex>90</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
 		<ubProtection>27</ubProtection>
 		<ubCoverage>70</ubCoverage>
 		<ubDegradePercent>8</ubDegradePercent>
 	</ARMOUR>
-	<ARMOUR>
+	<ARMOUR>	<!-- Titanium Plating -->
 		<uiIndex>91</uiIndex>
 		<ubArmourClass>3</ubArmourClass>
 		<ubProtection>35</ubProtection>
@@ -1464,16 +1428,14 @@
 		<ubCoverage>90</ubCoverage>
 		<ubDegradePercent>8</ubDegradePercent>
 	</ARMOUR>
-<!-- Wood Camo Uniform -->		
-	<ARMOUR>
+	<ARMOUR>	<!-- Wood Camo Uniform -->		
 		<uiIndex>204</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
 		<ubProtection>1</ubProtection>
 		<ubCoverage>95</ubCoverage>
 		<ubDegradePercent>15</ubDegradePercent>
 	</ARMOUR>	
-<!-- Wood Camo Leggings -->		
-	<ARMOUR>
+	<ARMOUR>	<!-- Wood Camo Leggings -->		
 		<uiIndex>205</uiIndex>
 		<ubArmourClass>2</ubArmourClass>
 		<ubProtection>1</ubProtection>
@@ -1491,7 +1453,7 @@
 		<uiIndex>207</uiIndex>
 		<ubArmourClass>3</ubArmourClass>
 		<ubProtection>20</ubProtection>
-		<ubCoverage>40</ubCoverage>
+		<ubCoverage>80</ubCoverage>
 		<ubDegradePercent>15</ubDegradePercent>
 	</ARMOUR>	
 </ARMOURLIST>

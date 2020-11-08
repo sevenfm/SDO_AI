@@ -8,12 +8,12 @@
 	<INVENTORY>
 		<uiIndex>1</uiIndex>
 		<sItemIndex>218</sItemIndex>
-		<ubOptimalNumber>3</ubOptimalNumber>
+		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>2</uiIndex>
 		<sItemIndex>220</sItemIndex>
-		<ubOptimalNumber>12</ubOptimalNumber>
+		<ubOptimalNumber>3</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>3</uiIndex>

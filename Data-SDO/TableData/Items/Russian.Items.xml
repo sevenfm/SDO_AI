@@ -1186,7 +1186,7 @@
   </ITEM>
   <ITEM>
     <uiIndex>148</uiIndex>
-    <szItemName>4мм СГ</szItemName>
+    <szItemName>40мм СГ</szItemName>
     <szLongItemName>40мм слезоточивый газ</szLongItemName>
     <szItemDesc>В результате взрыва начнет выделять слезоточивый газ. Предназначена для гранатомета калибра 40 мм.</szItemDesc>
     <szBRName>40мм слезоточивый газ</szBRName>
@@ -1570,26 +1570,26 @@
   </ITEM>
   <ITEM>
     <uiIndex>196</uiIndex>
-    <szItemName>Жилет Охранник</szItemName>
-    <szLongItemName>Жилет Охранник</szLongItemName>
+    <szItemName>Жилет Гардиан</szItemName>
+    <szLongItemName>Жилет Гардиан</szLongItemName>
     <szItemDesc>Этот высококачественный бронежилет производства "Гардиан Армориз Инкорпорейтед" выполнен из 36 слоев кевлара. Легко подгоняется по размеру. Имеется отделение для защитной вставной пластины.</szItemDesc>
-    <szBRName>Жилет Охранник</szBRName>
+    <szBRName>Жилет Гардиан</szBRName>
     <szBRDesc>Бронежилет прекрасного качества, изготовлен из 36 слоев кевлара, компанией Guardian Armories, Inc. Продается также усиленный вариант для особо опасных случаев.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>197</uiIndex>
-    <szItemName>Жилет Охранник-18</szItemName>
-    <szLongItemName>Жилет Охранник-18</szLongItemName>
+    <szItemName>Жилет Гардиан-18</szItemName>
+    <szLongItemName>Жилет Гардиан-18</szLongItemName>
     <szItemDesc>Этот высококачественный бронежилет производства "Гардиан Армориз Инкорпорейтед" выполнен из 36 слоев кевлара. Легко подгоняется по размеру. Обработан Составом-18 для повышения защитных характеристик.</szItemDesc>
-    <szBRName>Жилет Охранник-18</szBRName>
+    <szBRName>Жилет Гардиан-18</szBRName>
     <szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>198</uiIndex>
-    <szItemName>Жилет Охранник-Ж</szItemName>
-    <szLongItemName>Жилет Охранник-желе</szLongItemName>
-    <szItemDesc>Высококачественный бронежилет "Охранник", покрытый слоем желе из королевы рептионов, обеспечивает непревзойденную степень защиты!</szItemDesc>
-    <szBRName>Жилет Охранник-Ж</szBRName>
+    <szItemName>Жилет Гардиан-Ж</szItemName>
+    <szLongItemName>Жилет Гардиан-желе</szLongItemName>
+    <szItemDesc>Высококачественный бронежилет "Гардиан", покрытый слоем желе из королевы рептионов, обеспечивает непревзойденную степень защиты!</szItemDesc>
+    <szBRName>Жилет Гардиан-Ж</szBRName>
     <szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
@@ -1883,7 +1883,7 @@
   <ITEM>
     <uiIndex>235</uiIndex>
     <szItemName>Регенератор</szItemName>
-    <szLongItemName>Стимулятор регенерации здоровья</szLongItemName>
+    <szLongItemName>Регенератор здоровья</szLongItemName>
     <szItemDesc>Шприц подкожного впрыскивания, содержит 10 кубиков вещества, стимулирующего заживление поврежденных тканей. Есть надпись: "Внимание! Не принимать более 4 доз в день".</szItemDesc>
     <szBRName>Регенератор</szBRName>
     <szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
@@ -2547,7 +2547,7 @@
   <ITEM>
     <uiIndex>318</uiIndex>
     <szItemName>Вибратор</szItemName>
-    <szLongItemName>Приставка к джойстику</szLongItemName>
+    <szLongItemName>Вибратор для джойстика</szLongItemName>
     <szItemDesc>Устройство для приставок "Блин-тендо", отвечающее за вибрацию джойстика во время игры. Не теряйте бдительности: джойстик может тряхануть так, что он вырвется из рук.</szItemDesc>
     <szBRName>Приставка к джойстику</szBRName>
     <szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
@@ -4571,7 +4571,7 @@
   <ITEM>
     <uiIndex>571</uiIndex>
     <szItemName>.454 C S-Load HP</szItemName>
-    <szLongItemName>.454 C ыстрая обойма, HP</szLongItemName>
+    <szLongItemName>.454 C быстрая обойма, HP</szLongItemName>
     <szItemDesc>Быстрая обойма с 5-ю патронами калибра .454 Casull с экспансивной пулей.</szItemDesc>
     <szBRName>.454 C S-Load HP</szBRName>
     <szBRDesc>Если вы решили поохотиться на крупную дичь со своим револьвером калибра .454 Casull, вам обязательно следует взять с собой эти патроны с экспансивной пулей.</szBRDesc>
@@ -4579,7 +4579,7 @@
   <ITEM>
     <uiIndex>572</uiIndex>
     <szItemName>.454 C S-Load FMJ</szItemName>
-    <szLongItemName>.454 C ыстрая обойма, FMJ</szLongItemName>
+    <szLongItemName>.454 C быстрая обойма, FMJ</szLongItemName>
     <szItemDesc>Быстрая обойма с пятью бронебойными патронами калибра .454 Casull.</szItemDesc>
     <szBRName>.454 C S-Load FMJ</szBRName>
     <szBRDesc>Бронебойный патрон калибра .454 Casull обладает всеми необходимыми качествами патрона для самообороны.</szBRDesc>
@@ -6747,8 +6747,8 @@
   <ITEM>
     <uiIndex>843</uiIndex>
     <szItemName>Жилет Р О</szItemName>
-    <szLongItemName>Жилет охранника-разведчика</szLongItemName>
-    <szItemDesc>Этот камуфлированный бронежилет охранника лучший выбор для любых разведывательных операций.</szItemDesc>
+    <szLongItemName>Жилет Гардиан разведчика</szLongItemName>
+    <szItemDesc>Этот камуфлированный бронежилет Гардиан лучший выбор для любых разведывательных операций.</szItemDesc>
     <szBRName>Жилет Р О</szBRName>
     <szBRDesc>А няма.</szBRDesc>
   </ITEM>
@@ -6787,7 +6787,7 @@
   <ITEM>
     <uiIndex>848</uiIndex>
     <szItemName>Меджилет О</szItemName>
-    <szLongItemName>Медицинский жилет охранника</szLongItemName>
+    <szLongItemName>Медицинский жилет Гардиан</szLongItemName>
     <szItemDesc>Такие бронежилеты обычно используют медики в полевых условиях. На жилете есть дополнительные карманы для медицинских инструментов и медикаментов.</szItemDesc>
     <szBRName>Меджилет О</szBRName>
     <szBRDesc>А няма.</szBRDesc>
@@ -6859,7 +6859,7 @@
   <ITEM>
     <uiIndex>857</uiIndex>
     <szItemName>Жилет М О</szItemName>
-    <szLongItemName>Жилет охранника-механика</szLongItemName>
+    <szLongItemName>Жилет механика Гардиан</szLongItemName>
     <szItemDesc>Этот модернизированный бронежилет - голубая мечта всех механиков и подрывников.</szItemDesc>
     <szBRName>Жилет М О</szBRName>
     <szBRDesc>А няма.</szBRDesc>
@@ -6931,7 +6931,7 @@
   <ITEM>
     <uiIndex>866</uiIndex>
     <szItemName>Жилет ПО О</szItemName>
-    <szLongItemName>Жилет охранника для полевых операций</szLongItemName>
+    <szLongItemName>Жилет Гардиан для полевых операций</szLongItemName>
     <szItemDesc>Похоже, этот жилет был адаптирован для условий длительных полевых операций и заданий.</szItemDesc>
     <szBRName>Жилет ПО О</szBRName>
     <szBRDesc>А няма.</szBRDesc>
@@ -7020,7 +7020,7 @@
     <uiIndex>877</uiIndex>
     <szItemName>РВ к-т жилета</szItemName>
     <szLongItemName>К-т для модернизации до жилета разведвойск</szLongItemName>
-    <szItemDesc>Комплект модернизации содержит все необходимое для превращения вашего жилета из Кевлара, Тварона или бронежилета охранника в камуфлированный жилет разведчика.</szItemDesc>
+    <szItemDesc>Комплект модернизации содержит все необходимое для превращения вашего жилета из Кевлара, Тварона или бронежилета Гардиан в камуфлированный жилет разведчика.</szItemDesc>
     <szBRName>К-т жилета разведчика</szBRName>
     <szBRDesc>Сделай легкий камуфлированный жилет разведчика сегодня! С нашим комплектом сделать это легче простого!</szBRDesc>
   </ITEM>
@@ -7036,7 +7036,7 @@
     <uiIndex>879</uiIndex>
     <szItemName>Мед к-т жилета</szItemName>
     <szLongItemName>К-т для модернизации до жилета медика</szLongItemName>
-    <szItemDesc>Комплект модернизации содержит все необходимое для превращения вашего жилета из волокна Кевлара, Тварона, Спектра или бронежилета охранника в медицинский.</szItemDesc>
+    <szItemDesc>Комплект модернизации содержит все необходимое для превращения вашего жилета из волокна Кевлара, Тварона, Спектра или бронежилета Гардиан в медицинский.</szItemDesc>
     <szBRName>К-т мед. жилета</szBRName>
     <szBRDesc>Теперь вам не придется голову ломать куда впихнуть аптечку. Благодаря этому комплекту у вас будет достаточно места в жилете для любых медикаментов которые могут понадобятся на задании.</szBRDesc>
   </ITEM>
@@ -7052,7 +7052,7 @@
     <uiIndex>881</uiIndex>
     <szItemName>МВ к-т жилета</szItemName>
     <szLongItemName>Комплект модернизации до жилета механика</szLongItemName>
-    <szItemDesc>Комплект модернизации содержит все необходимое для превращения жилета из волокон Кевлара, Тварона, Спектра, Дайнима или жилета охранника в жилет механика-взрывника.</szItemDesc>
+    <szItemDesc>Комплект модернизации содержит все необходимое для превращения жилета из волокон Кевлара, Тварона, Спектра, Дайнима или жилета Гардиан в жилет механика-взрывника.</szItemDesc>
     <szBRName>К-т жилета механика</szBRName>
     <szBRDesc>Вечная нехватка места для инструментов? Нужен еще один карман для детонаторов? С этим комплектом ваш бронежилет просто преобразится.</szBRDesc>
   </ITEM>
@@ -7068,7 +7068,7 @@
     <uiIndex>883</uiIndex>
     <szItemName>ПЛ к-т жилета</szItemName>
     <szLongItemName>Комплект модернизации до полевого жилета</szLongItemName>
-    <szItemDesc>Комплект модернизации содержит все необходимое для превращения вашего жилета из Кевлара, Тварона, Спектра, Дайнима или бронежилета охранника в жилет для проведения полевых операций.</szItemDesc>
+    <szItemDesc>Комплект модернизации содержит все необходимое для превращения вашего жилета из Кевлара, Тварона, Спектра, Дайнима или бронежилета Гардиан в жилет для проведения полевых операций.</szItemDesc>
     <szBRName>К-т полевого жилета</szBRName>
     <szBRDesc>Проводишь много времени на воздухе? Модернизируй свой жилет и наслаждайся большим комфортом и защитой!</szBRDesc>
   </ITEM>
@@ -7354,7 +7354,7 @@
   </ITEM>
   <ITEM>
     <uiIndex>919</uiIndex>
-    <szItemName>Останки РПГ</szItemName>
+    <szItemName>Труба РПГ</szItemName>
     <szLongItemName>Использованный РПГ</szLongItemName>
     <szItemDesc>Когда-то этот гранатомет вершил суд над противником, а теперь годен лишь для работы оригинальным пресс-папье.</szItemDesc>
     <szBRName>Использованный РПГ</szBRName>
@@ -7586,10 +7586,10 @@
   </ITEM>
   <ITEM>
     <uiIndex>948</uiIndex>
-    <szItemName>Устаревший ЛЦУ</szItemName>
-    <szLongItemName>Устаревший образец ЛЦУ</szLongItemName>
-    <szItemDesc>Этот устаревший лазерный целеуказатель весит достаточно, чтобы быть самостоятельным оружием в ближнем бою в качестве дробящего оружия. Устанавливается на устаревшие модели винтовок H&amp;K.</szItemDesc>
-    <szBRName>Устаревший ЛЦУ</szBRName>
+    <szItemName>ЛЦУ HK</szItemName>
+    <szLongItemName>ЛЦУ HK</szLongItemName>
+    <szItemDesc>Этот лазерный целеуказатель весит достаточно, чтобы быть самостоятельным оружием в ближнем бою в качестве дробящего оружия. Устанавливается на устаревшие модели винтовок H&amp;K.</szItemDesc>
+    <szBRName>ЛЦУ HK</szBRName>
     <szBRDesc>В наши дни довольно редкая вещь. На этом старом лазерном целеуказателе наклеена наклейка с предупреждением "не направлять в глаза" и с информацией о расстоянии действия. Устанавливается на старые модели винтовок H&amp;K.</szBRDesc>
   </ITEM>
   <ITEM>
@@ -7764,7 +7764,7 @@
     <uiIndex>970</uiIndex>
     <szItemName>40мм ТБГ</szItemName>
     <szLongItemName>40мм термобарическая</szLongItemName>
-    <szItemDesc>Эта граната является отличным манипулятором толпы, но после ее использования придется дольше чистить улицы, нежели если использовать обычный слезоточивый газ.</szItemDesc>
+    <szItemDesc>Эта граната - отличное средство для разгона митингов, но после ее использования придется дольше убирать улицы, по сравнению с обычным слезоточивым газом.</szItemDesc>
     <szBRName>40мм термобарическая</szBRName>
     <szBRDesc>Термобарическая граната гораздо эффективнее стандартной фугасной. При взрыве гранаты ее содержимое распыляется и затем идет детонация, за счет этого получается объемный взрыв сильного поражающего действия.</szBRDesc>
   </ITEM>
@@ -7932,7 +7932,7 @@
     <uiIndex>991</uiIndex>
     <szItemName>40мм напалм</szItemName>
     <szLongItemName>40мм напалм</szLongItemName>
-    <szItemDesc>Эта граната является отличным манипулятором толпы, но после ее использования придется дольше чистить улицы, нежели если использовать обычный слезоточивый газ.</szItemDesc>
+    <szItemDesc>Эта граната - отличное средство для разгона митингов, но после ее использования придется дольше убирать улицы, по сравнению с обычным слезоточивым газом.</szItemDesc>
     <szBRName>40мм напалм</szBRName>
     <szBRDesc>Нет ничего лучше, чем напалм, для сжигания лишних килокалорий и решения демографического взрыва.</szBRDesc>
   </ITEM>
@@ -8050,11 +8050,11 @@
   </ITEM>
   <ITEM>
     <uiIndex>1006</uiIndex>
-    <szItemName>Рефлекторный прицел</szItemName>
-    <szLongItemName>Рефлекторный прицел RMR</szLongItemName>
-    <szItemDesc>Этот рефлекторный прицел с двойной подсветкой установил новый стандарт для повышения точности в условиях любого освещения.</szItemDesc>
-    <szBRName>Рефлекторный прицел RMR</szBRName>
-    <szBRDesc>Этот рефлекторный прицел с двойной подсветкой установил новый стандарт для повышения точности в условиях любого освещения. Позволит вам быстро и точно прицеливаться.</szBRDesc>
+    <szItemName>Коллиматорный прицел</szItemName>
+    <szLongItemName>Коллиматорный прицел RMR</szLongItemName>
+    <szItemDesc>Этот коллиматорный прицел с двойной подсветкой установил новый стандарт для повышения точности в условиях любого освещения.</szItemDesc>
+    <szBRName>Коллиматорный прицел RMR</szBRName>
+    <szBRDesc>Этот коллиматорный прицел с двойной подсветкой установил новый стандарт для повышения точности в условиях любого освещения. Позволит вам быстро и точно прицеливаться.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1007</uiIndex>
@@ -8835,8 +8835,8 @@
   <ITEM>
      <uiIndex>1104</uiIndex>
     <szItemName>Жилет Р О-18</szItemName>
-    <szLongItemName>Жилет охранника-разведчика, С-18</szLongItemName>
-    <szItemDesc>Этот камуфлированный бронежилет охранника лучший выбор для любых разведывательных операций. Для повышения класса брони обработана составом-18.</szItemDesc>
+    <szLongItemName>Жилет разведчика Гардиан, С-18</szLongItemName>
+    <szItemDesc>Этот камуфлированный бронежилет Гардиан лучший выбор для любых разведывательных операций. Для повышения класса брони обработана составом-18.</szItemDesc>
     <szBRName>Жилет Р О-18</szBRName>
     <szBRDesc>А няма.</szBRDesc>
   </ITEM>
@@ -8875,7 +8875,7 @@
   <ITEM>
     <uiIndex>1109</uiIndex>
     <szItemName>Меджилет О-18</szItemName>
-    <szLongItemName>Медицинский жилет охранника, С-18</szLongItemName>
+    <szLongItemName>Медицинский жилет Гардиан, С-18</szLongItemName>
     <szItemDesc>Такие бронежилеты обычно используют медики в полевых условиях. На жилете есть дополнительные карманы для медицинских инструментов и медикаментов. Для повышения класса брони обработан составом-18.</szItemDesc>
     <szBRName>Меджилет О-18</szBRName>
     <szBRDesc>А няма.</szBRDesc>
@@ -8947,7 +8947,7 @@
   <ITEM>
     <uiIndex>1118</uiIndex>
     <szItemName>Жилет М О-18</szItemName>
-    <szLongItemName>Жилет охранника-механика, С-18</szLongItemName>
+    <szLongItemName>Жилет механика Гардиан, С-18</szLongItemName>
     <szItemDesc>Этот модернизированный бронежилет - голубая мечта всех механиков и подрывников. Для повышения класса брони обработан составом-18.</szItemDesc>
     <szBRName>Жилет М О-18</szBRName>
     <szBRDesc>А няма.</szBRDesc>
@@ -9019,7 +9019,7 @@
   <ITEM>
     <uiIndex>1127</uiIndex>
     <szItemName>Жилет ПО О-18</szItemName>
-    <szLongItemName>Жилет охранника для полевых операций, С-18</szLongItemName>
+    <szLongItemName>Жилет Гардиан для полевых операций, С-18</szLongItemName>
     <szItemDesc>Похоже, этот жилет был адаптирован для условий длительных полевых операций и заданий. Для повышения класса брони обработан составом-18.</szItemDesc>
     <szBRName>Жилет ПО О-18</szBRName>
     <szBRDesc>А няма.</szBRDesc>
@@ -9115,8 +9115,8 @@
   <ITEM>
     <uiIndex>1139</uiIndex>
     <szItemName>Жилет Р О-Ж</szItemName>
-    <szLongItemName>Жилет охранника-разведчика, желе</szLongItemName>
-    <szItemDesc>Этот камуфлированный бронежилет охранника лучший выбор для любых разведывательных операций. Покрыта желе королевы рептионов для повышения класса брони.</szItemDesc>
+    <szLongItemName>Жилет разведчика Гардиан, желе</szLongItemName>
+    <szItemDesc>Этот камуфлированный бронежилет Гардиан лучший выбор для любых разведывательных операций. Покрыта желе королевы рептионов для повышения класса брони.</szItemDesc>
     <szBRName>Жилет Р О-Ж</szBRName>
     <szBRDesc>А няма.</szBRDesc>
   </ITEM>
@@ -9155,7 +9155,7 @@
   <ITEM>
     <uiIndex>1144</uiIndex>
     <szItemName>Меджилет О-Ж</szItemName>
-    <szLongItemName>Медицинский жилет охранника, желе</szLongItemName>
+    <szLongItemName>Медицинский жилет Гардиан, желе</szLongItemName>
     <szItemDesc>Такие бронежилеты обычно используют медики в полевых условиях. На жилете есть дополнительные карманы для медицинских инструментов и медикаментов. Покрыт желе королевы рептионов для повышения класса брони.</szItemDesc>
     <szBRName>Меджилет О-Ж</szBRName>
     <szBRDesc>А няма.</szBRDesc>
@@ -9227,7 +9227,7 @@
   <ITEM>
     <uiIndex>1153</uiIndex>
     <szItemName>Жилет М О-Ж</szItemName>
-    <szLongItemName>Жилет охранника-механика, покрытый желе</szLongItemName>
+    <szLongItemName>Жилет механика Гардиан, покрытый желе</szLongItemName>
     <szItemDesc>Этот модернизированный бронежилет - голубая мечта всех механиков и подрывников. Покрыт желе королевы рептионов для повышения класса брони.</szItemDesc>
     <szBRName>Жилет М О-Ж</szBRName>
     <szBRDesc>А няма.</szBRDesc>
@@ -9299,7 +9299,7 @@
   <ITEM>
     <uiIndex>1162</uiIndex>
     <szItemName>Жилет ПО О-Ж</szItemName>
-    <szLongItemName>Жилет охранника для полевых операций, желе</szLongItemName>
+    <szLongItemName>Жилет Гардиан для полевых операций, желе</szLongItemName>
     <szItemDesc>Похоже, этот жилет был адаптирован для условий длительных полевых операций и заданий. Покрыт желе королевы рептионов для повышения класса брони.</szItemDesc>
     <szBRName>Жилет ПО О-Ж</szBRName>
     <szBRDesc>А няма.</szBRDesc>
@@ -12554,10 +12554,10 @@
   </ITEM>
   <ITEM>
     <uiIndex>1569</uiIndex>
-    <szItemName>Котел для воды</szItemName>
-    <szLongItemName>Котел для воды</szLongItemName>
+    <szItemName>Бочка для воды</szItemName>
+    <szLongItemName>Бочка для воды</szLongItemName>
     <szItemDesc>Старая ржавая бочка для воды</szItemDesc>
-    <szBRName>Котел для воды</szBRName>
+    <szBRName>Бочка для воды</szBRName>
     <szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
@@ -16940,17 +16940,17 @@
     <uiIndex>2117</uiIndex>
     <szItemName>Прицел G36 3.5x</szItemName>
     <szLongItemName>Прицел G36 3.5x</szLongItemName>
-    <szItemDesc>Встроенный рефлекторный прицел для семейства винтовок G36.</szItemDesc>
+    <szItemDesc>Встроенный коллиматорный прицел для семейства винтовок G36.</szItemDesc>
     <szBRName>Не продаётся у Бобби Рея.</szBRName>
-    <szBRDesc>Встроенный рефлекторный прицел для семейства винтовок G36.</szBRDesc>
+    <szBRDesc>Встроенный коллиматорный прицел для семейства винтовок G36.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2118</uiIndex>
     <szItemName>Коллиматор G36</szItemName>
     <szLongItemName>Коллиматор G36</szLongItemName>
-    <szItemDesc>Встроенный рефлекторный прицел для семейства винтовок G36.</szItemDesc>
+    <szItemDesc>Встроенный коллиматорный прицел для семейства винтовок G36.</szItemDesc>
     <szBRName>Не продаётся у Бобби Рея.</szBRName>
-    <szBRDesc>Встроенный рефлекторный прицел для семейства винтовок G36.</szBRDesc>
+    <szBRDesc>Встроенный коллиматорный прицел для семейства винтовок G36.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2119</uiIndex>
@@ -16990,7 +16990,7 @@
     <szLongItemName>Голографический прицел</szLongItemName>
     <szItemDesc>Высокотехнологический голографический прицел, который допускает установку оптики Magnifier кратности 3x или 6x вместе с собой.</szItemDesc>
     <szBRName>Голографический прицел</szBRName>
-    <szBRDesc>Этот рефлекторный прицел имеет органы управления сбоку и может быть использован совместно с оптикой Magnifier кратности 3x или 6x.</szBRDesc>
+    <szBRDesc>Этот голографический прицел имеет органы управления сбоку и может быть использован совместно с оптикой Magnifier кратности 3x или 6x.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2124</uiIndex>
@@ -17042,10 +17042,10 @@
   </ITEM>
   <ITEM>
     <uiIndex>2130</uiIndex>
-    <szItemName>ЛЦУ КОРСАК</szItemName>
-    <szLongItemName>ЛЦУ КОРСАК</szLongItemName>
+    <szItemName>ЛЦУ Корсак</szItemName>
+    <szLongItemName>ЛЦУ Корсак</szLongItemName>
     <szItemDesc>Этот лазерный целеуказатель российского производства предназначен для установки на стволе оружия. Он обеспечивает большую дальность, чем большинство других моделей.</szItemDesc>
-    <szBRName>ЛЦУ КОРСАК</szBRName>
+    <szBRName>ЛЦУ Корсак</szBRName>
     <szBRDesc>Этот лазерный целеуказатель российского производства предназначен для установки на стволе оружия. Он обеспечивает большую дальность, чем большинство других моделей.</szBRDesc>
   </ITEM>
   <ITEM>
@@ -17338,17 +17338,17 @@
   </ITEM>
   <ITEM>
     <uiIndex>2167</uiIndex>
-    <szItemName>Рефлекторный прицел"</szItemName>
-    <szLongItemName>Рефлекторный прицел RMR"</szLongItemName>
-    <szItemDesc>Этот рефлекторный прицел с двойной подсветкой установил новый стандарт для повышения точности в условиях любого освещения.</szItemDesc>
+    <szItemName>Коллиматорный прицел"</szItemName>
+    <szLongItemName>Коллиматорный прицел RMR"</szLongItemName>
+    <szItemDesc>Этот коллиматорный прицел с двойной подсветкой установил новый стандарт для повышения точности в условиях любого освещения.</szItemDesc>
     <szBRName>Не продаётся у Бобби Рея.</szBRName>
     <szBRDesc>Для использования в комбинации с прицелом 2x.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2168</uiIndex>
-    <szItemName>Рефлекторный прицел^</szItemName>
-    <szLongItemName>Рефлекторный прицел RMR^</szLongItemName>
-    <szItemDesc>Этот рефлекторный прицел с двойной подсветкой установил новый стандарт для повышения точности в условиях любого освещения.</szItemDesc>
+    <szItemName>Коллиматорный прицел^</szItemName>
+    <szLongItemName>Коллиматорный прицел RMR^</szLongItemName>
+    <szItemDesc>Этот коллиматорный прицел с двойной подсветкой установил новый стандарт для повышения точности в условиях любого освещения.</szItemDesc>
     <szBRName>Не продаётся у Бобби Рея.</szBRName>
     <szBRDesc>Для установки на прицел сверху.</szBRDesc>
   </ITEM>
@@ -18284,25 +18284,25 @@
     <uiIndex>2285</uiIndex>
     <szItemName>6Ш92 пулем.*</szItemName>
     <szLongItemName>Разгрузка 6Ш92 пулеметчика*</szLongItemName>
-    <szItemDesc>Российский стандартный жилет, с двумя большими подсумками для магазинов AK/РПК и двумя средними петлями для фальшфейера. Это разгрузка пулеметчика в комплекте ремень пулеметчика.</szItemDesc>
+    <szItemDesc>Российский стандартный жилет, с двумя большими подсумками для магазинов AK/РПК и двумя средними петлями для фальшфейера. Это разгрузка пулеметчика, в комплекте пояс пулеметчика.</szItemDesc>
     <szBRName>Разгрузка 6Ш92 пулеме.*</szBRName>
-    <szBRDesc>Российский стандартный жилет, с двумя большими подсумками для магазинов AK/РПК и двумя средними петлями для фальшфейера. Это разгрузка пулеметчика в комплекте ремень пулеметчика.</szBRDesc>
+    <szBRDesc>Российский стандартный жилет, с двумя большими подсумками для магазинов AK/РПК и двумя средними петлями для фальшфейера. Это разгрузка пулеметчика, в комплекте пояс пулеметчика.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2286</uiIndex>
     <szItemName>6Ш92 гранат.*</szItemName>
     <szLongItemName>Разгрузка 6Ш92 гранатометчика*</szLongItemName>
-    <szItemDesc>Российский стандартный жилет, с двумя большими подсумками для магазинов AK/РПК и двумя средними петлями для фальшфейера. Это разгрузка гранатометчика в комплекте ремень гранатометчика.</szItemDesc>
+    <szItemDesc>Российский стандартный жилет, с двумя большими подсумками для магазинов AK/РПК и двумя средними петлями для фальшфейера. Это разгрузка гранатометчика, в комплекте пояс гранатометчика.</szItemDesc>
     <szBRName>Разгрузка 6Ш92 гранат.*</szBRName>
-    <szBRDesc>Российский стандартный жилет, с двумя большими подсумками для магазинов AK/РПК и двумя средними петлями для фальшфейера. Это разгрузка гранатометчика в комплекте ремень гранатометчика.</szBRDesc>
+    <szBRDesc>Российский стандартный жилет, с двумя большими подсумками для магазинов AK/РПК и двумя средними петлями для фальшфейера. Это разгрузка гранатометчика, в комплекте пояс гранатометчика.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2287</uiIndex>
     <szItemName>6Ш92 снайпера*</szItemName>
     <szLongItemName>Разгрузка 6Ш92 снайпера*</szLongItemName>
-    <szItemDesc>Российский стандартный жилет, с двумя большими подсумками для магазинов AK/РПК и двумя средними петлями для фальшфейера. Это разгрузка снайпера в комплекте ремень снайпера.</szItemDesc>
+    <szItemDesc>Российский стандартный жилет, с двумя большими подсумками для магазинов AK/РПК и двумя средними петлями для фальшфейера. Это разгрузка снайпера, в комплекте пояс снайпера.</szItemDesc>
     <szBRName>Разгрузка 6Ш92 снайпера*</szBRName>
-    <szBRDesc>Российский стандартный жилет, с двумя большими подсумками для магазинов AK/РПК и двумя средними петлями для фальшфейера. Это разгрузка снайпера в комплекте ремень снайпера..</szBRDesc>
+    <szBRDesc>Российский стандартный жилет, с двумя большими подсумками для магазинов AK/РПК и двумя средними петлями для фальшфейера. Это разгрузка снайпера, в комплекте пояс снайпера..</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2288</uiIndex>
@@ -18330,67 +18330,67 @@
   </ITEM>
   <ITEM>
     <uiIndex>2291</uiIndex>
-    <szItemName>Ремень-Револьвер</szItemName>
-    <szLongItemName>Ремень - Револьвер</szLongItemName>
-    <szItemDesc>Патрульный ремень с двумя кобурами для больших револьверов и несколькими подсумками для скоростных обойм.</szItemDesc>
-    <szBRName>Ремень - Револьвер</szBRName>
-    <szBRDesc>Патрульный ремень с двумя кобурами для больших револьверов и несколькими подсумками для скоростных обойм.</szBRDesc>
+    <szItemName>Пояс-Револьвер</szItemName>
+    <szLongItemName>Пояс - Револьвер</szLongItemName>
+    <szItemDesc>Патрульный пояс с двумя кобурами для больших револьверов и несколькими подсумками для скоростных обойм.</szItemDesc>
+    <szBRName>Пояс - Револьвер</szBRName>
+    <szBRDesc>Патрульный пояс с двумя кобурами для больших револьверов и несколькими подсумками для скоростных обойм.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2292</uiIndex>
-    <szItemName>Ремень-Б. пистолет</szItemName>
-    <szLongItemName>Ремень - Большой пистолет</szLongItemName>
-    <szItemDesc>Патрульный ремень с двумя кобурами для больших пистолетов и несколькими подсумками для магазинов.</szItemDesc>
-    <szBRName>Ремень - Большой пистолет</szBRName>
-    <szBRDesc>Патрульный ремень с двумя кобурами для больших пистолетов и несколькими подсумками для магазинов.</szBRDesc>
+    <szItemName>Пояс-Б. пистолет</szItemName>
+    <szLongItemName>Пояс - Большой пистолет</szLongItemName>
+    <szItemDesc>Патрульный Пояс с двумя кобурами для больших пистолетов и несколькими подсумками для магазинов.</szItemDesc>
+    <szBRName>Пояс - Большой пистолет</szBRName>
+    <szBRDesc>Патрульный пояс с двумя кобурами для больших пистолетов и несколькими подсумками для магазинов.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2293</uiIndex>
-    <szItemName>Ремень-ПП маг.</szItemName>
-    <szLongItemName>Ремень - ПП магазины</szLongItemName>
-    <szItemDesc>Патрульный ремень с подсумками для хранения до 12 небольших магазинов.</szItemDesc>
-    <szBRName>Ремень - ПП магазины</szBRName>
-    <szBRDesc>Патрульный ремень с подсумками для хранения до 12 небольших магазинов.</szBRDesc>
+    <szItemName>Пояс-ПП маг.</szItemName>
+    <szLongItemName>Пояс - ПП магазины</szLongItemName>
+    <szItemDesc>Патрульный пояс с подсумками для хранения до 12 небольших магазинов.</szItemDesc>
+    <szBRName>Пояс - ПП магазины</szBRName>
+    <szBRDesc>Патрульный пояс с подсумками для хранения до 12 небольших магазинов.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2294</uiIndex>
-    <szItemName>Ремень-AR маг.</szItemName>
-    <szLongItemName>Ремень - AR магазин</szLongItemName>
-    <szItemDesc>Патрульный ремень с подсумками для хранения до 8 магазинов для штурмовых винтовок.</szItemDesc>
-    <szBRName>Ремень - AR магазин</szBRName>
-    <szBRDesc>Патрульный ремень с подсумками для хранения до 8 магазинов для штурмовых винтовок.</szBRDesc>
+    <szItemName>Пояс-AR маг.</szItemName>
+    <szLongItemName>Пояс - AR магазин</szLongItemName>
+    <szItemDesc>Патрульный пояс с подсумками для хранения до 8 магазинов для штурмовых винтовок.</szItemDesc>
+    <szBRName>Пояс - AR магазин</szBRName>
+    <szBRDesc>Патрульный пояс с подсумками для хранения до 8 магазинов для штурмовых винтовок.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2295</uiIndex>
-    <szItemName>Ремень-AK маг.</szItemName>
-    <szLongItemName>Ремень - AK магазин</szLongItemName>
-    <szItemDesc>Патрульный ремень с подсумками для хранения до 8 изогнутые магазинов калашникова.</szItemDesc>
-    <szBRName>Ремень - AK магазин</szBRName>
-    <szBRDesc>Патрульный ремень с подсумками для хранения до 8 изогнутые магазинов калашникова.</szBRDesc>
+    <szItemName>Пояс-AK маг.</szItemName>
+    <szLongItemName>Пояс - AK магазин</szLongItemName>
+    <szItemDesc>Патрульный пояс с подсумками для хранения до 8 изогнутые магазинов калашникова.</szItemDesc>
+    <szBRName>Пояс - AK магазин</szBRName>
+    <szBRDesc>Патрульный пояс с подсумками для хранения до 8 изогнутые магазинов калашникова.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2296</uiIndex>
-    <szItemName>Ремень-Снайпера</szItemName>
-    <szLongItemName>Ремень - Снайпера</szLongItemName>
-    <szItemDesc>Патрульный ремень с подсумками для хранения до 8 коротких магазинов для снайперской винтовки.</szItemDesc>
-    <szBRName>Ремень - Снайпера</szBRName>
-    <szBRDesc>Патрульный ремень с подсумками для хранения до 8 коротких магазинов для снайперской винтовки.</szBRDesc>
+    <szItemName>Пояс-Снайпера</szItemName>
+    <szLongItemName>Пояс - Снайпера</szLongItemName>
+    <szItemDesc>Патрульный пояс с подсумками для хранения до 8 коротких магазинов для снайперской винтовки.</szItemDesc>
+    <szBRName>Пояс - Снайпера</szBRName>
+    <szBRDesc>Патрульный пояс с подсумками для хранения до 8 коротких магазинов для снайперской винтовки.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2297</uiIndex>
-    <szItemName>Ремень-Пулеметчика</szItemName>
-    <szLongItemName>Ремень - Пулеметчика</szLongItemName>
-    <szItemDesc>Патрульный ремень с подсумками для хранения до 6 длинных РПК магазинов и тому подобных.</szItemDesc>
-    <szBRName>Ремень - Пулеметчика</szBRName>
-    <szBRDesc>Патрульный ремень с подсумками для хранения до 6 длинных РПК магазинов и тому подобных.</szBRDesc>
+    <szItemName>Пояс-Пулеметчика</szItemName>
+    <szLongItemName>Пояс - Пулеметчика</szLongItemName>
+    <szItemDesc>Патрульный пояс с подсумками для хранения до 6 длинных РПК магазинов и тому подобных.</szItemDesc>
+    <szBRName>Пояс - Пулеметчика</szBRName>
+    <szBRDesc>Патрульный пояс с подсумками для хранения до 6 длинных РПК магазинов и тому подобных.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2298</uiIndex>
-    <szItemName>Ремень-Гранатометчика</szItemName>
-    <szLongItemName>Ремень - Гранатометчика</szLongItemName>
-    <szItemDesc>Патрульный ремень с подсумками для хранения до 10 винтовочных или дымовых гранат.</szItemDesc>
-    <szBRName>Ремень - Гранатометчика</szBRName>
-    <szBRDesc>Патрульный ремень с подсумками для хранения до 10 винтовочных или дымовых гранат.</szBRDesc>
+    <szItemName>Пояс-Гранатометчика</szItemName>
+    <szLongItemName>Пояс - Гранатометчика</szLongItemName>
+    <szItemDesc>Патрульный пояс с подсумками для хранения до 10 винтовочных или дымовых гранат.</szItemDesc>
+    <szBRName>Пояс - Гранатометчика</szBRName>
+    <szBRDesc>Патрульный пояс с подсумками для хранения до 10 винтовочных или дымовых гранат.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2299</uiIndex>
@@ -18402,10 +18402,10 @@
   </ITEM>
   <ITEM>
     <uiIndex>2300</uiIndex>
-    <szItemName>Ремень-Гранаты</szItemName>
-    <szLongItemName>Ремень - Гранаты</szLongItemName>
+    <szItemName>Пояс-Гранаты</szItemName>
+    <szLongItemName>Пояс - Гранаты</szLongItemName>
     <szItemDesc>Патрульный пояс с подсумками для хранения различных ручных гранат.</szItemDesc>
-    <szBRName>Ремень - Гранаты</szBRName>
+    <szBRName>Пояс - Гранаты</szBRName>
     <szBRDesc>Патрульный пояс с подсумками для хранения различных ручных гранат.</szBRDesc>
   </ITEM>
   <ITEM>
@@ -18418,10 +18418,10 @@
   </ITEM>
   <ITEM>
     <uiIndex>2302</uiIndex>
-    <szItemName>Ремень-Модульный</szItemName>
-    <szLongItemName>Ремень - Модульный</szLongItemName>
+    <szItemName>Пояс-Модульный</szItemName>
+    <szLongItemName>Пояс - Модульный</szLongItemName>
     <szItemDesc>Этот пояс совместимой с системой MOLLE, и может вмещать подсумок среднего размера и несколько небольших подсумков.</szItemDesc>
-    <szBRName>Ремень - Модульный</szBRName>
+    <szBRName>Пояс - Модульный</szBRName>
     <szBRDesc>Этот пояс совместимой с системой MOLLE, и может вмещать подсумок среднего размера и несколько небольших подсумков. Доступно места: 27</szBRDesc>
   </ITEM>
   <ITEM>

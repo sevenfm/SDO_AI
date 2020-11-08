@@ -181,7 +181,7 @@
 		<randomitemcoolnessmodificator>0</randomitemcoolnessmodificator>
 		<FlashLightRange>0</FlashLightRange>
 		<ItemChoiceTimeSetting>0</ItemChoiceTimeSetting>
-		<buddyitem>0</buddyitem>	
+		<buddyitem>0</buddyitem>
 		<SleepModifier>0</SleepModifier>	
 		<usSpotting>0</usSpotting>	
 		<STAND_MODIFIERS>
@@ -1870,7 +1870,7 @@
 		<ubPerPocket>2</ubPerPocket>
 		<ItemSize>64</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<Rock>1</Rock>
+		<Rock>1</Rock>	
 		<Sinks>1</Sinks>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -1892,7 +1892,7 @@
 		<ubWeight>27</ubWeight>
 		<ItemSize>16</ItemSize>
 		<usPrice>900</usPrice>
-		<ubCoolness>4</ubCoolness>
+		<ubCoolness>3</ubCoolness>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -1965,6 +1965,7 @@
 		<ubPerPocket>3</ubPerPocket>
 		<ItemSize>64</ItemSize>
 		<NotBuyable>1</NotBuyable>
+		<Sinks>1</Sinks>
 		<Rock>1</Rock>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -3666,7 +3667,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>81</ItemSize>
 		<usPrice>750</usPrice>
-		<ubCoolness>9</ubCoolness>
+		<ubCoolness>8</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -3690,7 +3691,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>81</ItemSize>
 		<usPrice>600</usPrice>
-		<ubCoolness>9</ubCoolness>
+		<ubCoolness>8</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -4332,7 +4333,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>93</ItemSize>
 		<usPrice>120</usPrice>
-		<ubCoolness>3</ubCoolness>
+		<ubCoolness>1</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -4341,8 +4342,8 @@
 		<Attachment>1</Attachment>
 		<HiddenAddon>1</HiddenAddon>
 		<TripWireActivation>1</TripWireActivation>
-		<BR_NewInventory>4</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_NewInventory>2</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -4375,8 +4376,8 @@
 		<Attachment>1</Attachment>
 		<HiddenAddon>1</HiddenAddon>
 		<TripWireActivation>1</TripWireActivation>
-		<BR_NewInventory>3</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_NewInventory>1</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -4499,6 +4500,7 @@
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
+		<Sinks>1</Sinks>
 		<HiddenAddon>1</HiddenAddon>
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
@@ -4528,6 +4530,7 @@
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
+		<Sinks>1</Sinks>
 		<HiddenAddon>1</HiddenAddon>
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
@@ -4557,6 +4560,7 @@
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
+		<Sinks>1</Sinks>
 		<HiddenAddon>1</HiddenAddon>
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
@@ -4651,6 +4655,7 @@
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
+		<Sinks>1</Sinks>
 		<HiddenAddon>1</HiddenAddon>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
@@ -4834,7 +4839,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>94</ItemSize>
 		<usPrice>240</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<ubCoolness>2</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -4900,7 +4905,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>94</ItemSize>
 		<usPrice>100</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<ubCoolness>3</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -5208,7 +5213,7 @@
 		<ubWeight>22</ubWeight>
 		<ItemSize>119</ItemSize>
 		<usPrice>600</usPrice>
-		<bRepairEase>1</bRepairEase>
+		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -5240,7 +5245,7 @@
 		<ubWeight>18</ubWeight>
 		<ItemSize>119</ItemSize>
 		<usPrice>700</usPrice>
-		<bRepairEase>3</bRepairEase>
+		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -5304,7 +5309,7 @@
 		<ubWeight>35</ubWeight>
 		<ItemSize>119</ItemSize>
 		<usPrice>950</usPrice>
-		<bRepairEase>-1</bRepairEase>
+		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -5336,7 +5341,7 @@
 		<ubWeight>29</ubWeight>
 		<ItemSize>119</ItemSize>
 		<usPrice>1100</usPrice>
-		<bRepairEase>1</bRepairEase>
+		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -5402,7 +5407,7 @@
 		<ubWeight>35</ubWeight>
 		<ItemSize>119</ItemSize>
 		<usPrice>1700</usPrice>
-		<bRepairEase>-3</bRepairEase>
+		<bRepairEase>-5</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -5434,7 +5439,7 @@
 		<ubWeight>29</ubWeight>
 		<ItemSize>119</ItemSize>
 		<usPrice>1900</usPrice>
-		<bRepairEase>-1</bRepairEase>
+		<bRepairEase>-6</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -5495,7 +5500,7 @@
 		<ubWeight>43</ubWeight>
 		<ItemSize>116</ItemSize>
 		<usPrice>700</usPrice>
-		<bRepairEase>-1</bRepairEase>
+		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -5524,7 +5529,7 @@
 		<ubWeight>35</ubWeight>
 		<ItemSize>116</ItemSize>
 		<usPrice>800</usPrice>
-		<bRepairEase>1</bRepairEase>
+		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -5584,7 +5589,7 @@
 		<ubWeight>43</ubWeight>
 		<ItemSize>116</ItemSize>
 		<usPrice>1500</usPrice>
-		<bRepairEase>-3</bRepairEase>
+		<bRepairEase>-5</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -5613,7 +5618,7 @@
 		<ubWeight>35</ubWeight>
 		<ItemSize>116</ItemSize>
 		<usPrice>1700</usPrice>
-		<bRepairEase>-1</bRepairEase>
+		<bRepairEase>-6</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -5710,7 +5715,7 @@
 		<ubWeight>15</ubWeight>
 		<ItemSize>101</ItemSize>
 		<usPrice>600</usPrice>
-		<bRepairEase>-1</bRepairEase>
+		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -5742,7 +5747,7 @@
 		<ubWeight>13</ubWeight>
 		<ItemSize>101</ItemSize>
 		<usPrice>700</usPrice>
-		<bRepairEase>1</bRepairEase>
+		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -5806,7 +5811,7 @@
 		<ubWeight>15</ubWeight>
 		<ItemSize>101</ItemSize>
 		<usPrice>850</usPrice>
-		<bRepairEase>-3</bRepairEase>
+		<bRepairEase>-5</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -5837,7 +5842,7 @@
 		<ubWeight>13</ubWeight>
 		<ItemSize>101</ItemSize>
 		<usPrice>1000</usPrice>
-		<bRepairEase>-1</bRepairEase>
+		<bRepairEase>-6</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -5872,6 +5877,7 @@
 		<usPrice>1000</usPrice>
 		<ubCoolness>9</ubCoolness>
 		<bRepairEase>-4</bRepairEase>
+		<Repairable>0</Repairable>
 		<Damageable>1</Damageable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -6072,7 +6078,7 @@
 		<ubWeight>20</ubWeight>
 		<ItemSize>119</ItemSize>
 		<usPrice>1150</usPrice>
-		<bRepairEase>1</bRepairEase>
+		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -6104,7 +6110,7 @@
 		<ubWeight>20</ubWeight>
 		<ItemSize>119</ItemSize>
 		<usPrice>1300</usPrice>
-		<bRepairEase>3</bRepairEase>
+		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -6267,7 +6273,7 @@
 		<ubWeight>35</ubWeight>
 		<ItemSize>119</ItemSize>
 		<usPrice>2200</usPrice>
-		<bRepairEase>-2</bRepairEase>
+		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -6297,6 +6303,7 @@
 		<ubWeight>29</ubWeight>
 		<ItemSize>119</ItemSize>
 		<usPrice>2400</usPrice>
+		<bRepairEase>-5</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -6338,8 +6345,8 @@
 		<Attachment>1</Attachment>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<DayVisionRangeBonus>50</DayVisionRangeBonus>
-		<BrightLightVisionRangeBonus>50</BrightLightVisionRangeBonus>
+		<DayVisionRangeBonus>100</DayVisionRangeBonus>
+		<BrightLightVisionRangeBonus>100</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>90</PercentTunnelVision>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<usSpotting>50</usSpotting>
@@ -6374,8 +6381,8 @@
 		<Attachment>1</Attachment>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<DayVisionRangeBonus>70</DayVisionRangeBonus>
-		<BrightLightVisionRangeBonus>70</BrightLightVisionRangeBonus>
+		<DayVisionRangeBonus>140</DayVisionRangeBonus>
+		<BrightLightVisionRangeBonus>140</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>60</PercentTunnelVision>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<usSpotting>70</usSpotting>
@@ -6425,7 +6432,7 @@
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>86</ubGraphicNum>
 		<ubWeight>18</ubWeight>
-		<ItemSize>18</ItemSize>
+		<ItemSize>118</ItemSize>
 		<usPrice>300</usPrice>
 		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
@@ -6791,7 +6798,7 @@
 		<NightVisionRangeBonus>-10</NightVisionRangeBonus>
 		<DayVisionRangeBonus>5</DayVisionRangeBonus>
 		<CaveVisionRangeBonus>-20</CaveVisionRangeBonus>
-		<BrightLightVisionRangeBonus>5</BrightLightVisionRangeBonus>
+		<BrightLightVisionRangeBonus>10</BrightLightVisionRangeBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS />
@@ -7276,7 +7283,7 @@
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemFlag>65536</ItemFlag>		
+		<ItemFlag>65536</ItemFlag>
 		<ubGraphicType>3</ubGraphicType>
 		<ubGraphicNum>9</ubGraphicNum>
 		<ubWeight>60</ubWeight>
@@ -7587,7 +7594,7 @@
 		<Attachment>1</Attachment>
 		<BR_NewInventory>5</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<PercentRangeBonus>10</PercentRangeBonus>
+		<PercentRangeBonus>0</PercentRangeBonus>
 		<Duckbill>1</Duckbill>
 		<spreadPattern>DuckbillSpread</spreadPattern>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -8367,7 +8374,7 @@
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>64</ItemSize>
 		<usPrice>300</usPrice>
-		<ubCoolness>9</ubCoolness>
+		<ubCoolness>8</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -8391,7 +8398,7 @@
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>64</ItemSize>
 		<usPrice>240</usPrice>
-		<ubCoolness>9</ubCoolness>
+		<ubCoolness>8</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -8405,7 +8412,7 @@
 		<szLongItemName>Black Cap</szLongItemName>
 		<szItemDesc>A black commando-type tuque.</szItemDesc>
 		<szBRName>Black Cap</szBRName>
-		<szBRDesc>On Sale: 1/2 Price!  For a limited time only, you can purchase this fine Commando Tuque, made from the finest cotton, for 50 percent off!</szBRDesc>
+		<szBRDesc>On Sale: 1/2 Price! For a limited time only, you can purchase this fine Commando Tuque, made from the finest cotton, for 50 percent off!</szBRDesc>
 		<usItemClass>2048</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<AvailableAttachmentPoint>36028797018963968</AvailableAttachmentPoint>
@@ -8555,6 +8562,7 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
+		<Unaerodynamic>0</Unaerodynamic>
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
@@ -9150,6 +9158,7 @@
 		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<HiddenAddon>1</HiddenAddon>
+		<Inseparable>1</Inseparable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -9233,6 +9242,8 @@
 		<Attachment>1</Attachment>
 		<HiddenAttachment>1</HiddenAttachment>		
 		<Inseparable>1</Inseparable>
+		<BurstToHitBonus>-8</BurstToHitBonus>
+		<AutoFireToHitBonus>-10</AutoFireToHitBonus>
 		<PercentBurstFireAPReduction>80</PercentBurstFireAPReduction>
 		<PercentAutofireAPReduction>50</PercentAutofireAPReduction>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -9319,6 +9330,7 @@
 		<NotBuyable>1</NotBuyable>
 		<Attachment>1</Attachment>
 		<Inseparable>1</Inseparable>
+		<ToHitBonus>-5</ToHitBonus>
 		<PercentRangeBonus>25</PercentRangeBonus>
 		<PercentRecoilModifier>-10</PercentRecoilModifier>
 		<PercentAccuracyModifier>-25</PercentAccuracyModifier>
@@ -9342,9 +9354,10 @@
 		<usItemClass>268435456</usItemClass>
 		<nasAttachmentClass>1</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<nasAttachmentClass>1</nasAttachmentClass>
+		<nasAttachmentClass>1</nasAttachmentClass>		
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>35</ubGraphicNum>
+		<ItemFlag>524288</ItemFlag>
 		<ubWeight>1</ubWeight>
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>60</ItemSize>
@@ -9964,7 +9977,7 @@
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>880</BR_ROF>
-		<PercentNoiseReduction>85</PercentNoiseReduction>
+		<PercentNoiseReduction>90</PercentNoiseReduction>
 		<HideMuzzleFlash>1</HideMuzzleFlash>		
 		<DefaultAttachment>999</DefaultAttachment>
 		<DefaultAttachment>2102</DefaultAttachment>			
@@ -10419,7 +10432,7 @@
 		<ubWeight>31</ubWeight>
 		<ItemSize>18</ItemSize>
 		<usPrice>1690</usPrice>
-		<ubCoolness>4</ubCoolness>
+		<ubCoolness>5</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -17843,7 +17856,7 @@
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>800</BR_ROF>
-		<PercentNoiseReduction>85</PercentNoiseReduction>
+		<PercentNoiseReduction>90</PercentNoiseReduction>
 		<HideMuzzleFlash>1</HideMuzzleFlash>			
 		<DefaultAttachment>2102</DefaultAttachment>	
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -18735,7 +18748,7 @@
 		<szLongItemName>DSR-1</szLongItemName>
 		<szItemDesc>Used by only the most elite counter-terror units, the DSR-1 is the future of pinpoint accuracy. This gun can shoot 5mm groups at 100 yards.</szItemDesc>
 		<szBRName>DSR-1</szBRName>
-		<szBRDesc>With a free floating barrel, muzzle break, aluminum hand guards, and a bitchin' futuristic design, it's one of the coolest damn things we've ever seen. Oh, and did we mention that it sports accuracy once thought impossible to attain with conventional firearms?</szBRDesc>
+		<szBRDesc>With a free floating barrel, muzzle brake, aluminum hand guards, and a bitchin' futuristic design, it's one of the coolest damn things we've ever seen. Oh, and did we mention that it sports accuracy once thought impossible to attain with conventional firearms?</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>		
@@ -18778,7 +18791,7 @@
 		<szLongItemName>Erma SR-100</szLongItemName>
 		<szItemDesc>Just about as accurate (and expensive) as you can make a gun, the SR-100 can shoot groupings other rifles can only dream of.</szItemDesc>
 		<szBRName>Erma SR-100</szBRName>
-		<szBRDesc>Comes with muzzle break, forged barrel, 3-lug bolt action and adjustable match trigger. If you're planning on competing in the Olympics in-between assignments, this gun's for you.</szBRDesc>
+		<szBRDesc>Comes with muzzle brake, forged barrel, 3-lug bolt action and adjustable match trigger. If you're planning on competing in the Olympics in-between assignments, this gun's for you.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
@@ -18875,7 +18888,7 @@
 		<ubWeight>27</ubWeight>
 		<ItemSize>18</ItemSize>
 		<usPrice>1721</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<ubCoolness>4</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<WaterDamages>1</WaterDamages>
@@ -20183,8 +20196,6 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>620</BR_ROF>
-		<ToHitBonus>20</ToHitBonus>
-		<BestLaserRange>110</BestLaserRange>
 		<DefaultAttachment>2103</DefaultAttachment>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
@@ -20340,7 +20351,7 @@
 		<ubWeight>46</ubWeight>
 		<ItemSize>22</ItemSize>
 		<usPrice>2310</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<ubCoolness>6</ubCoolness>
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -20352,7 +20363,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>24</BR_ROF>
-		<PercentNoiseReduction>85</PercentNoiseReduction>
+		<PercentNoiseReduction>90</PercentNoiseReduction>
 		<HideMuzzleFlash>1</HideMuzzleFlash>	
 		<DefaultAttachment>2105</DefaultAttachment>
 		<DefaultAttachment>2115</DefaultAttachment>			
@@ -21799,7 +21810,7 @@
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>128</ubGraphicNum>
 		<ubWeight>15</ubWeight>
-		<ItemSize>11</ItemSize>
+		<ItemSize>12</ItemSize>
 		<usPrice>763</usPrice>
 		<ubCoolness>2</ubCoolness>
 		<bRepairEase>3</bRepairEase>
@@ -23264,7 +23275,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>900</BR_ROF>
-		<PercentNoiseReduction>80</PercentNoiseReduction>
+		<PercentNoiseReduction>90</PercentNoiseReduction>
 		<HideMuzzleFlash>1</HideMuzzleFlash>			
 		<DefaultAttachment>2102</DefaultAttachment>	
 		<DefaultAttachment>2112</DefaultAttachment>			
@@ -24108,7 +24119,7 @@
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>274</ubGraphicNum>
 		<ubWeight>22</ubWeight>
-		<ItemSize>10</ItemSize>
+		<ItemSize>16</ItemSize>
 		<usPrice>1830</usPrice>
 		<ubCoolness>6</ubCoolness>
 		<bReliability>-1</bReliability>
@@ -24319,7 +24330,7 @@
 		<ubWeight>49</ubWeight>
 		<ItemSize>28</ItemSize>
 		<usPrice>1188</usPrice>
-		<ubCoolness>3</ubCoolness>
+		<ubCoolness>6</ubCoolness>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -24558,7 +24569,7 @@
 		<TwoHanded>1</TwoHanded>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_ROF>24</BR_ROF>
-		<PercentNoiseReduction>80</PercentNoiseReduction>
+		<PercentNoiseReduction>90</PercentNoiseReduction>
 		<HideMuzzleFlash>1</HideMuzzleFlash>			
 		<DefaultAttachment>2102</DefaultAttachment>
 		<DefaultAttachment>2112</DefaultAttachment>
@@ -26128,7 +26139,7 @@
 		<ItemSize>101</ItemSize>
 		<usPrice>1200</usPrice>
 		<bReliability>2</bReliability>
-		<bRepairEase>-3</bRepairEase>
+		<bRepairEase>-5</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26159,7 +26170,7 @@
 		<ItemSize>116</ItemSize>
 		<usPrice>2000</usPrice>
 		<bReliability>2</bReliability>
-		<bRepairEase>-3</bRepairEase>
+		<bRepairEase>-5</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26190,7 +26201,7 @@
 		<ItemSize>119</ItemSize>
 		<usPrice>2200</usPrice>
 		<bReliability>2</bReliability>
-		<bRepairEase>-3</bRepairEase>
+		<bRepairEase>-5</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26219,7 +26230,7 @@
 		<ubWeight>23</ubWeight>
 		<ItemSize>127</ItemSize>
 		<usPrice>1800</usPrice>
-		<bRepairEase>-5</bRepairEase>
+		<bRepairEase>-7</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26249,7 +26260,7 @@
 		<ubWeight>52</ubWeight>
 		<ItemSize>127</ItemSize>
 		<usPrice>2600</usPrice>
-		<bRepairEase>-5</bRepairEase>
+		<bRepairEase>-7</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26276,7 +26287,7 @@
 		<ubWeight>57</ubWeight>
 		<ItemSize>127</ItemSize>
 		<usPrice>4200</usPrice>
-		<bRepairEase>-5</bRepairEase>
+		<bRepairEase>-7</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26316,7 +26327,7 @@
 		<ubWeight>15</ubWeight>
 		<ItemSize>101</ItemSize>
 		<usPrice>600</usPrice>
-		<bRepairEase>-1</bRepairEase>
+		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26345,7 +26356,7 @@
 		<ubWeight>43</ubWeight>
 		<ItemSize>116</ItemSize>
 		<usPrice>1000</usPrice>
-		<bRepairEase>-1</bRepairEase>
+		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26371,7 +26382,7 @@
 		<ubWeight>36</ubWeight>
 		<ItemSize>119</ItemSize>
 		<usPrice>1200</usPrice>
-		<bRepairEase>-1</bRepairEase>
+		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26412,7 +26423,7 @@
 		<ubWeight>11</ubWeight>
 		<ItemSize>101</ItemSize>
 		<usPrice>600</usPrice>
-		<bRepairEase>-2</bRepairEase>
+		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26443,7 +26454,7 @@
 		<ubWeight>34</ubWeight>
 		<ItemSize>116</ItemSize>
 		<usPrice>900</usPrice>
-		<bRepairEase>-2</bRepairEase>
+		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26473,7 +26484,7 @@
 		<ubWeight>28</ubWeight>
 		<ItemSize>119</ItemSize>
 		<usPrice>1150</usPrice>
-		<bRepairEase>-2</bRepairEase>
+		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26506,7 +26517,7 @@
 		<ItemSize>101</ItemSize>
 		<usPrice>1400</usPrice>
 		<bReliability>3</bReliability>
-		<bRepairEase>-1</bRepairEase>
+		<bRepairEase>-6</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26536,7 +26547,7 @@
 		<ItemSize>116</ItemSize>
 		<usPrice>2200</usPrice>
 		<bReliability>3</bReliability>
-		<bRepairEase>-1</bRepairEase>
+		<bRepairEase>-6</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26567,7 +26578,7 @@
 		<ItemSize>119</ItemSize>
 		<usPrice>2400</usPrice>
 		<bReliability>3</bReliability>
-		<bRepairEase>-1</bRepairEase>
+		<bRepairEase>-6</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26597,7 +26608,7 @@
 		<ItemSize>127</ItemSize>
 		<usPrice>2000</usPrice>
 		<bReliability>1</bReliability>
-		<bRepairEase>-3</bRepairEase>
+		<bRepairEase>-8</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26628,7 +26639,7 @@
 		<ItemSize>127</ItemSize>
 		<usPrice>2800</usPrice>
 		<bReliability>1</bReliability>
-		<bRepairEase>-3</bRepairEase>
+		<bRepairEase>-8</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26656,7 +26667,7 @@
 		<ItemSize>127</ItemSize>
 		<usPrice>4400</usPrice>
 		<bReliability>1</bReliability>
-		<bRepairEase>-3</bRepairEase>
+		<bRepairEase>-8</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26696,7 +26707,7 @@
 		<ubWeight>13</ubWeight>
 		<ItemSize>101</ItemSize>
 		<usPrice>700</usPrice>
-		<bRepairEase>1</bRepairEase>
+		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26721,7 +26732,7 @@
 		<ubWeight>35</ubWeight>
 		<ItemSize>116</ItemSize>
 		<usPrice>1200</usPrice>
-		<bRepairEase>1</bRepairEase>
+		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26747,7 +26758,7 @@
 		<ubWeight>30</ubWeight>
 		<ItemSize>119</ItemSize>
 		<usPrice>1400</usPrice>
-		<bRepairEase>1</bRepairEase>
+		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26789,6 +26800,7 @@
 		<ItemSize>101</ItemSize>
 		<usPrice>700</usPrice>
 		<bReliability>1</bReliability>
+		<bRepairEase>-5</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26819,6 +26831,7 @@
 		<ItemSize>116</ItemSize>
 		<usPrice>1000</usPrice>
 		<bReliability>1</bReliability>
+		<bRepairEase>-5</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26849,6 +26862,7 @@
 		<ItemSize>119</ItemSize>
 		<usPrice>1300</usPrice>
 		<bReliability>1</bReliability>
+		<bRepairEase>-5</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -26886,7 +26900,7 @@
 		<ubCoolness>7</ubCoolness>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
@@ -29220,7 +29234,7 @@
 		<ubWeight>48</ubWeight>
 		<ItemSize>14</ItemSize>
 		<usPrice>850</usPrice>
-		<ubCoolness>7</ubCoolness>
+		<ubCoolness>1</ubCoolness>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -29259,7 +29273,7 @@
 		<ubPerPocket>1</ubPerPocket>
 		<ItemSize>7</ItemSize>
 		<usPrice>550</usPrice>
-		<ubCoolness>6</ubCoolness>
+		<ubCoolness>5</ubCoolness>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -29419,7 +29433,7 @@
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
 		<AvailableAttachmentPoint>2147483648</AvailableAttachmentPoint>	
-        <AvailableAttachmentPoint>9007199254740992</AvailableAttachmentPoint>		
+        	<AvailableAttachmentPoint>9007199254740992</AvailableAttachmentPoint>		
 		<ubClassIndex>908</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>168</ubGraphicNum>
@@ -30488,15 +30502,31 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>942</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Nothing</szLongItemName>
-		<szItemDesc>Index 942</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Tear Gas Shell</szItemName>
+		<szLongItemName>60mm Tear Gas Shell</szLongItemName>
+		<szItemDesc>This mortar shell will release a big cloud of tear gas in the target area.</szItemDesc>
+		<szBRName>60mm Tear Gas Shell</szBRName>
+		<szBRDesc>If you need crowd control, try these 60mm Tear Gas mortar shells.</szBRDesc>
+		<usItemClass>512</usItemClass>
+		<AttachmentClass>1024</AttachmentClass>
+		<nasAttachmentClass>1024</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<ubClassIndex>117</ubClassIndex>
+		<ubGraphicType>1</ubGraphicType>
+		<ubGraphicNum>896</ubGraphicNum>
+		<ubWeight>17</ubWeight>
+		<ubPerPocket>2</ubPerPocket>
+		<ItemSize>122</ItemSize>
+		<usPrice>500</usPrice>
+		<ubCoolness>6</ubCoolness>
+		<bRepairEase>-4</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<Attachment>1</Attachment>
+		<BR_NewInventory>1</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -30890,7 +30920,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>97</ItemSize>
 		<usPrice>1800</usPrice>
-		<ubCoolness>8</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<SciFi>1</SciFi>
@@ -30942,7 +30972,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>97</ItemSize>
 		<usPrice>5250</usPrice>
-		<ubCoolness>9</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<SciFi>1</SciFi>
@@ -30962,7 +30992,7 @@
 		<usItemClass>1024</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<ubClassIndex>615</ubClassIndex>
-		<ItemFlag>262144</ItemFlag>		
+		<ItemFlag>262144</ItemFlag>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>295</ubGraphicNum>
 		<ubWeight>12</ubWeight>
@@ -30996,7 +31026,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>97</ItemSize>
 		<usPrice>4500</usPrice>
-		<ubCoolness>10</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<SciFi>1</SciFi>
@@ -31024,7 +31054,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>97</ItemSize>
 		<usPrice>2000</usPrice>
-		<ubCoolness>10</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<SciFi>1</SciFi>
@@ -31052,7 +31082,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>97</ItemSize>
 		<usPrice>4000</usPrice>
-		<ubCoolness>10</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<SciFi>1</SciFi>
@@ -31078,7 +31108,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>97</ItemSize>
 		<usPrice>2700</usPrice>
-		<ubCoolness>10</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<SciFi>1</SciFi>
@@ -31107,7 +31137,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>97</ItemSize>
 		<usPrice>7500</usPrice>
-		<ubCoolness>10</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<SciFi>1</SciFi>
@@ -31379,7 +31409,7 @@
 		<ubWeight>17</ubWeight>
 		<ItemSize>114</ItemSize>
 		<usPrice>4800</usPrice>
-		<ubCoolness>6</ubCoolness>
+		<ubCoolness>7</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<BR_NewInventory>2</BR_NewInventory>
@@ -31407,7 +31437,7 @@
 		<ubWeight>17</ubWeight>
 		<ItemSize>114</ItemSize>
 		<usPrice>400</usPrice>
-		<ubCoolness>6</ubCoolness>
+		<ubCoolness>2</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<BR_NewInventory>2</BR_NewInventory>
@@ -31435,7 +31465,7 @@
 		<ubWeight>17</ubWeight>
 		<ItemSize>114</ItemSize>
 		<usPrice>800</usPrice>
-		<ubCoolness>6</ubCoolness>
+		<ubCoolness>5</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<BR_NewInventory>2</BR_NewInventory>
@@ -31463,7 +31493,7 @@
 		<ubWeight>17</ubWeight>
 		<ItemSize>114</ItemSize>
 		<usPrice>960</usPrice>
-		<ubCoolness>6</ubCoolness>
+		<ubCoolness>1</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<BR_NewInventory>2</BR_NewInventory>
@@ -31940,6 +31970,7 @@
 		<ubClassIndex>72</ubClassIndex>
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>214</ubGraphicNum>
+		<ubCoolness>9</ubCoolness>
 		<ubWeight>2</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>94</ItemSize>
@@ -31970,6 +32001,7 @@
 		<ubClassIndex>73</ubClassIndex>
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>229</ubGraphicNum>
+		<ubCoolness>9</ubCoolness>
 		<ubWeight>14</ubWeight>
 		<ubPerPocket>1</ubPerPocket>
 		<ItemSize>114</ItemSize>
@@ -32030,7 +32062,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>93</ItemSize>
 		<usPrice>140</usPrice>
-		<ubCoolness>4</ubCoolness>
+		<ubCoolness>2</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -32039,8 +32071,8 @@
 		<Attachment>1</Attachment>
 		<HiddenAddon>1</HiddenAddon>
 		<TripWireActivation>1</TripWireActivation>
-		<BR_NewInventory>4</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_NewInventory>1</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -32064,7 +32096,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>94</ItemSize>
 		<usPrice>100</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<ubCoolness>3</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -32127,8 +32159,7 @@
 		<ToHitBonus>-5</ToHitBonus>
 		<MagSizeBonus>45</MagSizeBonus>
 		<PercentReadyTimeAPReduction>-10</PercentReadyTimeAPReduction>
-		<PercentReloadTimeAPReduction>-30</PercentReloadTimeAPReduction>
-		<PercentAPReduction>-10</PercentAPReduction>
+		<PercentReloadTimeAPReduction>-50</PercentReloadTimeAPReduction>
 		<RecoilModifierY>-3</RecoilModifierY>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
@@ -32347,8 +32378,7 @@
 		<ToHitBonus>-5</ToHitBonus>
 		<MagSizeBonus>70</MagSizeBonus>
 		<PercentReadyTimeAPReduction>-10</PercentReadyTimeAPReduction>
-		<PercentReloadTimeAPReduction>-30</PercentReloadTimeAPReduction>
-		<PercentAPReduction>-10</PercentAPReduction>
+		<PercentReloadTimeAPReduction>-50</PercentReloadTimeAPReduction>
 		<RecoilModifierY>-1</RecoilModifierY>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 <!--        <overheatJamThresholdModificator>-25.0</overheatJamThresholdModificator>	-->
@@ -32395,8 +32425,7 @@
 		<ToHitBonus>-5</ToHitBonus>
 		<MagSizeBonus>70</MagSizeBonus>
 		<PercentReadyTimeAPReduction>-10</PercentReadyTimeAPReduction>
-		<PercentReloadTimeAPReduction>-30</PercentReloadTimeAPReduction>
-		<PercentAPReduction>-10</PercentAPReduction>
+		<PercentReloadTimeAPReduction>-50</PercentReloadTimeAPReduction>
 		<RecoilModifierY>-1</RecoilModifierY>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 <!--       	        <overheatJamThresholdModificator>-25.0</overheatJamThresholdModificator>	-->
@@ -33056,6 +33085,7 @@
 		<ItemSize>60</ItemSize>
 		<usPrice>1</usPrice>
 		<ubCoolness>1</ubCoolness>
+		<Unaerodynamic>1</Unaerodynamic>
 		<PercentStatusDrainReduction>-700</PercentStatusDrainReduction>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -33297,17 +33327,20 @@
 		<ScopeMagFactor>2.0</ScopeMagFactor>
 		<ToHitBonus>-5</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>			
+		<STAND_MODIFIERS>
+			<PercentCap>0</PercentCap>
 			<PercentHandling>20</PercentHandling>
 			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS>
+			<PercentCap>0</PercentCap>
 			<PercentHandling>10</PercentHandling>
 			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
+			<PercentCap>0</PercentCap>
 			<PercentHandling>0</PercentHandling>
 			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
@@ -35508,7 +35541,7 @@
 		<usPrice>900</usPrice>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -35537,7 +35570,7 @@
 		<usPrice>2200</usPrice>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -35565,7 +35598,7 @@
 		<usPrice>1800</usPrice>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -35594,7 +35627,7 @@
 		<usPrice>1700</usPrice>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -35636,7 +35669,7 @@
 		<usPrice>2300</usPrice>
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -35679,7 +35712,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -35720,7 +35753,7 @@
 		<usPrice>1400</usPrice>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -35749,7 +35782,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -35778,7 +35811,7 @@
 		<usPrice>1700</usPrice>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -35820,7 +35853,7 @@
 		<usPrice>2300</usPrice>
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -35863,7 +35896,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -35905,7 +35938,7 @@
 		<usPrice>3200</usPrice>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -35948,7 +35981,7 @@
 		<bReliability>3</bReliability>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -35989,7 +36022,7 @@
 		<usPrice>1400</usPrice>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36018,7 +36051,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36046,7 +36079,7 @@
 		<usPrice>2900</usPrice>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36075,7 +36108,7 @@
 		<bReliability>3</bReliability>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36104,7 +36137,7 @@
 		<usPrice>1700</usPrice>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36146,7 +36179,7 @@
 		<usPrice>2300</usPrice>
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36189,7 +36222,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36231,7 +36264,7 @@
 		<usPrice>3200</usPrice>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36274,7 +36307,7 @@
 		<bReliability>3</bReliability>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36315,7 +36348,7 @@
 		<usPrice>1400</usPrice>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36344,7 +36377,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36372,7 +36405,7 @@
 		<usPrice>2900</usPrice>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36401,7 +36434,7 @@
 		<bReliability>3</bReliability>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36430,7 +36463,7 @@
 		<usPrice>1700</usPrice>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36472,7 +36505,7 @@
 		<usPrice>2300</usPrice>
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36515,7 +36548,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36557,7 +36590,7 @@
 		<usPrice>3200</usPrice>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36600,7 +36633,7 @@
 		<bReliability>3</bReliability>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36641,7 +36674,7 @@
 		<usPrice>1400</usPrice>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36670,7 +36703,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36698,7 +36731,7 @@
 		<usPrice>2900</usPrice>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36727,7 +36760,7 @@
 		<bReliability>3</bReliability>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36756,7 +36789,7 @@
 		<usPrice>1000</usPrice>
 		<bReliability>1</bReliability>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36785,7 +36818,7 @@
 		<usPrice>2400</usPrice>
 		<bReliability>1</bReliability>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36813,7 +36846,7 @@
 		<usPrice>2000</usPrice>
 		<bReliability>1</bReliability>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36842,7 +36875,7 @@
 		<usPrice>1900</usPrice>
 		<bReliability>1</bReliability>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36885,7 +36918,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36928,7 +36961,7 @@
 		<bReliability>2</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36969,7 +37002,7 @@
 		<usPrice>1600</usPrice>
 		<bReliability>1</bReliability>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -36998,7 +37031,7 @@
 		<bReliability>2</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37027,7 +37060,7 @@
 		<usPrice>1900</usPrice>
 		<bReliability>1</bReliability>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37070,7 +37103,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37113,7 +37146,7 @@
 		<bReliability>2</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37156,7 +37189,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37199,7 +37232,7 @@
 		<bReliability>4</bReliability>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37240,7 +37273,7 @@
 		<usPrice>1600</usPrice>
 		<bReliability>1</bReliability>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37269,7 +37302,7 @@
 		<bReliability>2</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37298,7 +37331,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37327,7 +37360,7 @@
 		<bReliability>4</bReliability>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37356,7 +37389,7 @@
 		<usPrice>1900</usPrice>
 		<bReliability>1</bReliability>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37399,7 +37432,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37442,7 +37475,7 @@
 		<bReliability>2</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37485,7 +37518,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37528,7 +37561,7 @@
 		<bReliability>4</bReliability>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37569,7 +37602,7 @@
 		<usPrice>1600</usPrice>
 		<bReliability>1</bReliability>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37598,7 +37631,7 @@
 		<bReliability>2</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37627,7 +37660,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37656,7 +37689,7 @@
 		<bReliability>4</bReliability>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37685,7 +37718,7 @@
 		<usPrice>1900</usPrice>
 		<bReliability>1</bReliability>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37728,7 +37761,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37771,7 +37804,7 @@
 		<bReliability>2</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37814,7 +37847,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37857,7 +37890,7 @@
 		<bReliability>4</bReliability>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37898,7 +37931,7 @@
 		<usPrice>1600</usPrice>
 		<bReliability>1</bReliability>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37927,7 +37960,7 @@
 		<bReliability>2</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37956,7 +37989,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -37985,7 +38018,7 @@
 		<bReliability>4</bReliability>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
@@ -38294,6 +38327,8 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
+		<SciFi>1</SciFi>
+		<BigGunList>1</BigGunList>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>850</BR_ROF>
@@ -40591,7 +40626,7 @@
 		<ubWeight>500</ubWeight>
 		<ItemSize>127</ItemSize>
 		<usPrice>75000</usPrice>
-		<ubCoolness>9</ubCoolness>
+		<ubCoolness>8</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<TwoHanded>1</TwoHanded>
@@ -40615,7 +40650,7 @@
 		<ubWeight>500</ubWeight>
 		<ItemSize>127</ItemSize>
 		<usPrice>60000</usPrice>
-		<ubCoolness>9</ubCoolness>
+		<ubCoolness>8</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<TwoHanded>1</TwoHanded>
@@ -43494,7 +43529,7 @@
 		<ubWeight>17</ubWeight>
 		<ItemSize>114</ItemSize>
 		<usPrice>800</usPrice>
-		<ubCoolness>6</ubCoolness>
+		<ubCoolness>3</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Metal>1</Metal>
@@ -43555,7 +43590,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>94</ItemSize>
 		<usPrice>1200</usPrice>
-		<ubCoolness>6</ubCoolness>
+		<ubCoolness>7</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<BR_NewInventory>2</BR_NewInventory>
@@ -43583,7 +43618,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>94</ItemSize>
 		<usPrice>100</usPrice>
-		<ubCoolness>6</ubCoolness>
+		<ubCoolness>2</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Metal>1</Metal>
@@ -43613,7 +43648,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>94</ItemSize>
 		<usPrice>200</usPrice>
-		<ubCoolness>6</ubCoolness>
+		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Metal>1</Metal>
@@ -43643,7 +43678,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>94</ItemSize>
 		<usPrice>240</usPrice>
-		<ubCoolness>6</ubCoolness>
+		<ubCoolness>1</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<BR_NewInventory>2</BR_NewInventory>
@@ -43671,7 +43706,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>94</ItemSize>
 		<usPrice>200</usPrice>
-		<ubCoolness>6</ubCoolness>
+		<ubCoolness>3</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Metal>1</Metal>
@@ -45659,7 +45694,7 @@
 		<ubPerPocket>1</ubPerPocket>
 		<ItemSize>114</ItemSize>
 		<usPrice>1500</usPrice>
-		<ubCoolness>9</ubCoolness>
+		<ubCoolness>8</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<BR_NewInventory>1</BR_NewInventory>
@@ -45683,7 +45718,7 @@
 		<ubPerPocket>1</ubPerPocket>
 		<ItemSize>114</ItemSize>
 		<usPrice>1200</usPrice>
-		<ubCoolness>9</ubCoolness>
+		<ubCoolness>8</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<BR_NewInventory>2</BR_NewInventory>
@@ -48588,6 +48623,7 @@
 		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<BR_NewInventory>30</BR_NewInventory>
+		<Canteen>1</Canteen>
 		<FoodType>31</FoodType>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -48640,10 +48676,10 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1573</uiIndex>
-		<szItemName>Energy drink</szItemName>
-		<szLongItemName>Energy drink</szLongItemName>
+		<szItemName>Red Bull</szItemName>
+		<szLongItemName>Red Bull</szLongItemName>
 		<szItemDesc>You can almost taste the yummy chemicals that went into this.</szItemDesc>
-		<szBRName>Energy drink</szBRName>
+		<szBRName>Red Bull</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
@@ -48655,7 +48691,7 @@
 		<usPrice>6</usPrice>
 		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
-		<DrugType>1</DrugType>
+		<DrugType>16</DrugType>
 		<FoodType>34</FoodType>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -48663,10 +48699,10 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1574</uiIndex>
-		<szItemName>Energy drink 2</szItemName>
-		<szLongItemName>Energy drink 2</szLongItemName>
+		<szItemName>Monster Energy</szItemName>
+		<szLongItemName>Monster Energy</szLongItemName>
 		<szItemDesc>Both tastes and refreshes like a kick in the belly.</szItemDesc>
-		<szBRName>Energy drink 2</szBRName>
+		<szBRName>Monster Energy</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
@@ -48678,7 +48714,7 @@
 		<usPrice>6</usPrice>
 		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
-		<DrugType>1</DrugType>
+		<DrugType>32</DrugType>
 		<FoodType>35</FoodType>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -48701,7 +48737,7 @@
 		<usPrice>4</usPrice>
 		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
-		<DrugType>1</DrugType>
+		<DrugType>4224</DrugType>	<!-- wisdom + heat intolerant -->
 		<FoodType>36</FoodType>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -48719,7 +48755,7 @@
 		<nasLayoutClass>1</nasLayoutClass>
 		<AttachmentPoint>70368744177664</AttachmentPoint>
 		<AttachToPointAPCost>50</AttachToPointAPCost>	
-		<ItemFlag>2048</ItemFlag>		
+		<ItemFlag>2048</ItemFlag>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>134</ubGraphicNum>
 		<ubWeight>3</ubWeight>
@@ -48839,6 +48875,7 @@
 		<ubCoolness>1</ubCoolness>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
+		<Sinks>1</Sinks>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -48862,7 +48899,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>100</ItemSize>
 		<usPrice>125</usPrice>
-		<ubCoolness>3</ubCoolness>
+		<ubCoolness>2</ubCoolness>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -50006,7 +50043,7 @@
 		<szItemDesc>If you can read this, Flugente propably didn't catch a certain way to create items. Go blame him!</szItemDesc>
 		<szBRName>Random NATO Assault Rifle 1</szBRName>
 		<szBRDesc>NO DESCRIPTION NECESSARY.</szBRDesc>
-		<usItemClass>268435456</usItemClass>
+		<usItemClass>1073741824</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<ubGraphicType>3</ubGraphicType>
 		<ubGraphicNum>1</ubGraphicNum>		
@@ -50028,7 +50065,7 @@
 		<szItemDesc>If you can read this, Flugente propably didn't catch a certain way to create items. Go blame him!</szItemDesc>
 		<szBRName>Random Warsaw Pact Assault Rifle 1</szBRName>
 		<szBRDesc>NO DESCRIPTION NECESSARY.</szBRDesc>
-		<usItemClass>268435456</usItemClass>
+		<usItemClass>1073741824</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<ubGraphicType>3</ubGraphicType>
 		<ubGraphicNum>1</ubGraphicNum>		
@@ -50053,7 +50090,7 @@
 		<szBRDesc>Standard police handcuffs.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemFlag>524288</ItemFlag>		
+		<ItemFlag>524288</ItemFlag>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>153</ubGraphicNum>
 		<ubWeight>2</ubWeight>
@@ -50164,7 +50201,7 @@
 		<szBRDesc>Whenever you feel you could go down, be sure to protect your eyes and retain vision with one of these.</szBRDesc>
 		<usItemClass>32768</usItemClass>	
 		<nasAttachmentClass>1</nasAttachmentClass>
-		<ItemFlag>4194304</ItemFlag>		
+		<ItemFlag>4194304</ItemFlag>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>157</ubGraphicNum>
 		<ubWeight>5</ubWeight>
@@ -51816,7 +51853,7 @@
         	<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<Electronic>1</Electronic>
-		<BR_NewInventory>2</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<DefaultAttachment>1698</DefaultAttachment>
 		<NeedsBatteries>1</NeedsBatteries>
@@ -51841,11 +51878,11 @@
 		<ubPerPocket>6</ubPerPocket>
 		<ItemSize>84</ItemSize>
 		<usPrice>200</usPrice>
-		<ubCoolness>4</ubCoolness>
+		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<Attachment>1</Attachment>
 		<Electronic>1</Electronic>
-		<BR_NewInventory>3</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<Batteries>1</Batteries>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -51994,16 +52031,20 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1705</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Nothing</szLongItemName>
-		<szItemDesc>Index 1705</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>		
-		<usItemClass>1</usItemClass>
+		<szItemName>Roof Collapse</szItemName>
+		<szLongItemName>Roof Collapse</szLongItemName>
+		<szItemDesc>INTERNAL ITEM, DO NOT USE!!!</szItemDesc>
+		<szBRName>Roof Collapse</szBRName>
+		<usItemClass>512</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ubClassIndex>116</ubClassIndex>
+		<ubCursor>18</ubCursor>
+		<ubGraphicType>1</ubGraphicType>
+		<ubGraphicNum>49</ubGraphicNum>
+		<ubWeight>1</ubWeight>
+		<ubPerPocket>1</ubPerPocket>
+		<ItemSize>1</ItemSize>
+		<ItemFlag>268435456</ItemFlag>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -59405,7 +59446,7 @@
 		<Attachment>1</Attachment>
 		<HiddenAttachment>1</HiddenAttachment>
 		<NotInEditor>1</NotInEditor>	
-		<Inseparable>2</Inseparable>	
+		<Inseparable>2</Inseparable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -59436,7 +59477,7 @@
 		<HiddenAttachment>1</HiddenAttachment>
 		<BlockIronSight>1</BlockIronSight>
 		<NotInEditor>1</NotInEditor>		
-		<Inseparable>2</Inseparable>	
+		<Inseparable>2</Inseparable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>		
 			<PercentCap>2</PercentCap>
@@ -60934,8 +60975,7 @@
 		<ToHitBonus>-5</ToHitBonus>
 		<MagSizeBonus>74</MagSizeBonus>
 		<PercentReadyTimeAPReduction>-10</PercentReadyTimeAPReduction>
-		<PercentReloadTimeAPReduction>-30</PercentReloadTimeAPReduction>
-		<PercentAPReduction>-10</PercentAPReduction>
+		<PercentReloadTimeAPReduction>-50</PercentReloadTimeAPReduction>
 		<RecoilModifierY>-3</RecoilModifierY>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 <!--        <overheatJamThresholdModificator>-25.0</overheatJamThresholdModificator>	-->
@@ -61448,8 +61488,7 @@
 		<ToHitBonus>-5</ToHitBonus>
 		<MagSizeBonus>70</MagSizeBonus>
 		<PercentReadyTimeAPReduction>-10</PercentReadyTimeAPReduction>
-		<PercentReloadTimeAPReduction>-30</PercentReloadTimeAPReduction>
-		<PercentAPReduction>-10</PercentAPReduction>
+		<PercentReloadTimeAPReduction>-50</PercentReloadTimeAPReduction>
 		<RecoilModifierY>-2</RecoilModifierY>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 <!--        <overheatJamThresholdModificator>-25.0</overheatJamThresholdModificator>	-->
@@ -63308,7 +63347,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>94</ItemSize>
 		<usPrice>175</usPrice>
-		<ubCoolness>7</ubCoolness>
+		<ubCoolness>5</ubCoolness>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -63374,7 +63413,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>94</ItemSize>
 		<usPrice>250</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<ubCoolness>3</ubCoolness>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -63407,7 +63446,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>94</ItemSize>
 		<usPrice>100</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<ubCoolness>4</ubCoolness>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -63440,7 +63479,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>94</ItemSize>
 		<usPrice>400</usPrice>
-		<ubCoolness>7</ubCoolness>
+		<ubCoolness>4</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<BR_NewInventory>2</BR_NewInventory>
@@ -64921,8 +64960,9 @@
 		<Attachment>1</Attachment>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<ToHitBonus>-20</ToHitBonus>	
-		<APBonus>-9</APBonus>				
+		<ToHitBonus>-10</ToHitBonus>
+		<APBonus>-4</APBonus>
+		<PercentTunnelVision>60</PercentTunnelVision>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>-20</PercentBase>
@@ -65201,7 +65241,7 @@
 		<usPrice>1400</usPrice>
 		<ubCoolness>0</ubCoolness>
 		<bReliability>1</bReliability>
-		<bRepairEase>-2</bRepairEase>
+		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -65231,7 +65271,7 @@
 		<usPrice>1600</usPrice>
 		<ubCoolness>0</ubCoolness>
 		<bReliability>1</bReliability>
-		<bRepairEase>-1</bRepairEase>
+		<bRepairEase>-6</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -65959,8 +65999,8 @@
         	<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<Electronic>1</Electronic>
-		<BR_NewInventory>2</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_NewInventory>1</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<DefaultAttachment>1698</DefaultAttachment>
 		<NeedsBatteries>1</NeedsBatteries>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65999,32 +66039,32 @@
 		<uiIndex>2306</uiIndex>
 		<szItemName>Ballistic Goggles</szItemName>
 		<szLongItemName>Ballistic Goggles</szLongItemName>
-		<szItemDesc>These goggles offer more protection than simple sun glases.</szItemDesc>
+		<szItemDesc>These goggles offer protection for eyes.</szItemDesc>
 		<szBRName>Ballistic Goggles</szBRName>
-		<szBRDesc>These goggles offer more protection than simple sun glases.</szBRDesc>
+		<szBRDesc>These goggles offer protection for eyes.</szBRDesc>
 		<usItemClass>32768</usItemClass>
 		<nasAttachmentClass>16777216</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<AttachmentPoint>36028797018963968</AttachmentPoint>
-		<AttachToPointAPCost>20</AttachToPointAPCost>				
+		<AttachToPointAPCost>20</AttachToPointAPCost>
+		<ItemFlag>536870912</ItemFlag>		<!-- protects eyes from fragments -->
 		<ubGraphicType>7</ubGraphicType>
 		<ubGraphicNum>43</ubGraphicNum>
 		<ubWeight>2</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>64</ItemSize>
 		<usPrice>250</usPrice>
-		<ubCoolness>6</ubCoolness>
+		<ubCoolness>4</ubCoolness>
 		<bRepairEase>3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Attachment>1</Attachment>
-		<BR_NewInventory>5</BR_NewInventory>
+		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<APBonus>2</APBonus>		
-		<NightVisionRangeBonus>-5</NightVisionRangeBonus>
-		<DayVisionRangeBonus>5</DayVisionRangeBonus>
-		<CaveVisionRangeBonus>-20</CaveVisionRangeBonus>
-		<BrightLightVisionRangeBonus>10</BrightLightVisionRangeBonus>
+		<NightVisionRangeBonus>0</NightVisionRangeBonus>
+		<DayVisionRangeBonus>0</DayVisionRangeBonus>
+		<CaveVisionRangeBonus>0</CaveVisionRangeBonus>
+		<BrightLightVisionRangeBonus>0</BrightLightVisionRangeBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS />
@@ -66705,7 +66745,7 @@
 		<NotInEditor>1</NotInEditor>
 		<DefaultUndroppable>1</DefaultUndroppable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<buddyitem>2339</buddyitem>		
+		<buddyitem>2339</buddyitem>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -66726,7 +66766,7 @@
 		<NotBuyable>1</NotBuyable>
 		<NotInEditor>1</NotInEditor>
 		<DefaultUndroppable>1</DefaultUndroppable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>		
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -69121,7 +69161,7 @@
 		<ubGraphicType>4</ubGraphicType>
 		<ubGraphicNum>20</ubGraphicNum>
 		<ubWeight>29</ubWeight>
-		<ItemSize>11</ItemSize>
+		<ItemSize>12</ItemSize>
 		<usPrice>1050</usPrice>
 		<ubCoolness>3</ubCoolness>
 		<bReliability>1</bReliability>
@@ -70740,7 +70780,7 @@
 		<ubWeight>31</ubWeight>
 		<ItemSize>18</ItemSize>
 		<usPrice>1690</usPrice>
-		<ubCoolness>4</ubCoolness>
+		<ubCoolness>5</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -70784,7 +70824,7 @@
 		<ubWeight>31</ubWeight>
 		<ItemSize>16</ItemSize>
 		<usPrice>1690</usPrice>
-		<ubCoolness>4</ubCoolness>
+		<ubCoolness>5</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -70877,7 +70917,7 @@
 		<ubWeight>27</ubWeight>
 		<ItemSize>16</ItemSize>
 		<usPrice>1721</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<ubCoolness>4</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<WaterDamages>1</WaterDamages>
@@ -71072,8 +71112,6 @@
 		<TwoHanded>1</TwoHanded>
 		<NotBuyable>1</NotBuyable>
 		<BR_ROF>620</BR_ROF>
-		<ToHitBonus>20</ToHitBonus>
-		<BestLaserRange>110</BestLaserRange>
 		<DefaultAttachment>2103</DefaultAttachment>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
@@ -75271,7 +75309,7 @@
 		<TwoHanded>1</TwoHanded>
 		<NotBuyable>1</NotBuyable>
 		<BR_ROF>800</BR_ROF>
-		<PercentNoiseReduction>85</PercentNoiseReduction>
+		<PercentNoiseReduction>90</PercentNoiseReduction>
 		<HideMuzzleFlash>1</HideMuzzleFlash>			
 		<DefaultAttachment>2102</DefaultAttachment>	
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>

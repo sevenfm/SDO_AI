@@ -19,7 +19,7 @@
 	<BACKGROUND>
 		<uiIndex>2</uiIndex>
 		<szName>Охотник на крупную дичь</szName>
-		<szShortName>Охотник на кр. дичь</szShortName>
+		<szShortName>Охотник</szShortName>
 		<szDescription>Путешествовать по диким землям, искать удивительные виды животных
 и УБИВАТЬ ИХ ВСЕХ.</szDescription>
 	</BACKGROUND>
@@ -59,7 +59,7 @@
 	<BACKGROUND>
 		<uiIndex>7</uiIndex>
 		<szName>Майор Красной армии</szName>
-		<szShortName>Майор Красной армии</szShortName>
+		<szShortName>Майор КА</szShortName>
 		<szDescription>Программа тренировок Ивана - это сущий кошмар, но рано или
 поздно она окупится сполна.</szDescription>
 	</BACKGROUND>
@@ -96,7 +96,7 @@
 	<BACKGROUND>
 		<uiIndex>12</uiIndex>
 		<szName>Наёмный убийца</szName>
-		<szShortName>Наёмный убийца</szShortName>
+		<szShortName>Киллер</szShortName>
 		<szDescription>Профессиональных убийц, очевидно, нанимают для убийств, что может не
 понравиться более идеалистически настроенным членам команды.</szDescription>
 	</BACKGROUND>
@@ -207,8 +207,8 @@
 	<!-- Static -->
 	<BACKGROUND>
 		<uiIndex>26</uiIndex>
-		<szName>Закулисный работник</szName>
-		<szShortName>Закулисный работник</szShortName>
+		<szName>Мастер по эффектам</szName>
+		<szShortName>Мастер по эффектам</szShortName>
 		<szDescription>Звуки взрывов, салюты, крики людей - разве не странно, что сцена очень похожа
 на поле боя?</szDescription>
 	</BACKGROUND>
@@ -601,7 +601,7 @@
 	<!-- Carmen -->
 	<BACKGROUND>
 		<uiIndex>78</uiIndex>
-		<szName>Охотник за наградами</szName>
+		<szName>Охотник за головами</szName>
 		<szShortName>Охотник за наградами</szShortName>
 		<szDescription>Not needed!</szDescription>
 	</BACKGROUND> 
@@ -735,7 +735,7 @@
 	<BACKGROUND>
 		<uiIndex>96</uiIndex>
 		<szName>Охотник на крупную дичь</szName>
-		<szShortName>Охотник на кр. дичь</szShortName>
+		<szShortName>Охотник</szShortName>
 		<szDescription>Путешествовать по диким землям, искать удивительные виды животных
 и УБИВАТЬ ИХ ВСЕХ.</szDescription>
 	</BACKGROUND>
@@ -1334,7 +1334,7 @@
 		<szName>Артистка цирка</szName>
 		<szShortName>Артистка цирка</szShortName>
 		<szDescription>Будем надеяться, что ты будешь так же хорошо уворачиваться от пуль,
-как уворачивалась от пуль, привязанная к доске.</szDescription>
+как уворачивалась от ножей, будучи привязанной к доске.</szDescription>
 	</BACKGROUND>
 	<!-- Rudolf -->
 	<BACKGROUND>
@@ -2037,7 +2037,7 @@
   <BACKGROUND>
     <uiIndex>271</uiIndex>
     <szName>Наёмный убийца</szName>
-    <szShortName>Наёмный убийца</szShortName>
+    <szShortName>Киллер</szShortName>
     <szDescription>Профессиональных убийц, очевидно, нанимают для убийств, что может не
 понравиться более идеалистически настроенным членам команды.</szDescription>
   </BACKGROUND>
@@ -2198,8 +2198,8 @@
  </BACKGROUND>
  <BACKGROUND>
    <uiIndex>295</uiIndex>
-   <szName>Закулисный работник</szName>
-   <szShortName>Закулисный работник</szShortName>
+   <szName>Мастер по эффектам</szName>
+   <szShortName>Мастер по эффектам</szShortName>
    <szDescription>Звуки взрывов, салюты, крики людей - разве не странно,
 что сцена очень похожа на поле боя?</szDescription>
   </BACKGROUND>
@@ -2268,7 +2268,7 @@
   <BACKGROUND>
    <uiIndex>305</uiIndex>
    <szName>Любитель подглядывать</szName>
-   <szShortName>Подсматривающий</szShortName>
+   <szShortName>Вуайерист</szShortName>
    <szDescription>Зачем это все еще нужно? Чувак, зайди в интернет...</szDescription>
   </BACKGROUND>
   <BACKGROUND>
@@ -2322,7 +2322,7 @@
   <BACKGROUND>
    <uiIndex>313</uiIndex>
    <szName>Охотник на крупную дичь</szName>
-   <szShortName>Охотник на кр. дичь</szShortName>
+   <szShortName>Охотник</szShortName>
    <szDescription>Путешествовать по диким землям, искать удивительные виды животных
 и УБИВАТЬ ИХ ВСЕХ.</szDescription>
   </BACKGROUND> 

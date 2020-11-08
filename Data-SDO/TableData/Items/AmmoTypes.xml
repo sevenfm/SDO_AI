@@ -368,7 +368,7 @@
 		<temperatureModificator>0.0</temperatureModificator>
 		<PoisonPercentage>0</PoisonPercentage>
 		<dirtModificator>0.0</dirtModificator>
-		<ammoflag>4</ammoflag>
+		<ammoflag>0</ammoflag>
 	</AMMOTYPE>
 	<AMMOTYPE>
 		<uiIndex>10</uiIndex>
@@ -1700,7 +1700,7 @@
 		<temperatureModificator>0.0</temperatureModificator>
 		<PoisonPercentage>0</PoisonPercentage>
 		<dirtModificator>0.0</dirtModificator>
-		<ammoflag>0</ammoflag>
+		<ammoflag>16</ammoflag>
 	</AMMOTYPE>
 	<AMMOTYPE>
 		<uiIndex>46</uiIndex>
@@ -1811,7 +1811,7 @@
 		<temperatureModificator>0.0</temperatureModificator>
 		<PoisonPercentage>0</PoisonPercentage>
 		<dirtModificator>0.0</dirtModificator>
-		<ammoflag>4</ammoflag>
+		<ammoflag>0</ammoflag>
 	</AMMOTYPE>
 	<AMMOTYPE>
 		<uiIndex>49</uiIndex>
@@ -2403,7 +2403,7 @@
 		<temperatureModificator>0.0</temperatureModificator>
 		<PoisonPercentage>0</PoisonPercentage>
 		<dirtModificator>0.0</dirtModificator>
-		<ammoflag>0</ammoflag>
+		<ammoflag>0</ammoflag>		
 	</AMMOTYPE>
 	<AMMOTYPE>
 		<uiIndex>65</uiIndex>
@@ -2566,15 +2566,16 @@
 		<armourImpactReductionDivisor>7</armourImpactReductionDivisor>
 		<beforeArmourDamageMultiplier>1</beforeArmourDamageMultiplier>
 		<beforeArmourDamageDivisor>1</beforeArmourDamageDivisor>
-		<afterArmourDamageMultiplier>7</afterArmourDamageMultiplier>
-		<afterArmourDamageDivisor>5</afterArmourDamageDivisor>
+		<afterArmourDamageMultiplier>1</afterArmourDamageMultiplier>
+		<afterArmourDamageDivisor>2</afterArmourDamageDivisor>
 		<zeroMinimumDamage>0</zeroMinimumDamage>
 		<canGoThrough>0</canGoThrough>
 		<standardIssue>0</standardIssue>
-		<numberOfBullets>1</numberOfBullets>
-		<multipleBulletDamageMultiplier>1</multipleBulletDamageMultiplier>
-		<multipleBulletDamageDivisor>1</multipleBulletDamageDivisor>
-		<highExplosive>2338</highExplosive>
+		<numberOfBullets>9</numberOfBullets>
+		<multipleBulletDamageMultiplier>4</multipleBulletDamageMultiplier>
+		<multipleBulletDamageDivisor>25</multipleBulletDamageDivisor>
+<!--	<highExplosive>2339</highExplosive>	-->
+		<highExplosive>0</highExplosive>
 		<explosionSize>2</explosionSize>
 		<antiTank>0</antiTank>
 		<dart>0</dart>
@@ -2584,7 +2585,7 @@
 		<ignoreArmour>1</ignoreArmour>
 		<lockBustingPower>0</lockBustingPower>
 		<tracerEffect>1</tracerEffect>
-		<spreadPattern />
+		<spreadPattern>BuckshotSpread</spreadPattern>
 		<temperatureModificator>0.5</temperatureModificator>
 		<PoisonPercentage>0</PoisonPercentage>
 		<dirtModificator>0.8</dirtModificator>
@@ -2736,6 +2737,6 @@
 		<temperatureModificator>0.0</temperatureModificator>
 		<PoisonPercentage>0</PoisonPercentage>
 		<dirtModificator>0.0</dirtModificator>
-		<ammoflag>4</ammoflag>
+		<ammoflag>0</ammoflag>
 	</AMMOTYPE>	
 </AMMOTYPELIST>
