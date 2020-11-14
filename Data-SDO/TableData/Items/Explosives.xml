@@ -575,7 +575,7 @@
 		<uiIndex>26</uiIndex>
 		<ubType>2</ubType>
 		<ubDamage>0</ubDamage>
-		<ubStunDamage>80</ubStunDamage>
+		<ubStunDamage>20</ubStunDamage>
 		<ubRadius>4</ubRadius>
 		<ubVolume>5</ubVolume>
 		<ubVolatility>0</ubVolatility>
@@ -616,7 +616,7 @@
 	<EXPLOSIVE>	<!-- Large Creature Gas -->
 		<uiIndex>28</uiIndex>
 		<ubType>7</ubType>
-		<ubDamage>8</ubDamage>
+		<ubDamage>5</ubDamage>
 		<ubStunDamage>0</ubStunDamage>
 		<ubRadius>3</ubRadius>
 		<ubVolume>5</ubVolume>
@@ -637,7 +637,7 @@
 	<EXPLOSIVE>	<!-- Very Small Creature Gas -->
 		<uiIndex>29</uiIndex>
 		<ubType>7</ubType>
-		<ubDamage>0</ubDamage>
+		<ubDamage>5</ubDamage>
 		<ubStunDamage>0</ubStunDamage>
 		<ubRadius>0</ubRadius>
 		<ubVolume>1</ubVolume>
@@ -679,8 +679,8 @@
 	<EXPLOSIVE>	<!-- 60mm Smoke Shell -->
 		<uiIndex>31</uiIndex>
 		<ubType>6</ubType>
-		<ubDamage>1</ubDamage>
-		<ubStunDamage>3</ubStunDamage>
+		<ubDamage>0</ubDamage>
+		<ubStunDamage>0</ubStunDamage>
 		<ubRadius>12</ubRadius>
 		<ubVolume>5</ubVolume>
 		<ubVolatility>0</ubVolatility>
@@ -700,8 +700,8 @@
 	<EXPLOSIVE>	<!-- 60mm Mustard Gas Shell -->
 		<uiIndex>32</uiIndex>
 		<ubType>3</ubType>
-		<ubDamage>25</ubDamage>
-		<ubStunDamage>50</ubStunDamage>
+		<ubDamage>15</ubDamage>
+		<ubStunDamage>40</ubStunDamage>
 		<ubRadius>12</ubRadius>
 		<ubVolume>5</ubVolume>
 		<ubVolatility>0</ubVolatility>
@@ -743,8 +743,8 @@
 	<EXPLOSIVE>	<!-- Shotgun Incendiary (flame)-->
 		<uiIndex>34</uiIndex>
 		<ubType>8</ubType>
-		<ubDamage>50</ubDamage>
-		<ubStunDamage>0</ubStunDamage>
+		<ubDamage>20</ubDamage>
+		<ubStunDamage>20</ubStunDamage>
 		<ubRadius>0</ubRadius>
 		<ubVolume>15</ubVolume>
 		<ubVolatility>1</ubVolatility>
@@ -807,7 +807,7 @@
 		<uiIndex>37</uiIndex>
 		<ubType>2</ubType>
 		<ubDamage>0</ubDamage>
-		<ubStunDamage>40</ubStunDamage>
+		<ubStunDamage>20</ubStunDamage>
 		<ubRadius>4</ubRadius>
 		<ubVolume>0</ubVolume>
 		<ubVolatility>0</ubVolatility>
@@ -954,8 +954,8 @@
 	<EXPLOSIVE>	<!-- 25mm Napalm -->
 		<uiIndex>44</uiIndex>
 		<ubType>8</ubType>
-		<ubDamage>35</ubDamage>
-		<ubStunDamage>35</ubStunDamage>
+		<ubDamage>20</ubDamage>
+		<ubStunDamage>20</ubStunDamage>
 		<ubRadius>3</ubRadius>
 		<ubVolume>50</ubVolume>
 		<ubVolatility>2</ubVolatility>
@@ -1500,7 +1500,7 @@
 	<EXPLOSIVE>	<!--  -->
 		<uiIndex>70</uiIndex>
 		<ubType>8</ubType>
-		<ubDamage>30</ubDamage>
+		<ubDamage>20</ubDamage>
 		<ubStunDamage>20</ubStunDamage>
 		<ubRadius>3</ubRadius>
 		<ubVolume>75</ubVolume>
@@ -1521,8 +1521,8 @@
 	<EXPLOSIVE>	<!--  -->
 		<uiIndex>71</uiIndex>
 		<ubType>8</ubType>
-		<ubDamage>35</ubDamage>
-		<ubStunDamage>25</ubStunDamage>
+		<ubDamage>20</ubDamage>
+		<ubStunDamage>20</ubStunDamage>
 		<ubRadius>4</ubRadius>
 		<ubVolume>75</ubVolume>
 		<ubVolatility>2</ubVolatility>
@@ -1542,8 +1542,8 @@
 	<EXPLOSIVE>	<!-- 40mm Napalm -->
 		<uiIndex>72</uiIndex>
 		<ubType>8</ubType>
-		<ubDamage>35</ubDamage>
-		<ubStunDamage>35</ubStunDamage>
+		<ubDamage>20</ubDamage>
+		<ubStunDamage>20</ubStunDamage>
 		<ubRadius>6</ubRadius>
 		<ubVolume>75</ubVolume>
 		<ubVolatility>2</ubVolatility>
@@ -1563,8 +1563,8 @@
 	<EXPLOSIVE>	<!-- 40mm Napalm Cylinder -->
 		<uiIndex>73</uiIndex>
 		<ubType>8</ubType>
-		<ubDamage>40</ubDamage>
-		<ubStunDamage>40</ubStunDamage>
+		<ubDamage>20</ubDamage>
+		<ubStunDamage>20</ubStunDamage>
 		<ubRadius>6</ubRadius>
 		<ubVolume>75</ubVolume>
 		<ubVolatility>2</ubVolatility>
@@ -1584,8 +1584,8 @@
 	<EXPLOSIVE>	<!-- 40mm Metal Storm Napalm -->
 		<uiIndex>74</uiIndex>
 		<ubType>8</ubType>
-		<ubDamage>40</ubDamage>
-		<ubStunDamage>40</ubStunDamage>
+		<ubDamage>20</ubDamage>
+		<ubStunDamage>20</ubStunDamage>
 		<ubRadius>6</ubRadius>
 		<ubVolume>75</ubVolume>
 		<ubVolatility>2</ubVolatility>
@@ -1836,7 +1836,7 @@
 	<EXPLOSIVE>	<!-- Tripwire -->
 		<uiIndex>86</uiIndex>
 		<ubType>7</ubType>
-		<ubDamage>0</ubDamage>
+		<ubDamage>5</ubDamage>
 		<ubStunDamage>0</ubStunDamage>
 		<ubRadius>0</ubRadius>
 		<ubVolume>0</ubVolume>
@@ -2067,8 +2067,8 @@
 	<EXPLOSIVE>	<!-- GAS_EXPLOSION -->
 		<uiIndex>97</uiIndex>
 		<ubType>8</ubType>
-		<ubDamage>40</ubDamage>
-		<ubStunDamage>30</ubStunDamage>
+		<ubDamage>20</ubDamage>
+		<ubStunDamage>20</ubStunDamage>
 		<ubRadius>5</ubRadius>
 		<ubVolume>15</ubVolume>
 		<ubVolatility>1</ubVolatility>
@@ -2361,8 +2361,8 @@
 	<EXPLOSIVE>	<!-- RPO-Z Incendiary Rocket -->
 		<uiIndex>111</uiIndex>
 		<ubType>8</ubType>
-		<ubDamage>35</ubDamage>
-		<ubStunDamage>35</ubStunDamage>
+		<ubDamage>20</ubDamage>
+		<ubStunDamage>20</ubStunDamage>
 		<ubRadius>5</ubRadius>
 		<ubVolume>100</ubVolume>
 		<ubVolatility>3</ubVolatility>
@@ -2383,7 +2383,7 @@
 		<uiIndex>112</uiIndex>
 		<ubType>6</ubType>
 		<ubDamage>0</ubDamage>
-		<ubStunDamage>25</ubStunDamage>
+		<ubStunDamage>0</ubStunDamage>
 		<ubRadius>14</ubRadius>
 		<ubVolume>50</ubVolume>
 		<ubVolatility>0</ubVolatility>
