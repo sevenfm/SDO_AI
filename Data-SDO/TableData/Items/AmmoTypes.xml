@@ -183,7 +183,7 @@
 		<temperatureModificator>0.0</temperatureModificator>
 		<PoisonPercentage>0</PoisonPercentage>
 		<dirtModificator>0.0</dirtModificator>
-		<ammoflag>0</ammoflag>
+		<ammoflag>8</ammoflag>
 	</AMMOTYPE>
 	<AMMOTYPE>
 		<uiIndex>5</uiIndex>
@@ -220,7 +220,7 @@
 		<temperatureModificator>0.03</temperatureModificator>
 		<PoisonPercentage>0</PoisonPercentage>
 		<dirtModificator>-0.25</dirtModificator>
-		<ammoflag>0</ammoflag>
+		<ammoflag>8</ammoflag>
 	</AMMOTYPE>
 	<AMMOTYPE>
 		<uiIndex>6</uiIndex>
@@ -960,7 +960,7 @@
 		<temperatureModificator>0.0</temperatureModificator>
 		<PoisonPercentage>0</PoisonPercentage>
 		<dirtModificator>0.0</dirtModificator>
-		<ammoflag>0</ammoflag>
+		<ammoflag>8</ammoflag>
 	</AMMOTYPE>
 	<AMMOTYPE>
 		<uiIndex>26</uiIndex>
@@ -1404,7 +1404,7 @@
 		<temperatureModificator>0.0</temperatureModificator>
 		<PoisonPercentage>0</PoisonPercentage>
 		<dirtModificator>0.0</dirtModificator>
-		<ammoflag>0</ammoflag>
+		<ammoflag>8</ammoflag>
 	</AMMOTYPE>
 	<AMMOTYPE>
 		<uiIndex>38</uiIndex>
@@ -2551,7 +2551,7 @@
 		<temperatureModificator>0.15</temperatureModificator>
 		<PoisonPercentage>0</PoisonPercentage>
 		<dirtModificator>0.2</dirtModificator>
-		<ammoflag>0</ammoflag>
+		<ammoflag>8</ammoflag>
 	</AMMOTYPE>
 	<AMMOTYPE>
 		<uiIndex>69</uiIndex>
@@ -2576,7 +2576,7 @@
 		<multipleBulletDamageDivisor>25</multipleBulletDamageDivisor>
 <!--	<highExplosive>2339</highExplosive>	-->
 		<highExplosive>0</highExplosive>
-		<explosionSize>2</explosionSize>
+		<explosionSize>0</explosionSize>
 		<antiTank>0</antiTank>
 		<dart>0</dart>
 		<knife>0</knife>
@@ -2589,6 +2589,7 @@
 		<temperatureModificator>0.5</temperatureModificator>
 		<PoisonPercentage>0</PoisonPercentage>
 		<dirtModificator>0.8</dirtModificator>
+		<shotAnimation>TILECACHE\MINIBOOM.sti</shotAnimation>
 		<ammoflag>0</ammoflag>
 	</AMMOTYPE>
 	<AMMOTYPE>

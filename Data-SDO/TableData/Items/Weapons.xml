@@ -13726,7 +13726,7 @@
 		<ubImpact>4</ubImpact>
 		<bAccuracy>0</bAccuracy>
 		<usReloadDelay>200</usReloadDelay>
-		<ubAttackVolume>12</ubAttackVolume>
+		<ubAttackVolume>8</ubAttackVolume>
 		<ubHitVolume>5</ubHitVolume>
 		<MaxDistForMessyDeath>7</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
@@ -13749,7 +13749,7 @@
 		<usRange>20</usRange>
 		<usReloadDelay>200</usReloadDelay>
 		<BurstAniDelay>100</BurstAniDelay>
-		<ubAttackVolume>5</ubAttackVolume>
+		<ubAttackVolume>3</ubAttackVolume>
 		<ubHitVolume>1</ubHitVolume>
 		<sSound>498</sSound>
 		<sReloadSound>497</sReloadSound>

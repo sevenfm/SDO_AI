@@ -6345,9 +6345,9 @@
 		<Attachment>1</Attachment>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<DayVisionRangeBonus>100</DayVisionRangeBonus>
-		<BrightLightVisionRangeBonus>100</BrightLightVisionRangeBonus>
-		<PercentTunnelVision>90</PercentTunnelVision>
+		<DayVisionRangeBonus>70</DayVisionRangeBonus>
+		<BrightLightVisionRangeBonus>60</BrightLightVisionRangeBonus>
+		<PercentTunnelVision>70</PercentTunnelVision>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<usSpotting>50</usSpotting>
 		<STAND_MODIFIERS />
@@ -6381,9 +6381,9 @@
 		<Attachment>1</Attachment>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<DayVisionRangeBonus>140</DayVisionRangeBonus>
-		<BrightLightVisionRangeBonus>140</BrightLightVisionRangeBonus>
-		<PercentTunnelVision>60</PercentTunnelVision>
+		<DayVisionRangeBonus>100</DayVisionRangeBonus>
+		<BrightLightVisionRangeBonus>90</BrightLightVisionRangeBonus>
+		<PercentTunnelVision>90</PercentTunnelVision>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<usSpotting>70</usSpotting>
 		<STAND_MODIFIERS />
