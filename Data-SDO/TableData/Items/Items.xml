@@ -33086,6 +33086,7 @@
 		<usPrice>1</usPrice>
 		<ubCoolness>1</ubCoolness>
 		<Unaerodynamic>1</Unaerodynamic>
+		<FirstAidKit>1</FirstAidKit>
 		<PercentStatusDrainReduction>-700</PercentStatusDrainReduction>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
