@@ -30420,16 +30420,13 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>939</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Nothing</szLongItemName>
-		<szItemDesc>Index 939</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
+		<szItemName>FLARE_ANIMATION</szItemName>
+		<szLongItemName>FLARE_ANIMATION</szLongItemName>
+		<szBRName>FLARE_ANIMATION</szBRName>
+		<usItemClass>512</usItemClass>
+		<ubClassIndex>118</ubClassIndex>
 		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -38771,6 +38768,7 @@
 		<TripWireActivation>1</TripWireActivation>
 		<BR_NewInventory>3</BR_NewInventory>
 		<Flare>1</Flare>
+		<buddyitem>939</buddyitem>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS />
