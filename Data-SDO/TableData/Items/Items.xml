@@ -24,7 +24,7 @@
 		<AttachmentPoint>0</AttachmentPoint>
 		<AttachToPointAPCost>0</AttachToPointAPCost>
 		<ubClassIndex>0</ubClassIndex>
-		<ItemFlag>0</ItemFlag>		
+		<ItemFlag>0</ItemFlag>
 		<ubCursor>2</ubCursor>
 		<bSoundType>0</bSoundType>
 		<ubGraphicType>0</ubGraphicType>
@@ -183,7 +183,7 @@
 		<ItemChoiceTimeSetting>0</ItemChoiceTimeSetting>
 		<buddyitem>0</buddyitem>
 		<SleepModifier>0</SleepModifier>	
-		<usSpotting>0</usSpotting>	
+		<usSpotting>0</usSpotting>
 		<STAND_MODIFIERS>
 			<FlatBase>0</FlatBase>
 			<PercentBase>0</PercentBase>
@@ -244,7 +244,7 @@
 		<bRepairEase>3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -286,7 +286,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -329,7 +329,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -370,7 +370,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -414,7 +414,7 @@
 		<bRepairEase>4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -498,7 +498,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -538,7 +538,7 @@
 		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -559,7 +559,7 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>9</uiIndex>
-		<szItemName>MP5K</szItemName>
+		<szItemName>MP5K )-|</szItemName>
 		<szLongItemName>HK MP5K )-|</szLongItemName>
 		<szItemDesc>This German sub-machine gun is the must-have weapon for Die Hard terrorists and two-bit South American drug lords.</szItemDesc>
 		<szBRName>HK MP5K</szBRName>
@@ -579,7 +579,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -601,7 +601,7 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>10</uiIndex>
-		<szItemName>MAC-10</szItemName>
+		<szItemName>MAC-10 )-|</szItemName>
 		<szLongItemName>Ingram M10 )-|</szLongItemName>
 		<szItemDesc>The American Uzi. Born in the days of disco, this weapon has been very popular in the land of pink flamingos and snow.</szItemDesc>
 		<szBRName>Ingram M10</szBRName>
@@ -620,7 +620,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -665,7 +665,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -707,7 +707,7 @@
 		<ubCoolness>7</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -756,7 +756,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -764,7 +764,7 @@
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>750</BR_ROF>
-		<DefaultAttachment>2103</DefaultAttachment>	
+		<DefaultAttachment>2099</DefaultAttachment>	
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>8</DamageChance>
 		<DirtIncreaseFactor>60.0</DirtIncreaseFactor>
@@ -842,7 +842,7 @@
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -894,7 +894,7 @@
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -938,7 +938,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -977,7 +977,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -1015,7 +1015,7 @@
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -1058,7 +1058,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -1109,7 +1109,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -1152,7 +1152,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -1191,7 +1191,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -1240,7 +1240,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -1367,7 +1367,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -1408,7 +1408,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -1452,7 +1452,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -1494,7 +1494,7 @@
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -1539,7 +1539,7 @@
 		<bRepairEase>3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -1582,7 +1582,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -1620,7 +1620,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -1667,7 +1667,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -1752,7 +1752,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -1799,7 +1799,6 @@
 		<ubCoolness>2</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>0</Repairable>
-		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -1839,7 +1838,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -1896,7 +1895,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -2195,7 +2194,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -2280,7 +2279,6 @@
 		<bRepairEase>3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>0</Repairable>
-		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -2360,7 +2358,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -2490,7 +2488,7 @@
 		<bRepairEase>3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -2530,7 +2528,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -2675,7 +2673,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -2714,7 +2712,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>		
@@ -2757,7 +2755,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -2797,7 +2795,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -4687,6 +4685,7 @@
 		<Metal>1</Metal>
 		<NotBuyable>1</NotBuyable>
 		<Flare>1</Flare>
+		<buddyitem>939</buddyitem>
 		<HiddenAddon>1</HiddenAddon>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -6250,7 +6249,7 @@
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>-3</AimBonus>
-		<UrbanCamoBonus>30</UrbanCamoBonus>
+		<UrbanCamoBonus>24</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -6280,7 +6279,7 @@
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
 		<AimBonus>-3</AimBonus>
-		<UrbanCamoBonus>30</UrbanCamoBonus>
+		<UrbanCamoBonus>24</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -6310,7 +6309,7 @@
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
 		<AimBonus>-2</AimBonus>
-		<UrbanCamoBonus>30</UrbanCamoBonus>
+		<UrbanCamoBonus>24</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -6337,7 +6336,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>		
@@ -6345,8 +6344,8 @@
 		<Attachment>1</Attachment>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<DayVisionRangeBonus>70</DayVisionRangeBonus>
-		<BrightLightVisionRangeBonus>60</BrightLightVisionRangeBonus>
+		<DayVisionRangeBonus>150</DayVisionRangeBonus>
+		<BrightLightVisionRangeBonus>150</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>70</PercentTunnelVision>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<usSpotting>50</usSpotting>
@@ -6381,8 +6380,8 @@
 		<Attachment>1</Attachment>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<DayVisionRangeBonus>100</DayVisionRangeBonus>
-		<BrightLightVisionRangeBonus>90</BrightLightVisionRangeBonus>
+		<DayVisionRangeBonus>200</DayVisionRangeBonus>
+		<BrightLightVisionRangeBonus>200</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>90</PercentTunnelVision>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<usSpotting>70</usSpotting>
@@ -6635,7 +6634,7 @@
 		<ToHitBonus>-9</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>
-		<usSpotting>35</usSpotting>			
+		<usSpotting>0</usSpotting>			
 		<STAND_MODIFIERS>		
 			<PercentHandling>110</PercentHandling>
 			<PercentTargetTrackingSpeed>-20</PercentTargetTrackingSpeed>
@@ -8069,7 +8068,8 @@
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>131072</usItemClass>
 		<nasLayoutClass>16</nasLayoutClass>
-		<ubClassIndex>87</ubClassIndex>		
+		<ubClassIndex>88</ubClassIndex>		
+		<ItemFlag>16384</ItemFlag>
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>9</ubGraphicNum>
 		<ubWeight>35</ubWeight>
@@ -8430,9 +8430,9 @@
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>5</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>		
-		<CamoBonus>1</CamoBonus>
-		<UrbanCamoBonus>2</UrbanCamoBonus>
-		<DesertCamoBonus>1</DesertCamoBonus>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>4</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
 		<StealthBonus>15</StealthBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
@@ -8464,7 +8464,7 @@
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<CamoBonus>15</CamoBonus>
+		<CamoBonus>14</CamoBonus>
 		<DesertCamoBonus>10</DesertCamoBonus>		
 		<StealthBonus>-5</StealthBonus>	
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -8566,9 +8566,9 @@
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<CamoBonus>3</CamoBonus>
-		<DesertCamoBonus>2</DesertCamoBonus>
-		<StealthBonus>10</StealthBonus>	
+		<CamoBonus>4</CamoBonus>
+		<DesertCamoBonus>3</DesertCamoBonus>
+		<StealthBonus>0</StealthBonus>	
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -8805,8 +8805,8 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>-1</AimBonus>
 		<DefaultAttachment>2306</DefaultAttachment>		
-		<UrbanCamoBonus>2</UrbanCamoBonus>
-		<StealthBonus>5</StealthBonus>	
+		<UrbanCamoBonus>5</UrbanCamoBonus>
+		<StealthBonus>0</StealthBonus>	
 		<HearingRangeBonus>-2</HearingRangeBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
@@ -8839,8 +8839,8 @@
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<UrbanCamoBonus>15</UrbanCamoBonus>
-		<StealthBonus>15</StealthBonus>
+		<UrbanCamoBonus>45</UrbanCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -8875,7 +8875,7 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>-2</AimBonus>
 		<UrbanCamoBonus>17</UrbanCamoBonus>
-		<StealthBonus>17</StealthBonus>	
+		<StealthBonus>0</StealthBonus>	
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -8929,7 +8929,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -8997,7 +8997,6 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>0</Repairable>
-		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -9034,7 +9033,6 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>0</Repairable>
-		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -9070,7 +9068,6 @@
 		<bRepairEase>4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>0</Repairable>
-		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -9324,7 +9321,7 @@
 		<ubCoolness>4</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<NotBuyable>1</NotBuyable>
@@ -9835,7 +9832,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -9879,7 +9876,7 @@
 		<ubCoolness>7</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -9969,7 +9966,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -10012,7 +10009,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -10054,7 +10051,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -10098,7 +10095,7 @@
 		<bReliability>2</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -10140,7 +10137,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -10181,7 +10178,7 @@
 		<bReliability>3</bReliability>		
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -10223,7 +10220,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -10307,7 +10304,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -10349,7 +10346,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -10436,7 +10433,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -10483,7 +10480,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -10525,7 +10522,7 @@
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -10613,7 +10610,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -10655,7 +10652,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -10700,7 +10697,7 @@
 		<ubCoolness>7</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -11944,7 +11941,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -16896,7 +16893,6 @@
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>0</Repairable>
-		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -16933,7 +16929,6 @@
 		<ubCoolness>2</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>0</Repairable>
-		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -17007,7 +17002,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -17041,7 +17036,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -17076,7 +17071,6 @@
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>0</Repairable>
-		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -17108,7 +17102,6 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>0</Repairable>
-		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -17139,7 +17132,6 @@
 		<bReliability>2</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>0</Repairable>
-		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -17175,7 +17167,7 @@
 		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -17301,7 +17293,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -17802,7 +17794,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -17848,7 +17840,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -17894,7 +17886,7 @@
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -17936,7 +17928,7 @@
 		<ubCoolness>7</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -17976,7 +17968,7 @@
 		<ubCoolness>10</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18021,7 +18013,7 @@
 		<bReliability>2</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18062,7 +18054,7 @@
 		<bReliability>2</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18104,7 +18096,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18149,7 +18141,7 @@
 		<bReliability>2</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18187,7 +18179,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18267,7 +18259,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18311,7 +18303,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18356,7 +18348,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18395,7 +18387,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18434,7 +18426,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18477,7 +18469,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18518,7 +18510,7 @@
 		<bReliability>-1</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18561,7 +18553,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18600,7 +18592,7 @@
 		<ubCoolness>2</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18641,7 +18633,7 @@
 		<bReliability>2</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18683,7 +18675,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18723,7 +18715,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18766,7 +18758,7 @@
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18810,7 +18802,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18848,7 +18840,7 @@
 		<ubCoolness>4</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18891,7 +18883,7 @@
 		<ubCoolness>4</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18933,7 +18925,7 @@
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -18975,7 +18967,7 @@
 		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -19018,7 +19010,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -19062,7 +19054,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -19108,7 +19100,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -19148,7 +19140,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -19190,7 +19182,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -19235,7 +19227,7 @@
 		<bReliability>1</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -19277,7 +19269,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -19323,7 +19315,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -19371,7 +19363,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -19413,7 +19405,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -19458,7 +19450,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -19498,7 +19490,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -19537,7 +19529,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -19580,7 +19572,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -19623,7 +19615,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -19667,7 +19659,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -19711,7 +19703,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -19799,7 +19791,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -19977,7 +19969,7 @@
 		<bReliability>2</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -20060,7 +20052,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -20144,7 +20136,7 @@
 		<ubCoolness>4</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -20188,7 +20180,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -20272,7 +20264,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -20312,7 +20304,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -20355,7 +20347,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -20400,7 +20392,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -20440,7 +20432,7 @@
 		<ubCoolness>3</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -20481,7 +20473,7 @@
 		<bRepairEase>3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -20524,7 +20516,7 @@
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -20567,7 +20559,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -20607,7 +20599,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -20652,7 +20644,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -20690,7 +20682,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -20728,7 +20720,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -20814,7 +20806,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -20859,7 +20851,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -20901,7 +20893,7 @@
 		<bRepairEase>3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -20942,7 +20934,7 @@
 		<bRepairEase>3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -20985,7 +20977,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -21024,7 +21016,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -21065,7 +21057,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -21103,7 +21095,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -21144,7 +21136,7 @@
 		<ubCoolness>2</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -21186,7 +21178,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -21194,7 +21186,7 @@
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>24</BR_ROF>
-		<DefaultAttachment>2087</DefaultAttachment>			
+		<DefaultAttachment>2087</DefaultAttachment>
 		<DefaultAttachment>2102</DefaultAttachment>			
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>5</DamageChance>
@@ -21228,7 +21220,7 @@
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -21268,7 +21260,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -21308,7 +21300,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -21352,7 +21344,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -21394,7 +21386,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -21436,7 +21428,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -21476,7 +21468,7 @@
 		<ubCoolness>3</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -21520,7 +21512,7 @@
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -21563,7 +21555,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -21734,7 +21726,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -21777,7 +21769,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -21816,7 +21808,7 @@
 		<bRepairEase>3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -21860,7 +21852,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -21901,7 +21893,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -21944,7 +21936,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -21988,7 +21980,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -22029,7 +22021,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -22072,7 +22064,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -22114,7 +22106,7 @@
 		<bReliability>2</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -22156,7 +22148,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -22198,7 +22190,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -22240,7 +22232,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -22283,7 +22275,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -22324,7 +22316,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -22365,7 +22357,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -22406,7 +22398,7 @@
 		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -22450,7 +22442,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -22503,7 +22495,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -22547,7 +22539,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -22585,7 +22577,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -22625,7 +22617,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -22669,7 +22661,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -22712,7 +22704,7 @@
 		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -22761,7 +22753,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -22799,7 +22791,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -22840,7 +22832,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -22922,7 +22914,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -22963,7 +22955,7 @@
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -23050,7 +23042,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -23095,7 +23087,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -23137,7 +23129,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -23180,7 +23172,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -23222,7 +23214,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -23267,7 +23259,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -23315,7 +23307,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -23359,7 +23351,7 @@
 		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -23659,7 +23651,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -23698,7 +23690,7 @@
 		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -23823,7 +23815,7 @@
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -23862,7 +23854,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -23904,7 +23896,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -23952,7 +23944,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -23994,7 +23986,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -24038,7 +24030,7 @@
 		<bReliability>-1</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -24079,7 +24071,7 @@
 		<bReliability>-1</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -24125,7 +24117,7 @@
 		<bReliability>-1</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -24170,7 +24162,7 @@
 		<bReliability>-1</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -24212,7 +24204,7 @@
 		<ubCoolness>2</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -24251,7 +24243,7 @@
 		<ubCoolness>3</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -24292,7 +24284,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -24334,7 +24326,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -24396,7 +24388,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -24481,7 +24473,7 @@
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -24521,7 +24513,7 @@
 		<ubCoolness>4</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -24562,7 +24554,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -24607,7 +24599,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -24649,7 +24641,7 @@
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -24688,7 +24680,7 @@
 		<ubCoolness>7</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -24725,7 +24717,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -24764,7 +24756,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -24805,7 +24797,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -24847,7 +24839,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -24892,7 +24884,7 @@
 		<bReliability>-1</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -24938,7 +24930,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -24985,7 +24977,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -25077,7 +25069,7 @@
 		<ubCoolness>4</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -25121,7 +25113,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -25166,7 +25158,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -25211,7 +25203,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<TwoHanded>1</TwoHanded>
@@ -25255,7 +25247,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -25298,7 +25290,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -25342,7 +25334,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -25387,7 +25379,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -25431,7 +25423,7 @@
 		<ubCoolness>3</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -25472,7 +25464,7 @@
 		<bReliability>2</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -25509,7 +25501,7 @@
 		<ubCoolness>10</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -25590,7 +25582,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -25751,7 +25743,7 @@
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<CamoBonus>11</CamoBonus>
+		<CamoBonus>0</CamoBonus>
 		<UrbanCamoBonus>14</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -25820,7 +25812,7 @@
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>-4</AimBonus>
-		<UrbanCamoBonus>6</UrbanCamoBonus>		
+		<UrbanCamoBonus>4</UrbanCamoBonus>		
 		<APBonus>-5</APBonus>		
 		<FlakJacket>1</FlakJacket>
 		<HearingRangeBonus>-10</HearingRangeBonus>
@@ -25858,7 +25850,7 @@
 		<Unaerodynamic>1</Unaerodynamic>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<UrbanCamoBonus>24</UrbanCamoBonus>		
+		<UrbanCamoBonus>12</UrbanCamoBonus>		
 		<APBonus>-8</APBonus>
 		<FlakJacket>1</FlakJacket>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -25893,7 +25885,7 @@
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>-10</AimBonus>
-		<UrbanCamoBonus>30</UrbanCamoBonus>		
+		<UrbanCamoBonus>15</UrbanCamoBonus>		
 		<APBonus>-12</APBonus>
 		<FlakJacket>1</FlakJacket>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -26176,7 +26168,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
-		<CamoBonus>11</CamoBonus>
+		<CamoBonus>0</CamoBonus>
 		<UrbanCamoBonus>14</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -26334,6 +26326,11 @@
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
 		<AimBonus>-1</AimBonus>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>5</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentCap>-2</PercentCap>
@@ -26363,6 +26360,11 @@
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
 		<APBonus>-4</APBonus>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>14</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -26390,6 +26392,11 @@
 		<NotBuyable>1</NotBuyable>
 		<AimBonus>-2</AimBonus>
 		<APBonus>-2</APBonus>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>17</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>-8</PercentBase>
@@ -26553,7 +26560,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
-		<CamoBonus>11</CamoBonus>
+		<CamoBonus>0</CamoBonus>
 		<UrbanCamoBonus>14</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -26713,6 +26720,11 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>5</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -26739,6 +26751,11 @@
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
 		<APBonus>-3</APBonus>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>14</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -26766,6 +26783,11 @@
 		<NotBuyable>1</NotBuyable>
 		<AimBonus>-1</AimBonus>
 		<APBonus>-1</APBonus>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>17</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>-5</PercentBase>
@@ -28588,7 +28610,7 @@
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -28671,7 +28693,7 @@
 		<bReliability>2</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -28712,7 +28734,7 @@
 		<bReliability>2</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -28752,7 +28774,7 @@
 		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -28949,7 +28971,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -28987,7 +29009,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -29027,7 +29049,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -29072,7 +29094,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -29114,7 +29136,7 @@
 		<bReliability>1</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -29154,7 +29176,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -29194,7 +29216,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>		
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -29277,7 +29299,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -29325,7 +29347,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -29371,7 +29393,7 @@
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -29406,7 +29428,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -29522,7 +29544,7 @@
 		<bReliability>2</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -29563,7 +29585,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -29644,7 +29666,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -29970,7 +29992,7 @@
 		<ubCoolness>7</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -30459,6 +30481,7 @@
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
 		<Flare>1</Flare>
+		<buddyitem>939</buddyitem>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS />
@@ -32104,6 +32127,7 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<GLGrenade>1</GLGrenade>
 		<Flare>1</Flare>
+		<buddyitem>939</buddyitem>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS />
@@ -32648,7 +32672,7 @@
 		<ToHitBonus>-7</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>	
-		<usSpotting>20</usSpotting>		
+		<usSpotting>0</usSpotting>		
 		<STAND_MODIFIERS>		
 			<PercentHandling>85</PercentHandling>
 			<PercentTargetTrackingSpeed>-15</PercentTargetTrackingSpeed>
@@ -33324,6 +33348,7 @@
 		<PercentTunnelVision>25</PercentTunnelVision>
 		<ScopeMagFactor>2.0</ScopeMagFactor>
 		<ToHitBonus>-2</ToHitBonus>
+		<BigGunList>0</BigGunList>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentCap>0</PercentCap>
@@ -33421,7 +33446,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<NotBuyable>1</NotBuyable>
@@ -33448,7 +33473,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>		
@@ -33476,7 +33501,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<NotBuyable>1</NotBuyable>
@@ -33503,7 +33528,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
@@ -33532,7 +33557,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
@@ -33561,7 +33586,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
@@ -33589,7 +33614,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -33615,7 +33640,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -33641,7 +33666,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<NotBuyable>1</NotBuyable>
@@ -33668,7 +33693,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
@@ -33697,7 +33722,7 @@
 		<ubCoolness>7</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
@@ -33726,7 +33751,7 @@
 		<ubCoolness>7</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
@@ -33754,7 +33779,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -33780,7 +33805,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -33806,7 +33831,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<NotBuyable>1</NotBuyable>
@@ -33833,7 +33858,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>			
@@ -34012,7 +34037,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -34078,7 +34103,6 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>0</Repairable>
-		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -34368,7 +34392,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -34457,7 +34481,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -34527,7 +34551,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -34617,7 +34641,7 @@
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -34707,7 +34731,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -34754,7 +34778,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -34796,7 +34820,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -34839,7 +34863,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -34938,7 +34962,7 @@
 		<bReliability>1</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -34973,6 +34997,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>8</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>8</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -35001,6 +35030,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>6</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -35028,6 +35062,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>5</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -35055,6 +35094,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>6</CamoBonus>		
+		<DesertCamoBonus>6</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -35082,6 +35126,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>12</CamoBonus>		
+		<DesertCamoBonus>8</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -35109,6 +35158,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>8</CamoBonus>		
+		<DesertCamoBonus>12</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -35136,6 +35190,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>13</CamoBonus>		
+		<DesertCamoBonus>8</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -35163,6 +35222,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>13</CamoBonus>		
+		<DesertCamoBonus>13</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -35190,6 +35254,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>10</CamoBonus>		
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -35217,6 +35286,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>13</CamoBonus>		
+		<DesertCamoBonus>13</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -35244,6 +35318,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>5</CamoBonus>		
+		<DesertCamoBonus>5</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -35271,6 +35350,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>	
+		<CamoBonus>8</CamoBonus>		
+		<DesertCamoBonus>5</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -35298,6 +35382,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>		
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<UrbanCamoBonus>5</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -35325,6 +35414,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>4</CamoBonus>		
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<UrbanCamoBonus>5</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -35352,6 +35446,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>6</CamoBonus>		
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<UrbanCamoBonus>6</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -38034,20 +38133,26 @@
 		<szItemDesc>A combination of a double AR-Mag pouch with three grenade pouches.</szItemDesc>
 		<szBRName>AR-Mag / Grenade Pouch</szBRName>
 		<szBRDesc>This leg rig mounts a double AR-magazine pouch and three individual grenade pouches. Great for your primary combat soldiers.</szBRDesc>
-		<usItemClass>268435456</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
+		<usItemClass>131072</usItemClass>
+		<nasLayoutClass>4</nasLayoutClass>
+		<ubClassIndex>89</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>714</ubGraphicNum>
 		<ubWeight>8</ubWeight>
 		<ItemSize>101</ItemSize>
-		<usPrice>85</usPrice>
-		<ubCoolness>0</ubCoolness>
+		<usPrice>170</usPrice>
+		<ubCoolness>3</ubCoolness>
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
-		<NotBuyable>1</NotBuyable>
-        <NotInEditor>1</NotInEditor>		
+		<CamoBonus>5</CamoBonus>
+		<UrbanCamoBonus>5</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
+		<BR_NewInventory>2</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -38060,20 +38165,27 @@
 		<szItemDesc>A combination of a double AR-Mag pouch and a utility pouch.</szItemDesc>
 		<szBRName>AR-Mag / Utility Pouch</szBRName>
 		<szBRDesc>A double AR-magazine pouch and a larger utility pouch mounted together on a leg rig, this is useful for carrying larger things like explosives.</szBRDesc>
-		<usItemClass>268435456</usItemClass>
+		<usItemClass>131072</usItemClass>
+		<nasLayoutClass>4</nasLayoutClass>
+		<ubClassIndex>90</ubClassIndex>
 		<nasLayoutClass>1</nasLayoutClass>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>715</ubGraphicNum>
 		<ubWeight>8</ubWeight>
 		<ItemSize>101</ItemSize>
-		<usPrice>80</usPrice>
-		<ubCoolness>0</ubCoolness>
+		<usPrice>160</usPrice>
+		<ubCoolness>3</ubCoolness>
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
-		<NotBuyable>1</NotBuyable>
-        <NotInEditor>1</NotInEditor>
+		<CamoBonus>5</CamoBonus>
+		<UrbanCamoBonus>5</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
+		<BR_NewInventory>2</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -38086,20 +38198,27 @@
 		<szItemDesc>Here a utility pouch was combined with a canteen pouch.</szItemDesc>
 		<szBRName>Canteen / Utility Pouch</szBRName>
 		<szBRDesc>This leg rig has a utility pouch mounted besides a canteen pouch.</szBRDesc>
-		<usItemClass>268435456</usItemClass>
+		<usItemClass>131072</usItemClass>
+		<nasLayoutClass>4</nasLayoutClass>
+		<ubClassIndex>91</ubClassIndex>
 		<nasLayoutClass>1</nasLayoutClass>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>716</ubGraphicNum>
 		<ubWeight>8</ubWeight>
 		<ItemSize>101</ItemSize>
-		<usPrice>85</usPrice>
-		<ubCoolness>0</ubCoolness>
+		<usPrice>170</usPrice>
+		<ubCoolness>3</ubCoolness>
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
-		<NotBuyable>1</NotBuyable>
-        <NotInEditor>1</NotInEditor>
+		<CamoBonus>5</CamoBonus>
+		<UrbanCamoBonus>5</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
+		<BR_NewInventory>2</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -38112,20 +38231,27 @@
 		<szItemDesc>A combination of a utility pouch with three grenade pouches.</szItemDesc>
 		<szBRName>Utility / Grenade Pouch</szBRName>
 		<szBRDesc>Here we have a utility pouch combined with three individual grenade pouches.</szBRDesc>
-		<usItemClass>268435456</usItemClass>
+		<usItemClass>131072</usItemClass>
+		<nasLayoutClass>4</nasLayoutClass>
+		<ubClassIndex>92</ubClassIndex>
 		<nasLayoutClass>1</nasLayoutClass>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>717</ubGraphicNum>
 		<ubWeight>9</ubWeight>
 		<ItemSize>101</ItemSize>
-		<usPrice>85</usPrice>
-		<ubCoolness>0</ubCoolness>
+		<usPrice>170</usPrice>
+		<ubCoolness>3</ubCoolness>
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
-		<NotBuyable>1</NotBuyable>
-        <NotInEditor>1</NotInEditor>
+		<CamoBonus>5</CamoBonus>
+		<UrbanCamoBonus>5</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
+		<BR_NewInventory>2</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -38138,20 +38264,27 @@
 		<szItemDesc>This combo has a utility pouch with two pouches for oddly shaped magazines.</szItemDesc>
 		<szBRName>Large Mag / Utility Pouch</szBRName>
 		<szBRDesc>This leg rig offers a utility pouch together with two large mag pouches for those extremely long P90 or G11 magazines (or similar odd magazines).</szBRDesc>
-		<usItemClass>268435456</usItemClass>
+		<usItemClass>131072</usItemClass>
+		<nasLayoutClass>4</nasLayoutClass>
+		<ubClassIndex>93</ubClassIndex>
 		<nasLayoutClass>1</nasLayoutClass>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>718</ubGraphicNum>
 		<ubWeight>8</ubWeight>
 		<ItemSize>101</ItemSize>
-		<usPrice>85</usPrice>
-		<ubCoolness>0</ubCoolness>
+		<usPrice>170</usPrice>
+		<ubCoolness>3</ubCoolness>
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
-		<NotBuyable>1</NotBuyable>
-        <NotInEditor>1</NotInEditor>
+		<CamoBonus>5</CamoBonus>
+		<UrbanCamoBonus>5</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
+		<BR_NewInventory>2</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -38164,20 +38297,27 @@
 		<szItemDesc>A combination of two large magazine pouches with two grenade pouches.</szItemDesc>
 		<szBRName>Large Mag / Grenade Pouch</szBRName>
 		<szBRDesc>This leg rig mounts two large magazine pouches combined with two individual grenade pouches.</szBRDesc>
-		<usItemClass>268435456</usItemClass>
+		<usItemClass>131072</usItemClass>
+		<nasLayoutClass>4</nasLayoutClass>
+		<ubClassIndex>94</ubClassIndex>
 		<nasLayoutClass>1</nasLayoutClass>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>719</ubGraphicNum>
 		<ubWeight>7</ubWeight>
 		<ItemSize>101</ItemSize>
-		<usPrice>85</usPrice>
-		<ubCoolness>0</ubCoolness>
+		<usPrice>170</usPrice>
+		<ubCoolness>3</ubCoolness>
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
-		<NotBuyable>1</NotBuyable>
-        <NotInEditor>1</NotInEditor>
+		<CamoBonus>5</CamoBonus>
+		<UrbanCamoBonus>5</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
+		<BR_NewInventory>2</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -38203,6 +38343,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>		
+		<DesertCamoBonus>8</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -38233,7 +38378,7 @@
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -38276,7 +38421,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -38320,7 +38465,7 @@
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -38616,7 +38761,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>			
@@ -38646,7 +38791,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
@@ -38723,7 +38868,7 @@
 		<bReliability>1</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -38844,7 +38989,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -38884,7 +39029,7 @@
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -38926,7 +39071,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -38965,7 +39110,7 @@
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -39010,7 +39155,7 @@
 		<bReliability>-2</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -39047,6 +39192,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>8</CamoBonus>		
+		<DesertCamoBonus>8</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -39180,6 +39330,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>		
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<UrbanCamoBonus>4</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -39212,7 +39367,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -39278,6 +39433,11 @@
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
+		<CamoBonus>5</CamoBonus>		
+		<DesertCamoBonus>5</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -39292,19 +39452,26 @@
 		<szItemDesc>This leg rig has a first aid pouch with several small belt loops for the neat storage of syringes.</szItemDesc>
 		<szBRName>First Aid Rig</szBRName>
 		<szBRDesc>Great for storing a first aid kit with additional syringes of whatever stimulants your troops need.</szBRDesc>
-		<usItemClass>268435456</usItemClass>
+		<usItemClass>131072</usItemClass>
+		<nasLayoutClass>4</nasLayoutClass>
+		<ubClassIndex>95</ubClassIndex>
 		<nasLayoutClass>1</nasLayoutClass>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>744</ubGraphicNum>
 		<ubWeight>8</ubWeight>
 		<ItemSize>101</ItemSize>
-		<usPrice>80</usPrice>
-		<ubCoolness>0</ubCoolness>
+		<usPrice>160</usPrice>
+		<ubCoolness>4</ubCoolness>
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<NotBuyable>1</NotBuyable>
-        <NotInEditor>1</NotInEditor>
+		<CamoBonus>5</CamoBonus>
+		<UrbanCamoBonus>5</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
+		<BR_NewInventory>2</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -39317,19 +39484,26 @@
 		<szItemDesc>This leg rig has a first aid pouch with several small belt loops for the neat storage of syringes, and also carries a canteen.</szItemDesc>
 		<szBRName>Medical Pouch</szBRName>
 		<szBRDesc>Great for storing a first aid kit with additional syringes of whatever stimulants your troops need. Also keeps a canteen handy.</szBRDesc>
-		<usItemClass>268435456</usItemClass>
+		<usItemClass>131072</usItemClass>
+		<nasLayoutClass>4</nasLayoutClass>
+		<ubClassIndex>96</ubClassIndex>
 		<nasLayoutClass>1</nasLayoutClass>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>745</ubGraphicNum>
 		<ubWeight>9</ubWeight>
 		<ItemSize>101</ItemSize>
-		<usPrice>80</usPrice>
-		<ubCoolness>0</ubCoolness>
+		<usPrice>160</usPrice>
+		<ubCoolness>4</ubCoolness>
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<NotBuyable>1</NotBuyable>
-        <NotInEditor>1</NotInEditor>
+		<CamoBonus>5</CamoBonus>
+		<UrbanCamoBonus>5</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
+		<BR_NewInventory>2</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -39342,20 +39516,27 @@
 		<szItemDesc>A leg panel with a canteen pouch and three grenade pouches</szItemDesc>
 		<szBRName>Canteen / Grenade Pouch</szBRName>
 		<szBRDesc>This panel is equipped with a canteen pouch and three grenade pouches.</szBRDesc>
-		<usItemClass>268435456</usItemClass>
+		<usItemClass>131072</usItemClass>
+		<nasLayoutClass>4</nasLayoutClass>
+		<ubClassIndex>97</ubClassIndex>
 		<nasLayoutClass>1</nasLayoutClass>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>735</ubGraphicNum>
 		<ubWeight>8</ubWeight>
 		<ItemSize>101</ItemSize>
 		<usPrice>85</usPrice>
-		<ubCoolness>0</ubCoolness>
+		<ubCoolness>3</ubCoolness>
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
-		<NotBuyable>1</NotBuyable>
-        <NotInEditor>1</NotInEditor>
+		<CamoBonus>5</CamoBonus>
+		<UrbanCamoBonus>5</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
+		<BR_NewInventory>2</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -39368,20 +39549,27 @@
 		<szItemDesc>A modular leg rig panel with an AR-Mag. pouch, canteen pouch, and two grenade pouches.</szItemDesc>
 		<szBRName>AR-Mag. / Canteen / Grenade Panel</szBRName>
 		<szBRDesc>A sub-version of one of our other leg rigs, this panel replaces one grenade pouch with a canteen pouch.</szBRDesc>
-		<usItemClass>268435456</usItemClass>
+		<usItemClass>131072</usItemClass>
+		<nasLayoutClass>4</nasLayoutClass>
+		<ubClassIndex>98</ubClassIndex>
 		<nasLayoutClass>1</nasLayoutClass>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>736</ubGraphicNum>
 		<ubWeight>9</ubWeight>
 		<ItemSize>101</ItemSize>
-		<usPrice>90</usPrice>
-		<ubCoolness>0</ubCoolness>
+		<usPrice>180</usPrice>
+		<ubCoolness>3</ubCoolness>
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
-		<NotBuyable>1</NotBuyable>
-        <NotInEditor>1</NotInEditor>
+		<CamoBonus>5</CamoBonus>
+		<UrbanCamoBonus>5</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
+		<BR_NewInventory>2</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -39394,21 +39582,28 @@
 		<szItemDesc>A leg panel with a canteen pouch, a grenade pouch, and two pouches for unusually long magazines.</szItemDesc>
 		<szBRName>Large Mag. / Canteen / Grenade Panel</szBRName>
 		<szBRDesc>This panel has a canteen pouch instead of the second grenade pouch of our other large magazine pouch setup.</szBRDesc>
-		<usItemClass>268435456</usItemClass>
+		<usItemClass>131072</usItemClass>
+		<nasLayoutClass>4</nasLayoutClass>
+		<ubClassIndex>99</ubClassIndex>
 		<nasLayoutClass>1</nasLayoutClass>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>737</ubGraphicNum>
 		<ubWeight>8</ubWeight>
 		<ItemSize>101</ItemSize>
-		<usPrice>90</usPrice>
-		<ubCoolness>0</ubCoolness>
+		<usPrice>180</usPrice>
+		<ubCoolness>3</ubCoolness>
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
-        <NotInEditor>1</NotInEditor>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+	        <CamoBonus>5</CamoBonus>
+		<UrbanCamoBonus>5</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
+		<BR_NewInventory>2</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -42477,7 +42672,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -42523,7 +42718,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -42570,7 +42765,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -42609,7 +42804,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<NotBuyable>1</NotBuyable>
@@ -42635,7 +42830,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<NotBuyable>1</NotBuyable>
@@ -42661,7 +42856,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<NotBuyable>1</NotBuyable>
@@ -43094,7 +43289,7 @@
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -43536,6 +43731,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<GLGrenade>1</GLGrenade>
 		<Flare>1</Flare>
+		<buddyitem>939</buddyitem>
 		<AttachmentSystem>1</AttachmentSystem>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
@@ -43713,6 +43909,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<GLGrenade>1</GLGrenade>
 		<Flare>1</Flare>
+		<buddyitem>939</buddyitem>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS />
@@ -43738,7 +43935,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<BR_NewInventory>2</BR_NewInventory>
@@ -43768,7 +43965,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<BR_NewInventory>2</BR_NewInventory>
@@ -43798,7 +43995,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<BR_NewInventory>2</BR_NewInventory>
@@ -43828,7 +44025,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<NotBuyable>1</NotBuyable>
@@ -43857,7 +44054,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<NotBuyable>1</NotBuyable>
@@ -47382,7 +47579,7 @@
 		<bRepairEase>3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -47747,6 +47944,7 @@
 		<Repairable>1</Repairable>
 		<Mine>1</Mine>
 		<Flare>1</Flare>
+		<buddyitem>939</buddyitem>
 		<HiddenAddon>1</HiddenAddon>
 		<TripWireActivation>1</TripWireActivation>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -48794,7 +48992,7 @@
 		<usPrice>110</usPrice>
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<ShowStatus>1</ShowStatus>
 		<clothestype>18</clothestype>
 		<STAND_MODIFIERS />
@@ -49637,7 +49835,7 @@
 		<usPrice>20</usPrice>
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>3</BR_NewInventory>		
 		<clothestype>2</clothestype>
@@ -49662,7 +49860,7 @@
 		<usPrice>20</usPrice>
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>3</BR_NewInventory>
 		<clothestype>6</clothestype>
@@ -49687,7 +49885,7 @@
 		<usPrice>100</usPrice>
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<clothestype>11</clothestype>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -49710,7 +49908,7 @@
 		<usPrice>100</usPrice>
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<clothestype>4</clothestype>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -49733,7 +49931,7 @@
 		<usPrice>20</usPrice>
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>3</BR_NewInventory>
 		<clothestype>7</clothestype>
@@ -49758,7 +49956,7 @@
 		<usPrice>100</usPrice>
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<clothestype>1</clothestype>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -49781,7 +49979,7 @@
 		<usPrice>20</usPrice>
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>3</BR_NewInventory>
 		<clothestype>9</clothestype>
@@ -49806,7 +50004,7 @@
 		<usPrice>20</usPrice>
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>3</BR_NewInventory>
 		<clothestype>10</clothestype>
@@ -49831,7 +50029,7 @@
 		<usPrice>20</usPrice>
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>3</BR_NewInventory>		
 		<clothestype>3</clothestype>
@@ -49856,7 +50054,7 @@
 		<usPrice>200</usPrice>
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>3</BR_NewInventory>
 		<clothestype>5</clothestype>
@@ -49881,7 +50079,7 @@
 		<usPrice>20</usPrice>
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>3</BR_NewInventory>
 		<clothestype>8</clothestype>
@@ -49906,7 +50104,7 @@
 		<usPrice>90</usPrice>
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>3</BR_NewInventory>
 		<clothestype>14</clothestype>
@@ -49931,7 +50129,7 @@
 		<usPrice>90</usPrice>
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>3</BR_NewInventory>		
 		<clothestype>13</clothestype>
@@ -49956,7 +50154,7 @@
 		<usPrice>60</usPrice>
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>5</BR_NewInventory>
 		<clothestype>17</clothestype>
@@ -49981,7 +50179,7 @@
 		<usPrice>120</usPrice>
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<clothestype>12</clothestype>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -50004,7 +50202,7 @@
 		<usPrice>90</usPrice>
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>3</BR_NewInventory>
 		<clothestype>16</clothestype>
@@ -50029,7 +50227,7 @@
 		<usPrice>120</usPrice>
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<clothestype>15</clothestype>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -50416,13 +50614,13 @@
 		<Electronic>1</Electronic>
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>3</BR_UsedInventory>		
-		<ToHitBonus>-20</ToHitBonus>		
+		<ToHitBonus>-10</ToHitBonus>		
 		<PercentReadyTimeAPReduction>-25</PercentReadyTimeAPReduction>			
 		<NeedsBatteries>1</NeedsBatteries>		
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentHandling>30</PercentHandling>
+			<PercentBase>-10</PercentBase>
+			<PercentHandling>15</PercentHandling>
 			<PercentTargetTrackingSpeed>-5</PercentTargetTrackingSpeed>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -50458,13 +50656,13 @@
 		<Attachment>1</Attachment>
 		<HiddenAttachment>1</HiddenAttachment>
 		<Electronic>1</Electronic>
-		<ToHitBonus>-20</ToHitBonus>
+		<ToHitBonus>-10</ToHitBonus>
 		<PercentReadyTimeAPReduction>-25</PercentReadyTimeAPReduction>
 		<NeedsBatteries>1</NeedsBatteries>
 		<FlashLightRange>16</FlashLightRange>
 		<STAND_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentHandling>30</PercentHandling>
+			<PercentBase>-10</PercentBase>
+			<PercentHandling>15</PercentHandling>
 			<PercentTargetTrackingSpeed>-5</PercentTargetTrackingSpeed>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -50492,7 +50690,6 @@
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>0</Repairable>
-		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -50603,6 +50800,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>		
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<UrbanCamoBonus>5</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -50727,6 +50929,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>5</CamoBonus>		
+		<DesertCamoBonus>5</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -50787,6 +50994,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>8</CamoBonus>		
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -51167,6 +51379,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>		
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<UrbanCamoBonus>8</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -57976,7 +58193,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -58020,7 +58237,7 @@
 		<bRepairEase>-1</bRepairEase>		
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -58058,7 +58275,7 @@
 		<ubCoolness>10</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -58102,7 +58319,7 @@
 		<bReliability>-1</bReliability>		
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -58144,7 +58361,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -58184,7 +58401,7 @@
 		<ubCoolness>10</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -58689,7 +58906,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -58729,7 +58946,7 @@
 		<bRepairEase>-1</bRepairEase>		
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -58774,7 +58991,7 @@
 		<ubCoolness>3</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -58820,7 +59037,7 @@
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -58873,7 +59090,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -58914,7 +59131,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>		
@@ -58940,7 +59157,7 @@
 		<szBRDesc>Integral UB Weapon for Neostead simulating a 2nd Magazine.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<nasAttachmentClass>128</nasAttachmentClass>		
-		<nasLayoutClass>2</nasLayoutClass>		
+		<nasLayoutClass>2</nasLayoutClass>
 		<ubClassIndex>2087</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicType>5</ubGraphicType>
@@ -58950,7 +59167,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>		
@@ -58959,7 +59176,7 @@
 		<Attachment>1</Attachment>
 		<HiddenAttachment>1</HiddenAttachment>
 		<NotInEditor>1</NotInEditor>
-		<Inseparable>1</Inseparable>		
+		<Inseparable>1</Inseparable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>5</DamageChance>
 		<DirtIncreaseFactor>45.0</DirtIncreaseFactor>
@@ -58993,7 +59210,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -59040,7 +59257,7 @@
 		<bRepairEase>-3</bRepairEase>		
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -59239,7 +59456,7 @@
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>For the AN-94 "Abakan".</szBRDesc>
 		<usItemClass>268435456</usItemClass>
-		<AttachmentClass>4194304</AttachmentClass>		
+		<AttachmentClass>4194304</AttachmentClass>
 		<nasAttachmentClass>4096</nasAttachmentClass>
 		<AttachmentPoint>1</AttachmentPoint>
 		<ubGraphicType>5</ubGraphicType>
@@ -59274,6 +59491,7 @@
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>For AKS with western Scopes/Sights.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
+		<AttachmentClass>4194304</AttachmentClass>
 		<nasAttachmentClass>4096</nasAttachmentClass>
 		<AttachmentPoint>1</AttachmentPoint>
 		<ubGraphicType>5</ubGraphicType>
@@ -59305,6 +59523,7 @@
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>Conventional style arranged at the rear end.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
+		<AttachmentClass>4194304</AttachmentClass>
 		<nasAttachmentClass>4096</nasAttachmentClass>
 		<AttachmentPoint>1</AttachmentPoint>
 		<ubGraphicType>5</ubGraphicType>
@@ -59339,6 +59558,7 @@
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>AK-style shifted to the front.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
+		<AttachmentClass>4194304</AttachmentClass>
 		<nasAttachmentClass>4096</nasAttachmentClass>
 		<AttachmentPoint>1</AttachmentPoint>
 		<ubGraphicType>5</ubGraphicType>
@@ -59372,6 +59592,7 @@
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>For the majority of the two-handed weapons.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
+		<AttachmentClass>4194304</AttachmentClass>
 		<nasAttachmentClass>4096</nasAttachmentClass>
 		<AttachmentPoint>1</AttachmentPoint>
 		<ubGraphicType>5</ubGraphicType>
@@ -59401,6 +59622,7 @@
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>For AR-15 derivates.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
+		<AttachmentClass>4194304</AttachmentClass>
 		<nasAttachmentClass>4096</nasAttachmentClass>
 		<AttachmentPoint>1</AttachmentPoint>
 		<ubGraphicType>5</ubGraphicType>
@@ -59430,6 +59652,7 @@
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>For most fullsized weapons with default rail interface system.</szBRDesc>
 		<usItemClass>268435456</usItemClass>		
+		<AttachmentClass>4194304</AttachmentClass>
 		<nasAttachmentClass>4096</nasAttachmentClass>
 		<AttachmentPoint>1</AttachmentPoint>
 		<ubGraphicType>5</ubGraphicType>
@@ -59459,7 +59682,7 @@
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>For most fullsized weapons with default rail interface system.</szBRDesc>
 		<usItemClass>268435456</usItemClass>	
-		<AttachmentClass>4194304</AttachmentClass>		
+		<AttachmentClass>4194304</AttachmentClass>
 		<nasAttachmentClass>4096</nasAttachmentClass>
 		<AttachmentPoint>1</AttachmentPoint>
 		<ubGraphicType>5</ubGraphicType>
@@ -59493,6 +59716,7 @@
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
+		<AttachmentClass>4194304</AttachmentClass>
 		<nasAttachmentClass>4096</nasAttachmentClass>
 		<AttachmentPoint>1</AttachmentPoint>
 		<ubGraphicType>5</ubGraphicType>
@@ -59525,6 +59749,7 @@
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
+		<AttachmentClass>4194304</AttachmentClass>
 		<nasAttachmentClass>4096</nasAttachmentClass>
 		<AttachmentPoint>1</AttachmentPoint>
 		<ubGraphicType>5</ubGraphicType>
@@ -59557,6 +59782,7 @@
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
+		<AttachmentClass>4194304</AttachmentClass>
 		<nasAttachmentClass>4096</nasAttachmentClass>
 		<AttachmentPoint>1</AttachmentPoint>
 		<ubGraphicType>5</ubGraphicType>
@@ -59989,7 +60215,7 @@
 		<ItemSize>135</ItemSize>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Sinks>1</Sinks>
 		<NotBuyable>1</NotBuyable>
 		<Attachment>1</Attachment>
@@ -60151,7 +60377,7 @@
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>		
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
@@ -60212,7 +60438,7 @@
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<NotBuyable>1</NotBuyable>
@@ -60572,7 +60798,7 @@
 		<ToHitBonus>-9</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>	
-		<usSpotting>35</usSpotting>			
+		<usSpotting>0</usSpotting>
 		<STAND_MODIFIERS>
 			<PercentCap>2</PercentCap>		
 			<PercentHandling>110</PercentHandling>
@@ -61705,7 +61931,7 @@
 		<ToHitBonus>-5</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>
-		<usSpotting>15</usSpotting>			
+		<usSpotting>0</usSpotting>
 		<STAND_MODIFIERS>		
 			<PercentHandling>65</PercentHandling>
 			<PercentTargetTrackingSpeed>-10</PercentTargetTrackingSpeed>
@@ -61769,7 +61995,7 @@
 		<ToHitBonus>-10</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>
-		<usSpotting>40</usSpotting>			
+		<usSpotting>0</usSpotting>
 		<STAND_MODIFIERS>	
 			<PercentCap>2</PercentCap>		
 			<PercentHandling>120</PercentHandling>
@@ -61836,7 +62062,7 @@
 		<ToHitBonus>-6</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>
-		<usSpotting>20</usSpotting>			
+		<usSpotting>0</usSpotting>
 		<STAND_MODIFIERS>		
 			<PercentHandling>80</PercentHandling>
 			<PercentTargetTrackingSpeed>-22</PercentTargetTrackingSpeed>
@@ -61961,7 +62187,7 @@
 		<ScopeMagFactor>6.0</ScopeMagFactor>
 		<ToHitBonus>-6</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<usSpotting>20</usSpotting>			
+		<usSpotting>0</usSpotting>
 		<STAND_MODIFIERS>		
 			<PercentHandling>80</PercentHandling>
 			<PercentTargetTrackingSpeed>-10</PercentTargetTrackingSpeed>
@@ -62080,7 +62306,7 @@
 		<ScopeMagFactor>6.0</ScopeMagFactor>
 		<ToHitBonus>-6</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<usSpotting>20</usSpotting>			
+		<usSpotting>0</usSpotting>
 		<STAND_MODIFIERS>
 			<PercentCap>2</PercentCap>		
 			<PercentHandling>80</PercentHandling>
@@ -65041,6 +65267,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>		
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<UrbanCamoBonus>8</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65096,6 +65327,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>	
+		<CamoBonus>0</CamoBonus>		
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<UrbanCamoBonus>8</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65123,6 +65359,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>	
+		<CamoBonus>8</CamoBonus>		
+		<DesertCamoBonus>8</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65154,8 +65395,8 @@
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<CamoBonus>13</CamoBonus>
-		<DesertCamoBonus>11</DesertCamoBonus>
+		<CamoBonus>18</CamoBonus>
+		<DesertCamoBonus>12</DesertCamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -65185,7 +65426,7 @@
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<CamoBonus>11</CamoBonus>
+		<CamoBonus>14</CamoBonus>
 		<DesertCamoBonus>9</DesertCamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -65216,7 +65457,7 @@
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<UrbanCamoBonus>24</UrbanCamoBonus>
+		<UrbanCamoBonus>16</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -65246,7 +65487,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
-		<UrbanCamoBonus>24</UrbanCamoBonus>
+		<UrbanCamoBonus>16</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -65276,7 +65517,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
-		<UrbanCamoBonus>24</UrbanCamoBonus>
+		<UrbanCamoBonus>16</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -65340,8 +65581,8 @@
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<APBonus>-4</APBonus>
-		<CamoBonus>12</CamoBonus>
-		<DesertCamoBonus>12</DesertCamoBonus>
+		<CamoBonus>18</CamoBonus>
+		<DesertCamoBonus>18</DesertCamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentCounterForceAccuracy>-25</PercentCounterForceAccuracy>
@@ -65473,6 +65714,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>	
+		<CamoBonus>13</CamoBonus>		
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<UrbanCamoBonus>8</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65500,6 +65746,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>	
+		<CamoBonus>13</CamoBonus>		
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<UrbanCamoBonus>8</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65527,6 +65778,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>	
+		<CamoBonus>13</CamoBonus>		
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<UrbanCamoBonus>8</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65556,6 +65812,11 @@
 		<ShowStatus>1</ShowStatus>	
 		<NotBuyable>1</NotBuyable>
 		<NotInEditor>1</NotInEditor>
+		<CamoBonus>13</CamoBonus>		
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<UrbanCamoBonus>8</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -65583,6 +65844,11 @@
 		<ShowStatus>1</ShowStatus>	
 		<NotBuyable>1</NotBuyable>
 		<NotInEditor>1</NotInEditor>
+		<CamoBonus>13</CamoBonus>		
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<UrbanCamoBonus>8</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -65609,7 +65875,12 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>	
 		<NotBuyable>1</NotBuyable>
-		<NotInEditor>1</NotInEditor>		
+		<NotInEditor>1</NotInEditor>
+		<CamoBonus>13</CamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<UrbanCamoBonus>8</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -65909,6 +66180,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>	
+		<CamoBonus>8</CamoBonus>		
+		<DesertCamoBonus>8</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -66063,7 +66339,7 @@
 		<NightVisionRangeBonus>0</NightVisionRangeBonus>
 		<DayVisionRangeBonus>0</DayVisionRangeBonus>
 		<CaveVisionRangeBonus>0</CaveVisionRangeBonus>
-		<BrightLightVisionRangeBonus>0</BrightLightVisionRangeBonus>
+		<BrightLightVisionRangeBonus>5</BrightLightVisionRangeBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS />
@@ -66245,6 +66521,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>	
+		<CamoBonus>8</CamoBonus>		
+		<DesertCamoBonus>8</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -66272,6 +66553,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>		
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<UrbanCamoBonus>13</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -66298,7 +66584,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<BR_NewInventory>1</BR_NewInventory>
@@ -66329,6 +66615,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>8</CamoBonus>		
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<UrbanCamoBonus>8</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -67009,7 +67300,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -67052,7 +67343,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -67099,7 +67390,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -67142,7 +67433,7 @@
 		<bReliability>1</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -67184,7 +67475,7 @@
 		<bReliability>1</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -67227,7 +67518,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -67268,7 +67559,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -67311,7 +67602,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -67353,7 +67644,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -67401,7 +67692,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -67445,7 +67736,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -67491,7 +67782,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -67535,7 +67826,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -67621,7 +67912,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -67661,7 +67952,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -67706,7 +67997,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -67747,7 +68038,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -68035,7 +68326,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -68477,7 +68768,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -68516,7 +68807,7 @@
 		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -68555,7 +68846,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -68596,7 +68887,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -68638,7 +68929,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -68680,7 +68971,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -68720,7 +69011,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -68759,7 +69050,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -68797,7 +69088,7 @@
 		<ubCoolness>4</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -68838,7 +69129,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -68881,7 +69172,7 @@
 		<bRepairEase>-1</bRepairEase>		
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -68922,7 +69213,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -68962,7 +69253,7 @@
 		<ubCoolness>7</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69046,7 +69337,7 @@
 		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69084,7 +69375,7 @@
 		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69125,7 +69416,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69167,7 +69458,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69209,7 +69500,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69252,7 +69543,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69297,7 +69588,7 @@
 		<bRepairEase>3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69341,7 +69632,7 @@
 		<bRepairEase>3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69384,7 +69675,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69423,7 +69714,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69464,7 +69755,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69506,7 +69797,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69551,7 +69842,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69594,7 +69885,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69637,7 +69928,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69681,7 +69972,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69729,7 +70020,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69774,7 +70065,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69816,7 +70107,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69858,7 +70149,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69900,7 +70191,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69940,7 +70231,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -69982,7 +70273,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -70024,7 +70315,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -70069,7 +70360,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -70112,7 +70403,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -70160,7 +70451,7 @@
 		<bReliability>2</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -70250,7 +70541,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -70295,7 +70586,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -70339,7 +70630,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -70381,7 +70672,7 @@
 		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -70425,7 +70716,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -70471,7 +70762,7 @@
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -70517,7 +70808,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -70562,7 +70853,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -70697,7 +70988,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -70739,7 +71030,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -70783,7 +71074,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -70827,7 +71118,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -70873,7 +71164,7 @@
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -70919,7 +71210,7 @@
 		<ubCoolness>4</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -70962,7 +71253,7 @@
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -71009,7 +71300,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -71059,7 +71350,7 @@
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -71104,7 +71395,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -71192,7 +71483,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -71234,7 +71525,7 @@
 		<ubCoolness>3</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -71277,7 +71568,7 @@
 		<ubCoolness>4</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -71322,7 +71613,7 @@
 		<bReliability>1</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -71368,7 +71659,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -71416,7 +71707,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -71465,7 +71756,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -71515,7 +71806,7 @@
 		<bReliability>-1</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -71562,7 +71853,7 @@
 		<ubCoolness>7</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -71704,7 +71995,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -71796,14 +72087,14 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
 		<NotBuyable>1</NotBuyable>
 		<BR_ROF>750</BR_ROF>
-		<DefaultAttachment>2103</DefaultAttachment>	
+		<DefaultAttachment>2099</DefaultAttachment>	
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>8</DamageChance>
 		<DirtIncreaseFactor>60.0</DirtIncreaseFactor>
@@ -72157,7 +72448,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -72203,7 +72494,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -72247,7 +72538,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -72891,7 +73182,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -72933,7 +73224,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -72976,7 +73267,7 @@
 		<bReliability>-1</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -73025,7 +73316,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -73072,7 +73363,7 @@
 		<bReliability>-2</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -73114,7 +73405,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -73157,7 +73448,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -73217,7 +73508,7 @@
 		<bReliability>2</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -73258,7 +73549,7 @@
 		<bReliability>2</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -73307,7 +73598,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -73352,7 +73643,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -73398,7 +73689,7 @@
 		<bReliability>-1</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -73446,7 +73737,7 @@
 		<bReliability>-1</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -73494,7 +73785,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -73540,7 +73831,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -73590,7 +73881,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -73634,7 +73925,7 @@
 		<ubCoolness>7</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -73816,7 +74107,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -73860,7 +74151,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -74127,7 +74418,7 @@
 		<bReliability>-1</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -74174,7 +74465,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -74405,7 +74696,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -74859,7 +75150,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -74946,7 +75237,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -74988,7 +75279,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -75301,7 +75592,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -75389,7 +75680,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -75430,7 +75721,7 @@
 		<bReliability>2</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -75474,7 +75765,7 @@
 		<bReliability>2</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -75518,7 +75809,7 @@
 		<ubCoolness>10</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -75567,7 +75858,7 @@
 		<bReliability>2</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -75614,7 +75905,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -75657,7 +75948,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -75704,7 +75995,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -75747,7 +76038,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -75791,7 +76082,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -75831,7 +76122,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -75876,7 +76167,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -75917,7 +76208,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -75963,7 +76254,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -76007,7 +76298,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -76051,7 +76342,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -76096,7 +76387,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -76136,7 +76427,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -76179,7 +76470,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -76218,7 +76509,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -76261,7 +76552,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -76306,7 +76597,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -76353,7 +76644,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -76448,7 +76739,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -76492,7 +76783,7 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -76672,7 +76963,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -76720,7 +77011,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -76768,7 +77059,7 @@
 		<bReliability>1</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -76813,7 +77104,7 @@
 		<bReliability>1</bReliability>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -76857,7 +77148,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -76903,7 +77194,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -77034,7 +77325,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -77078,7 +77369,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -77125,7 +77416,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -77170,7 +77461,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -77214,7 +77505,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -77257,7 +77548,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -77303,7 +77594,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -77347,7 +77638,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -77392,7 +77683,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -77433,7 +77724,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -77477,7 +77768,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -77519,7 +77810,7 @@
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -77566,7 +77857,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -77608,7 +77899,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -77654,7 +77945,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -77700,7 +77991,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -77742,7 +78033,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -77784,7 +78075,7 @@
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -77827,7 +78118,7 @@
 		<bRepairEase>-3</bRepairEase>		
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -77877,7 +78168,7 @@
 		<bRepairEase>-3</bRepairEase>		
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -77929,7 +78220,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -77976,7 +78267,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -78452,7 +78743,7 @@
 		<ubCoolness>10</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -78497,7 +78788,7 @@
 		<bReliability>-1</bReliability>		
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -78547,7 +78838,7 @@
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -82707,7 +82998,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
@@ -82737,7 +83028,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
@@ -82767,7 +83058,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
@@ -82797,7 +83088,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
@@ -82827,7 +83118,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
@@ -82857,7 +83148,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
@@ -82887,7 +83178,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>		
@@ -82916,7 +83207,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>		
@@ -82945,7 +83236,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>		
@@ -82974,7 +83265,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>		
@@ -83003,7 +83294,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>		
@@ -83034,7 +83325,7 @@
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>		
@@ -83099,7 +83390,7 @@
 		<ubCoolness>3</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<NotBuyable>1</NotBuyable>
@@ -83129,7 +83420,7 @@
 		<ubCoolness>3</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>		
@@ -83158,7 +83449,7 @@
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>		
@@ -83187,7 +83478,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>		
@@ -83219,7 +83510,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<NotBuyable>1</NotBuyable>
@@ -83248,7 +83539,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>		
@@ -83277,7 +83568,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>		
@@ -83306,7 +83597,7 @@
 		<ubCoolness>10</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>		
@@ -83403,7 +83694,7 @@
 		<ubCoolness>5</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>	
 		<Attachment>1</Attachment>
@@ -83437,7 +83728,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>	
 		<Attachment>1</Attachment>
@@ -83473,7 +83764,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>	
 		<Attachment>1</Attachment>
@@ -83507,7 +83798,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>	
 		<Attachment>1</Attachment>
@@ -83541,7 +83832,7 @@
 		<ubCoolness>7</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>	
 		<Attachment>1</Attachment>
@@ -83575,7 +83866,7 @@
 		<ubCoolness>7</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>	
 		<Attachment>1</Attachment>
@@ -83609,7 +83900,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>	
 		<Attachment>1</Attachment>		
@@ -83643,7 +83934,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>	
 		<Attachment>1</Attachment>
@@ -83675,7 +83966,7 @@
 		<ubCoolness>10</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>	
 		<Attachment>1</Attachment>
@@ -83707,7 +83998,7 @@
 		<ubCoolness>10</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>	
 		<Attachment>1</Attachment>
@@ -83743,7 +84034,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>	
 		<Attachment>1</Attachment>
@@ -83778,7 +84069,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>	
 		<Attachment>1</Attachment>		
@@ -83814,7 +84105,7 @@
 		<ubCoolness>9</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>	
 		<Attachment>1</Attachment>
@@ -83848,7 +84139,7 @@
 		<ubCoolness>8</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>	
 		<Attachment>1</Attachment>
@@ -83884,7 +84175,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>	
 		<Attachment>1</Attachment>
@@ -84053,7 +84344,7 @@
 		<ubCoolness>10</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>	
 		<Attachment>1</Attachment>
@@ -84085,7 +84376,7 @@
 		<ubCoolness>10</ubCoolness>		
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>	
 		<Attachment>1</Attachment>
@@ -84116,7 +84407,7 @@
 		<ubCoolness>10</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>	
 		<Attachment>1</Attachment>
@@ -84147,7 +84438,7 @@
 		<ubCoolness>9</ubCoolness>	
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
+		<WaterDamages>0</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>	
 		<Attachment>1</Attachment>

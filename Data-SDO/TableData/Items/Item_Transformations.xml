@@ -973,8 +973,8 @@
 		<usResult4>1680</usResult4>		
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Update obsolete Item</szMenuRowText>
-		<szTooltipText>Update obsolete Item.</szTooltipText>
+		<szMenuRowText>Update to MOLLE</szMenuRowText>
+		<szTooltipText>Update to MOLLE.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1171</usItem>
@@ -983,8 +983,8 @@
 		<usResult3>1680</usResult3>				
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Update obsolete Item</szMenuRowText>
-		<szTooltipText>Update obsolete Item.</szTooltipText>
+		<szMenuRowText>Update to MOLLE</szMenuRowText>
+		<szTooltipText>Update to MOLLE.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1172</usItem>
@@ -993,19 +993,19 @@
 		<usResult3>1656</usResult3>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Update obsolete Item</szMenuRowText>
-		<szTooltipText>Update obsolete Item.</szTooltipText>
+		<szMenuRowText>Update to MOLLE</szMenuRowText>
+		<szTooltipText>Update to MOLLE.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1173</usItem>
 		<usResult1>1649</usResult1>
 		<usResult2>1650</usResult2>
 		<usResult3>1696</usResult3>		
-		<usResult4>1696</usResult4>		
+		<usResult4>0</usResult4>		
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Update obsolete Item</szMenuRowText>
-		<szTooltipText>Update obsolete Item.</szTooltipText>
+		<szMenuRowText>Update to MOLLE</szMenuRowText>
+		<szTooltipText>Update to MOLLE.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1174</usItem>
@@ -1014,8 +1014,8 @@
 		<usResult3>1685</usResult3>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Update obsolete Item</szMenuRowText>
-		<szTooltipText>Update obsolete Item.</szTooltipText>
+		<szMenuRowText>Update to MOLLE</szMenuRowText>
+		<szTooltipText>Update to MOLLE.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1175</usItem>
@@ -1025,8 +1025,8 @@
 		<usResult4>1685</usResult4>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Update obsolete Item</szMenuRowText>
-		<szTooltipText>Update obsolete Item.</szTooltipText>
+		<szMenuRowText>Update to MOLLE</szMenuRowText>
+		<szTooltipText>Update to MOLLE.</szTooltipText>
 	</TRANSFORM>
 <!-- Outdated Ghillie Attachment Parts -->
 	<TRANSFORM>
@@ -1061,8 +1061,8 @@
 		<usResult3>1658</usResult3>		
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Update obsolete Item</szMenuRowText>
-		<szTooltipText>Update obsolete Item.</szTooltipText>
+		<szMenuRowText>Update to MOLLE</szMenuRowText>
+		<szTooltipText>Update to MOLLE.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1205</usItem>
@@ -1072,8 +1072,8 @@
 		<usResult4>1662</usResult4>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Update obsolete Item</szMenuRowText>
-		<szTooltipText>Update obsolete Item.</szTooltipText>
+		<szMenuRowText>Update to MOLLE</szMenuRowText>
+		<szTooltipText>Update to MOLLE.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1206</usItem>
@@ -1083,8 +1083,8 @@
 		<usResult4>1656</usResult4>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Update obsolete Item</szMenuRowText>
-		<szTooltipText>Update obsolete Item.</szTooltipText>
+		<szMenuRowText>Update to MOLLE</szMenuRowText>
+		<szTooltipText>Update to MOLLE.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1207</usItem>
@@ -1094,8 +1094,8 @@
 		<usResult4>1680</usResult4>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Update obsolete Item</szMenuRowText>
-		<szTooltipText>Update obsolete Item.</szTooltipText>
+		<szMenuRowText>Update to MOLLE</szMenuRowText>
+		<szTooltipText>Update to MOLLE.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1208</usItem>
@@ -1105,8 +1105,8 @@
 		<usResult4>1656</usResult4>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Update obsolete Item</szMenuRowText>
-		<szTooltipText>Update obsolete Item.</szTooltipText>
+		<szMenuRowText>Update to MOLLE</szMenuRowText>
+		<szTooltipText>Update to MOLLE.</szTooltipText>
 	</TRANSFORM>
 <!-- Outdated AR57 Receivers -->
 	<TRANSFORM>

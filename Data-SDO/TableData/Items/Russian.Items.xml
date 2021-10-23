@@ -7538,8 +7538,8 @@
   </ITEM>
   <ITEM>
     <uiIndex>942</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
+    <szItemName>60мм СГ</szItemName>
+    <szLongItemName>60мм Слезоточивый снаряд</szLongItemName>
     <szItemDesc>Index 942</szItemDesc>
     <szBRName>Nothing</szBRName>
     <szBRDesc>Nothing</szBRDesc>
@@ -13018,10 +13018,10 @@
   </ITEM>
   <ITEM>
     <uiIndex>1627</uiIndex>
-    <szItemName>Перечный баллончик</szItemName>
-    <szLongItemName>Перечный баллончик</szLongItemName>
+    <szItemName>Перцовый баллончик</szItemName>
+    <szLongItemName>Перцовый баллончик</szLongItemName>
     <szItemDesc>Это всяко лучше, чем беспомощно размахивать руками.</szItemDesc>
-    <szBRName>Перечный баллончик</szBRName>
+    <szBRName>Перцовый баллончик</szBRName>
     <szBRDesc>Отразите атаку любого негодяя при помощи этого баллончика с перцовым газом. Распыляйте в лицо для лучшего результата.</szBRDesc>
   </ITEM>
   <ITEM>

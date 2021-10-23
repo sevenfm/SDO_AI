@@ -7536,10 +7536,10 @@
     <szBRName>60mm Smoke Shell</szBRName>
     <szBRDesc>The M722 smoke round for 60mm mortars produces a dense smokescreen wherever you need it on a battlefield. Great for covering your advance! Be careful of the smoke, though, it is based on WP, and thus may be harmful to unprotected personnel.</szBRDesc>
   </ITEM>
-  <ITEM>
+  <ITEM>		
     <uiIndex>942</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
+    <szItemName>Tear Gas Shell</szItemName>
+    <szLongItemName>60mm Tear Gas Shell</szLongItemName>
     <szItemDesc>Index 942</szItemDesc>
     <szBRName>Nothing</szBRName>
     <szBRDesc>Nothing</szBRDesc>
