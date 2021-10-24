@@ -50929,8 +50929,8 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
-		<CamoBonus>5</CamoBonus>		
-		<DesertCamoBonus>5</DesertCamoBonus>
+		<CamoBonus>0</CamoBonus>		
+		<DesertCamoBonus>0</DesertCamoBonus>
 		<UrbanCamoBonus>0</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
@@ -50948,7 +50948,7 @@
 		<szItemDesc>This medium-sized modular pouch fits onto MOLLE compatible webbing. It has space for many items of various shape and size.</szItemDesc>
 		<szBRName>Modular LBE - Utility Pouch</szBRName>
 		<szBRDesc>This medium-sized modular pouch fits onto MOLLE compatible webbing. It has space for many items of various shape and size. Occupied Space: 7</szBRDesc>
-        <usItemClass>131072</usItemClass>
+        	<usItemClass>131072</usItemClass>
 		<AttachmentClass>16777216</AttachmentClass>
 		<nasAttachmentClass>8388608</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
@@ -50966,6 +50966,11 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>3</CamoBonus>		
+		<DesertCamoBonus>3</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -50994,7 +50999,7 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
-		<CamoBonus>8</CamoBonus>		
+		<CamoBonus>0</CamoBonus>		
 		<DesertCamoBonus>0</DesertCamoBonus>
 		<UrbanCamoBonus>0</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
@@ -51013,7 +51018,7 @@
 		<szItemDesc>This medium-sized modular pouch fits onto MOLLE compatible webbing. It can hold ammunition up to the size of a 100 round 7.62mm machine gun belt.</szItemDesc>
 		<szBRName>Modular LBE - Medium Ammo Belt</szBRName>
 		<szBRDesc>This medium-sized modular pouch fits onto MOLLE compatible webbing. It can hold ammunition up to the size of a 100 round 7.62mm machine gun belt. Occupied Space: 7</szBRDesc>
-        <usItemClass>131072</usItemClass>
+	        <usItemClass>131072</usItemClass>
 		<AttachmentClass>16777216</AttachmentClass>
 		<nasAttachmentClass>8388608</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
@@ -51031,6 +51036,11 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>3</CamoBonus>		
+		<DesertCamoBonus>3</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -51063,6 +51073,11 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>0</CamoBonus>		
+		<DesertCamoBonus>2</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -51109,7 +51124,7 @@
 		<szItemDesc>This modular pouch fits onto MOLLE compatible webbing. It holds a canteen or other bottles.</szItemDesc>
 		<szBRName>Modular LBE - Canteen Pouch</szBRName>
 		<szBRDesc>This modular pouch fits onto MOLLE compatible webbing. It holds a canteen or other bottles. Occupied Space: 3</szBRDesc>
-        <usItemClass>131072</usItemClass>
+	        <usItemClass>131072</usItemClass>
 		<AttachmentClass>16777216</AttachmentClass>
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
@@ -51127,6 +51142,11 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>0</CamoBonus>		
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<UrbanCamoBonus>2</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -51175,6 +51195,11 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>2</CamoBonus>		
+		<DesertCamoBonus>2</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -51239,6 +51264,11 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>2</CamoBonus>		
+		<DesertCamoBonus>2</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -51253,7 +51283,7 @@
 		<szItemDesc>This modular pouch fits onto MOLLE compatible webbing. This pouch is for syringes.</szItemDesc>
 		<szBRName>Modular LBE - Syringe Pouch</szBRName>
 		<szBRDesc>This modular pouch fits onto MOLLE compatible webbing. This pouch is for syringes. Occupied Space: 2</szBRDesc>
-        <usItemClass>131072</usItemClass>
+	        <usItemClass>131072</usItemClass>
 		<AttachmentClass>16777216</AttachmentClass>
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
@@ -51271,6 +51301,11 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>2</CamoBonus>		
+		<DesertCamoBonus>2</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -51301,7 +51336,7 @@
 		<szItemDesc>This modular pouch fits onto MOLLE compatible webbing. It has space for some small items of various shape and size.</szItemDesc>
 		<szBRName>Modular LBE - Small Utility Pouch</szBRName>
 		<szBRDesc>This modular pouch fits onto MOLLE compatible webbing. It has space for some small items of various shape and size. Occupied Space: 2</szBRDesc>
-        <usItemClass>131072</usItemClass>
+        	<usItemClass>131072</usItemClass>
 		<AttachmentClass>16777216</AttachmentClass>
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
@@ -51319,6 +51354,11 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>2</CamoBonus>		
+		<DesertCamoBonus>2</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -51430,7 +51470,7 @@
 		<szItemDesc>This modular pouch fits onto MOLLE compatible webbing. It holds loose ammunition of various size and shape, like shot shells or 7.92x57mm catridges.</szItemDesc>
 		<szBRName>Modular LBE - 12 Gauge Pouch</szBRName>
 		<szBRDesc>This modular pouch fits onto MOLLE compatible webbing. It holds loose ammunition of various size and shape, like shot shells or 7.92x57mm catridges. Occupied Space: 5</szBRDesc>
-        <usItemClass>131072</usItemClass>
+	        <usItemClass>131072</usItemClass>
 		<AttachmentClass>16777216</AttachmentClass>
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
@@ -51448,6 +51488,11 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>2</CamoBonus>		
+		<DesertCamoBonus>2</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -51494,7 +51539,7 @@
 		<szItemDesc>These 2 modular pouches fit onto MOLLE compatible webbing. They hold sniper-, battle- and civilian rifle magazines of various size and shape.</szItemDesc>
 		<szBRName>Modular LBE - Rifle Mag Pouch</szBRName>
 		<szBRDesc>These 2 modular pouches fit onto MOLLE compatible webbing. They hold sniper-, battle- and civilian rifle magazines of various size and shape. Occupied Space: 3</szBRDesc>
-        <usItemClass>131072</usItemClass>
+        	<usItemClass>131072</usItemClass>
 		<AttachmentClass>16777216</AttachmentClass>
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
@@ -51512,6 +51557,11 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>2</CamoBonus>		
+		<DesertCamoBonus>2</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -51526,7 +51576,7 @@
 		<szItemDesc>This modular pouch fits onto MOLLE compatible webbing. It holds a single blade for melee combat.</szItemDesc>
 		<szBRName>Modular LBE - Knife Sheath</szBRName>
 		<szBRDesc>This modular pouch fits onto MOLLE compatible webbing. It holds a single blade for melee combat. Occupied Space: 3</szBRDesc>
-        <usItemClass>131072</usItemClass>
+	        <usItemClass>131072</usItemClass>
 		<AttachmentClass>16777216</AttachmentClass>
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
@@ -51544,6 +51594,11 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>0</CamoBonus>		
+		<DesertCamoBonus>2</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -51608,6 +51663,11 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>2</CamoBonus>		
+		<DesertCamoBonus>2</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -51640,6 +51700,11 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>2</CamoBonus>		
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -51670,7 +51735,7 @@
 		<szItemDesc>This modular pouch fits onto MOLLE compatible webbing. It holds up to two standard assault rifle magazines.</szItemDesc>
 		<szBRName>Modular LBE - AR Mag Pouch</szBRName>
 		<szBRDesc>This modular pouch fits onto MOLLE compatible webbing. It holds up to two standard assault rifle magazines. Occupied Space: 3</szBRDesc>
-        <usItemClass>131072</usItemClass>
+	        <usItemClass>131072</usItemClass>
 		<AttachmentClass>16777216</AttachmentClass>
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
@@ -51688,6 +51753,11 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>0</CamoBonus>		
+		<DesertCamoBonus>2</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -51766,7 +51836,7 @@
 		<szItemDesc>These 2 modular pouches fit onto MOLLE compatible webbing. They are for unusual shaped magazines, like those of the P90, Bizon, Calico etc.</szItemDesc>
 		<szBRName>Modular LBE - Helical Mag Pouches</szBRName>
 		<szBRDesc>These 2 modular pouches fit onto MOLLE compatible webbing. They are for unusual shaped magazines, like those of the P90, Bizon, Calico etc. Occupied Space: 4</szBRDesc>
-        <usItemClass>131072</usItemClass>
+        	<usItemClass>131072</usItemClass>
 		<AttachmentClass>16777216</AttachmentClass>
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
@@ -51784,6 +51854,11 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>2</CamoBonus>		
+		<DesertCamoBonus>2</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -51830,7 +51905,7 @@
 		<szItemDesc>These 3 modular pouches fit onto MOLLE compatible webbing. They hold up to 3 small pistol magazines.</szItemDesc>
 		<szBRName>Modular LBE - Pistol Mag Pouches</szBRName>
 		<szBRDesc>These 3 modular pouches fit onto MOLLE compatible webbing. They hold up to 3 small pistol magazines. Occupied Space: 2</szBRDesc>
-        <usItemClass>131072</usItemClass>
+	        <usItemClass>131072</usItemClass>
 		<AttachmentClass>16777216</AttachmentClass>
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
@@ -51848,6 +51923,11 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>0</CamoBonus>		
+		<DesertCamoBonus>2</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -51862,7 +51942,7 @@
 		<szItemDesc>These 3 modular pouches fit onto MOLLE compatible webbing. They hold up to 3 standard submachine gun magazines.</szItemDesc>
 		<szBRName>Modular LBE - SMG Mag Pouches</szBRName>
 		<szBRDesc>These 3 modular pouches fit onto MOLLE compatible webbing. They hold up to 3 standard submachine gun magazines. Occupied Space: 3</szBRDesc>
-        <usItemClass>131072</usItemClass>
+	        <usItemClass>131072</usItemClass>
 		<AttachmentClass>16777216</AttachmentClass>
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
@@ -51880,6 +51960,11 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>0</CamoBonus>		
+		<DesertCamoBonus>2</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -66380,7 +66465,7 @@
 		<szItemDesc>This modular pouch fits onto MOLLE compatible webbing. It holds throwing knives and shurikens of various size and shape.</szItemDesc>
 		<szBRName>Modular LBE - Throwing Knife Pouches</szBRName>
 		<szBRDesc>This modular pouch fits onto MOLLE compatible webbing. It holds throwing knives and shurikens of various size and shape. Occupied Space: 3</szBRDesc>
-        <usItemClass>131072</usItemClass>
+	        <usItemClass>131072</usItemClass>
 		<AttachmentClass>16777216</AttachmentClass>
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
@@ -66398,6 +66483,11 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>2</CamoBonus>		
+		<DesertCamoBonus>2</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -66430,6 +66520,11 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>0</CamoBonus>		
+		<DesertCamoBonus>2</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -66444,7 +66539,7 @@
 		<szItemDesc>This modular pouch fits onto MOLLE compatible webbing. It holds up to 2 long curved rpk magazines.</szItemDesc>
 		<szBRName>Modular LBE - AK Mag Pouch</szBRName>
 		<szBRDesc>This modular pouch fits onto MOLLE compatible webbing. It holds up to 2 long curved rpk magazines. Occupied Space: 5</szBRDesc>
-        <usItemClass>131072</usItemClass>
+	        <usItemClass>131072</usItemClass>
 		<AttachmentClass>16777216</AttachmentClass>
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
@@ -66462,6 +66557,11 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>2</CamoBonus>		
+		<DesertCamoBonus>2</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -66476,7 +66576,7 @@
 		<szItemDesc>This modular pouch fits onto MOLLE compatible webbing. It holds up to 2 curved standard kalashnikov magazines.</szItemDesc>
 		<szBRName>Modular LBE - AK Mag Pouch</szBRName>
 		<szBRDesc>This modular pouch fits onto MOLLE compatible webbing. It holds up to 2 curved standard kalashnikov magazines. Occupied Space: 3</szBRDesc>
-        <usItemClass>131072</usItemClass>
+	        <usItemClass>131072</usItemClass>
 		<AttachmentClass>16777216</AttachmentClass>
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
@@ -66494,6 +66594,11 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>2</CamoBonus>		
+		<DesertCamoBonus>2</DesertCamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
