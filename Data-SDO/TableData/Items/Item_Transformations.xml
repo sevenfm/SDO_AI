@@ -1057,8 +1057,9 @@
 	<TRANSFORM>
 		<usItem>1204</usItem>
 		<usResult1>1649</usResult1>
-		<usResult2>1650</usResult2>
-		<usResult3>1658</usResult3>		
+		<usResult2>1656</usResult2>
+		<usResult3>1658</usResult3>
+		<usResult4>1662</usResult4>
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Update to MOLLE</szMenuRowText>

@@ -171,10 +171,30 @@ uiFlags must be of
 #define		ARMS_DEALER_ACCEPTS_GIFTS			  0x20000000	// 536870912	//The arms dealer is the kind of person who will accept gifts
 #define		ARMS_DEALER_SOME_USED_ITEMS			0x40000000	// 1073741824	//The arms dealer can have used items in his inventory
 #define		ARMS_DEALER_HAS_NO_INVENTORY		0x80000000	// 2147483648	//The arms dealer does not carry any inventory
+
+    <uiIndex>                      // index of merchant
+    <szName>                       // name of merchant (orientation purpose only ;-) )
+    <dBuyModifier>                 // buy cost modifier (speed modifier for repairguys)
+    <dSellModifier>                // sell cost modifier (repair cost modifier for repairguys)
+    <ubShopKeeperID>               // ID of this NPC. Relevant values are on top of xml
+    <ubTypeOfArmsDealer>           // 0: buy/sell 1: sell only 2: buy only 3: repair
+    <iInitialCash>                 // cash at begin of game
+    <uiFlags>                      // behaviour flags, explanation below...
+    <dailyIncrement>               // add this amount of money every day
+    <dailyMaximum>                 // maximum cash every day
+    <dailyRetained>                // we can carry this amount of money to the enxt day
+    <minCoolness>                  // min coolness for our stock
+    <maxCoolness>                  // max coolness for our stock
+    <addToCoolness>
+    <coolnessProgressRate>
+    <daysDelayMin>
+    <daysDelayMax>
+    <useBRSetting>                 // use BR settings?
+    <allInventoryAlwaysAvailable>  // is all inventory always available?
 -->
 <MERCHANTSLIST>
 	<MERCHANT>
-    <uiIndex>0</uiIndex>
+    <uiIndex>0</uiIndex>			
     <szName>Tony</szName>
     <dBuyModifier>0.75</dBuyModifier>
     <dSellModifier>1.25</dSellModifier>
@@ -591,7 +611,7 @@ uiFlags must be of
     <daysDelayMin>3</daysDelayMin>
     <daysDelayMax>4</daysDelayMax>
     <useBRSetting>0</useBRSetting>
-    <allInventoryAlwaysAvailable>1</allInventoryAlwaysAvailable>
+    <allInventoryAlwaysAvailable>0</allInventoryAlwaysAvailable>
 	</MERCHANT>
 	<MERCHANT>
     <uiIndex>20</uiIndex>
