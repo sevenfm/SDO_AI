@@ -310,4 +310,39 @@
 		<sItemIndex>1089</sItemIndex>
 		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>	
+	<INVENTORY>
+		<uiIndex>62</uiIndex>
+		<sItemIndex>188</sItemIndex>
+		<ubOptimalNumber>1</ubOptimalNumber>
+	</INVENTORY>	
+	<INVENTORY>
+		<uiIndex>63</uiIndex>
+		<sItemIndex>194</sItemIndex>
+		<ubOptimalNumber>1</ubOptimalNumber>
+	</INVENTORY>	
+	<INVENTORY>
+		<uiIndex>64</uiIndex>
+		<sItemIndex>281</sItemIndex>
+		<ubOptimalNumber>1</ubOptimalNumber>
+	</INVENTORY>	
+	<INVENTORY>
+		<uiIndex>65</uiIndex>
+		<sItemIndex>285</sItemIndex>
+		<ubOptimalNumber>1</ubOptimalNumber>
+	</INVENTORY>	
+	<INVENTORY>
+		<uiIndex>66</uiIndex>
+		<sItemIndex>296</sItemIndex>
+		<ubOptimalNumber>1</ubOptimalNumber>
+	</INVENTORY>	
+	<INVENTORY>
+		<uiIndex>67</uiIndex>
+		<sItemIndex>2275</sItemIndex>
+		<ubOptimalNumber>1</ubOptimalNumber>
+	</INVENTORY>	
+	<INVENTORY>
+		<uiIndex>68</uiIndex>
+		<sItemIndex>2276</sItemIndex>
+		<ubOptimalNumber>1</ubOptimalNumber>
+	</INVENTORY>	
 </INVENTORYLIST>
