@@ -5873,8 +5873,8 @@
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>1368</uiIndex>
-		<sItemIndex>2202</sItemIndex>
-		<ubOptimalNumber>2</ubOptimalNumber>		
+		<sItemIndex>1403</sItemIndex>
+		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>	
 	<INVENTORY>
 		<uiIndex>1369</uiIndex>
@@ -5903,7 +5903,7 @@
 	<INVENTORY>
 		<uiIndex>1375</uiIndex>
 		<sItemIndex>2088</sItemIndex>
-		<ubOptimalNumber>1</ubOptimalNumber>		
+		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>1376</uiIndex>
@@ -6037,7 +6037,7 @@
 	<INVENTORY>
 		<uiIndex>1408</uiIndex>
 		<sItemIndex>2071</sItemIndex>	
-		<ubOptimalNumber>1</ubOptimalNumber>		
+		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>1409</uiIndex>

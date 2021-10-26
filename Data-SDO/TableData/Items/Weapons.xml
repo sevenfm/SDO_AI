@@ -1728,7 +1728,7 @@
 		<uiIndex>49</uiIndex>
 		<szWeaponName>Knuckle Dusters</szWeaponName>
 		<ubWeaponClass>6</ubWeaponClass>
-		<ubShotsPer4Turns>12</ubShotsPer4Turns>
+		<ubShotsPer4Turns>20</ubShotsPer4Turns>
 		<ubBurstPenalty>0</ubBurstPenalty>
 		<ubImpact>14</ubImpact>
 		<ubDeadliness>1</ubDeadliness>
@@ -11786,7 +11786,7 @@
 		<sSound>408</sSound>
 		<sSilencedBurstSound>127</sSilencedBurstSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>80</APsToReload>
+		<APsToReload>64</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>8</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
@@ -16016,7 +16016,7 @@
 		<ubImpact>39</ubImpact>
 		<ubDeadliness>49</ubDeadliness>
 		<bAccuracy>7</bAccuracy>
-		<ubMagSize>25</ubMagSize>
+		<ubMagSize>26</ubMagSize>
 		<usRange>425</usRange>
 		<usReloadDelay>200</usReloadDelay>
 		<BurstAniDelay>30</BurstAniDelay>
@@ -24772,7 +24772,7 @@
 		<ubImpact>39</ubImpact>
 		<ubDeadliness>49</ubDeadliness>
 		<bAccuracy>7</bAccuracy>
-		<ubMagSize>25</ubMagSize>
+		<ubMagSize>26</ubMagSize>
 		<usRange>425</usRange>
 		<usReloadDelay>200</usReloadDelay>
 		<BurstAniDelay>30</BurstAniDelay>

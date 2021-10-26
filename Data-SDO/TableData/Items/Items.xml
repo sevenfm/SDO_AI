@@ -6638,18 +6638,21 @@
 		<STAND_MODIFIERS>		
 			<PercentHandling>110</PercentHandling>
 			<PercentTargetTrackingSpeed>-20</PercentTargetTrackingSpeed>
+			<PercentCounterForceAccuracy>-90</PercentCounterForceAccuracy>
 			<PercentDropCompensation>25</PercentDropCompensation>
 			<AimLevels>3</AimLevels>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS>
 			<PercentHandling>65</PercentHandling>
 			<PercentTargetTrackingSpeed>-20</PercentTargetTrackingSpeed>
+			<PercentCounterForceAccuracy>-90</PercentCounterForceAccuracy>
 			<PercentDropCompensation>25</PercentDropCompensation>
 			<AimLevels>3</AimLevels>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
 			<PercentHandling>20</PercentHandling>
 			<PercentTargetTrackingSpeed>-20</PercentTargetTrackingSpeed>
+			<PercentCounterForceAccuracy>-90</PercentCounterForceAccuracy>
 			<PercentDropCompensation>25</PercentDropCompensation>
 			<AimLevels>3</AimLevels>
 		</PRONE_MODIFIERS>
@@ -24355,15 +24358,15 @@
 		<DirtIncreaseFactor>90.0</DirtIncreaseFactor>
 		<STAND_MODIFIERS>
 			<PercentHandling>50</PercentHandling>
-			<AimLevels>1</AimLevels>
+			<AimLevels>2</AimLevels>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS>
 			<PercentHandling>25</PercentHandling>
-			<AimLevels>1</AimLevels>
+			<AimLevels>2</AimLevels>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
 			<PercentHandling>0</PercentHandling>
-			<AimLevels>1</AimLevels>
+			<AimLevels>2</AimLevels>
 		</PRONE_MODIFIERS>
 	</ITEM>		
 	<ITEM>
@@ -50591,7 +50594,7 @@
 		<ItemSize>98</ItemSize>
 		<usPrice>50</usPrice>
 		<ubCoolness>2</ubCoolness>
-		<bReliability>1</bReliability>
+		<bReliability>0</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -50634,7 +50637,7 @@
 		<ItemSize>98</ItemSize>
 		<usPrice>50</usPrice>
 		<ubCoolness>2</ubCoolness>
-		<bReliability>1</bReliability>
+		<bReliability>0</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -60173,11 +60176,11 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>2115</uiIndex>
-		<szItemName>Elcan 4x</szItemName>
-		<szLongItemName>Elcan C79 4x</szLongItemName>
-		<szItemDesc>A battle scope with a 4x magnification intended for the the most common infantry engagement distances.</szItemDesc>
-		<szBRName>Elcan C79 Scope, Mag. 4x</szBRName>
-		<szBRDesc>A battle scope with a 4x magnification intended for the the most common infantry engagement distances.</szBRDesc>
+		<szItemName>Elcan 3.4x</szItemName>
+		<szLongItemName>Elcan C79 3.4x</szLongItemName>
+		<szItemDesc>A battle scope with a 3.4x magnification intended for the the most common infantry engagement distances.</szItemDesc>
+		<szBRName>Elcan C79 Scope, Mag. 3.4x</szBRName>
+		<szBRDesc>A battle scope with a 3.4x magnification intended for the the most common infantry engagement distances.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
@@ -60195,19 +60198,19 @@
 		<Repairable>1</Repairable>
 		<Metal>1</Metal>
 		<Attachment>1</Attachment>
-		<BlockIronSight>1</BlockIronSight>
+		<BlockIronSight>0</BlockIronSight>
 		<BR_NewInventory>3</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
-		<AimBonus>8</AimBonus>
-		<MinRangeForAimBonus>40</MinRangeForAimBonus>
-		<BurstToHitBonus>-16</BurstToHitBonus>
-		<AutoFireToHitBonus>-20</AutoFireToHitBonus>
-		<DayVisionRangeBonus>40</DayVisionRangeBonus>
-		<BrightLightVisionRangeBonus>40</BrightLightVisionRangeBonus>	
+		<BR_UsedInventory>1</BR_UsedInventory>	
+		<AimBonus>7</AimBonus>
+		<MinRangeForAimBonus>35</MinRangeForAimBonus>	
+		<BurstToHitBonus>-14</BurstToHitBonus>
+		<AutoFireToHitBonus>-18</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-15</PercentReadyTimeAPReduction>
-		<PercentAPReduction>-10</PercentAPReduction>	
-		<PercentTunnelVision>60</PercentTunnelVision>
-		<ScopeMagFactor>4.0</ScopeMagFactor>
+		<PercentAPReduction>-15</PercentAPReduction>		
+		<DayVisionRangeBonus>35</DayVisionRangeBonus>
+		<BrightLightVisionRangeBonus>35</BrightLightVisionRangeBonus>	
+		<PercentTunnelVision>40</PercentTunnelVision>
+		<ScopeMagFactor>3.4</ScopeMagFactor>
 		<ToHitBonus>-4</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
@@ -60411,21 +60414,21 @@
 			<PercentTargetTrackingSpeed>-5</PercentTargetTrackingSpeed>			
 			<PercentDropCompensation>10</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-55</PercentCounterForceAccuracy>
-			<AimLevels>1</AimLevels>
+			<AimLevels>2</AimLevels>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS>
 			<PercentHandling>32</PercentHandling>
 			<PercentTargetTrackingSpeed>-5</PercentTargetTrackingSpeed>			
 			<PercentDropCompensation>10</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-55</PercentCounterForceAccuracy>
-			<AimLevels>1</AimLevels>
+			<AimLevels>2</AimLevels>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
 			<PercentHandling>5</PercentHandling>
 			<PercentTargetTrackingSpeed>-5</PercentTargetTrackingSpeed>			
 			<PercentDropCompensation>10</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-55</PercentCounterForceAccuracy>
-			<AimLevels>1</AimLevels>
+			<AimLevels>2</AimLevels>
 		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
@@ -62141,21 +62144,21 @@
 			<PercentTargetTrackingSpeed>-22</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>30</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>			
-			<AimLevels>3</AimLevels>
+			<AimLevels>2</AimLevels>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS>
 			<PercentHandling>50</PercentHandling>
 			<PercentTargetTrackingSpeed>-22</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>30</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>			
-			<AimLevels>3</AimLevels>
+			<AimLevels>2</AimLevels>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
 			<PercentHandling>20</PercentHandling>
 			<PercentTargetTrackingSpeed>-22</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>30</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>			
-			<AimLevels>3</AimLevels>
+			<AimLevels>2</AimLevels>
 		</PRONE_MODIFIERS>
 	</ITEM>	
 	<ITEM>
@@ -62203,21 +62206,21 @@
 			<PercentTargetTrackingSpeed>-17</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>30</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>			
-			<AimLevels>3</AimLevels>
+			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS>
 			<PercentHandling>35</PercentHandling>
 			<PercentTargetTrackingSpeed>-17</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>30</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>			
-			<AimLevels>3</AimLevels>
+			<AimLevels>1</AimLevels>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
 			<PercentHandling>20</PercentHandling>
 			<PercentTargetTrackingSpeed>-17</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>30</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>			
-			<AimLevels>3</AimLevels>
+			<AimLevels>1</AimLevels>
 		</PRONE_MODIFIERS>
 	</ITEM>	
 	<ITEM>
@@ -62264,20 +62267,23 @@
 		<STAND_MODIFIERS>		
 			<PercentHandling>80</PercentHandling>
 			<PercentTargetTrackingSpeed>-10</PercentTargetTrackingSpeed>
+			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>
 			<PercentDropCompensation>25</PercentDropCompensation>
-			<AimLevels>3</AimLevels>
+			<AimLevels>2</AimLevels>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS>
 			<PercentHandling>50</PercentHandling>
 			<PercentTargetTrackingSpeed>-10</PercentTargetTrackingSpeed>
+			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>
 			<PercentDropCompensation>25</PercentDropCompensation>
-			<AimLevels>3</AimLevels>
+			<AimLevels>2</AimLevels>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
 			<PercentHandling>20</PercentHandling>
 			<PercentTargetTrackingSpeed>-10</PercentTargetTrackingSpeed>
+			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>
 			<PercentDropCompensation>25</PercentDropCompensation>
-			<AimLevels>3</AimLevels>
+			<AimLevels>2</AimLevels>
 		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
@@ -62323,20 +62329,23 @@
 		<STAND_MODIFIERS>		
 			<PercentHandling>50</PercentHandling>
 			<PercentTargetTrackingSpeed>-5</PercentTargetTrackingSpeed>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
 			<PercentDropCompensation>25</PercentDropCompensation>
-			<AimLevels>3</AimLevels>
+			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS>
 			<PercentHandling>35</PercentHandling>
 			<PercentTargetTrackingSpeed>-5</PercentTargetTrackingSpeed>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
 			<PercentDropCompensation>25</PercentDropCompensation>
-			<AimLevels>3</AimLevels>
+			<AimLevels>1</AimLevels>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
 			<PercentHandling>20</PercentHandling>
 			<PercentTargetTrackingSpeed>-5</PercentTargetTrackingSpeed>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
 			<PercentDropCompensation>25</PercentDropCompensation>
-			<AimLevels>3</AimLevels>
+			<AimLevels>1</AimLevels>
 		</PRONE_MODIFIERS>
 	</ITEM>	
 	<ITEM>
@@ -62386,7 +62395,7 @@
 			<PercentTargetTrackingSpeed>-18</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>20</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>			
-			<AimLevels>3</AimLevels>
+			<AimLevels>2</AimLevels>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS>
 			<PercentCap>2</PercentCap>		
@@ -62394,7 +62403,7 @@
 			<PercentTargetTrackingSpeed>-18</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>20</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>			
-			<AimLevels>3</AimLevels>
+			<AimLevels>2</AimLevels>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
 			<PercentCap>2</PercentCap>		
@@ -62402,7 +62411,7 @@
 			<PercentTargetTrackingSpeed>-18</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>20</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>			
-			<AimLevels>3</AimLevels>
+			<AimLevels>2</AimLevels>
 		</PRONE_MODIFIERS>
 	</ITEM>	
 	<ITEM>
@@ -62451,7 +62460,7 @@
 			<PercentTargetTrackingSpeed>-9</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>20</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>			
-			<AimLevels>3</AimLevels>
+			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS>
 			<PercentCap>2</PercentCap>		
@@ -62459,7 +62468,7 @@
 			<PercentTargetTrackingSpeed>-9</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>20</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>			
-			<AimLevels>3</AimLevels>
+			<AimLevels>1</AimLevels>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
 			<PercentCap>2</PercentCap>		
@@ -62467,7 +62476,7 @@
 			<PercentTargetTrackingSpeed>-9</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>20</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>			
-			<AimLevels>3</AimLevels>
+			<AimLevels>1</AimLevels>
 		</PRONE_MODIFIERS>
 	</ITEM>	
 	<ITEM>
@@ -62626,19 +62635,19 @@
 			<PercentHandling>60</PercentHandling>
 			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>15</PercentDropCompensation>
-			<AimLevels>1</AimLevels>
+			<AimLevels>2</AimLevels>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS>
 			<PercentHandling>30</PercentHandling>
 			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>15</PercentDropCompensation>
-			<AimLevels>1</AimLevels>
+			<AimLevels>2</AimLevels>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
 			<PercentHandling>0</PercentHandling>
 			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>15</PercentDropCompensation>
-			<AimLevels>1</AimLevels>
+			<AimLevels>2</AimLevels>
 		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
@@ -76542,8 +76551,8 @@
 	<ITEM>
 		<uiIndex>2574</uiIndex>
 		<szItemName>SG542</szItemName>
-		<szLongItemName>SIG SG542</szLongItemName>
-		<szItemDesc>The 7.62mm NATO brother model to the SIG540, the SG542 is standard army issue in many nations.</szItemDesc>
+		<szLongItemName>SIG SG542 Folding</szLongItemName>
+		<szItemDesc>The 7.62mm NATO brother model to the SIG540, the SG542 is standard army issue in many nations. This version has folding stock.</szItemDesc>
 		<szBRName>SIG SG542</szBRName>
 		<szBRDesc>Swiss-made weapons are the standard for dependability, and the SG542 is no exception.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -76581,8 +76590,8 @@
 	<ITEM>
 		<uiIndex>2575</uiIndex>
 		<szItemName>SG542 )-|</szItemName>
-		<szLongItemName>SIG SG542 )-|</szLongItemName>
-		<szItemDesc>The 7.62mm NATO brother model to the SIG540, the SG542 is standard army issue in many nations.</szItemDesc>
+		<szLongItemName>SIG SG542 Folding )-|</szLongItemName>
+		<szItemDesc>The 7.62mm NATO brother model to the SIG540, the SG542 is standard army issue in many nations. This version has folding stock.</szItemDesc>
 		<szBRName>SIG SG542</szBRName>
 		<szBRDesc>Swiss-made weapons are the standard for dependability, and the SG542 is no exception.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -76624,8 +76633,8 @@
 	<ITEM>
 		<uiIndex>2576</uiIndex>
 		<szItemName>SG542</szItemName>
-		<szLongItemName>SIG SG542</szLongItemName>
-		<szItemDesc>The 7.62mm NATO brother model to the SIG540, the SG542 is standard army issue in many nations.</szItemDesc>
+		<szLongItemName>SIG SG542 Retractable</szLongItemName>
+		<szItemDesc>The 7.62mm NATO brother model to the SIG540, the SG542 is standard army issue in many nations. This version has retractable stock.</szItemDesc>
 		<szBRName>SIG SG542</szBRName>
 		<szBRDesc>Swiss-made weapons are the standard for dependability, and the SG542 is no exception.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -76668,9 +76677,9 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>2577</uiIndex>
-		<szItemName>SG542 )-|</szItemName>
+		<szItemName>SG542 Retractable )-|</szItemName>
 		<szLongItemName>SIG SG542 )-|</szLongItemName>
-		<szItemDesc>The 7.62mm NATO brother model to the SIG540, the SG542 is standard army issue in many nations.</szItemDesc>
+		<szItemDesc>The 7.62mm NATO brother model to the SIG540, the SG542 is standard army issue in many nations. This version has retractable stock.</szItemDesc>
 		<szBRName>SIG SG542</szBRName>
 		<szBRDesc>Swiss-made weapons are the standard for dependability, and the SG542 is no exception.</szBRDesc>
 		<usItemClass>2</usItemClass>

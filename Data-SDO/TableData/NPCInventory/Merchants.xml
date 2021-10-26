@@ -596,7 +596,7 @@ uiFlags must be of
     <uiIndex>19</uiIndex>
     <szName>Tina</szName>
     <dBuyModifier>0.5</dBuyModifier>
-    <dSellModifier>2.0</dSellModifier>
+    <dSellModifier>1.5</dSellModifier>
     <ubShopKeeperID>129</ubShopKeeperID>
     <ubTypeOfArmsDealer>0</ubTypeOfArmsDealer>
     <iInitialCash>800</iInitialCash>

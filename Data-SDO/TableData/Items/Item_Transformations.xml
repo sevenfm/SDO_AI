@@ -4674,7 +4674,7 @@
 	<TRANSFORM>
 		<usItem>2576</usItem>
 		<usResult1>712</usResult1>
-		<usResult2>1008</usResult2>
+		<usResult2>1009</usResult2>
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Separate Stock</szMenuRowText>
