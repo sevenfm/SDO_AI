@@ -1119,7 +1119,7 @@
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.75</bIndoorModifier>		
 	</EXPLOSIVE>
-	<EXPLOSIVE>	<!-- 43mm HE Grenades -->
+	<EXPLOSIVE>	<!-- 43mm HE Grenades, 4 -->
 		<uiIndex>52</uiIndex>
 		<ubType>0</ubType>
 		<ubDamage>5</ubDamage>
@@ -1130,7 +1130,7 @@
 		<ubAnimationID>1</ubAnimationID>
 		<ubDuration>0</ubDuration>
 		<ubStartRadius>0</ubStartRadius>
-		<ubMagSize>1</ubMagSize>
+		<ubMagSize>4</ubMagSize>
 		<fExplodeOnImpact>1</fExplodeOnImpact>
 		<usNumFragments>200</usNumFragments>
 		<ubFragType>0</ubFragType>

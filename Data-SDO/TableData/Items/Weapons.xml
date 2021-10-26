@@ -1537,7 +1537,7 @@
 		<sSound>402</sSound>
 		<sSilencedBurstSound>127</sSilencedBurstSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>20</APsToReload>
+		<APsToReload>36</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>7</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
@@ -1565,7 +1565,7 @@
 		<sSound>115</sSound>
 		<sSilencedBurstSound>127</sSilencedBurstSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>24</APsToReload>
+		<APsToReload>64</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>30</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
@@ -1759,7 +1759,7 @@
 		<sSound>113</sSound>
 		<sSilencedBurstSound>127</sSilencedBurstSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>32</APsToReload>
+		<APsToReload>40</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>7</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
@@ -11728,7 +11728,7 @@
 		<sSound>115</sSound>
 		<sSilencedBurstSound>127</sSilencedBurstSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>24</APsToReload>
+		<APsToReload>64</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>20</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
@@ -11757,7 +11757,7 @@
 		<sSound>403</sSound>
 		<sSilencedBurstSound>127</sSilencedBurstSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>24</APsToReload>
+		<APsToReload>40</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>7</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
@@ -11786,7 +11786,7 @@
 		<sSound>408</sSound>
 		<sSilencedBurstSound>127</sSilencedBurstSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>32</APsToReload>
+		<APsToReload>48</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>8</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
@@ -11815,7 +11815,7 @@
 		<sSound>405</sSound>
 		<sSilencedBurstSound>127</sSilencedBurstSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>24</APsToReload>
+		<APsToReload>40</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>7</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
@@ -11843,7 +11843,7 @@
 		<sSound>401</sSound>
 		<sSilencedBurstSound>127</sSilencedBurstSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>16</APsToReload>
+		<APsToReload>36</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>7</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
@@ -11872,7 +11872,7 @@
 		<sSound>404</sSound>
 		<sSilencedBurstSound>127</sSilencedBurstSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>24</APsToReload>
+		<APsToReload>40</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>8</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
@@ -11901,7 +11901,7 @@
 		<sSound>406</sSound>
 		<sSilencedBurstSound>127</sSilencedBurstSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>24</APsToReload>
+		<APsToReload>40</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>7</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
@@ -11999,7 +11999,7 @@
 		<sSound>469</sSound>
 		<sSilencedBurstSound>127</sSilencedBurstSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>32</APsToReload>
+		<APsToReload>48</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>7</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
@@ -12027,7 +12027,7 @@
 		<sSound>405</sSound>
 		<sSilencedBurstSound>127</sSilencedBurstSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>24</APsToReload>
+		<APsToReload>40</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>7</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
@@ -12061,7 +12061,7 @@
 		<sLocknLoadSound>108</sLocknLoadSound>
 		<SilencedSound>157</SilencedSound>
 		<bBurstAP>20</bBurstAP>
-		<APsToReload>32</APsToReload>
+		<APsToReload>48</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>7</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
@@ -12091,7 +12091,7 @@
 		<sSound>403</sSound>
 		<sSilencedBurstSound>127</sSilencedBurstSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>18</APsToReload>
+		<APsToReload>36</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>7</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
@@ -12120,7 +12120,7 @@
 		<sSound>432</sSound>
 		<sSilencedBurstSound>127</sSilencedBurstSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>50</APsToReload>
+		<APsToReload>64</APsToReload>
 		<MaxDistForMessyDeath>10</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
 		<ManualReloadSound>476</ManualReloadSound>
@@ -12150,7 +12150,7 @@
 		<sSound>429</sSound>
 		<sSilencedBurstSound>127</sSilencedBurstSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>32</APsToReload>
+		<APsToReload>64</APsToReload>
 		<MaxDistForMessyDeath>11</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
 		<ManualReloadSound>476</ManualReloadSound>
@@ -12238,7 +12238,7 @@
 		<sSound>428</sSound>
 		<sSilencedBurstSound>127</sSilencedBurstSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>75</APsToReload>
+		<APsToReload>64</APsToReload>
 		<MaxDistForMessyDeath>10</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
 		<ManualReloadSound>476</ManualReloadSound>
@@ -12268,7 +12268,7 @@
 		<sSound>402</sSound>
 		<sSilencedBurstSound>127</sSilencedBurstSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>24</APsToReload>
+		<APsToReload>40</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>7</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
@@ -12297,7 +12297,7 @@
 		<sSound>402</sSound>
 		<sSilencedBurstSound>127</sSilencedBurstSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>16</APsToReload>
+		<APsToReload>36</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>7</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
@@ -12326,7 +12326,7 @@
 		<sSound>402</sSound>
 		<sSilencedBurstSound>127</sSilencedBurstSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>24</APsToReload>
+		<APsToReload>40</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>7</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
@@ -13814,7 +13814,7 @@
 		<sSound>432</sSound>
 		<sSilencedBurstSound>127</sSilencedBurstSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>45</APsToReload>
+		<APsToReload>64</APsToReload>
 		<MaxDistForMessyDeath>10</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
 		<ManualReloadSound>476</ManualReloadSound>
@@ -14661,7 +14661,7 @@
 		<sSound>406</sSound>
 		<sSilencedBurstSound>127</sSilencedBurstSound>
 		<SilencedSound>157</SilencedSound>
-		<APsToReload>24</APsToReload>
+		<APsToReload>40</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>8</MaxDistForMessyDeath>
 		<AutoPenalty>0</AutoPenalty>
