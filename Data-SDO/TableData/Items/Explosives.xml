@@ -1374,10 +1374,10 @@
 	<EXPLOSIVE>	<!-- 40mm Metal Storm HE -->
 		<uiIndex>64</uiIndex>
 		<ubType>0</ubType>
-		<ubDamage>1</ubDamage>
-		<ubStunDamage>5</ubStunDamage>
+		<ubDamage>4</ubDamage>
+		<ubStunDamage>15</ubStunDamage>
 		<ubRadius>4</ubRadius>
-		<ubVolume>25</ubVolume>
+		<ubVolume>75</ubVolume>
 		<ubVolatility>1</ubVolatility>
 		<ubAnimationID>19</ubAnimationID>
 		<ubDuration>0</ubDuration>
@@ -1398,7 +1398,7 @@
 		<ubDamage>0</ubDamage>
 		<ubStunDamage>20</ubStunDamage>
 		<ubRadius>4</ubRadius>
-		<ubVolume>5</ubVolume>
+		<ubVolume>0</ubVolume>
 		<ubVolatility>0</ubVolatility>
 		<ubAnimationID>6</ubAnimationID>
 		<ubDuration>6</ubDuration>
@@ -1460,8 +1460,8 @@
 		<ubType>0</ubType>
 		<ubDamage>40</ubDamage>
 		<ubStunDamage>140</ubStunDamage>
-		<ubRadius>10</ubRadius>
-		<ubVolume>80</ubVolume>
+		<ubRadius>6</ubRadius>
+		<ubVolume>100</ubVolume>
 		<ubVolatility>1</ubVolatility>
 		<ubAnimationID>19</ubAnimationID>
 		<ubDuration>0</ubDuration>
@@ -1476,7 +1476,7 @@
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.75</bIndoorModifier>			
 	</EXPLOSIVE>
-	<EXPLOSIVE>	<!-- 40mm MS Stun -->
+	<EXPLOSIVE>	<!-- 40mm Metal Storm Stun -->
 		<uiIndex>69</uiIndex>
 		<ubType>1</ubType>
 		<ubDamage>1</ubDamage>
@@ -1586,7 +1586,7 @@
 		<ubType>8</ubType>
 		<ubDamage>20</ubDamage>
 		<ubStunDamage>20</ubStunDamage>
-		<ubRadius>3</ubRadius>
+		<ubRadius>2</ubRadius>
 		<ubVolume>75</ubVolume>
 		<ubVolatility>2</ubVolatility>
 		<ubAnimationID>19</ubAnimationID>
