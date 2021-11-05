@@ -42,7 +42,7 @@
 		<ubCoverage>75</ubCoverage>
 		<ubDegradePercent>8</ubDegradePercent>
 	</ARMOUR>
-	<ARMOUR>
+	<ARMOUR>	<!-- Spectra Vest -->
 		<uiIndex>6</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
 		<ubProtection>25</ubProtection>
@@ -147,19 +147,19 @@
 		<ubCoverage>55</ubCoverage>
 		<ubDegradePercent>11</ubDegradePercent>
 	</ARMOUR>
-	<ARMOUR>	<!-- Ceramic Plates -->
+	<ARMOUR>
 		<uiIndex>21</uiIndex>
 		<ubArmourClass>0</ubArmourClass>
 		<ubProtection>27</ubProtection>
 		<ubCoverage>55</ubCoverage>
 		<ubDegradePercent>8</ubDegradePercent>
 	</ARMOUR>
-	<ARMOUR>
+	<ARMOUR>	<!-- Ceramic Plates -->
 		<uiIndex>22</uiIndex>
 		<ubArmourClass>3</ubArmourClass>
 		<ubProtection>50</ubProtection>
 		<ubCoverage>50</ubCoverage>
-		<ubDegradePercent>15</ubDegradePercent>
+		<ubDegradePercent>45</ubDegradePercent>
 	</ARMOUR>
 	<ARMOUR>
 		<uiIndex>23</uiIndex>
@@ -642,7 +642,7 @@
 		<ubArmourClass>3</ubArmourClass>
 		<ubProtection>35</ubProtection>
 		<ubCoverage>50</ubCoverage>
-		<ubDegradePercent>10</ubDegradePercent>
+		<ubDegradePercent>20</ubDegradePercent>
 	</ARMOUR>
 	<ARMOUR>
 		<uiIndex>92</uiIndex>

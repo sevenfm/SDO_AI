@@ -2122,10 +2122,10 @@
   </ITEM>
   <ITEM>
     <uiIndex>265</uiIndex>
-    <szItemName>Клюшки</szItemName>
-    <szLongItemName>Клюшки для гольфа</szLongItemName>
+    <szItemName>Сумка для гольфа</szItemName>
+    <szLongItemName>Сумка для гольфа</szLongItemName>
     <szItemDesc>Старенький, видавший виды набор деревянных и металлических клюшек для гольфа. Но не стоит судить по внешнему виду: с ними еще вполне можно победить.</szItemDesc>
-    <szBRName>Клюшки для гольфа</szBRName>
+    <szBRName>Сумка для гольфа</szBRName>
     <szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
