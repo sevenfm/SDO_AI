@@ -1449,11 +1449,11 @@
 		<ubCoverage>85</ubCoverage>
 		<ubDegradePercent>15</ubDegradePercent>
 	</ARMOUR>
-	<ARMOUR>
+	<ARMOUR>	<!-- Face Mask -->
 		<uiIndex>207</uiIndex>
 		<ubArmourClass>3</ubArmourClass>
 		<ubProtection>20</ubProtection>
 		<ubCoverage>80</ubCoverage>
-		<ubDegradePercent>15</ubDegradePercent>
+		<ubDegradePercent>30</ubDegradePercent>
 	</ARMOUR>	
 </ARMOURLIST>
