@@ -6625,14 +6625,14 @@
 		<BurstToHitBonus>-36</BurstToHitBonus>
 		<AutoFireToHitBonus>-45</AutoFireToHitBonus>
 		<AimBonus>18</AimBonus>
-		<MinRangeForAimBonus>90</MinRangeForAimBonus>
+		<MinRangeForAimBonus>180</MinRangeForAimBonus>
 		<PercentReadyTimeAPReduction>-30</PercentReadyTimeAPReduction>
 		<PercentAPReduction>-30</PercentAPReduction>		
 		<DayVisionRangeBonus>90</DayVisionRangeBonus>		
 		<BrightLightVisionRangeBonus>90</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>90</PercentTunnelVision>
 		<ScopeMagFactor>9.0</ScopeMagFactor>
-		<ToHitBonus>-9</ToHitBonus>
+		<ToHitBonus>-18</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>
 		<usSpotting>0</usSpotting>			
@@ -23413,7 +23413,7 @@
 		<BurstToHitBonus>-16</BurstToHitBonus>
 		<AutoFireToHitBonus>-20</AutoFireToHitBonus>
 		<AimBonus>8</AimBonus>	
-		<MinRangeForAimBonus>40</MinRangeForAimBonus>		
+		<MinRangeForAimBonus>80</MinRangeForAimBonus>		
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
 		<PercentAPReduction>-10</PercentAPReduction>		
 		<DefaultAttachment>912</DefaultAttachment>
@@ -23421,7 +23421,7 @@
 		<DayVisionRangeBonus>40</DayVisionRangeBonus>
 		<BrightLightVisionRangeBonus>40</BrightLightVisionRangeBonus>	
 		<ScopeMagFactor>4.0</ScopeMagFactor>
-		<ToHitBonus>-4</ToHitBonus>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>45.0</DirtIncreaseFactor>
@@ -24344,7 +24344,7 @@
 		<BurstToHitBonus>-20</BurstToHitBonus>
 		<AutoFireToHitBonus>-25</AutoFireToHitBonus>
 		<AimBonus>10</AimBonus>		
-		<MinRangeForAimBonus>50</MinRangeForAimBonus>		
+		<MinRangeForAimBonus>100</MinRangeForAimBonus>		
 		<PercentReadyTimeAPReduction>-25</PercentReadyTimeAPReduction>
 		<PercentAPReduction>-20</PercentAPReduction>		
 		<DefaultAttachment>2135</DefaultAttachment>
@@ -24352,7 +24352,7 @@
 		<BrightLightVisionRangeBonus>50</BrightLightVisionRangeBonus>		
 		<PercentTunnelVision>65</PercentTunnelVision>
 		<ScopeMagFactor>5.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-10</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<overheatCooldownModificator>-0.2</overheatCooldownModificator>	
 		<DamageChance>9</DamageChance>
@@ -29726,12 +29726,12 @@
 		<BR_ROF>10</BR_ROF>
 		<RocketLauncher>1</RocketLauncher>
 		<AimBonus>6</AimBonus>
-		<MinRangeForAimBonus>25</MinRangeForAimBonus>		
+		<MinRangeForAimBonus>54</MinRangeForAimBonus>		
 		<PercentTunnelVision>30</PercentTunnelVision>		
 		<DayVisionRangeBonus>0</DayVisionRangeBonus>
 		<BrightLightVisionRangeBonus>0</BrightLightVisionRangeBonus>	
 		<ScopeMagFactor>2.7</ScopeMagFactor>
-		<ToHitBonus>-3</ToHitBonus>
+		<ToHitBonus>-6</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>65.0</DirtIncreaseFactor>
@@ -29772,12 +29772,12 @@
 		<RocketLauncher>1</RocketLauncher>
 		<Bipod>10</Bipod>		
 		<AimBonus>6</AimBonus>
-		<MinRangeForAimBonus>25</MinRangeForAimBonus>		
+		<MinRangeForAimBonus>54</MinRangeForAimBonus>		
 		<PercentTunnelVision>30</PercentTunnelVision>		
 		<DayVisionRangeBonus>0</DayVisionRangeBonus>
 		<BrightLightVisionRangeBonus>0</BrightLightVisionRangeBonus>	
 		<ScopeMagFactor>2.7</ScopeMagFactor>		
-		<ToHitBonus>-3</ToHitBonus>
+		<ToHitBonus>-6</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>65.0</DirtIncreaseFactor>
@@ -29901,12 +29901,12 @@
 		<BR_ROF>10</BR_ROF>
 		<RocketLauncher>1</RocketLauncher>
 		<AimBonus>6</AimBonus>
-		<MinRangeForAimBonus>30</MinRangeForAimBonus>
+		<MinRangeForAimBonus>56</MinRangeForAimBonus>
 		<PercentTunnelVision>35</PercentTunnelVision>		
 		<DayVisionRangeBonus>0</DayVisionRangeBonus>
 		<BrightLightVisionRangeBonus>0</BrightLightVisionRangeBonus>	
 		<ScopeMagFactor>2.8</ScopeMagFactor>
-		<ToHitBonus>-3</ToHitBonus>
+		<ToHitBonus>-6</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>65.0</DirtIncreaseFactor>
@@ -32272,12 +32272,12 @@
 		<AimBonus>8</AimBonus>
 		<DayVisionRangeBonus>40</DayVisionRangeBonus>
 		<BrightLightVisionRangeBonus>40</BrightLightVisionRangeBonus>	
-		<MinRangeForAimBonus>40</MinRangeForAimBonus>	
+		<MinRangeForAimBonus>80</MinRangeForAimBonus>	
 		<PercentReadyTimeAPReduction>-15</PercentReadyTimeAPReduction>
 		<PercentAPReduction>-20</PercentAPReduction>
 		<PercentTunnelVision>65</PercentTunnelVision>
 		<ScopeMagFactor>4.0</ScopeMagFactor>
-		<ToHitBonus>-4</ToHitBonus>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -32334,7 +32334,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>		
 		<AimBonus>12</AimBonus>
-		<MinRangeForAimBonus>60</MinRangeForAimBonus>
+		<MinRangeForAimBonus>120</MinRangeForAimBonus>
 		<BurstToHitBonus>-24</BurstToHitBonus>
 		<AutoFireToHitBonus>-30</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-15</PercentReadyTimeAPReduction>
@@ -32343,7 +32343,7 @@
 		<BrightLightVisionRangeBonus>60</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>55</PercentTunnelVision>
 		<ScopeMagFactor>6.0</ScopeMagFactor>
-		<ToHitBonus>-6</ToHitBonus>
+		<ToHitBonus>-12</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -32529,7 +32529,7 @@
 		<NotInEditor>1</NotInEditor>		
 		<Electronic>1</Electronic>
 		<AimBonus>8</AimBonus>
-		<MinRangeForAimBonus>40</MinRangeForAimBonus>			
+		<MinRangeForAimBonus>80</MinRangeForAimBonus>			
 		<BurstToHitBonus>-16</BurstToHitBonus>
 		<AutoFireToHitBonus>-20</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
@@ -32538,7 +32538,7 @@
 		<PercentAPReduction>-15</PercentAPReduction>		
 		<PercentTunnelVision>50</PercentTunnelVision>
 		<ScopeMagFactor>4.0</ScopeMagFactor>
-		<ToHitBonus>-4</ToHitBonus>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>		
 		<STAND_MODIFIERS>		
 			<PercentHandling>40</PercentHandling>
@@ -32664,7 +32664,7 @@
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>14</AimBonus>
-		<MinRangeForAimBonus>70</MinRangeForAimBonus>
+		<MinRangeForAimBonus>140</MinRangeForAimBonus>
 		<BurstToHitBonus>-28</BurstToHitBonus>
 		<AutoFireToHitBonus>-35</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
@@ -32673,7 +32673,7 @@
 		<BrightLightVisionRangeBonus>70</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>80</PercentTunnelVision>
 		<ScopeMagFactor>7.0</ScopeMagFactor>
-		<ToHitBonus>-7</ToHitBonus>
+		<ToHitBonus>-14</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>	
 		<usSpotting>0</usSpotting>		
@@ -33343,7 +33343,7 @@
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>5</AimBonus>
-		<MinRangeForAimBonus>20</MinRangeForAimBonus>
+		<MinRangeForAimBonus>40</MinRangeForAimBonus>
 		<BurstToHitBonus>-8</BurstToHitBonus>
 		<AutoFireToHitBonus>-10</AutoFireToHitBonus>
 		<DayVisionRangeBonus>20</DayVisionRangeBonus>
@@ -33351,7 +33351,7 @@
 		<PercentReadyTimeAPReduction>-10</PercentReadyTimeAPReduction>
 		<PercentTunnelVision>25</PercentTunnelVision>
 		<ScopeMagFactor>2.0</ScopeMagFactor>
-		<ToHitBonus>-2</ToHitBonus>
+		<ToHitBonus>-4</ToHitBonus>
 		<BigGunList>0</BigGunList>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
@@ -33402,7 +33402,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>8</AimBonus>		
-		<MinRangeForAimBonus>40</MinRangeForAimBonus>	
+		<MinRangeForAimBonus>80</MinRangeForAimBonus>	
 		<BurstToHitBonus>-16</BurstToHitBonus>
 		<AutoFireToHitBonus>-20</AutoFireToHitBonus>
 		<DayVisionRangeBonus>40</DayVisionRangeBonus>
@@ -33412,7 +33412,7 @@
 		<DefaultAttachment>2337</DefaultAttachment>		
 		<PercentTunnelVision>50</PercentTunnelVision>
 		<ScopeMagFactor>4.0</ScopeMagFactor>
-		<ToHitBonus>-4</ToHitBonus>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>		
 		<STAND_MODIFIERS>
 			<PercentHandling>40</PercentHandling>
@@ -38515,7 +38515,7 @@
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>10</AimBonus>
-		<MinRangeForAimBonus>70</MinRangeForAimBonus>
+		<MinRangeForAimBonus>140</MinRangeForAimBonus>
 		<BurstToHitBonus>-20</BurstToHitBonus>
 		<AutoFireToHitBonus>-25</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-15</PercentReadyTimeAPReduction>
@@ -38524,7 +38524,7 @@
 		<BrightLightVisionRangeBonus>50</BrightLightVisionRangeBonus>	
 		<PercentTunnelVision>75</PercentTunnelVision>
 		<ScopeMagFactor>5.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-10</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -38579,7 +38579,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>8</AimBonus>
-		<MinRangeForAimBonus>60</MinRangeForAimBonus>	
+		<MinRangeForAimBonus>120</MinRangeForAimBonus>	
 		<BurstToHitBonus>-16</BurstToHitBonus>
 		<AutoFireToHitBonus>-20</AutoFireToHitBonus>
 		<DayVisionRangeBonus>40</DayVisionRangeBonus>
@@ -38588,7 +38588,7 @@
 		<PercentAPReduction>-20</PercentAPReduction>
 		<PercentTunnelVision>65</PercentTunnelVision>
 		<ScopeMagFactor>4.0</ScopeMagFactor>
-		<ToHitBonus>-4</ToHitBonus>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -38642,7 +38642,7 @@
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>8</AimBonus>
-		<MinRangeForAimBonus>60</MinRangeForAimBonus>
+		<MinRangeForAimBonus>120</MinRangeForAimBonus>
 		<BurstToHitBonus>-16</BurstToHitBonus>
 		<AutoFireToHitBonus>-20</AutoFireToHitBonus>
 		<DayVisionRangeBonus>40</DayVisionRangeBonus>
@@ -38651,7 +38651,7 @@
 		<PercentAPReduction>-20</PercentAPReduction>
 		<PercentTunnelVision>65</PercentTunnelVision>		
 		<ScopeMagFactor>4.0</ScopeMagFactor>
-		<ToHitBonus>-4</ToHitBonus>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>1</PercentBase>		
@@ -59911,7 +59911,7 @@
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>6</AimBonus>
-		<MinRangeForAimBonus>30</MinRangeForAimBonus>
+		<MinRangeForAimBonus>60</MinRangeForAimBonus>
 		<BurstToHitBonus>-12</BurstToHitBonus>
 		<AutoFireToHitBonus>-15</AutoFireToHitBonus>
 		<DayVisionRangeBonus>30</DayVisionRangeBonus>
@@ -59920,7 +59920,7 @@
 		<PercentAPReduction>-5</PercentAPReduction>		
 		<PercentTunnelVision>25</PercentTunnelVision>
 		<ScopeMagFactor>3.0</ScopeMagFactor>
-		<ToHitBonus>-3</ToHitBonus>
+		<ToHitBonus>-6</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentHandling>30</PercentHandling>		
@@ -60012,7 +60012,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>14</AimBonus>
-		<MinRangeForAimBonus>70</MinRangeForAimBonus>
+		<MinRangeForAimBonus>140</MinRangeForAimBonus>
 		<BurstToHitBonus>-28</BurstToHitBonus>
 		<AutoFireToHitBonus>-35</AutoFireToHitBonus>		
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
@@ -60021,7 +60021,7 @@
 		<BrightLightVisionRangeBonus>70</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>80</PercentTunnelVision>
 		<ScopeMagFactor>7.0</ScopeMagFactor>
-		<ToHitBonus>-7</ToHitBonus>
+		<ToHitBonus>-14</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -60079,7 +60079,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>7</AimBonus>
-		<MinRangeForAimBonus>35</MinRangeForAimBonus>	
+		<MinRangeForAimBonus>70</MinRangeForAimBonus>	
 		<BurstToHitBonus>-14</BurstToHitBonus>
 		<AutoFireToHitBonus>-18</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-15</PercentReadyTimeAPReduction>
@@ -60088,7 +60088,7 @@
 		<BrightLightVisionRangeBonus>35</BrightLightVisionRangeBonus>	
 		<PercentTunnelVision>40</PercentTunnelVision>
 		<ScopeMagFactor>3.5</ScopeMagFactor>
-		<ToHitBonus>-4</ToHitBonus>
+		<ToHitBonus>-7</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -60144,7 +60144,7 @@
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>8</AimBonus>
-		<MinRangeForAimBonus>40</MinRangeForAimBonus>
+		<MinRangeForAimBonus>80</MinRangeForAimBonus>
 		<BurstToHitBonus>-16</BurstToHitBonus>
 		<AutoFireToHitBonus>-20</AutoFireToHitBonus>
 		<DayVisionRangeBonus>40</DayVisionRangeBonus>
@@ -60153,7 +60153,7 @@
 		<PercentAPReduction>-15</PercentAPReduction>		
 		<PercentTunnelVision>65</PercentTunnelVision>
 		<ScopeMagFactor>4.0</ScopeMagFactor>
-		<ToHitBonus>-4</ToHitBonus>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>		
@@ -60203,7 +60203,7 @@
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>	
 		<AimBonus>7</AimBonus>
-		<MinRangeForAimBonus>35</MinRangeForAimBonus>	
+		<MinRangeForAimBonus>70</MinRangeForAimBonus>	
 		<BurstToHitBonus>-14</BurstToHitBonus>
 		<AutoFireToHitBonus>-18</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-15</PercentReadyTimeAPReduction>
@@ -60212,7 +60212,7 @@
 		<BrightLightVisionRangeBonus>35</BrightLightVisionRangeBonus>	
 		<PercentTunnelVision>40</PercentTunnelVision>
 		<ScopeMagFactor>3.4</ScopeMagFactor>
-		<ToHitBonus>-4</ToHitBonus>
+		<ToHitBonus>-7</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -60302,7 +60302,7 @@
 		<Electronic>1</Electronic>
 		<Inseparable>1</Inseparable>
 		<AimBonus>7</AimBonus>
-		<MinRangeForAimBonus>35</MinRangeForAimBonus>
+		<MinRangeForAimBonus>70</MinRangeForAimBonus>
 		<BurstToHitBonus>-14</BurstToHitBonus>
 		<AutoFireToHitBonus>-18</AutoFireToHitBonus>
 		<DayVisionRangeBonus>35</DayVisionRangeBonus>
@@ -60312,7 +60312,7 @@
 		<DefaultAttachment>2118</DefaultAttachment>				
 		<PercentTunnelVision>50</PercentTunnelVision>
 		<ScopeMagFactor>3.5</ScopeMagFactor>
-		<ToHitBonus>-4</ToHitBonus>
+		<ToHitBonus>-7</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentHandling>35</PercentHandling>
@@ -60398,7 +60398,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>11</AimBonus>
-		<MinRangeForAimBonus>55</MinRangeForAimBonus>	
+		<MinRangeForAimBonus>110</MinRangeForAimBonus>	
 		<BurstToHitBonus>-22</BurstToHitBonus>
 		<AutoFireToHitBonus>-28</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
@@ -60408,7 +60408,7 @@
 		<BrightLightVisionRangeBonus>55</BrightLightVisionRangeBonus>	
 		<PercentTunnelVision>65</PercentTunnelVision>
 		<ScopeMagFactor>5.5</ScopeMagFactor>
-		<ToHitBonus>-6</ToHitBonus>
+		<ToHitBonus>-11</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>		
 			<PercentHandling>60</PercentHandling>
@@ -60462,7 +60462,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>8</AimBonus>
-		<MinRangeForAimBonus>40</MinRangeForAimBonus>	
+		<MinRangeForAimBonus>80</MinRangeForAimBonus>	
 		<BurstToHitBonus>-16</BurstToHitBonus>
 		<AutoFireToHitBonus>-20</AutoFireToHitBonus>
 		<DayVisionRangeBonus>40</DayVisionRangeBonus>
@@ -60472,7 +60472,7 @@
 		<DefaultAttachment>2337</DefaultAttachment>			
 		<PercentTunnelVision>35</PercentTunnelVision>
 		<ScopeMagFactor>4.0</ScopeMagFactor>
-		<ToHitBonus>-4</ToHitBonus>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>				
 			<PercentHandling>40</PercentHandling>
@@ -60534,7 +60534,7 @@
 		<PercentAPReduction>20</PercentAPReduction>		
 		<PercentTunnelVision>10</PercentTunnelVision>
 		<ScopeMagFactor>1.5</ScopeMagFactor>
-		<ToHitBonus>-2</ToHitBonus>
+		<ToHitBonus>-5</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentHandling>15</PercentHandling>
@@ -60678,14 +60678,14 @@
 		<AimBonus>7</AimBonus>
 		<BurstToHitBonus>-12</BurstToHitBonus>
 		<AutoFireToHitBonus>-16</AutoFireToHitBonus>
-		<MinRangeForAimBonus>30</MinRangeForAimBonus>	
+		<MinRangeForAimBonus>64</MinRangeForAimBonus>	
 		<DayVisionRangeBonus>32</DayVisionRangeBonus>
 		<BrightLightVisionRangeBonus>32</BrightLightVisionRangeBonus>	
 		<PercentReadyTimeAPReduction>-15</PercentReadyTimeAPReduction>
 		<PercentAPReduction>-10</PercentAPReduction>		
 		<PercentTunnelVision>35</PercentTunnelVision>
 		<ScopeMagFactor>3.2</ScopeMagFactor>
-		<ToHitBonus>-3</ToHitBonus>
+		<ToHitBonus>-7</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentHandling>32</PercentHandling>
@@ -60768,7 +60768,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>12</AimBonus>
-		<MinRangeForAimBonus>60</MinRangeForAimBonus>	
+		<MinRangeForAimBonus>120</MinRangeForAimBonus>	
 		<BurstToHitBonus>-24</BurstToHitBonus>
 		<AutoFireToHitBonus>-30</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
@@ -60777,7 +60777,7 @@
 		<BrightLightVisionRangeBonus>60</BrightLightVisionRangeBonus>	
 		<PercentTunnelVision>50</PercentTunnelVision>
 		<ScopeMagFactor>6.0</ScopeMagFactor>
-		<ToHitBonus>-6</ToHitBonus>
+		<ToHitBonus>-12</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>		
@@ -60863,7 +60863,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>18</AimBonus>
-		<MinRangeForAimBonus>90</MinRangeForAimBonus>
+		<MinRangeForAimBonus>180</MinRangeForAimBonus>
 		<BurstToHitBonus>-36</BurstToHitBonus>
 		<AutoFireToHitBonus>-45</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-35</PercentReadyTimeAPReduction>
@@ -60872,7 +60872,7 @@
 		<BrightLightVisionRangeBonus>90</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>95</PercentTunnelVision>
 		<ScopeMagFactor>9.0</ScopeMagFactor>
-		<ToHitBonus>-9</ToHitBonus>
+		<ToHitBonus>-18</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>	
 		<usSpotting>0</usSpotting>
@@ -61397,7 +61397,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>7</AimBonus>
-		<MinRangeForAimBonus>35</MinRangeForAimBonus>
+		<MinRangeForAimBonus>70</MinRangeForAimBonus>
 		<BurstToHitBonus>-14</BurstToHitBonus>
 		<AutoFireToHitBonus>-18</AutoFireToHitBonus>		
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
@@ -61407,7 +61407,7 @@
 		<BrightLightVisionRangeBonus>-10</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>90</PercentTunnelVision>
 		<ScopeMagFactor>3.5</ScopeMagFactor>
-		<ToHitBonus>-4</ToHitBonus>
+		<ToHitBonus>-7</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -61467,7 +61467,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>6</AimBonus>
-		<MinRangeForAimBonus>30</MinRangeForAimBonus>
+		<MinRangeForAimBonus>60</MinRangeForAimBonus>
 		<BurstToHitBonus>-12</BurstToHitBonus>
 		<AutoFireToHitBonus>-15</AutoFireToHitBonus>		
 		<PercentReadyTimeAPReduction>-15</PercentReadyTimeAPReduction>
@@ -61478,7 +61478,7 @@
 		<BrightLightVisionRangeBonus>-5</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>75</PercentTunnelVision>
 		<ScopeMagFactor>3.0</ScopeMagFactor>
-		<ToHitBonus>-3</ToHitBonus>
+		<ToHitBonus>-6</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -61540,7 +61540,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>8</AimBonus>
-		<MinRangeForAimBonus>40</MinRangeForAimBonus>
+		<MinRangeForAimBonus>80</MinRangeForAimBonus>
 		<BurstToHitBonus>-16</BurstToHitBonus>
 		<AutoFireToHitBonus>-20</AutoFireToHitBonus>		
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
@@ -61550,7 +61550,7 @@
 		<BrightLightVisionRangeBonus>-10</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>90</PercentTunnelVision>
 		<ScopeMagFactor>4.0</ScopeMagFactor>
-		<ToHitBonus>-4</ToHitBonus>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -61613,7 +61613,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>8</AimBonus>
-		<MinRangeForAimBonus>35</MinRangeForAimBonus>
+		<MinRangeForAimBonus>76</MinRangeForAimBonus>
 		<BurstToHitBonus>-16</BurstToHitBonus>
 		<AutoFireToHitBonus>-20</AutoFireToHitBonus>		
 		<PercentReadyTimeAPReduction>-15</PercentReadyTimeAPReduction>
@@ -61624,7 +61624,7 @@
 		<BrightLightVisionRangeBonus>-5</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>80</PercentTunnelVision>
 		<ScopeMagFactor>3.8</ScopeMagFactor>
-		<ToHitBonus>-4</ToHitBonus>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -61996,7 +61996,7 @@
 		<HiddenAttachment>1</HiddenAttachment>	
 		<BlockIronSight>1</BlockIronSight>
 		<AimBonus>10</AimBonus>
-		<MinRangeForAimBonus>50</MinRangeForAimBonus>
+		<MinRangeForAimBonus>100</MinRangeForAimBonus>
 		<BurstToHitBonus>-20</BurstToHitBonus>
 		<AutoFireToHitBonus>-25</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
@@ -62005,7 +62005,7 @@
 		<BrightLightVisionRangeBonus>50</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>70</PercentTunnelVision>
 		<ScopeMagFactor>5.0</ScopeMagFactor>
-		<ToHitBonus>-5</ToHitBonus>
+		<ToHitBonus>-10</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>
 		<usSpotting>0</usSpotting>
@@ -62060,7 +62060,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>20</AimBonus>
-		<MinRangeForAimBonus>100</MinRangeForAimBonus>
+		<MinRangeForAimBonus>200</MinRangeForAimBonus>
 		<BurstToHitBonus>-40</BurstToHitBonus>
 		<AutoFireToHitBonus>-50</AutoFireToHitBonus>		
 		<PercentReadyTimeAPReduction>-35</PercentReadyTimeAPReduction>
@@ -62069,7 +62069,7 @@
 		<BrightLightVisionRangeBonus>100</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>95</PercentTunnelVision>
 		<ScopeMagFactor>10.0</ScopeMagFactor>
-		<ToHitBonus>-10</ToHitBonus>
+		<ToHitBonus>-20</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>
 		<usSpotting>0</usSpotting>
@@ -62127,7 +62127,7 @@
 		<HiddenAttachment>1</HiddenAttachment>		
 		<BlockIronSight>1</BlockIronSight>
 		<AimBonus>12</AimBonus>
-		<MinRangeForAimBonus>60</MinRangeForAimBonus>
+		<MinRangeForAimBonus>120</MinRangeForAimBonus>
 		<BurstToHitBonus>-24</BurstToHitBonus>
 		<AutoFireToHitBonus>-30</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-35</PercentReadyTimeAPReduction>
@@ -62136,7 +62136,7 @@
 		<BrightLightVisionRangeBonus>60</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>55</PercentTunnelVision>
 		<ScopeMagFactor>6.0</ScopeMagFactor>
-		<ToHitBonus>-6</ToHitBonus>
+		<ToHitBonus>-12</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>
 		<usSpotting>0</usSpotting>
@@ -62191,7 +62191,7 @@
 		<HiddenAttachment>1</HiddenAttachment>		
 		<BlockIronSight>1</BlockIronSight>
 		<AimBonus>6</AimBonus>
-		<MinRangeForAimBonus>30</MinRangeForAimBonus>
+		<MinRangeForAimBonus>60</MinRangeForAimBonus>
 		<BurstToHitBonus>-12</BurstToHitBonus>
 		<AutoFireToHitBonus>-15</AutoFireToHitBonus>
 		<DayVisionRangeBonus>30</DayVisionRangeBonus>
@@ -62200,7 +62200,7 @@
 		<PercentAPReduction>-15</PercentAPReduction>
 		<PercentTunnelVision>40</PercentTunnelVision>
 		<ScopeMagFactor>3.0</ScopeMagFactor>
-		<ToHitBonus>-3</ToHitBonus>
+		<ToHitBonus>-6</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>		
 		<STAND_MODIFIERS>		
 			<PercentHandling>50</PercentHandling>
@@ -62253,7 +62253,7 @@
 		<HiddenAttachment>1</HiddenAttachment>		
 		<BlockIronSight>1</BlockIronSight>
 		<AimBonus>12</AimBonus>
-		<MinRangeForAimBonus>60</MinRangeForAimBonus>
+		<MinRangeForAimBonus>120</MinRangeForAimBonus>
 		<BurstToHitBonus>-24</BurstToHitBonus>
 		<AutoFireToHitBonus>-30</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-30</PercentReadyTimeAPReduction>
@@ -62262,7 +62262,7 @@
 		<BrightLightVisionRangeBonus>60</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>75</PercentTunnelVision>
 		<ScopeMagFactor>6.0</ScopeMagFactor>
-		<ToHitBonus>-6</ToHitBonus>
+		<ToHitBonus>-12</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<usSpotting>0</usSpotting>
 		<STAND_MODIFIERS>		
@@ -62316,7 +62316,7 @@
 		<HiddenAttachment>1</HiddenAttachment>		
 		<BlockIronSight>1</BlockIronSight>
 		<AimBonus>6</AimBonus>
-		<MinRangeForAimBonus>30</MinRangeForAimBonus>
+		<MinRangeForAimBonus>60</MinRangeForAimBonus>
 		<BurstToHitBonus>-12</BurstToHitBonus>
 		<AutoFireToHitBonus>-15</AutoFireToHitBonus>
 		<DayVisionRangeBonus>30</DayVisionRangeBonus>
@@ -62325,7 +62325,7 @@
 		<PercentAPReduction>-10</PercentAPReduction>
 		<PercentTunnelVision>40</PercentTunnelVision>
 		<ScopeMagFactor>3.0</ScopeMagFactor>
-		<ToHitBonus>-3</ToHitBonus>
+		<ToHitBonus>-6</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>		
 		<STAND_MODIFIERS>		
 			<PercentHandling>50</PercentHandling>
@@ -62378,7 +62378,7 @@
 		<NotBuyable>1</NotBuyable>		
 		<HiddenAttachment>1</HiddenAttachment>		
 		<AimBonus>12</AimBonus>
-		<MinRangeForAimBonus>60</MinRangeForAimBonus>		
+		<MinRangeForAimBonus>120</MinRangeForAimBonus>		
 		<BurstToHitBonus>-24</BurstToHitBonus>
 		<AutoFireToHitBonus>-30</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-35</PercentReadyTimeAPReduction>
@@ -62387,7 +62387,7 @@
 		<BrightLightVisionRangeBonus>60</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>60</PercentTunnelVision>
 		<ScopeMagFactor>6.0</ScopeMagFactor>
-		<ToHitBonus>-6</ToHitBonus>
+		<ToHitBonus>-12</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<usSpotting>0</usSpotting>
 		<STAND_MODIFIERS>
@@ -62444,7 +62444,7 @@
 		<Attachment>1</Attachment>
 		<HiddenAttachment>1</HiddenAttachment>		
 		<AimBonus>6</AimBonus>
-		<MinRangeForAimBonus>30</MinRangeForAimBonus>
+		<MinRangeForAimBonus>60</MinRangeForAimBonus>
 		<BurstToHitBonus>-12</BurstToHitBonus>
 		<AutoFireToHitBonus>-15</AutoFireToHitBonus>
 		<DayVisionRangeBonus>30</DayVisionRangeBonus>
@@ -62453,7 +62453,7 @@
 		<PercentAPReduction>-20</PercentAPReduction>
 		<PercentTunnelVision>30</PercentTunnelVision>
 		<ScopeMagFactor>3.0</ScopeMagFactor>
-		<ToHitBonus>-3</ToHitBonus>
+		<ToHitBonus>-6</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>		
 		<STAND_MODIFIERS>
 			<PercentCap>2</PercentCap>		
@@ -62517,8 +62517,8 @@
 		<BlockIronSight>1</BlockIronSight>
 		<NotInEditor>1</NotInEditor>		
 		<Inseparable>2</Inseparable>
-		<AimBonus>5</AimBonus>
-		<MinRangeForAimBonus>20</MinRangeForAimBonus>
+		<AimBonus>4</AimBonus>
+		<MinRangeForAimBonus>40</MinRangeForAimBonus>
 		<BurstToHitBonus>-8</BurstToHitBonus>
 		<AutoFireToHitBonus>-10</AutoFireToHitBonus>
 		<DayVisionRangeBonus>20</DayVisionRangeBonus>
@@ -62526,7 +62526,7 @@
 		<PercentReadyTimeAPReduction>-10</PercentReadyTimeAPReduction>		
 		<PercentTunnelVision>40</PercentTunnelVision>
 		<ScopeMagFactor>2.0</ScopeMagFactor>
-		<ToHitBonus>-2</ToHitBonus>
+		<ToHitBonus>-4</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentHandling>20</PercentHandling>
@@ -62569,7 +62569,7 @@
 		<NotInEditor>1</NotInEditor>		
 		<Inseparable>2</Inseparable>
 		<AimBonus>8</AimBonus>
-		<MinRangeForAimBonus>40</MinRangeForAimBonus>
+		<MinRangeForAimBonus>80</MinRangeForAimBonus>
 		<BurstToHitBonus>-16</BurstToHitBonus>
 		<AutoFireToHitBonus>-20</AutoFireToHitBonus>
 		<DayVisionRangeBonus>40</DayVisionRangeBonus>
@@ -62578,7 +62578,7 @@
 		<PercentAPReduction>-10</PercentAPReduction>
 		<PercentTunnelVision>50</PercentTunnelVision>
 		<ScopeMagFactor>4.0</ScopeMagFactor>
-		<ToHitBonus>-4</ToHitBonus>
+		<ToHitBonus>-8</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentHandling>40</PercentHandling>
@@ -62621,7 +62621,7 @@
 		<NotInEditor>1</NotInEditor>		
 		<Inseparable>2</Inseparable>
 		<AimBonus>12</AimBonus>
-		<MinRangeForAimBonus>60</MinRangeForAimBonus>
+		<MinRangeForAimBonus>120</MinRangeForAimBonus>
 		<BurstToHitBonus>-24</BurstToHitBonus>
 		<AutoFireToHitBonus>-30</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>		
@@ -62630,7 +62630,7 @@
 		<BrightLightVisionRangeBonus>60</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>60</PercentTunnelVision>
 		<ScopeMagFactor>6.0</ScopeMagFactor>
-		<ToHitBonus>-6</ToHitBonus>
+		<ToHitBonus>-12</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentHandling>60</PercentHandling>
