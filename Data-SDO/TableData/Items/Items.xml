@@ -6625,7 +6625,7 @@
 		<BurstToHitBonus>-36</BurstToHitBonus>
 		<AutoFireToHitBonus>-45</AutoFireToHitBonus>
 		<AimBonus>18</AimBonus>
-		<MinRangeForAimBonus>180</MinRangeForAimBonus>
+		<MinRangeForAimBonus>90</MinRangeForAimBonus>
 		<PercentReadyTimeAPReduction>-30</PercentReadyTimeAPReduction>
 		<PercentAPReduction>-30</PercentAPReduction>		
 		<DayVisionRangeBonus>90</DayVisionRangeBonus>		
@@ -23413,7 +23413,7 @@
 		<BurstToHitBonus>-16</BurstToHitBonus>
 		<AutoFireToHitBonus>-20</AutoFireToHitBonus>
 		<AimBonus>8</AimBonus>	
-		<MinRangeForAimBonus>80</MinRangeForAimBonus>		
+		<MinRangeForAimBonus>40</MinRangeForAimBonus>		
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
 		<PercentAPReduction>-10</PercentAPReduction>		
 		<DefaultAttachment>912</DefaultAttachment>
@@ -24344,7 +24344,7 @@
 		<BurstToHitBonus>-20</BurstToHitBonus>
 		<AutoFireToHitBonus>-25</AutoFireToHitBonus>
 		<AimBonus>10</AimBonus>		
-		<MinRangeForAimBonus>100</MinRangeForAimBonus>		
+		<MinRangeForAimBonus>50</MinRangeForAimBonus>		
 		<PercentReadyTimeAPReduction>-25</PercentReadyTimeAPReduction>
 		<PercentAPReduction>-20</PercentAPReduction>		
 		<DefaultAttachment>2135</DefaultAttachment>
@@ -29726,7 +29726,7 @@
 		<BR_ROF>10</BR_ROF>
 		<RocketLauncher>1</RocketLauncher>
 		<AimBonus>6</AimBonus>
-		<MinRangeForAimBonus>54</MinRangeForAimBonus>		
+		<MinRangeForAimBonus>25</MinRangeForAimBonus>		
 		<PercentTunnelVision>30</PercentTunnelVision>		
 		<DayVisionRangeBonus>0</DayVisionRangeBonus>
 		<BrightLightVisionRangeBonus>0</BrightLightVisionRangeBonus>	
@@ -29772,7 +29772,7 @@
 		<RocketLauncher>1</RocketLauncher>
 		<Bipod>10</Bipod>		
 		<AimBonus>6</AimBonus>
-		<MinRangeForAimBonus>54</MinRangeForAimBonus>		
+		<MinRangeForAimBonus>25</MinRangeForAimBonus>		
 		<PercentTunnelVision>30</PercentTunnelVision>		
 		<DayVisionRangeBonus>0</DayVisionRangeBonus>
 		<BrightLightVisionRangeBonus>0</BrightLightVisionRangeBonus>	
@@ -29901,7 +29901,7 @@
 		<BR_ROF>10</BR_ROF>
 		<RocketLauncher>1</RocketLauncher>
 		<AimBonus>6</AimBonus>
-		<MinRangeForAimBonus>56</MinRangeForAimBonus>
+		<MinRangeForAimBonus>30</MinRangeForAimBonus>
 		<PercentTunnelVision>35</PercentTunnelVision>		
 		<DayVisionRangeBonus>0</DayVisionRangeBonus>
 		<BrightLightVisionRangeBonus>0</BrightLightVisionRangeBonus>	
@@ -32272,7 +32272,7 @@
 		<AimBonus>8</AimBonus>
 		<DayVisionRangeBonus>40</DayVisionRangeBonus>
 		<BrightLightVisionRangeBonus>40</BrightLightVisionRangeBonus>	
-		<MinRangeForAimBonus>80</MinRangeForAimBonus>	
+		<MinRangeForAimBonus>40</MinRangeForAimBonus>	
 		<PercentReadyTimeAPReduction>-15</PercentReadyTimeAPReduction>
 		<PercentAPReduction>-20</PercentAPReduction>
 		<PercentTunnelVision>65</PercentTunnelVision>
@@ -32334,7 +32334,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>		
 		<AimBonus>12</AimBonus>
-		<MinRangeForAimBonus>120</MinRangeForAimBonus>
+		<MinRangeForAimBonus>60</MinRangeForAimBonus>
 		<BurstToHitBonus>-24</BurstToHitBonus>
 		<AutoFireToHitBonus>-30</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-15</PercentReadyTimeAPReduction>
@@ -32529,7 +32529,7 @@
 		<NotInEditor>1</NotInEditor>		
 		<Electronic>1</Electronic>
 		<AimBonus>8</AimBonus>
-		<MinRangeForAimBonus>80</MinRangeForAimBonus>			
+		<MinRangeForAimBonus>40</MinRangeForAimBonus>			
 		<BurstToHitBonus>-16</BurstToHitBonus>
 		<AutoFireToHitBonus>-20</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
@@ -32664,7 +32664,7 @@
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>14</AimBonus>
-		<MinRangeForAimBonus>140</MinRangeForAimBonus>
+		<MinRangeForAimBonus>70</MinRangeForAimBonus>
 		<BurstToHitBonus>-28</BurstToHitBonus>
 		<AutoFireToHitBonus>-35</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
@@ -33343,7 +33343,7 @@
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>5</AimBonus>
-		<MinRangeForAimBonus>40</MinRangeForAimBonus>
+		<MinRangeForAimBonus>20</MinRangeForAimBonus>
 		<BurstToHitBonus>-8</BurstToHitBonus>
 		<AutoFireToHitBonus>-10</AutoFireToHitBonus>
 		<DayVisionRangeBonus>20</DayVisionRangeBonus>
@@ -33402,7 +33402,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>8</AimBonus>		
-		<MinRangeForAimBonus>80</MinRangeForAimBonus>	
+		<MinRangeForAimBonus>40</MinRangeForAimBonus>	
 		<BurstToHitBonus>-16</BurstToHitBonus>
 		<AutoFireToHitBonus>-20</AutoFireToHitBonus>
 		<DayVisionRangeBonus>40</DayVisionRangeBonus>
@@ -38515,7 +38515,7 @@
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>10</AimBonus>
-		<MinRangeForAimBonus>140</MinRangeForAimBonus>
+		<MinRangeForAimBonus>70</MinRangeForAimBonus>
 		<BurstToHitBonus>-20</BurstToHitBonus>
 		<AutoFireToHitBonus>-25</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-15</PercentReadyTimeAPReduction>
@@ -38579,7 +38579,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>8</AimBonus>
-		<MinRangeForAimBonus>120</MinRangeForAimBonus>	
+		<MinRangeForAimBonus>60</MinRangeForAimBonus>	
 		<BurstToHitBonus>-16</BurstToHitBonus>
 		<AutoFireToHitBonus>-20</AutoFireToHitBonus>
 		<DayVisionRangeBonus>40</DayVisionRangeBonus>
@@ -38642,7 +38642,7 @@
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>8</AimBonus>
-		<MinRangeForAimBonus>120</MinRangeForAimBonus>
+		<MinRangeForAimBonus>60</MinRangeForAimBonus>
 		<BurstToHitBonus>-16</BurstToHitBonus>
 		<AutoFireToHitBonus>-20</AutoFireToHitBonus>
 		<DayVisionRangeBonus>40</DayVisionRangeBonus>
@@ -59911,7 +59911,7 @@
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>6</AimBonus>
-		<MinRangeForAimBonus>60</MinRangeForAimBonus>
+		<MinRangeForAimBonus>30</MinRangeForAimBonus>
 		<BurstToHitBonus>-12</BurstToHitBonus>
 		<AutoFireToHitBonus>-15</AutoFireToHitBonus>
 		<DayVisionRangeBonus>30</DayVisionRangeBonus>
@@ -60012,7 +60012,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>14</AimBonus>
-		<MinRangeForAimBonus>140</MinRangeForAimBonus>
+		<MinRangeForAimBonus>70</MinRangeForAimBonus>
 		<BurstToHitBonus>-28</BurstToHitBonus>
 		<AutoFireToHitBonus>-35</AutoFireToHitBonus>		
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
@@ -60079,7 +60079,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>7</AimBonus>
-		<MinRangeForAimBonus>70</MinRangeForAimBonus>	
+		<MinRangeForAimBonus>35</MinRangeForAimBonus>	
 		<BurstToHitBonus>-14</BurstToHitBonus>
 		<AutoFireToHitBonus>-18</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-15</PercentReadyTimeAPReduction>
@@ -60144,7 +60144,7 @@
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>8</AimBonus>
-		<MinRangeForAimBonus>80</MinRangeForAimBonus>
+		<MinRangeForAimBonus>40</MinRangeForAimBonus>
 		<BurstToHitBonus>-16</BurstToHitBonus>
 		<AutoFireToHitBonus>-20</AutoFireToHitBonus>
 		<DayVisionRangeBonus>40</DayVisionRangeBonus>
@@ -60203,7 +60203,7 @@
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>	
 		<AimBonus>7</AimBonus>
-		<MinRangeForAimBonus>70</MinRangeForAimBonus>	
+		<MinRangeForAimBonus>35</MinRangeForAimBonus>	
 		<BurstToHitBonus>-14</BurstToHitBonus>
 		<AutoFireToHitBonus>-18</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-15</PercentReadyTimeAPReduction>
@@ -60302,7 +60302,7 @@
 		<Electronic>1</Electronic>
 		<Inseparable>1</Inseparable>
 		<AimBonus>7</AimBonus>
-		<MinRangeForAimBonus>70</MinRangeForAimBonus>
+		<MinRangeForAimBonus>35</MinRangeForAimBonus>
 		<BurstToHitBonus>-14</BurstToHitBonus>
 		<AutoFireToHitBonus>-18</AutoFireToHitBonus>
 		<DayVisionRangeBonus>35</DayVisionRangeBonus>
@@ -60398,7 +60398,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>11</AimBonus>
-		<MinRangeForAimBonus>110</MinRangeForAimBonus>	
+		<MinRangeForAimBonus>55</MinRangeForAimBonus>	
 		<BurstToHitBonus>-22</BurstToHitBonus>
 		<AutoFireToHitBonus>-28</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
@@ -60462,7 +60462,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>8</AimBonus>
-		<MinRangeForAimBonus>80</MinRangeForAimBonus>	
+		<MinRangeForAimBonus>40</MinRangeForAimBonus>	
 		<BurstToHitBonus>-16</BurstToHitBonus>
 		<AutoFireToHitBonus>-20</AutoFireToHitBonus>
 		<DayVisionRangeBonus>40</DayVisionRangeBonus>
@@ -60525,7 +60525,7 @@
 		<NotInEditor>1</NotInEditor>		
 		<Electronic>1</Electronic>
 		<AimBonus>5</AimBonus>
-		<MinRangeForAimBonus>30</MinRangeForAimBonus>
+		<MinRangeForAimBonus>15</MinRangeForAimBonus>
 		<BurstToHitBonus>-6</BurstToHitBonus>
 		<AutoFireToHitBonus>-8</AutoFireToHitBonus>
 		<DayVisionRangeBonus>15</DayVisionRangeBonus>
@@ -60678,7 +60678,7 @@
 		<AimBonus>7</AimBonus>
 		<BurstToHitBonus>-12</BurstToHitBonus>
 		<AutoFireToHitBonus>-16</AutoFireToHitBonus>
-		<MinRangeForAimBonus>64</MinRangeForAimBonus>	
+		<MinRangeForAimBonus>30</MinRangeForAimBonus>	
 		<DayVisionRangeBonus>32</DayVisionRangeBonus>
 		<BrightLightVisionRangeBonus>32</BrightLightVisionRangeBonus>	
 		<PercentReadyTimeAPReduction>-15</PercentReadyTimeAPReduction>
@@ -60768,7 +60768,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>12</AimBonus>
-		<MinRangeForAimBonus>120</MinRangeForAimBonus>	
+		<MinRangeForAimBonus>60</MinRangeForAimBonus>	
 		<BurstToHitBonus>-24</BurstToHitBonus>
 		<AutoFireToHitBonus>-30</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
@@ -60863,7 +60863,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>18</AimBonus>
-		<MinRangeForAimBonus>180</MinRangeForAimBonus>
+		<MinRangeForAimBonus>90</MinRangeForAimBonus>
 		<BurstToHitBonus>-36</BurstToHitBonus>
 		<AutoFireToHitBonus>-45</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-35</PercentReadyTimeAPReduction>
@@ -61397,7 +61397,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>7</AimBonus>
-		<MinRangeForAimBonus>70</MinRangeForAimBonus>
+		<MinRangeForAimBonus>35</MinRangeForAimBonus>
 		<BurstToHitBonus>-14</BurstToHitBonus>
 		<AutoFireToHitBonus>-18</AutoFireToHitBonus>		
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
@@ -61467,7 +61467,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>6</AimBonus>
-		<MinRangeForAimBonus>60</MinRangeForAimBonus>
+		<MinRangeForAimBonus>30</MinRangeForAimBonus>
 		<BurstToHitBonus>-12</BurstToHitBonus>
 		<AutoFireToHitBonus>-15</AutoFireToHitBonus>		
 		<PercentReadyTimeAPReduction>-15</PercentReadyTimeAPReduction>
@@ -61540,7 +61540,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>8</AimBonus>
-		<MinRangeForAimBonus>80</MinRangeForAimBonus>
+		<MinRangeForAimBonus>40</MinRangeForAimBonus>
 		<BurstToHitBonus>-16</BurstToHitBonus>
 		<AutoFireToHitBonus>-20</AutoFireToHitBonus>		
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
@@ -61613,7 +61613,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>8</AimBonus>
-		<MinRangeForAimBonus>76</MinRangeForAimBonus>
+		<MinRangeForAimBonus>35</MinRangeForAimBonus>
 		<BurstToHitBonus>-16</BurstToHitBonus>
 		<AutoFireToHitBonus>-20</AutoFireToHitBonus>		
 		<PercentReadyTimeAPReduction>-15</PercentReadyTimeAPReduction>
@@ -61996,7 +61996,7 @@
 		<HiddenAttachment>1</HiddenAttachment>	
 		<BlockIronSight>1</BlockIronSight>
 		<AimBonus>10</AimBonus>
-		<MinRangeForAimBonus>100</MinRangeForAimBonus>
+		<MinRangeForAimBonus>50</MinRangeForAimBonus>
 		<BurstToHitBonus>-20</BurstToHitBonus>
 		<AutoFireToHitBonus>-25</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
@@ -62060,7 +62060,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>20</AimBonus>
-		<MinRangeForAimBonus>200</MinRangeForAimBonus>
+		<MinRangeForAimBonus>100</MinRangeForAimBonus>
 		<BurstToHitBonus>-40</BurstToHitBonus>
 		<AutoFireToHitBonus>-50</AutoFireToHitBonus>		
 		<PercentReadyTimeAPReduction>-35</PercentReadyTimeAPReduction>
@@ -62127,7 +62127,7 @@
 		<HiddenAttachment>1</HiddenAttachment>		
 		<BlockIronSight>1</BlockIronSight>
 		<AimBonus>12</AimBonus>
-		<MinRangeForAimBonus>120</MinRangeForAimBonus>
+		<MinRangeForAimBonus>60</MinRangeForAimBonus>
 		<BurstToHitBonus>-24</BurstToHitBonus>
 		<AutoFireToHitBonus>-30</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-35</PercentReadyTimeAPReduction>
@@ -62191,7 +62191,7 @@
 		<HiddenAttachment>1</HiddenAttachment>		
 		<BlockIronSight>1</BlockIronSight>
 		<AimBonus>6</AimBonus>
-		<MinRangeForAimBonus>60</MinRangeForAimBonus>
+		<MinRangeForAimBonus>30</MinRangeForAimBonus>
 		<BurstToHitBonus>-12</BurstToHitBonus>
 		<AutoFireToHitBonus>-15</AutoFireToHitBonus>
 		<DayVisionRangeBonus>30</DayVisionRangeBonus>
@@ -62253,7 +62253,7 @@
 		<HiddenAttachment>1</HiddenAttachment>		
 		<BlockIronSight>1</BlockIronSight>
 		<AimBonus>12</AimBonus>
-		<MinRangeForAimBonus>120</MinRangeForAimBonus>
+		<MinRangeForAimBonus>60</MinRangeForAimBonus>
 		<BurstToHitBonus>-24</BurstToHitBonus>
 		<AutoFireToHitBonus>-30</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-30</PercentReadyTimeAPReduction>
@@ -62316,7 +62316,7 @@
 		<HiddenAttachment>1</HiddenAttachment>		
 		<BlockIronSight>1</BlockIronSight>
 		<AimBonus>6</AimBonus>
-		<MinRangeForAimBonus>60</MinRangeForAimBonus>
+		<MinRangeForAimBonus>30</MinRangeForAimBonus>
 		<BurstToHitBonus>-12</BurstToHitBonus>
 		<AutoFireToHitBonus>-15</AutoFireToHitBonus>
 		<DayVisionRangeBonus>30</DayVisionRangeBonus>
@@ -62378,7 +62378,7 @@
 		<NotBuyable>1</NotBuyable>		
 		<HiddenAttachment>1</HiddenAttachment>		
 		<AimBonus>12</AimBonus>
-		<MinRangeForAimBonus>120</MinRangeForAimBonus>		
+		<MinRangeForAimBonus>60</MinRangeForAimBonus>		
 		<BurstToHitBonus>-24</BurstToHitBonus>
 		<AutoFireToHitBonus>-30</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-35</PercentReadyTimeAPReduction>
@@ -62444,7 +62444,7 @@
 		<Attachment>1</Attachment>
 		<HiddenAttachment>1</HiddenAttachment>		
 		<AimBonus>6</AimBonus>
-		<MinRangeForAimBonus>60</MinRangeForAimBonus>
+		<MinRangeForAimBonus>30</MinRangeForAimBonus>
 		<BurstToHitBonus>-12</BurstToHitBonus>
 		<AutoFireToHitBonus>-15</AutoFireToHitBonus>
 		<DayVisionRangeBonus>30</DayVisionRangeBonus>
@@ -62518,7 +62518,7 @@
 		<NotInEditor>1</NotInEditor>		
 		<Inseparable>2</Inseparable>
 		<AimBonus>4</AimBonus>
-		<MinRangeForAimBonus>40</MinRangeForAimBonus>
+		<MinRangeForAimBonus>20</MinRangeForAimBonus>
 		<BurstToHitBonus>-8</BurstToHitBonus>
 		<AutoFireToHitBonus>-10</AutoFireToHitBonus>
 		<DayVisionRangeBonus>20</DayVisionRangeBonus>
@@ -62569,7 +62569,7 @@
 		<NotInEditor>1</NotInEditor>		
 		<Inseparable>2</Inseparable>
 		<AimBonus>8</AimBonus>
-		<MinRangeForAimBonus>80</MinRangeForAimBonus>
+		<MinRangeForAimBonus>40</MinRangeForAimBonus>
 		<BurstToHitBonus>-16</BurstToHitBonus>
 		<AutoFireToHitBonus>-20</AutoFireToHitBonus>
 		<DayVisionRangeBonus>40</DayVisionRangeBonus>
@@ -62621,7 +62621,7 @@
 		<NotInEditor>1</NotInEditor>		
 		<Inseparable>2</Inseparable>
 		<AimBonus>12</AimBonus>
-		<MinRangeForAimBonus>120</MinRangeForAimBonus>
+		<MinRangeForAimBonus>60</MinRangeForAimBonus>
 		<BurstToHitBonus>-24</BurstToHitBonus>
 		<AutoFireToHitBonus>-30</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>		
