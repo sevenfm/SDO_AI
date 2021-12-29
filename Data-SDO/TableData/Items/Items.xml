@@ -6685,7 +6685,7 @@
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>-5</ToHitBonus>
-		<Bipod>10</Bipod>
+		<Bipod>8</Bipod>
 		<AimBonus>5</AimBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
@@ -22454,7 +22454,9 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>680</BR_ROF>
-		<Bipod>10</Bipod>	
+		<ToHitBonus>-5</ToHitBonus>
+		<Bipod>8</Bipod>
+		<AimBonus>5</AimBonus>
 		<DefaultAttachment>1029</DefaultAttachment>
 		<DefaultAttachment>2103</DefaultAttachment>
 		<DefaultAttachment>2137</DefaultAttachment>			
@@ -29770,7 +29772,7 @@
 		<BR_UsedInventory>0</BR_UsedInventory>
 		<BR_ROF>10</BR_ROF>
 		<RocketLauncher>1</RocketLauncher>
-		<Bipod>10</Bipod>		
+		<Bipod>8</Bipod>		
 		<AimBonus>6</AimBonus>
 		<MinRangeForAimBonus>25</MinRangeForAimBonus>		
 		<PercentTunnelVision>30</PercentTunnelVision>		
@@ -61057,7 +61059,9 @@
 		<HiddenAttachment>1</HiddenAttachment>
 		<NotInEditor>1</NotInEditor>		
 		<Inseparable>1</Inseparable>
-		<Bipod>12</Bipod>
+		<ToHitBonus>-5</ToHitBonus>
+		<Bipod>8</Bipod>
+		<AimBonus>5</AimBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentCap>-30</PercentCap>
@@ -61102,7 +61106,7 @@
 		<NotInEditor>1</NotInEditor>		
 		<Inseparable>1</Inseparable>
 		<ToHitBonus>-10</ToHitBonus>
-		<Bipod>20</Bipod>
+		<Bipod>12</Bipod>
 		<AimBonus>10</AimBonus>
 		<PercentRecoilModifier>-25</PercentRecoilModifier>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -61149,7 +61153,9 @@
 		<NotInEditor>1</NotInEditor>		
 		<Inseparable>1</Inseparable>
 		<ToHitBonus>-5</ToHitBonus>
-		<Bipod>10</Bipod>
+		<ToHitBonus>-5</ToHitBonus>
+		<Bipod>8</Bipod>
+		<AimBonus>5</AimBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentHandling>25</PercentHandling>
@@ -61880,7 +61886,7 @@
 		<Attachment>1</Attachment>
 		<HiddenAttachment>1</HiddenAttachment>
 		<NotInEditor>1</NotInEditor>		
-		<Bipod>5</Bipod>
+		<Bipod>6</Bipod>
 		<BurstToHitBonus>4</BurstToHitBonus>
 		<AutoFireToHitBonus>4</AutoFireToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
