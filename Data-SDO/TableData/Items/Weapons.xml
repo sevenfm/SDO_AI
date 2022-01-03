@@ -13453,7 +13453,7 @@
 		<ubCalibre>12</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
 		<ubShotsPer4Turns>16.55</ubShotsPer4Turns>
-		<ubBurstPenalty>4</ubBurstPenalty>
+		<ubBurstPenalty>5</ubBurstPenalty>
 		<ubBulletSpeed>22</ubBulletSpeed>
 		<ubImpact>25</ubImpact>
 		<ubDeadliness>29</ubDeadliness>
@@ -13475,7 +13475,7 @@
 		<APsToReload>50</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>7</MaxDistForMessyDeath>
-		<AutoPenalty>4</AutoPenalty>
+		<AutoPenalty>5</AutoPenalty>
 		<ManualReloadSound>476</ManualReloadSound>
 		<nAccuracy>50</nAccuracy>
 		<bRecoilX>2.5</bRecoilX>
@@ -18712,7 +18712,7 @@
 		<ubCalibre>12</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
 		<ubShotsPer4Turns>16.55</ubShotsPer4Turns>
-		<ubBurstPenalty>4</ubBurstPenalty>
+		<ubBurstPenalty>5</ubBurstPenalty>
 		<ubBulletSpeed>22</ubBulletSpeed>
 		<ubImpact>25</ubImpact>
 		<ubDeadliness>29</ubDeadliness>
@@ -18734,7 +18734,7 @@
 		<APsToReload>50</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>7</MaxDistForMessyDeath>
-		<AutoPenalty>4</AutoPenalty>
+		<AutoPenalty>5</AutoPenalty>
 		<ManualReloadSound>476</ManualReloadSound>
 		<nAccuracy>50</nAccuracy>
 		<bRecoilX>2.5</bRecoilX>
