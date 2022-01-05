@@ -17373,7 +17373,8 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>19327352832</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>19327352832</AvailableAttachmentPoint>	-->
+		<AvailableAttachmentPoint>2147483648</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>1099511627776</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>776255306530817</AvailableAttachmentPoint>			
 		<ubClassIndex>606</ubClassIndex>
@@ -33355,7 +33356,7 @@
 		<ScopeMagFactor>2.0</ScopeMagFactor>
 		<ToHitBonus>-4</ToHitBonus>
 		<BigGunList>0</BigGunList>
-		<BlockIronSight>1</BlockIronSight>
+		<BlockIronSight>0</BlockIronSight>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentCap>0</PercentCap>
@@ -68186,7 +68187,8 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>19327352832</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>19327352832</AvailableAttachmentPoint>	-->
+		<AvailableAttachmentPoint>2147483648</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>1099511627776</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>776255306254273</AvailableAttachmentPoint>			
 		<ubClassIndex>2368</ubClassIndex>
@@ -72325,7 +72327,8 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>19327352832</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>19327352832</AvailableAttachmentPoint>	-->
+		<AvailableAttachmentPoint>2147483648</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>1099511627776</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>213305353043969</AvailableAttachmentPoint>						
 		<ubClassIndex>2479</ubClassIndex>
@@ -72368,7 +72371,8 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>19327352832</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>19327352832</AvailableAttachmentPoint>	-->
+		<AvailableAttachmentPoint>2147483648</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>1099511627776</AvailableAttachmentPoint>	
 		<AvailableAttachmentPoint>213305353109505</AvailableAttachmentPoint>			
 		<ubClassIndex>2480</ubClassIndex>
@@ -72413,7 +72417,8 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>19327352832</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>19327352832</AvailableAttachmentPoint>	-->
+		<AvailableAttachmentPoint>2147483648</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>1099511627776</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>213305353109505</AvailableAttachmentPoint>			
 		<ubClassIndex>2481</ubClassIndex>
@@ -72460,7 +72465,8 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>19327352832</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>19327352832</AvailableAttachmentPoint>	-->
+		<AvailableAttachmentPoint>2147483648</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>1099511627776</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>213305352832961</AvailableAttachmentPoint>			
 		<ubClassIndex>2482</ubClassIndex>
@@ -72505,7 +72511,8 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>19327352832</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>19327352832</AvailableAttachmentPoint>	-->
+		<AvailableAttachmentPoint>2147483648</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>1099511627776</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>213305352832961</AvailableAttachmentPoint>			
 		<ubClassIndex>2483</ubClassIndex>
