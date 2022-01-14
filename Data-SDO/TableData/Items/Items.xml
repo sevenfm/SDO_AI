@@ -32596,7 +32596,11 @@
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>20</ToHitBonus>
-		<BestLaserRange>120</BestLaserRange>
+		<CamoBonus>-4</CamoBonus>
+		<UrbanCamoBonus>-4</UrbanCamoBonus>
+		<DesertCamoBonus>-4</DesertCamoBonus>
+		<SnowCamoBonus>-4</SnowCamoBonus>
+		<BestLaserRange>120</BestLaserRange>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -61345,6 +61349,10 @@
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>20</ToHitBonus>
+		<CamoBonus>-5</CamoBonus>
+		<UrbanCamoBonus>-5</UrbanCamoBonus>
+		<DesertCamoBonus>-5</DesertCamoBonus>
+		<SnowCamoBonus>-5</SnowCamoBonus>
 		<BestLaserRange>120</BestLaserRange>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
@@ -61383,6 +61391,10 @@
 		<NotInEditor>1</NotInEditor>		
 		<Electronic>1</Electronic>
 		<ToHitBonus>20</ToHitBonus>
+		<CamoBonus>-5</CamoBonus>
+		<UrbanCamoBonus>-5</UrbanCamoBonus>
+		<DesertCamoBonus>-5</DesertCamoBonus>
+		<SnowCamoBonus>-5</SnowCamoBonus>
 		<BestLaserRange>120</BestLaserRange>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<FlashLightRange>14</FlashLightRange>		
@@ -61778,7 +61790,7 @@
 			<PercentHandling>5</PercentHandling>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
-			<PercentHandling>0</PercentHandling>		
+			<PercentHandling>0</PercentHandling>
 		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
