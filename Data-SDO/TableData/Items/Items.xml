@@ -1787,7 +1787,7 @@
 		<AttachmentClass>512</AttachmentClass>
 		<nasAttachmentClass>262144</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AttachmentPoint>17179869184</AttachmentPoint>
+<!--		<AttachmentPoint>17179869184</AttachmentPoint>	-->
 		<AttachToPointAPCost>64</AttachToPointAPCost>	
 		<ubClassIndex>37</ubClassIndex>
 		<ubCursor>4</ubCursor>
