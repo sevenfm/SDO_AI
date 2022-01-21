@@ -452,7 +452,7 @@
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>107</uiIndex>
-		<sItemIndex>128</sItemIndex>
+		<sItemIndex>0</sItemIndex>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>108</uiIndex>
@@ -3485,7 +3485,7 @@
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>807</uiIndex>
-		<sItemIndex>1260</sItemIndex>
+		<sItemIndex>0</sItemIndex>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>808</uiIndex>

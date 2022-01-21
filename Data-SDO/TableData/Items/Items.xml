@@ -4209,25 +4209,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>128</uiIndex>
-		<szItemName>A.L.I.C.E.</szItemName>
-		<szLongItemName>A.L.I.C.E. Pack</szLongItemName>
-		<szItemDesc>A buttpack for storing up to 4 different items.</szItemDesc>
-		<szBRName>A.L.I.C.E. Buttpack</szBRName>
-		<szBRDesc>Need more room to store things? This buttpack has enough pockets to carry several items</szBRDesc>
-		<usItemClass>268435456</usItemClass>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>A.L.I.C.E.</szLongItemName>
+		<szItemDesc>Index 128</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>563</ubGraphicNum>
-		<ubWeight>11</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1500</usPrice>
-		<ubCoolness>2</ubCoolness>
-		<bRepairEase>3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>2</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<ItemSize>135</ItemSize>
+		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -5139,26 +5129,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>160</uiIndex>
-		<szItemName>Grenade Panel</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Grenade Panel</szLongItemName>
-		<szItemDesc>Four pouches, each for a single grenade, mounted onto a modular panel that can be attached to your load bearing equipment.</szItemDesc>
-		<szBRName>Grenade Panel</szBRName>
-		<szBRDesc>No more grenades dangling from D-rings and ripping off while crawling through the underbrush. Our grenade carrier panel has four individual pouches to carry your grenades safely.</szBRDesc>
-		<usItemClass>268435456</usItemClass>
+		<szItemDesc>Index 160</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>573</ubGraphicNum>
-		<ubWeight>4</ubWeight>
-		<ubPerPocket>1</ubPerPocket>
-		<ItemSize>199</ItemSize>
-		<usPrice>180</usPrice>
-		<ubCoolness>4</ubCoolness>
-		<bRepairEase>3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>3</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<ItemSize>135</ItemSize>
+		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -25915,63 +25894,31 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>807</uiIndex>
-		<szItemName>Ghillie Helmet</szItemName>
-		<szLongItemName>Ghillie Hood</szLongItemName>
-		<szItemDesc>Either as a companion to the Ghillie suit or on its own, the Ghillie Hood camouflages your most important piece of equipment: your head.</szItemDesc>
-		<szBRName>Ghillie Hood</szBRName>
-		<szBRDesc>The finishing touch for your ghillie suit. Also usefull to keep the sun out of your eyes and as mosquito net.</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>Ghillie Helmet</szLongItemName>
+		<szItemDesc>Index 807</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>61</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>221</ubGraphicNum>
-		<ubWeight>5</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1000</usPrice>
-		<ubCoolness>0</ubCoolness>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
-		<Attachment>1</Attachment>
-		<BR_NewInventory>3</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
-		<AimBonus>-1</AimBonus>
-		<CamoBonus>20</CamoBonus>
+		<ItemSize>135</ItemSize>
+		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentCap>-2</PercentCap>
-			<PercentCounterForceAccuracy>-3</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
+		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>808</uiIndex>
-		<szItemName>Ghillie Pants</szItemName>
-		<szLongItemName>Ghillie Leggings</szLongItemName>
-		<szItemDesc>High Quality Jute Thread is sewn directly on to Military BDU trousers. The sewn on Jute thread covers the back and the front.</szItemDesc>
-		<szBRName>Ghillie Leggings</szBRName>
-		<szBRDesc>Unless you plan to wear jeans under your Ghillie suit, these pants are a must have if you are going for a covert approach.</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>Ghillie Pants</szLongItemName>
+		<szItemDesc>Index 808</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>62</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>222</ubGraphicNum>
-		<ubWeight>16</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1200</usPrice>
-		<ubCoolness>0</ubCoolness>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
-		<Attachment>1</Attachment>
-		<BR_NewInventory>3</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
-		<CamoBonus>30</CamoBonus>
+		<ItemSize>135</ItemSize>
+		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -25979,46 +25926,19 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>809</uiIndex>
-		<szItemName>Ghillie Suit</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Ghillie Suit</szLongItemName>
-		<szItemDesc>High Quality Jute Thread is sewn directly on to a Military BDU 4 pocket coat. The sewn on Jute thread covers the entire jacket in the front and the back, and has an attached hood.</szItemDesc>
-		<szBRName>Ghillie Suit</szBRName>
-		<szBRDesc>Whether you are spying on that cute looking girl next door, or sneaking up to that perfect spot overlooking an enemy base, this vest will make sure nobody sees you.</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 809</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>63</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>223</ubGraphicNum>
-		<ubWeight>27</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1500</usPrice>
-		<ubCoolness>0</ubCoolness>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
-		<Attachment>1</Attachment>
-		<BR_NewInventory>3</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
-		<AimBonus>-1</AimBonus>
-		<CamoBonus>50</CamoBonus>
+		<ItemSize>135</ItemSize>
+		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-5</PercentBase>
-			<PercentCap>-2</PercentCap>
-			<PercentCounterForceAccuracy>-5</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-10</PercentBase>
-			<PercentCap>-4</PercentCap>
-			<PercentCounterForceAccuracy>-10</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-7</PercentBase>
-			<PercentCap>-3</PercentCap>
-			<PercentCounterForceAccuracy>-7</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>810</uiIndex>
@@ -26986,29 +26906,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>839</uiIndex>
-		<szItemName>SO Helmet</szItemName>
-		<szLongItemName>Stealth Ops Helmet</szLongItemName>
-		<szItemDesc>This helmet will protect you from small caliber rounds effectively, providing maximal stealth. For those really quiet operatives only.</szItemDesc>
-		<szBRName>Stealth Ops Helmet</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>SO Helmet</szLongItemName>
+		<szItemDesc>Index 839</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>36028797018963968</AvailableAttachmentPoint>
-		<ubClassIndex>93</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>478</ubGraphicNum>
-		<ubWeight>10</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>800</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<SciFi>1</SciFi>
-		<StealthBonus>10</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -27016,29 +26922,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>840</uiIndex>
-		<szItemName>SO Vest</szItemName>
-		<szLongItemName>Stealth Ops Vest</szLongItemName>
-		<szItemDesc>With this vest an operative will remain uncovered for the most time, but vulnerable to large caliber weapons.</szItemDesc>
-		<szBRName>Stealth Ops Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>SO Vest</szLongItemName>
+		<szItemDesc>Index 840</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>94</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>479</ubGraphicNum>
-		<ubWeight>34</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2000</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<SciFi>1</SciFi>
-		<StealthBonus>25</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -27046,28 +26938,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>841</uiIndex>
-		<szItemName>SO Leggings</szItemName>
-		<szLongItemName>Stealth Ops Leggings</szLongItemName>
-		<szItemDesc>No need to learn ninjutsu. An operative wearing these leggings will become ninja right away.</szItemDesc>
-		<szBRName>Stealth Ops Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>SO Leggings</szLongItemName>
+		<szItemDesc>Index 841</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>95</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>480</ubGraphicNum>
-		<ubWeight>40</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1600</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<SciFi>1</SciFi>
-		<StealthBonus>15</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -27075,156 +26954,63 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>842</uiIndex>
-		<szItemName>Recon Kev. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Recon Kevlar Vest</szLongItemName>
-		<szItemDesc>This camouflaged kevlar vest is the best solution for any recon activity.</szItemDesc>
-		<szBRName>Recon Kevlar Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 842</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>96</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>481</ubGraphicNum>
-		<ubWeight>36</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1500</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-1</AimBonus>
-		<CamoBonus>25</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-5</PercentBase>
-			<PercentCap>-2</PercentCap>
-			<PercentCounterForceAccuracy>-5</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-10</PercentBase>
-			<PercentCap>-4</PercentCap>
-			<PercentCounterForceAccuracy>-10</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-7</PercentBase>
-			<PercentCap>-3</PercentCap>
-			<PercentCounterForceAccuracy>-7</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>843</uiIndex>
-		<szItemName>Recon Guard. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Recon Guardian Vest</szLongItemName>
-		<szItemDesc>This camouflaged guardian vest is the best solution for any recon activity.</szItemDesc>
-		<szBRName>Recon Guardian Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 843</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>97</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>482</ubGraphicNum>
-		<ubWeight>36</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2100</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-2</AimBonus>
-		<APBonus>-3</APBonus>
-		<CamoBonus>25</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-8</PercentBase>
-			<PercentCap>-3</PercentCap>
-			<PercentCounterForceAccuracy>-8</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-16</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-16</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-11</PercentBase>
-			<PercentCap>-4</PercentCap>
-			<PercentCounterForceAccuracy>-11</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>844</uiIndex>
-		<szItemName>Recon Tw. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Recon Twaron Vest</szLongItemName>
-		<szItemDesc>This camouflaged twaron vest is the best solution for any recon activity.</szItemDesc>
-		<szBRName>Recon Twaron Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 844</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>98</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>483</ubGraphicNum>
-		<ubWeight>29</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1800</usPrice>
-		<bReliability>2</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-2</AimBonus>
-		<APBonus>-3</APBonus>
-		<CamoBonus>25</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-8</PercentBase>
-			<PercentCap>-3</PercentCap>
-			<PercentCounterForceAccuracy>-8</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-16</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-16</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-11</PercentBase>
-			<PercentCap>-4</PercentCap>
-			<PercentCounterForceAccuracy>-11</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>845</uiIndex>
-		<szItemName>Recon Kev. Leggings</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Recon Kevlar Leggings</szLongItemName>
-		<szItemDesc>Comfortable and camouflaged, these kevlar leggings are made for reconnaissance in the first place.</szItemDesc>
-		<szBRName>Recon Kevlar Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 845</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>99</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>484</ubGraphicNum>
-		<ubWeight>41</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1200</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-3</APBonus>
-		<CamoBonus>15</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -27232,28 +27018,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>846</uiIndex>
-		<szItemName>Recon Tw. Leggings</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Recon Twaron Leggings</szLongItemName>
-		<szItemDesc>Comfortable and camouflaged, these twaron leggings are made for reconnaissance in the first place.</szItemDesc>
-		<szBRName>Recon Twaron Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 846</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>100</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>485</ubGraphicNum>
-		<ubWeight>32</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1500</usPrice>
-		<bReliability>2</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-3</APBonus>
-		<CamoBonus>15</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -27261,243 +27034,95 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>847</uiIndex>
-		<szItemName>Medic Kev. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Medic Kevlar Vest</szLongItemName>
-		<szItemDesc>Such vests are usually worn by field medics, since they provide some extra space for the equipment they use.</szItemDesc>
-		<szBRName>Medic Kevlar Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 847</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>101</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>486</ubGraphicNum>
-		<ubWeight>38</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1500</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-2</AimBonus>
-		<APBonus>-1</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-8</PercentBase>
-			<PercentCap>-3</PercentCap>
-			<PercentCounterForceAccuracy>-8</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-16</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-16</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-11</PercentBase>
-			<PercentCap>-4</PercentCap>
-			<PercentCounterForceAccuracy>-11</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>848</uiIndex>
-		<szItemName>Medic Guard. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Medic Guardian Vest</szLongItemName>
-		<szItemDesc>Such vests are usually worn by field medics, since they provide some extra space for the equipment they use.</szItemDesc>
-		<szBRName>Medic Guardian Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 848</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>102</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>487</ubGraphicNum>
-		<ubWeight>38</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2100</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-4</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>849</uiIndex>
-		<szItemName>Medic Tw. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Medic Twaron Vest</szLongItemName>
-		<szItemDesc>Such vests are usually worn by field medics, since they provide some extra space for the equipment they use.</szItemDesc>
-		<szBRName>Medic Twaron Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 849</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>103</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>488</ubGraphicNum>
-		<ubWeight>31</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1800</usPrice>
-		<bReliability>2</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-4</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>850</uiIndex>
-		<szItemName>Medic Spec. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Medic Spectra Vest</szLongItemName>
-		<szItemDesc>Such vests are usually worn by field medics, since they provide some extra space for the equipment they use.</szItemDesc>
-		<szBRName>Medic Spectra Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 850</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>104</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>489</ubGraphicNum>
-		<ubWeight>38</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3000</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-4</AimBonus>
-		<APBonus>-4</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-40</PercentBase>
-			<PercentCap>-16</PercentCap>
-			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-26</PercentBase>
-			<PercentCap>-10</PercentCap>
-			<PercentCounterForceAccuracy>-26</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>851</uiIndex>
-		<szItemName>Medic Dyn. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Medic Dyneema Vest</szLongItemName>
-		<szItemDesc>Such vests are usually worn by field medics, since they provide some extra space for the equipment they use.</szItemDesc>
-		<szBRName>Medic Dyneema Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 851</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>105</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>490</ubGraphicNum>
-		<ubWeight>26</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3000</usPrice>
-		<bReliability>4</bReliability>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-1</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>852</uiIndex>
-		<szItemName>Medic Kev. Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Medic Kevlar Leggings</szLongItemName>
-		<szItemDesc>Nothing like an useful place for First Aid Kit, Canteen or Condoms. With these leggings you'll get it.</szItemDesc>
-		<szBRName>Medic Kevlar Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 852</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>106</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>491</ubGraphicNum>
-		<ubWeight>44</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1200</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-4</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -27505,28 +27130,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>853</uiIndex>
-		<szItemName>Medic Tw. Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Medic Twaron Leggings</szLongItemName>
-		<szItemDesc>Nothing like an useful place for First Aid Kit, Canteen or Condoms. With these leggings you'll get it.</szItemDesc>
-		<szBRName>Medic Twaron Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 853</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>107</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>492</ubGraphicNum>
-		<ubWeight>35</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1500</usPrice>
-		<bReliability>2</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-4</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -27534,28 +27146,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>854</uiIndex>
-		<szItemName>Medic Spec. Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Medic Spectra Leggings</szLongItemName>
-		<szItemDesc>Nothing like an useful place for First Aid Kit, Canteen or Condoms. With these leggings you'll get it.</szItemDesc>
-		<szBRName>Medic Spectra Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 854</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>108</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>493</ubGraphicNum>
-		<ubWeight>44</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2700</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-7</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -27563,28 +27162,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>855</uiIndex>
-		<szItemName>Medic Dyn. Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Medic Dyneema Leggings</szLongItemName>
-		<szItemDesc>Nothing like an useful place for First Aid Kit, Canteen or Condoms. With these leggings you'll get it.</szItemDesc>
-		<szBRName>Medic Dyneema Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 855</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>109</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>494</ubGraphicNum>
-		<ubWeight>35</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2700</usPrice>
-		<bReliability>4</bReliability>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-4</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -27592,243 +27178,95 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>856</uiIndex>
-		<szItemName>Mech. Kev. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Mechanic Kevlar Vest</szLongItemName>
-		<szItemDesc>For all mechanic and demolitions freaks such upgraded vest is a fulfilled dream.</szItemDesc>
-		<szBRName>Mechanic Kevlar Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 856</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>110</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>495</ubGraphicNum>
-		<ubWeight>38</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1500</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-2</AimBonus>
-		<APBonus>-1</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-8</PercentBase>
-			<PercentCap>-3</PercentCap>
-			<PercentCounterForceAccuracy>-8</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-16</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-16</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-11</PercentBase>
-			<PercentCap>-4</PercentCap>
-			<PercentCounterForceAccuracy>-11</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>857</uiIndex>
-		<szItemName>Mech. Guard. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Mechanic Guardian Vest</szLongItemName>
-		<szItemDesc>For all mechanic and demolitions freaks such upgraded vest is a fulfilled dream.</szItemDesc>
-		<szBRName>Mechanic Guardian Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 857</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>111</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>496</ubGraphicNum>
-		<ubWeight>38</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2100</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-4</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>858</uiIndex>
-		<szItemName>Mech. Tw. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Mechanic Twaron Vest</szLongItemName>
-		<szItemDesc>For all mechanic and demolitions freaks such upgraded vest is a fulfilled dream.</szItemDesc>
-		<szBRName>Mechanic Twaron Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 858</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>112</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>497</ubGraphicNum>
-		<ubWeight>31</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1800</usPrice>
-		<bReliability>2</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-4</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>859</uiIndex>
-		<szItemName>Mech. Spec. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Mechanic Spectra Vest</szLongItemName>
-		<szItemDesc>For all mechanic and demolitions freaks such upgraded vest is a fulfilled dream.</szItemDesc>
-		<szBRName>Mechanic Spectra Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 859</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>113</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>498</ubGraphicNum>
-		<ubWeight>38</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3000</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-4</AimBonus>
-		<APBonus>-4</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-40</PercentBase>
-			<PercentCap>-16</PercentCap>
-			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-26</PercentBase>
-			<PercentCap>-10</PercentCap>
-			<PercentCounterForceAccuracy>-26</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>860</uiIndex>
-		<szItemName>Mech. Dyn. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Mechanic Dyneema Vest</szLongItemName>
-		<szItemDesc>For all mechanic and demolitions freaks such upgraded vest is a fulfilled dream.</szItemDesc>
-		<szBRName>Mechanic Dyneema Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 860</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>114</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>499</ubGraphicNum>
-		<ubWeight>26</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3000</usPrice>
-		<bReliability>4</bReliability>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-1</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>861</uiIndex>
-		<szItemName>Mech. Kev. Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Mechanic Kevlar Leggings</szLongItemName>
-		<szItemDesc>Special leggings upgraded to serve mechanic and demolitions operatives better than the standard ones.</szItemDesc>
-		<szBRName>Mechanic Kevlar Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 861</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>115</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>500</ubGraphicNum>
-		<ubWeight>44</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1200</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-4</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -27836,28 +27274,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>862</uiIndex>
-		<szItemName>Mech. Tw. Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Mechanic Twaron Leggings</szLongItemName>
-		<szItemDesc>Special leggings upgraded to serve mechanic and demolitions operatives better than the standard ones.</szItemDesc>
-		<szBRName>Mechanic Twaron Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 862</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>116</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>501</ubGraphicNum>
-		<ubWeight>35</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1500</usPrice>
-		<bReliability>2</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-4</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -27865,28 +27290,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>863</uiIndex>
-		<szItemName>Mech. Spec. Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Mechanic Spectra Leggings</szLongItemName>
-		<szItemDesc>Special leggings upgraded to serve mechanic and demolitions operatives better than the standard ones.</szItemDesc>
-		<szBRName>Mechanic Spectra Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 863</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>117</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>502</ubGraphicNum>
-		<ubWeight>44</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2700</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-7</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -27894,28 +27306,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>864</uiIndex>
-		<szItemName>Mech. Dyn. Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Mechanic Dyneema Leggings</szLongItemName>
-		<szItemDesc>Special leggings upgraded to serve mechanic and demolitions operatives better than the standard ones.</szItemDesc>
-		<szBRName>Mechanic Dyneema Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 864</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>118</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>503</ubGraphicNum>
-		<ubWeight>35</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2700</usPrice>
-		<bReliability>4</bReliability>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-4</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -27923,243 +27322,95 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>865</uiIndex>
-		<szItemName>FO Kevlar Vest</szItemName>
-		<szLongItemName>Field Operative Kevlar Vest</szLongItemName>
-		<szItemDesc>This vest seems to be upgraded for purposes of longer field operations and missions.</szItemDesc>
-		<szBRName>Field Operative Kevlar Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>FO Kevlar Vest</szLongItemName>
+		<szItemDesc>Index 865</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>119</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>504</ubGraphicNum>
-		<ubWeight>38</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1500</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-2</AimBonus>
-		<APBonus>-1</APBonus>
-		<CamoBonus>20</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-8</PercentBase>
-			<PercentCap>-3</PercentCap>
-			<PercentCounterForceAccuracy>-8</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-16</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-16</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-11</PercentBase>
-			<PercentCap>-4</PercentCap>
-			<PercentCounterForceAccuracy>-11</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>866</uiIndex>
-		<szItemName>FO Guardian Vest</szItemName>
-		<szLongItemName>Field Operative Guardian Vest</szLongItemName>
-		<szItemDesc>This vest seems to be upgraded for purposes of longer field operations and missions.</szItemDesc>
-		<szBRName>Field Operative Guardian Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>FO Guardian Vest</szLongItemName>
+		<szItemDesc>Index 866</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>120</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>505</ubGraphicNum>
-		<ubWeight>38</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2100</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-4</APBonus>
-		<CamoBonus>20</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>867</uiIndex>
-		<szItemName>FO Twaron Vest</szItemName>
-		<szLongItemName>Field Operative Twaron Vest</szLongItemName>
-		<szItemDesc>This vest seems to be upgraded for purposes of longer field operations and missions.</szItemDesc>
-		<szBRName>Field Operative Twaron Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>FO Twaron Vest</szLongItemName>
+		<szItemDesc>Index 867</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>121</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>506</ubGraphicNum>
-		<ubWeight>31</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1800</usPrice>
-		<bReliability>2</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-4</APBonus>
-		<CamoBonus>20</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>868</uiIndex>
-		<szItemName>FO Spectra Vest</szItemName>
-		<szLongItemName>Field Operative Spectra Vest</szLongItemName>
-		<szItemDesc>This vest seems to be upgraded for purposes of longer field operations and missions.</szItemDesc>
-		<szBRName>Field Operative Spectra Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>FO Spectra Vest</szLongItemName>
+		<szItemDesc>Index 868</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>122</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>507</ubGraphicNum>
-		<ubWeight>38</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3000</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-4</AimBonus>
-		<APBonus>-4</APBonus>
-		<CamoBonus>20</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-40</PercentBase>
-			<PercentCap>-16</PercentCap>
-			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-26</PercentBase>
-			<PercentCap>-10</PercentCap>
-			<PercentCounterForceAccuracy>-26</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>869</uiIndex>
-		<szItemName>FO Dyneema Vest</szItemName>
-		<szLongItemName>Field Operative Dyneema Vest</szLongItemName>
-		<szItemDesc>This vest seems to be upgraded for purposes of longer field operations and missions.</szItemDesc>
-		<szBRName>Field Operative Dyneema Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>FO Dyneema Vest</szLongItemName>
+		<szItemDesc>Index 869</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>123</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>508</ubGraphicNum>
-		<ubWeight>26</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3000</usPrice>
-		<bReliability>4</bReliability>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-1</APBonus>
-		<CamoBonus>20</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>870</uiIndex>
-		<szItemName>FO Kevlar Legg.</szItemName>
-		<szLongItemName>Field Ops Kevlar Leggings</szLongItemName>
-		<szItemDesc>For a person spending too much time on a field duty, these upgraded leggings are definitely his best friend.</szItemDesc>
-		<szBRName>Field Ops Kevlar Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>FO Kevlar Leggings</szLongItemName>
+		<szItemDesc>Index 870</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>124</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>509</ubGraphicNum>
-		<ubWeight>44</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1200</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-4</APBonus>
-		<CamoBonus>15</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -28167,28 +27418,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>871</uiIndex>
-		<szItemName>FO Twaron Legg.</szItemName>
-		<szLongItemName>Field Ops Twaron Leggings</szLongItemName>
-		<szItemDesc>For a person spending too much time on a field duty, these upgraded leggings are definitely his best friend.</szItemDesc>
-		<szBRName>Field Ops Twaron Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>FO Twaron Leggings</szLongItemName>
+		<szItemDesc>Index 871</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>125</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>510</ubGraphicNum>
-		<ubWeight>35</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1500</usPrice>
-		<bReliability>2</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-4</APBonus>
-		<CamoBonus>15</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -28196,28 +27434,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>872</uiIndex>
-		<szItemName>FO Spectra Legg.</szItemName>
-		<szLongItemName>Field Ops Spectra Leggings</szLongItemName>
-		<szItemDesc>For a person spending too much time on a field duty, these upgraded leggings are definitely his best friend.</szItemDesc>
-		<szBRName>Field Ops Spectra Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>FO Spectra Leggings</szLongItemName>
+		<szItemDesc>Index 872</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>126</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>511</ubGraphicNum>
-		<ubWeight>44</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2700</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-7</APBonus>
-		<CamoBonus>15</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -28225,28 +27450,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>873</uiIndex>
-		<szItemName>FO Dyneema Legg.</szItemName>
-		<szLongItemName>Field Ops Dyneema Leggings</szLongItemName>
-		<szItemDesc>For a person spending too much time on a field duty, these upgraded leggings are definitely his best friend.</szItemDesc>
-		<szBRName>Field Ops Dyneema Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>FO Dyneema Leggings</szLongItemName>
+		<szItemDesc>Index 873</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>127</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>512</ubGraphicNum>
-		<ubWeight>35</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2700</usPrice>
-		<bReliability>4</bReliability>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-4</APBonus>
-		<CamoBonus>15</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -28265,9 +27477,9 @@
 		<ubGraphicNum>465</ubGraphicNum>
 		<ubWeight>30</ubWeight>
 		<ubPerPocket>1</ubPerPocket>
-		<ItemSize>199</ItemSize>
+		<ItemSize>114</ItemSize>
 		<usPrice>1500</usPrice>
-		<ubCoolness>8</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<Damageable>1</Damageable>
 		<Sinks>1</Sinks>
 		<SciFi>1</SciFi>
@@ -28291,9 +27503,9 @@
 		<ubGraphicNum>466</ubGraphicNum>
 		<ubWeight>40</ubWeight>
 		<ubPerPocket>1</ubPerPocket>
-		<ItemSize>199</ItemSize>
+		<ItemSize>114</ItemSize>
 		<usPrice>2000</usPrice>
-		<ubCoolness>8</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<Damageable>1</Damageable>
 		<Sinks>1</Sinks>
 		<SciFi>1</SciFi>
@@ -28317,9 +27529,9 @@
 		<ubGraphicNum>467</ubGraphicNum>
 		<ubWeight>30</ubWeight>
 		<ubPerPocket>1</ubPerPocket>
-		<ItemSize>199</ItemSize>
+		<ItemSize>114</ItemSize>
 		<usPrice>1700</usPrice>
-		<ubCoolness>8</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<Damageable>1</Damageable>
 		<Sinks>1</Sinks>
 		<SciFi>1</SciFi>
@@ -28343,9 +27555,9 @@
 		<ubGraphicNum>468</ubGraphicNum>
 		<ubWeight>40</ubWeight>
 		<ubPerPocket>1</ubPerPocket>
-		<ItemSize>199</ItemSize>
+		<ItemSize>114</ItemSize>
 		<usPrice>800</usPrice>
-		<ubCoolness>6</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<Damageable>1</Damageable>
 		<Sinks>1</Sinks>
 		<Unaerodynamic>1</Unaerodynamic>
@@ -28368,9 +27580,9 @@
 		<ubGraphicNum>469</ubGraphicNum>
 		<ubWeight>30</ubWeight>
 		<ubPerPocket>1</ubPerPocket>
-		<ItemSize>199</ItemSize>
+		<ItemSize>114</ItemSize>
 		<usPrice>500</usPrice>
-		<ubCoolness>6</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<Damageable>1</Damageable>
 		<Sinks>1</Sinks>
 		<Unaerodynamic>1</Unaerodynamic>
@@ -28393,9 +27605,9 @@
 		<ubGraphicNum>470</ubGraphicNum>
 		<ubWeight>40</ubWeight>
 		<ubPerPocket>1</ubPerPocket>
-		<ItemSize>199</ItemSize>
+		<ItemSize>114</ItemSize>
 		<usPrice>600</usPrice>
-		<ubCoolness>4</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<Damageable>1</Damageable>
 		<Sinks>1</Sinks>
 		<Unaerodynamic>1</Unaerodynamic>
@@ -28418,9 +27630,9 @@
 		<ubGraphicNum>471</ubGraphicNum>
 		<ubWeight>30</ubWeight>
 		<ubPerPocket>1</ubPerPocket>
-		<ItemSize>199</ItemSize>
+		<ItemSize>114</ItemSize>
 		<usPrice>400</usPrice>
-		<ubCoolness>4</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<Damageable>1</Damageable>
 		<Sinks>1</Sinks>
 		<Unaerodynamic>1</Unaerodynamic>
@@ -28443,9 +27655,9 @@
 		<ubGraphicNum>472</ubGraphicNum>
 		<ubWeight>40</ubWeight>
 		<ubPerPocket>1</ubPerPocket>
-		<ItemSize>199</ItemSize>
+		<ItemSize>114</ItemSize>
 		<usPrice>600</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<Damageable>1</Damageable>
 		<Sinks>1</Sinks>
 		<Unaerodynamic>1</Unaerodynamic>
@@ -28468,9 +27680,9 @@
 		<ubGraphicNum>473</ubGraphicNum>
 		<ubWeight>30</ubWeight>
 		<ubPerPocket>1</ubPerPocket>
-		<ItemSize>199</ItemSize>
+		<ItemSize>114</ItemSize>
 		<usPrice>400</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<Damageable>1</Damageable>
 		<Sinks>1</Sinks>
 		<Unaerodynamic>1</Unaerodynamic>
@@ -28493,9 +27705,9 @@
 		<ubGraphicNum>474</ubGraphicNum>
 		<ubWeight>40</ubWeight>
 		<ubPerPocket>1</ubPerPocket>
-		<ItemSize>199</ItemSize>
+		<ItemSize>114</ItemSize>
 		<usPrice>600</usPrice>
-		<ubCoolness>6</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<Damageable>1</Damageable>
 		<Sinks>1</Sinks>
 		<Unaerodynamic>1</Unaerodynamic>
@@ -28518,9 +27730,9 @@
 		<ubGraphicNum>475</ubGraphicNum>
 		<ubWeight>30</ubWeight>
 		<ubPerPocket>1</ubPerPocket>
-		<ItemSize>199</ItemSize>
+		<ItemSize>114</ItemSize>
 		<usPrice>400</usPrice>
-		<ubCoolness>6</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<Damageable>1</Damageable>
 		<Sinks>1</Sinks>
 		<Unaerodynamic>1</Unaerodynamic>
@@ -32938,6 +32150,7 @@
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
 		<Crowbar>1</Crowbar>
+		<ItemFlag>4</ItemFlag>
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<Hardware>1</Hardware>		
@@ -34307,9 +33520,9 @@
 		<ubGraphicNum>611</ubGraphicNum>
 		<ubWeight>4</ubWeight>
 		<ubPerPocket>1</ubPerPocket>
-		<ItemSize>199</ItemSize>
+		<ItemSize>114</ItemSize>
 		<usPrice>340</usPrice>
-		<ubCoolness>2</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -34499,26 +33712,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1068</uiIndex>
-		<szItemName>40mm Gren.P.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>40mm Grenade Panel</szLongItemName>
-		<szItemDesc>A panel with four individual pockets to store up to four 40mm grenades.</szItemDesc>
-		<szBRName>40mm Grenade Panel</szBRName>
-		<szBRDesc>Four pockets mounted on a panel that can be clipped to your load bearing equipment. The long adjustable straps let you store 40mm grenades on any length.</szBRDesc>
-		<usItemClass>268435456</usItemClass>
+		<szItemDesc>Index 1068</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>685</ubGraphicNum>
-		<ubWeight>4</ubWeight>
-		<ubPerPocket>1</ubPerPocket>
-		<ItemSize>199</ItemSize>
-		<usPrice>180</usPrice>
-		<ubCoolness>4</ubCoolness>
-		<bRepairEase>3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
-		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>2</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<ItemSize>135</ItemSize>
+		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -35619,28 +34821,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1100</uiIndex>
-		<szItemName>SO-18 Helmet</szItemName>
-		<szLongItemName>Treated Stealth Ops Helmet</szLongItemName>
-		<szItemDesc>This helmet will protect you from small caliber rounds effectively, providing maximal stealth. For those really quiet operatives only.  Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Stealth Ops Helmet</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>SO-18 Helmet</szLongItemName>
+		<szItemDesc>Index 1100</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>36028797018963968</AvailableAttachmentPoint>
-		<ubClassIndex>128</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>646</ubGraphicNum>
-		<ubWeight>11</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>900</usPrice>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<SciFi>1</SciFi>
-		<StealthBonus>10</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -35648,28 +34837,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1101</uiIndex>
-		<szItemName>SO-18 Vest</szItemName>
-		<szLongItemName>Treated Stealth Ops Vest</szLongItemName>
-		<szItemDesc>With this vest an operative will remain uncovered for the most time, but vulnerable to large caliber weapons. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Stealth Ops Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>SO-18 Vest</szLongItemName>
+		<szItemDesc>Index 1101</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>129</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>644</ubGraphicNum>
-		<ubWeight>37</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2200</usPrice>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<SciFi>1</SciFi>
-		<StealthBonus>25</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -35677,27 +34853,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1102</uiIndex>
-		<szItemName>SO-18 Leggings</szItemName>
-		<szLongItemName>Treated Stealth Ops Leggings</szLongItemName>
-		<szItemDesc>No need to learn ninjutsu. An operative wearing these leggings will become ninja right away. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Stealth Ops Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>SO-18 Leggings</szLongItemName>
+		<szItemDesc>Index 1102</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>130</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>645</ubGraphicNum>
-		<ubWeight>44</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1800</usPrice>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<SciFi>1</SciFi>
-		<StealthBonus>15</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -35705,154 +34869,64 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1103</uiIndex>
-		<szItemName>Recon Kev.-18 Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Recon Kevlar Vest</szLongItemName>
-		<szItemDesc>This camouflaged kevlar vest is the best solution for any recon activity. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Recon Kevlar Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1103</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>131</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>640</ubGraphicNum>
-		<ubWeight>39</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1700</usPrice>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-1</AimBonus>
-		<APBonus>-2</APBonus>
-		<CamoBonus>25</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-5</PercentBase>
-			<PercentCap>-2</PercentCap>
-			<PercentCounterForceAccuracy>-5</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-10</PercentBase>
-			<PercentCap>-4</PercentCap>
-			<PercentCounterForceAccuracy>-10</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-7</PercentBase>
-			<PercentCap>-3</PercentCap>
-			<PercentCounterForceAccuracy>-7</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1104</uiIndex>
-		<szItemName>Recon T. Guard. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Recon Guardian Vest</szLongItemName>
-		<szItemDesc>This camouflaged guardian vest is the best solution for any recon activity. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Recon Guardian Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1104</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>132</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>639</ubGraphicNum>
-		<ubWeight>39</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2300</usPrice>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-2</AimBonus>
-		<APBonus>-5</APBonus>
-		<CamoBonus>25</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-8</PercentBase>
-			<PercentCap>-3</PercentCap>
-			<PercentCounterForceAccuracy>-8</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-16</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-16</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-11</PercentBase>
-			<PercentCap>-4</PercentCap>
-			<PercentCounterForceAccuracy>-11</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1105</uiIndex>
-		<szItemName>Recon Tw.-18 Vest</szItemName>
 		<szLongItemName>Treated Recon Twaron Vest</szLongItemName>
-		<szItemDesc>This camouflaged twaron vest is the best solution for any recon activity. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Recon Twaron Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>Treated Recon Twaron Vest</szLongItemName>
+		<szItemDesc>Index 1105</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>133</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>642</ubGraphicNum>
-		<ubWeight>32</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2000</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-2</AimBonus>
-		<APBonus>-4</APBonus>
-		<CamoBonus>25</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-8</PercentBase>
-			<PercentCap>-3</PercentCap>
-			<PercentCounterForceAccuracy>-8</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-16</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-16</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-11</PercentBase>
-			<PercentCap>-4</PercentCap>
-			<PercentCounterForceAccuracy>-11</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1106</uiIndex>
-		<szItemName>Recon Kev.-18 Leggings</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Recon Kevlar Leggings</szLongItemName>
-		<szItemDesc>Comfortable and camouflaged, these kevlar leggings are made for reconnaissance in the first place. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Recon Kevlar Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1106</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>134</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>641</ubGraphicNum>
-		<ubWeight>45</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1400</usPrice>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-5</APBonus>
-		<CamoBonus>20</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -35860,28 +34934,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1107</uiIndex>
-		<szItemName>Recon Tw.-18 Leggings</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Recon Twaron Leggings</szLongItemName>
-		<szItemDesc>Comfortable and camouflaged, these twaron leggings are made for reconnaissance in the first place. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Recon Twaron Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1107</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>135</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>643</ubGraphicNum>
-		<ubWeight>36</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1700</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-4</APBonus>
-		<CamoBonus>20</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -35889,239 +34950,95 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1108</uiIndex>
-		<szItemName>Medic Kev.-18 Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Medic Kevlar Vest</szLongItemName>
-		<szItemDesc>Such vests are usually worn by field medics, since they provide some extra space for the equipment they use. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Medic Kevlar Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1108</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>136</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>633</ubGraphicNum>
-		<ubWeight>41</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1700</usPrice>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-2</AimBonus>
-		<APBonus>-3</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-8</PercentBase>
-			<PercentCap>-3</PercentCap>
-			<PercentCounterForceAccuracy>-8</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-16</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-16</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-11</PercentBase>
-			<PercentCap>-4</PercentCap>
-			<PercentCounterForceAccuracy>-11</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1109</uiIndex>
-		<szItemName>Medic T. Guard. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Medic Guardian Vest</szLongItemName>
-		<szItemDesc>Such vests are usually worn by field medics, since they provide some extra space for the equipment they use. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Medic Guardian Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1109</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>137</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>632</ubGraphicNum>
-		<ubWeight>41</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2300</usPrice>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-6</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1110</uiIndex>
-		<szItemName>Medic Tw.-18 Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Medic Twaron Vest</szLongItemName>
-		<szItemDesc>Such vests are usually worn by field medics, since they provide some extra space for the equipment they use. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Medic Twaron Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1110</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>138</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>637</ubGraphicNum>
-		<ubWeight>34</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2000</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-5</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1111</uiIndex>
-		<szItemName>Medic Spec.-18 Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Medic Spectra Vest</szLongItemName>
-		<szItemDesc>Such vests are usually worn by field medics, since they provide some extra space for the equipment they use. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Medic Spectra Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1111</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>139</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>635</ubGraphicNum>
-		<ubWeight>41</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3200</usPrice>
-		<bRepairEase>-4</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-4</AimBonus>
-		<APBonus>-6</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-40</PercentBase>
-			<PercentCap>-16</PercentCap>
-			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-26</PercentBase>
-			<PercentCap>-10</PercentCap>
-			<PercentCounterForceAccuracy>-26</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1112</uiIndex>
-		<szItemName>Medic Dyn.-18 Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Medic Dyneema Vest</szLongItemName>
-		<szItemDesc>Such vests are usually worn by field medics, since they provide some extra space for the equipment they use.</szItemDesc>
-		<szBRName>Treated Medic Dyneema Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1112</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>140</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>630</ubGraphicNum>
-		<ubWeight>29</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3200</usPrice>
-		<bReliability>3</bReliability>
-		<bRepairEase>-4</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-2</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1113</uiIndex>
-		<szItemName>Medic Kev.-18 Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Medic Kevlar Leggings</szLongItemName>
-		<szItemDesc>Nothing like an useful place for First Aid Kit, Canteen or Condoms. With these leggings you'll get it. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Medic Kevlar Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1113</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>141</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>634</ubGraphicNum>
-		<ubWeight>48</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1400</usPrice>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-6</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -36129,56 +35046,30 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1114</uiIndex>
-		<szItemName>Medic Tw.-18 Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Medic Twaron Leggings</szLongItemName>
-		<szItemDesc>Nothing like an useful place for First Aid Kit, Canteen or Condoms. With these leggings you'll get it. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Medic Twaron Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1114</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>142</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>638</ubGraphicNum>
-		<ubWeight>39</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1700</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-5</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
-	</ITEM>
+		<PRONE_MODIFIERS />	</ITEM>
 	<ITEM>
 		<uiIndex>1115</uiIndex>
-		<szItemName>Medic Spec.-18 Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Medic Spectra Leggings</szLongItemName>
-		<szItemDesc>Nothing like an useful place for First Aid Kit, Canteen or Condoms. With these leggings you'll get it. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Medic Spectra Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1115</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>143</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>636</ubGraphicNum>
-		<ubWeight>48</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2900</usPrice>
-		<bRepairEase>-4</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-9</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -36186,28 +35077,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1116</uiIndex>
-		<szItemName>Medic Dyn.-18 Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Medic Dyneema Leggings</szLongItemName>
-		<szItemDesc>Nothing like an useful place for First Aid Kit, Canteen or Condoms. With these leggings you'll get it.</szItemDesc>
-		<szBRName>Treated Medic Dyneema Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1116</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>144</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>631</ubGraphicNum>
-		<ubWeight>39</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2900</usPrice>
-		<bReliability>3</bReliability>
-		<bRepairEase>-4</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-5</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -36215,239 +35093,93 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1117</uiIndex>
-		<szItemName>Mech. Kev.-18 Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Mechanic Kevlar Vest</szLongItemName>
-		<szItemDesc>For all mechanic and demolitions freaks such upgraded vest is a fulfilled dream. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Mechanic Kevlar Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1117</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>145</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>624</ubGraphicNum>
-		<ubWeight>41</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1700</usPrice>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-2</AimBonus>
-		<APBonus>-3</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-8</PercentBase>
-			<PercentCap>-3</PercentCap>
-			<PercentCounterForceAccuracy>-8</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-16</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-16</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-11</PercentBase>
-			<PercentCap>-4</PercentCap>
-			<PercentCounterForceAccuracy>-11</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1118</uiIndex>
-		<szItemName>Mech. T. Guard. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Mechanic Guardian Vest</szLongItemName>
-		<szItemDesc>For all mechanic and demolitions freaks such upgraded vest is a fulfilled dream. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Mechanic Guardian Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1118</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>146</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>623</ubGraphicNum>
-		<ubWeight>41</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2300</usPrice>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-6</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1119</uiIndex>
-		<szItemName>Mech. Tw.-18 Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Mechanic Twaron Vest</szLongItemName>
-		<szItemDesc>For all mechanic and demolitions freaks such upgraded vest is a fulfilled dream. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Mechanic Twaron Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1119</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>147</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>628</ubGraphicNum>
-		<ubWeight>34</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2000</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-5</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
-	</ITEM>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />	</ITEM>
 	<ITEM>
 		<uiIndex>1120</uiIndex>
-		<szItemName>Mech. Spec.-18 Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Mechanic Spectra Vest</szLongItemName>
-		<szItemDesc>For all mechanic and demolitions freaks such upgraded vest is a fulfilled dream. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Mechanic Spectra Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1120</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>148</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>626</ubGraphicNum>
-		<ubWeight>41</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3200</usPrice>
-		<bRepairEase>-4</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-4</AimBonus>
-		<APBonus>-6</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-40</PercentBase>
-			<PercentCap>-16</PercentCap>
-			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-26</PercentBase>
-			<PercentCap>-10</PercentCap>
-			<PercentCounterForceAccuracy>-26</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
-	</ITEM>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />	</ITEM>
 	<ITEM>
 		<uiIndex>1121</uiIndex>
-		<szItemName>Mech. Dyn.-18 Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Mechanic Dyneema Vest</szLongItemName>
-		<szItemDesc>For all mechanic and demolitions freaks such upgraded vest is a fulfilled dream.</szItemDesc>
-		<szBRName>Treated Mechanic Dyneema Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1121</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>149</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>621</ubGraphicNum>
-		<ubWeight>29</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3200</usPrice>
-		<bReliability>3</bReliability>
-		<bRepairEase>-4</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-2</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1122</uiIndex>
-		<szItemName>Mech. Kev.-18 Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Mechanic Kevlar Leggings</szLongItemName>
-		<szItemDesc>Special leggings upgraded to serve mechanic and demolitions operatives better than the standard ones. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Mechanic Kevlar Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1122</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>150</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>625</ubGraphicNum>
-		<ubWeight>48</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1400</usPrice>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-6</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -36455,28 +35187,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1123</uiIndex>
-		<szItemName>Mech. Tw.-18 Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Mechanic Twaron Leggings</szLongItemName>
-		<szItemDesc>Special leggings upgraded to serve mechanic and demolitions operatives better than the standard ones. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Mechanic Twaron Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1123</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>151</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>620</ubGraphicNum>
-		<ubWeight>39</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1700</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-5</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -36484,27 +35203,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1124</uiIndex>
-		<szItemName>Mech. Spec.-18 Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Mechanic Spectra Leggings</szLongItemName>
-		<szItemDesc>Special leggings upgraded to serve mechanic and demolitions operatives better than the standard ones. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Mechanic Spectra Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1124</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>152</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>627</ubGraphicNum>
-		<ubWeight>48</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2900</usPrice>
-		<bRepairEase>-4</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-9</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -36512,28 +35219,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1125</uiIndex>
-		<szItemName>Mech. Dyn.-18 Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Mechanic Dyneema Leggings</szLongItemName>
-		<szItemDesc>Special leggings upgraded to serve mechanic and demolitions operatives better than the standard ones.</szItemDesc>
-		<szBRName>Treated Mechanic Dyneema Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1125</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>153</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>622</ubGraphicNum>
-		<ubWeight>39</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2900</usPrice>
-		<bReliability>3</bReliability>
-		<bRepairEase>-4</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-5</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -36541,239 +35235,95 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1126</uiIndex>
-		<szItemName>FO Kevlar-18 Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Field Operative Kevlar Vest</szLongItemName>
-		<szItemDesc>This vest seems to be upgraded for purposes of longer field operations and missions. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Field Operative Kevlar Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1126</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>154</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>616</ubGraphicNum>
-		<ubWeight>41</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1700</usPrice>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-2</AimBonus>
-		<APBonus>-3</APBonus>
-		<CamoBonus>25</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-8</PercentBase>
-			<PercentCap>-3</PercentCap>
-			<PercentCounterForceAccuracy>-8</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-16</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-16</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-11</PercentBase>
-			<PercentCap>-4</PercentCap>
-			<PercentCounterForceAccuracy>-11</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1127</uiIndex>
-		<szItemName>FO T. Guardian Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Field Operative Guardian Vest</szLongItemName>
-		<szItemDesc>This vest seems to be upgraded for purposes of longer field operations and missions. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Field Operative Guardian Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1127</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>155</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>614</ubGraphicNum>
-		<ubWeight>41</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2300</usPrice>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-6</APBonus>
-		<CamoBonus>25</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1128</uiIndex>
-		<szItemName>FO Twaron-18 Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Field Operative Twaron Vest</szLongItemName>
-		<szItemDesc>This vest seems to be upgraded for purposes of longer field operations and missions. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Field Operative Twaron Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1128</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>156</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>619</ubGraphicNum>
-		<ubWeight>34</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2000</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-5</APBonus>
-		<CamoBonus>25</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1129</uiIndex>
-		<szItemName>FO Spectra-18 Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Field Operative Spectra Vest</szLongItemName>
-		<szItemDesc>This vest seems to be upgraded for purposes of longer field operations and missions. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Field Operative Spectra Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1129</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>157</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>617</ubGraphicNum>
-		<ubWeight>41</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3200</usPrice>
-		<bRepairEase>-4</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-4</AimBonus>
-		<APBonus>-6</APBonus>
-		<CamoBonus>25</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-40</PercentBase>
-			<PercentCap>-16</PercentCap>
-			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-26</PercentBase>
-			<PercentCap>-10</PercentCap>
-			<PercentCounterForceAccuracy>-26</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1130</uiIndex>
-		<szItemName>FO Dyneema-18 Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Field Operative Dyneema Vest</szLongItemName>
-		<szItemDesc>This vest seems to be upgraded for purposes of longer field operations and missions.</szItemDesc>
-		<szBRName>Treated Field Operative Dyneema Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1130</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>158</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>612</ubGraphicNum>
-		<ubWeight>29</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3200</usPrice>
-		<bReliability>3</bReliability>
-		<bRepairEase>-4</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-2</APBonus>
-		<CamoBonus>25</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1131</uiIndex>
-		<szItemName>FO Kevlar-18 Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Field Ops Kevlar Leggings</szLongItemName>
-		<szItemDesc>For a person spending too much time on a field duty, these upgraded leggings are definitely his best friend. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Field Ops Kevlar Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1131</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>159</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>615</ubGraphicNum>
-		<ubWeight>48</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1400</usPrice>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-6</APBonus>
-		<CamoBonus>20</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -36781,28 +35331,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1132</uiIndex>
-		<szItemName>FO Twaron-18 Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Field Ops Twaron Leggings</szLongItemName>
-		<szItemDesc>For a person spending too much time on a field duty, these upgraded leggings are definitely his best friend. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Field Ops Twaron Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1132</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>160</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>620</ubGraphicNum>
-		<ubWeight>39</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1700</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-3</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-5</APBonus>
-		<CamoBonus>20</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -36810,27 +35347,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1133</uiIndex>
-		<szItemName>FO Spectra-18 Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Field Ops Spectra Leggings</szLongItemName>
-		<szItemDesc>For a person spending too much time on a field duty, these upgraded leggings are definitely his best friend. Treated with C-18 for added protection.</szItemDesc>
-		<szBRName>Treated Field Ops Spectra Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1133</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>161</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>618</ubGraphicNum>
-		<ubWeight>48</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2900</usPrice>
-		<bRepairEase>-4</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-9</APBonus>
-		<CamoBonus>20</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -36838,28 +35363,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1134</uiIndex>
-		<szItemName>FO Dyneema-18 Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Treated Field Ops Dyneema Leggings</szLongItemName>
-		<szItemDesc>For a person spending too much time on a field duty, these upgraded leggings are definitely his best friend.</szItemDesc>
-		<szBRName>Treated Field Ops Dyneema Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1134</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>162</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>613</ubGraphicNum>
-		<ubWeight>39</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2900</usPrice>
-		<bReliability>3</bReliability>
-		<bRepairEase>-4</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-5</APBonus>
-		<CamoBonus>20</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -36867,28 +35379,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1135</uiIndex>
-		<szItemName>C. SO Helmet</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Stealth Ops Helmet</szLongItemName>
-		<szItemDesc>This helmet will protect you from small caliber rounds effectively, providing maximal stealth. For those really quiet operatives only. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Stealth Ops Helmet</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1135</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>36028797018963968</AvailableAttachmentPoint>
-		<ubClassIndex>163</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>681</ubGraphicNum>
-		<ubWeight>9</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1000</usPrice>
-		<bReliability>1</bReliability>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<SciFi>1</SciFi>
-		<StealthBonus>10</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -36896,28 +35395,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1136</uiIndex>
-		<szItemName>C. SO Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Stealth Ops Vest</szLongItemName>
-		<szItemDesc>With this vest an operative will remain uncovered for the most time, but vulnerable to large caliber weapons. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Stealth Ops Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1136</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>164</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>679</ubGraphicNum>
-		<ubWeight>31</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2400</usPrice>
-		<bReliability>1</bReliability>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<SciFi>1</SciFi>
-		<StealthBonus>25</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -36925,183 +35411,78 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1137</uiIndex>
-		<szItemName>C. SO Leggings</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Stealth Ops Leggings</szLongItemName>
-		<szItemDesc>No need to learn ninjutsu. An operative wearing these leggings will become ninja right away. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Stealth Ops Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1137</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>165</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>680</ubGraphicNum>
-		<ubWeight>36</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2000</usPrice>
-		<bReliability>1</bReliability>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<SciFi>1</SciFi>
-		<StealthBonus>15</StealthBonus>
+		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />	</ITEM>
+	<ITEM>
+		<uiIndex>1138</uiIndex>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>Coated Recon Kevlar Vest</szLongItemName>
+		<szItemDesc>Index 1138</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
+		<nasLayoutClass>1</nasLayoutClass>
+		<ItemSize>135</ItemSize>
+		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
-		<uiIndex>1138</uiIndex>
-		<szItemName>Recon C. Kev. Vest</szItemName>
-		<szLongItemName>Coated Recon Kevlar Vest</szLongItemName>
-		<szItemDesc>This camouflaged kevlar vest is the best solution for any recon activity. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Recon Kevlar Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>166</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>675</ubGraphicNum>
-		<ubWeight>33</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1900</usPrice>
-		<bReliability>1</bReliability>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
-		<NotBuyable>1</NotBuyable>
-		<AimBonus>-1</AimBonus>
-		<APBonus>-1</APBonus>
-		<CamoBonus>25</CamoBonus>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-5</PercentBase>
-			<PercentCap>-2</PercentCap>
-			<PercentCounterForceAccuracy>-5</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-10</PercentBase>
-			<PercentCap>-4</PercentCap>
-			<PercentCounterForceAccuracy>-10</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-7</PercentBase>
-			<PercentCap>-3</PercentCap>
-			<PercentCounterForceAccuracy>-7</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
-	</ITEM>
-	<ITEM>
 		<uiIndex>1139</uiIndex>
-		<szItemName>Recon C. Guard. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Recon Guardian Vest</szLongItemName>
-		<szItemDesc>This camouflaged guardian vest is the best solution for any recon activity. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Recon Guardian Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1139</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>167</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>674</ubGraphicNum>
-		<ubWeight>33</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2500</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-2</AimBonus>
-		<APBonus>-4</APBonus>
-		<CamoBonus>25</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-8</PercentBase>
-			<PercentCap>-3</PercentCap>
-			<PercentCounterForceAccuracy>-8</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-16</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-16</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-11</PercentBase>
-			<PercentCap>-4</PercentCap>
-			<PercentCounterForceAccuracy>-11</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1140</uiIndex>
-		<szItemName>Recon C. Tw. Vest</szItemName>
-		<szLongItemName>Coated Recon Twaron Vest</szLongItemName>
-		<szItemDesc>This camouflaged twaron vest is the best solution for any recon activity. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Recon Twaron Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemName>Nada</szItemName>
+		<szLongItemName></szLongItemName>
+		<szItemDesc>Index </szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>168</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>677</ubGraphicNum>
-		<ubWeight>26</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2200</usPrice>
-		<bReliability>2</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-2</AimBonus>
-		<APBonus>-3</APBonus>
-		<CamoBonus>25</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-8</PercentBase>
-			<PercentCap>-3</PercentCap>
-			<PercentCounterForceAccuracy>-8</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-16</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-16</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-11</PercentBase>
-			<PercentCap>-4</PercentCap>
-			<PercentCounterForceAccuracy>-11</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1141</uiIndex>
-		<szItemName>Recon C. Kev. Leggings</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Recon Kevlar Leggings</szLongItemName>
-		<szItemDesc>Comfortable and camouflaged, these kevlar leggings are made for reconnaissance in the first place. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Recon Kevlar Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1141</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>169</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>676</ubGraphicNum>
-		<ubWeight>38</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1600</usPrice>
-		<bReliability>1</bReliability>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-4</APBonus>
-		<CamoBonus>20</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -37109,28 +35490,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1142</uiIndex>
-		<szItemName>Recon C. Tw. Leggings</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Recon Twaron Leggings</szLongItemName>
-		<szItemDesc>Comfortable and camouflaged, these twaron leggings are made for reconnaissance in the first place. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Recon Twaron Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1142</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>170</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>678</ubGraphicNum>
-		<ubWeight>29</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1900</usPrice>
-		<bReliability>2</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-3</APBonus>
-		<CamoBonus>20</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -37138,241 +35506,95 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1143</uiIndex>
-		<szItemName>Medic C. Kev. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Medic Kevlar Vest</szLongItemName>
-		<szItemDesc>Such vests are usually worn by field medics, since they provide some extra space for the equipment they use. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Medic Kevlar Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1143</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>171</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>668</ubGraphicNum>
-		<ubWeight>35</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1900</usPrice>
-		<bReliability>1</bReliability>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-2</AimBonus>
-		<APBonus>-2</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-8</PercentBase>
-			<PercentCap>-3</PercentCap>
-			<PercentCounterForceAccuracy>-8</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-16</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-16</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-11</PercentBase>
-			<PercentCap>-4</PercentCap>
-			<PercentCounterForceAccuracy>-11</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1144</uiIndex>
-		<szItemName>Medic C. Guard. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Medic Guardian Vest</szLongItemName>
-		<szItemDesc>Such vests are usually worn by field medics, since they provide some extra space for the equipment they use. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Medic Guardian Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1144</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>172</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>667</ubGraphicNum>
-		<ubWeight>35</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2500</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-5</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1145</uiIndex>
-		<szItemName>Medic C. Tw. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Medic Twaron Vest</szLongItemName>
-		<szItemDesc>Such vests are usually worn by field medics, since they provide some extra space for the equipment they use. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Medic Twaron Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1145</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>173</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>672</ubGraphicNum>
-		<ubWeight>28</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2200</usPrice>
-		<bReliability>2</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-4</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1146</uiIndex>
-		<szItemName>Medic C. Spec. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Medic Spectra Vest</szLongItemName>
-		<szItemDesc>Such vests are usually worn by field medics, since they provide some extra space for the equipment they use. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Medic Spectra Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1146</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>174</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>670</ubGraphicNum>
-		<ubWeight>35</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3400</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-4</AimBonus>
-		<APBonus>-5</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-40</PercentBase>
-			<PercentCap>-16</PercentCap>
-			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-26</PercentBase>
-			<PercentCap>-10</PercentCap>
-			<PercentCounterForceAccuracy>-26</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1147</uiIndex>
-		<szItemName>Medic C. Dyn. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Medic Dyneema Vest</szLongItemName>
-		<szItemDesc>Such vests are usually worn by field medics, since they provide some extra space for the equipment they use.</szItemDesc>
-		<szBRName>Coated Medic Dyneema Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1147</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>175</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>665</ubGraphicNum>
-		<ubWeight>23</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3400</usPrice>
-		<bReliability>4</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-1</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1148</uiIndex>
-		<szItemName>Medic C. Kev. Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Medic Kevlar Leggings</szLongItemName>
-		<szItemDesc>Nothing like an useful place for First Aid Kit, Canteen or Condoms. With these leggings you'll get it. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Medic Kevlar Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1148</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>176</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>669</ubGraphicNum>
-		<ubWeight>40</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1600</usPrice>
-		<bReliability>1</bReliability>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-5</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -37380,28 +35602,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1149</uiIndex>
-		<szItemName>Medic C. Tw. Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Medic Twaron Leggings</szLongItemName>
-		<szItemDesc>Nothing like an useful place for First Aid Kit, Canteen or Condoms. With these leggings you'll get it. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Medic Twaron Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1149</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>177</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>673</ubGraphicNum>
-		<ubWeight>31</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1900</usPrice>
-		<bReliability>2</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-4</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -37409,28 +35618,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1150</uiIndex>
-		<szItemName>Medic C. Spec. Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Medic Spectra Leggings</szLongItemName>
-		<szItemDesc>Nothing like an useful place for First Aid Kit, Canteen or Condoms. With these leggings you'll get it. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Medic Spectra Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1150</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>178</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>671</ubGraphicNum>
-		<ubWeight>40</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3100</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-8</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -37438,28 +35634,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1151</uiIndex>
-		<szItemName>Medic C. Dyn. Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Medic Dyneema Leggings</szLongItemName>
-		<szItemDesc>Nothing like an useful place for First Aid Kit, Canteen or Condoms. With these leggings you'll get it.</szItemDesc>
-		<szBRName>Coated Medic Dyneema Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1151</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>179</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>666</ubGraphicNum>
-		<ubWeight>31</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3100</usPrice>
-		<bReliability>4</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-4</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -37467,241 +35650,95 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1152</uiIndex>
-		<szItemName>Mech. C. Kev. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Mechanic Kevlar Vest</szLongItemName>
-		<szItemDesc>For all mechanic and demolitions freaks such upgraded vest is a fulfilled dream. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Mechanic Kevlar Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1152</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>180</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>659</ubGraphicNum>
-		<ubWeight>35</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1900</usPrice>
-		<bReliability>1</bReliability>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-2</AimBonus>
-		<APBonus>-2</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-8</PercentBase>
-			<PercentCap>-3</PercentCap>
-			<PercentCounterForceAccuracy>-8</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-16</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-16</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-11</PercentBase>
-			<PercentCap>-4</PercentCap>
-			<PercentCounterForceAccuracy>-11</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1153</uiIndex>
-		<szItemName>Mech. C. Guard. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Mechanic Guardian Vest</szLongItemName>
-		<szItemDesc>For all mechanic and demolitions freaks such upgraded vest is a fulfilled dream. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Mechanic Guardian Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1153</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>181</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>658</ubGraphicNum>
-		<ubWeight>35</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2500</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-5</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1154</uiIndex>
-		<szItemName>Mech. C. Tw. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Mechanic Twaron Vest</szLongItemName>
-		<szItemDesc>For all mechanic and demolitions freaks such upgraded vest is a fulfilled dream. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Mechanic Twaron Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1154</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>182</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>663</ubGraphicNum>
-		<ubWeight>28</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2200</usPrice>
-		<bReliability>2</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-4</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1155</uiIndex>
-		<szItemName>Mech. C. Spec. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Mechanic Spectra Vest</szLongItemName>
-		<szItemDesc>For all mechanic and demolitions freaks such upgraded vest is a fulfilled dream. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Mechanic Spectra Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1155</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>183</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>661</ubGraphicNum>
-		<ubWeight>35</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3400</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-4</AimBonus>
-		<APBonus>-5</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-40</PercentBase>
-			<PercentCap>-16</PercentCap>
-			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-26</PercentBase>
-			<PercentCap>-10</PercentCap>
-			<PercentCounterForceAccuracy>-26</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1156</uiIndex>
-		<szItemName>Mech. C. Dyn. Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Mechanic Dyneema Vest</szLongItemName>
-		<szItemDesc>For all mechanic and demolitions freaks such upgraded vest is a fulfilled dream.</szItemDesc>
-		<szBRName>Coated Mechanic Dyneema Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1156</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>184</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>656</ubGraphicNum>
-		<ubWeight>23</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3400</usPrice>
-		<bReliability>4</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-1</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1157</uiIndex>
-		<szItemName>Mech. C. Kev. Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Mechanic Kevlar Leggings</szLongItemName>
-		<szItemDesc>Special leggings upgraded to serve mechanic and demolitions operatives better than the standard ones. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Mechanic Kevlar Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1157</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>185</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>660</ubGraphicNum>
-		<ubWeight>40</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1600</usPrice>
-		<bReliability>1</bReliability>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-5</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -37709,28 +35746,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1158</uiIndex>
-		<szItemName>Mech. C. Tw. Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Mechanic Twaron Leggings</szLongItemName>
-		<szItemDesc>Special leggings upgraded to serve mechanic and demolitions operatives better than the standard ones. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Mechanic Twaron Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1158</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>186</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>664</ubGraphicNum>
-		<ubWeight>31</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1900</usPrice>
-		<bReliability>2</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-4</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -37738,28 +35762,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1159</uiIndex>
-		<szItemName>Mech. C. Spec. Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Mechanic Spectra Leggings</szLongItemName>
-		<szItemDesc>Special leggings upgraded to serve mechanic and demolitions operatives better than the standard ones. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Mechanic Spectra Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1159</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>187</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>662</ubGraphicNum>
-		<ubWeight>40</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3100</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-8</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -37767,28 +35778,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1160</uiIndex>
-		<szItemName>Mech. C. Dyn. Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Mechanic Dyneema Leggings</szLongItemName>
-		<szItemDesc>Special leggings upgraded to serve mechanic and demolitions operatives better than the standard ones.</szItemDesc>
-		<szBRName>Coated Mechanic Dyneema Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1160</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>188</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>657</ubGraphicNum>
-		<ubWeight>31</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3100</usPrice>
-		<bReliability>4</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-4</APBonus>
-		<CamoBonus>10</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -37796,241 +35794,95 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1161</uiIndex>
-		<szItemName>FO C. Kevlar Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Field Operative Kevlar Vest</szLongItemName>
-		<szItemDesc>This vest seems to be upgraded for purposes of longer field operations and missions. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Field Operative Kevlar Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1161</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>189</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>650</ubGraphicNum>
-		<ubWeight>35</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1900</usPrice>
-		<bReliability>1</bReliability>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-2</AimBonus>
-		<APBonus>-2</APBonus>
-		<CamoBonus>25</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-8</PercentBase>
-			<PercentCap>-3</PercentCap>
-			<PercentCounterForceAccuracy>-8</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-16</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-16</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-11</PercentBase>
-			<PercentCap>-4</PercentCap>
-			<PercentCounterForceAccuracy>-11</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1162</uiIndex>
-		<szItemName>FO C. Guardian Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Field Operative Guardian Vest</szLongItemName>
-		<szItemDesc>This vest seems to be upgraded for purposes of longer field operations and missions. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Field Operative Guardian Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1162</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>190</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>649</ubGraphicNum>
-		<ubWeight>35</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2500</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-5</APBonus>
-		<CamoBonus>25</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1163</uiIndex>
-		<szItemName>FO C. Twaron Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Field Operative Twaron Vest</szLongItemName>
-		<szItemDesc>This vest seems to be upgraded for purposes of longer field operations and missions. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Field Operative Twaron Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1163</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>191</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>654</ubGraphicNum>
-		<ubWeight>28</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>2200</usPrice>
-		<bReliability>2</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-4</APBonus>
-		<CamoBonus>25</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1164</uiIndex>
-		<szItemName>FO C. Spectra Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Field Operative Spectra Vest</szLongItemName>
-		<szItemDesc>This vest seems to be upgraded for purposes of longer field operations and missions. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Field Operative Spectra Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1164</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>192</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>652</ubGraphicNum>
-		<ubWeight>35</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3400</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-4</AimBonus>
-		<APBonus>-5</APBonus>
-		<CamoBonus>25</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-40</PercentBase>
-			<PercentCap>-16</PercentCap>
-			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-26</PercentBase>
-			<PercentCap>-10</PercentCap>
-			<PercentCounterForceAccuracy>-26</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1165</uiIndex>
-		<szItemName>FO C. Dyneema Vest</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Field Operative Dyneema Vest</szLongItemName>
-		<szItemDesc>This vest seems to be upgraded for purposes of longer field operations and missions.</szItemDesc>
-		<szBRName>Coated Field Operative Dyneema Vest</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1165</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
-		<ubClassIndex>193</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>647</ubGraphicNum>
-		<ubWeight>23</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3400</usPrice>
-		<bReliability>4</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<AimBonus>-3</AimBonus>
-		<APBonus>-1</APBonus>
-		<CamoBonus>25</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS>
-			<PercentBase>-15</PercentBase>
-			<PercentCap>-6</PercentCap>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
-		</STAND_MODIFIERS>
-		<CROUCH_MODIFIERS>
-			<PercentBase>-30</PercentBase>
-			<PercentCap>-12</PercentCap>
-			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
-		</CROUCH_MODIFIERS>
-		<PRONE_MODIFIERS>
-			<PercentBase>-20</PercentBase>
-			<PercentCap>-8</PercentCap>
-			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1166</uiIndex>
-		<szItemName>FO C. Kevlar Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Field Ops Kevlar Leggings</szLongItemName>
-		<szItemDesc>For a person spending too much time on a field duty, these upgraded leggings are definitely his best friend. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Field Ops Kevlar Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1166</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>194</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>651</ubGraphicNum>
-		<ubWeight>40</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1600</usPrice>
-		<bReliability>1</bReliability>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-5</APBonus>
-		<CamoBonus>20</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -38038,28 +35890,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1167</uiIndex>
-		<szItemName>FO C. Twaron Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Field Ops Twaron Leggings</szLongItemName>
-		<szItemDesc>For a person spending too much time on a field duty, these upgraded leggings are definitely his best friend. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Field Ops Twaron Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1167</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>195</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>655</ubGraphicNum>
-		<ubWeight>31</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>1900</usPrice>
-		<bReliability>2</bReliability>
-		<bRepairEase>-1</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-4</APBonus>
-		<CamoBonus>20</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -38067,28 +35906,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1168</uiIndex>
-		<szItemName>FO C. Spectra Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Field Ops Spectra Leggings</szLongItemName>
-		<szItemDesc>For a person spending too much time on a field duty, these upgraded leggings are definitely his best friend. Coated with Royal Jelly for added protection.</szItemDesc>
-		<szBRName>Coated Field Ops Spectra Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1168</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>196</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>653</ubGraphicNum>
-		<ubWeight>40</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3100</usPrice>
-		<bReliability>1</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-8</APBonus>
-		<CamoBonus>20</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -38096,28 +35922,15 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1169</uiIndex>
-		<szItemName>FO C. Dyneema Legg.</szItemName>
+		<szItemName>Nada</szItemName>
 		<szLongItemName>Coated Field Ops Dyneema Leggings</szLongItemName>
-		<szItemDesc>For a person spending too much time on a field duty, these upgraded leggings are definitely his best friend.</szItemDesc>
-		<szBRName>Coated Field Ops Dyneema Leggings</szBRName>
-		<szBRDesc>None</szBRDesc>
-		<usItemClass>2048</usItemClass>
+		<szItemDesc>Index 1169</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubClassIndex>197</ubClassIndex>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>648</ubGraphicNum>
-		<ubWeight>31</ubWeight>
-		<ItemSize>199</ItemSize>
-		<usPrice>3100</usPrice>
-		<bReliability>4</bReliability>
-		<bRepairEase>-2</bRepairEase>
-		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
-		<Sinks>1</Sinks>
-		<ShowStatus>1</ShowStatus>
+		<ItemSize>135</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<APBonus>-4</APBonus>
-		<CamoBonus>20</CamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -48196,7 +46009,7 @@
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>	
-		<ItemFlag>4</ItemFlag>		
+		<ItemFlag>4</ItemFlag>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>197</ubGraphicNum>
 		<ubWeight>20</ubWeight>
