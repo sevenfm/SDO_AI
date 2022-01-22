@@ -1517,8 +1517,8 @@
 			<mSmall0>981</mSmall0>
 			<mSmall0Status>100</mSmall0Status>
 			<mSmall0Quantity>3</mSmall0Quantity>
-			<mSmall1>300</mSmall1>
-			<mSmall1Status>100</mSmall1Status>
+			<mSmall1>807</mSmall1>
+			<mSmall1Status>98</mSmall1Status>
 			<mSmall1Quantity>1</mSmall1Quantity>
 			<mSmall2>2307</mSmall2>
 			<mSmall2Status>100</mSmall2Status>
@@ -1821,7 +1821,7 @@
 			<mBig1>545</mBig1>
 			<mBig1Status>100</mBig1Status>
 			<mBig1Quantity>4</mBig1Quantity>
-			<mBig2>37</mBig2>
+			<mBig2>300</mBig2>
 			<mBig2Status>95</mBig2Status>
 			<mBig2Quantity>1</mBig2Quantity>
 			<mBig3>1545</mBig3>
@@ -1854,6 +1854,9 @@
 			<mSmall0>214</mSmall0>
 			<mSmall0Status>92</mSmall0Status>
 			<mSmall0Quantity>1</mSmall0Quantity>
+			<mSmall1>807</mSmall1>
+			<mSmall1Status>92</mSmall1Status>
+			<mSmall1Quantity>1</mSmall1Quantity>
 			<lVest>2273</lVest>
 			<lVestStatus>98</lVestStatus>
 			<lRightThigh>1091</lRightThigh>
@@ -1886,7 +1889,7 @@
 			<mSmall1>205</mSmall1>
 			<mSmall1Status>84</mSmall1Status>
 			<mSmall1Quantity>1</mSmall1Quantity>
-			<mSmall2>37</mSmall2>
+			<mSmall2>807</mSmall2>
 			<mSmall2Status>97</mSmall2Status>
 			<mSmall2Quantity>1</mSmall2Quantity>
 			<lVest>1086</lVest>
