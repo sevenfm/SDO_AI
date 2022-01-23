@@ -21668,7 +21668,8 @@
 		<AvailableAttachmentPoint>385</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>262144</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>96993280</AvailableAttachmentPoint>
-		<AvailableAttachmentPoint>302795194368</AvailableAttachmentPoint>	
+<!--		<AvailableAttachmentPoint>302795194368</AvailableAttachmentPoint> 	-->
+		<AvailableAttachmentPoint>285615325184</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>223200860438528</AvailableAttachmentPoint>			
 		<ubClassIndex>708</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -73035,7 +73036,8 @@
 		<AvailableAttachmentPoint>385</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>262144</AvailableAttachmentPoint>	
 		<AvailableAttachmentPoint>96993280</AvailableAttachmentPoint>
-		<AvailableAttachmentPoint>302795194368</AvailableAttachmentPoint>	
+<!--		<AvailableAttachmentPoint>302795194368</AvailableAttachmentPoint> 	-->
+		<AvailableAttachmentPoint>285615325184</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>223200860438528</AvailableAttachmentPoint>			
 		<ubClassIndex>2542</ubClassIndex>
 		<ubCursor>3</ubCursor>

@@ -457,6 +457,11 @@
 	</ATTACHMENT>
 	<ATTACHMENT>
 		<attachmentIndex>807</attachmentIndex>
+		<itemIndex>708</itemIndex>
+		<APCost>64</APCost>
+	</ATTACHMENT>
+	<ATTACHMENT>
+		<attachmentIndex>807</attachmentIndex>
 		<itemIndex>2072</itemIndex>
 		<APCost>64</APCost>
 	</ATTACHMENT>
@@ -568,6 +573,11 @@
 	<ATTACHMENT>
 		<attachmentIndex>807</attachmentIndex>
 		<itemIndex>2541</itemIndex>
+		<APCost>64</APCost>
+	</ATTACHMENT>
+	<ATTACHMENT>
+		<attachmentIndex>807</attachmentIndex>
+		<itemIndex>2542</itemIndex>
 		<APCost>64</APCost>
 	</ATTACHMENT>
 	<ATTACHMENT>
