@@ -1587,6 +1587,15 @@
 		<APCost>32</APCost>
 	</MERGE>
 	<MERGE>
+		<firstItemIndex>327</firstItemIndex>
+		<secondItemIndex>1019</secondItemIndex>
+		<firstResultingItemIndex>115</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>6</mergeType>
+		<PointsUsed>10</PointsUsed>
+		<APCost>64</APCost>
+	</MERGE>
+	<MERGE>
 		<firstItemIndex>593</firstItemIndex>
 		<secondItemIndex>194</secondItemIndex>
 		<firstResultingItemIndex>1022</firstResultingItemIndex>

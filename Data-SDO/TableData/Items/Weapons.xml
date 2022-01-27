@@ -2110,6 +2110,7 @@
 		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>4</ubWeaponType>
 		<ubCalibre>16</ubCalibre>
+		<ubMagSize>10</ubMagSize>
 		<ubReadyTime>13</ubReadyTime>
 		<ubShotsPer4Turns>14.05</ubShotsPer4Turns>
 		<ubBurstPenalty>0</ubBurstPenalty>
