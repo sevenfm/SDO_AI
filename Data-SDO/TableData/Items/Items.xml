@@ -60386,18 +60386,21 @@
 			<PercentHandling>20</PercentHandling>
 			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>15</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>			
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS>
 			<PercentHandling>10</PercentHandling>
 			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>15</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>			
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
 			<PercentHandling>0</PercentHandling>
 			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>15</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>			
 		</PRONE_MODIFIERS>
 	</ITEM>
@@ -60438,18 +60441,21 @@
 			<PercentHandling>40</PercentHandling>
 			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>15</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS>
 			<PercentHandling>20</PercentHandling>
 			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>15</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
 			<PercentHandling>0</PercentHandling>
 			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>15</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
 		</PRONE_MODIFIERS>
 	</ITEM>
@@ -60490,18 +60496,21 @@
 			<PercentHandling>60</PercentHandling>
 			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>15</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>
 			<AimLevels>2</AimLevels>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS>
 			<PercentHandling>30</PercentHandling>
 			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>15</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>
 			<AimLevels>2</AimLevels>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
 			<PercentHandling>0</PercentHandling>
 			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>15</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-60</PercentCounterForceAccuracy>
 			<AimLevels>2</AimLevels>
 		</PRONE_MODIFIERS>
 	</ITEM>
