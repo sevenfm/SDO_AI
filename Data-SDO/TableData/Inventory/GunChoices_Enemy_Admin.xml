@@ -53,7 +53,7 @@
 		<bItemNo47>68</bItemNo47>
 		<bItemNo48>747</bItemNo48>
 		<bItemNo49>747</bItemNo49>
-		<bItemNo50>747</bItemNo50>
+		<bItemNo50>63</bItemNo50>
 	</ENEMYGUNCHOICES>
 	<ENEMYGUNCHOICES>
 		<uiIndex>1</uiIndex>
@@ -108,7 +108,7 @@
 		<bItemNo47>348</bItemNo47>
 		<bItemNo48>348</bItemNo48>
 		<bItemNo49>348</bItemNo49>
-		<bItemNo50>348</bItemNo50>
+		<bItemNo50>63</bItemNo50>
 	</ENEMYGUNCHOICES>
 	<ENEMYGUNCHOICES>
 		<uiIndex>2</uiIndex>
@@ -163,7 +163,7 @@
 		<bItemNo47>776</bItemNo47>
 		<bItemNo48>776</bItemNo48>
 		<bItemNo49>769</bItemNo49>
-		<bItemNo50>769</bItemNo50>
+		<bItemNo50>63</bItemNo50>
 	</ENEMYGUNCHOICES>
 	<ENEMYGUNCHOICES>
 		<uiIndex>3</uiIndex>
@@ -218,7 +218,7 @@
 		<bItemNo47>683</bItemNo47>
 		<bItemNo48>753</bItemNo48>
 		<bItemNo49>753</bItemNo49>
-		<bItemNo50>753</bItemNo50>
+		<bItemNo50>63</bItemNo50>
 	</ENEMYGUNCHOICES>
 	<ENEMYGUNCHOICES>
 		<uiIndex>4</uiIndex>
@@ -273,7 +273,7 @@
 		<bItemNo47>18</bItemNo47>
 		<bItemNo48>18</bItemNo48>
 		<bItemNo49>18</bItemNo49>
-		<bItemNo50>18</bItemNo50>
+		<bItemNo50>63</bItemNo50>
 	</ENEMYGUNCHOICES>
 	<ENEMYGUNCHOICES>
 		<uiIndex>5</uiIndex>
@@ -328,7 +328,7 @@
 		<bItemNo47>660</bItemNo47>
 		<bItemNo48>660</bItemNo48>
 		<bItemNo49>660</bItemNo49>
-		<bItemNo50>660</bItemNo50>
+		<bItemNo50>63</bItemNo50>
 	</ENEMYGUNCHOICES>
 	<ENEMYGUNCHOICES>
 		<uiIndex>6</uiIndex>
@@ -383,7 +383,7 @@
 		<bItemNo47>617</bItemNo47>
 		<bItemNo48>617</bItemNo48>
 		<bItemNo49>617</bItemNo49>
-		<bItemNo50>333</bItemNo50>
+		<bItemNo50>63</bItemNo50>
 	</ENEMYGUNCHOICES>
 	<ENEMYGUNCHOICES>
 		<uiIndex>7</uiIndex>
@@ -438,7 +438,7 @@
 		<bItemNo47>617</bItemNo47>
 		<bItemNo48>617</bItemNo48>
 		<bItemNo49>333</bItemNo49>
-		<bItemNo50>333</bItemNo50>
+		<bItemNo50>63</bItemNo50>
 	</ENEMYGUNCHOICES>
 	<ENEMYGUNCHOICES>
 		<uiIndex>8</uiIndex>
@@ -493,7 +493,7 @@
 		<bItemNo47>617</bItemNo47>
 		<bItemNo48>617</bItemNo48>
 		<bItemNo49>333</bItemNo49>
-		<bItemNo50>333</bItemNo50>
+		<bItemNo50>63</bItemNo50>
 	</ENEMYGUNCHOICES>
 	<ENEMYGUNCHOICES>
 		<uiIndex>9</uiIndex>
@@ -548,7 +548,7 @@
 		<bItemNo47>617</bItemNo47>
 		<bItemNo48>333</bItemNo48>
 		<bItemNo49>333</bItemNo49>
-		<bItemNo50>333</bItemNo50>
+		<bItemNo50>63</bItemNo50>
 	</ENEMYGUNCHOICES>
 	<ENEMYGUNCHOICES>
 		<uiIndex>10</uiIndex>
@@ -603,6 +603,6 @@
 		<bItemNo47>617</bItemNo47>
 		<bItemNo48>333</bItemNo48>
 		<bItemNo49>333</bItemNo49>
-		<bItemNo50>333</bItemNo50>
+		<bItemNo50>63</bItemNo50>
 	</ENEMYGUNCHOICES>
 </ENEMYGUNCHOICESLIST>

@@ -2547,25 +2547,27 @@
 		<uiIndex>63</uiIndex>
 		<szItemName>Flamethrower</szItemName>
 		<szLongItemName>Flamethrower</szLongItemName>
-		<szItemDesc>Sorry, guys, but this item didn't make it into the game!</szItemDesc>
+		<szItemDesc>If you need to start a barbecue, set the jungle on fire or clean out bunkers, nothing is better suited to get the job done than this flamethrower.</szItemDesc>
 		<szBRName>Flamethrower</szBRName>
-		<szBRDesc>Not for sale through BR.</szBRDesc>
+		<szBRDesc>If you need to start a barbecue, set the jungle on fire or clean out bunkers, nothing is better suited to get the job done than this flamethrower.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<ubClassIndex>63</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>48</ubGraphicNum>
-		<ubWeight>27</ubWeight>
+		<ubWeight>54</ubWeight>
 		<ItemSize>22</ItemSize>
-		<usPrice>3582</usPrice>
+		<usPrice>652</usPrice>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<WaterDamages>1</WaterDamages>
-		<Metal>1</Metal>
+		<WaterDamages>0</WaterDamages>
+		<Metal>1</Metal>		
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
 		<BR_ROF>20</BR_ROF>
+		<NotBuyable>1</NotBuyable>
+		<SciFi>1</SciFi>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>14</DamageChance>
 		<DirtIncreaseFactor>85.0</DirtIncreaseFactor>
@@ -3899,21 +3901,23 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>115</uiIndex>
-		<szItemName>Flamethrower Clip</szItemName>
-		<szLongItemName>Flamethrower Clip</szLongItemName>
+		<szItemName>Flamethrower Canister</szItemName>
+		<szLongItemName>Flamethrower Canister</szLongItemName>
 		<szItemDesc>This highly flamable napalm is used for a portable flamethrower.</szItemDesc>
-		<szBRName>Flamethrower Clip</szBRName>
+		<szBRName>Flamethrower Canister</szBRName>
 		<szBRDesc>This highly flamable napalm is used for a portable flamethrower.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>345</ubClassIndex>
-		<ubGraphicNum>49</ubGraphicNum>
+		<ubGraphicNum>49</ubGraphicNum>	
 		<ubWeight>26</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>96</ItemSize>
 		<usPrice>750</usPrice>
+		<ubCoolness>1</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
-		<BR_NewInventory>3</BR_NewInventory>
+		<NotBuyable>1</NotBuyable>
+		<SciFi>1</SciFi>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -4211,16 +4215,16 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>128</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>A.L.I.C.E.</szLongItemName>
-		<szItemDesc>Index 128</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
+		<szItemName>Flamethrower Fire</szItemName>
+		<szLongItemName>Flamethrower Fire</szLongItemName>
+		<szItemDesc>INTERNAL ITEM</szItemDesc>
+		<szBRName>Flamethrower Fire</szBRName>
+		<szBRDesc>INTERNAL ITEM</szBRDesc>
+		<usItemClass>512</usItemClass>
+		<ubClassIndex>119</ubClassIndex>
+		<ItemSize>34</ItemSize>
 		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -6676,9 +6680,9 @@
 		<PRONE_MODIFIERS>
 			<PercentHandling>-25</PercentHandling>
 			<PercentTargetTrackingSpeed>-25</PercentTargetTrackingSpeed>			
-			<PercentMaxCounterForce>70</PercentMaxCounterForce>
+			<PercentMaxCounterForce>50</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>35</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>		
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>210</uiIndex>
@@ -9732,7 +9736,7 @@
 		<ubCursor>23</ubCursor>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>39</ubGraphicNum>
-		<ubWeight>20</ubWeight>
+		<ubWeight>39</ubWeight>
 		<ItemSize>126</ItemSize>
 		<usPrice>250</usPrice>
 		<Damageable>1</Damageable>
@@ -22463,9 +22467,9 @@
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS>
 			<PercentHandling>-50</PercentHandling>
-			<PercentTargetTrackingSpeed>-35</PercentTargetTrackingSpeed>			
+			<PercentTargetTrackingSpeed>-35</PercentTargetTrackingSpeed>
 			<PercentCounterForceAccuracy>45</PercentCounterForceAccuracy>
-		</PRONE_MODIFIERS>			
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>727</uiIndex>
@@ -58911,19 +58915,15 @@
 		<AimBonus>5</AimBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
-			<PercentCap>-30</PercentCap>
-		    <PercentHandling>60</PercentHandling>
-			<PercentCounterForceAccuracy>-35</PercentCounterForceAccuracy>		
+		    	<PercentHandling>60</PercentHandling>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS>
-			<PercentCap>-20</PercentCap>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
-			<PercentCap>0</PercentCap>
-		    <PercentHandling>0</PercentHandling>
+		    	<PercentHandling>0</PercentHandling>
 			<PercentTargetTrackingSpeed>-45</PercentTargetTrackingSpeed>			
-			<PercentMaxCounterForce>70</PercentMaxCounterForce>			
-			<PercentCounterForceAccuracy>0</PercentCounterForceAccuracy>	
+			<PercentMaxCounterForce>50</PercentMaxCounterForce>			
+			<PercentCounterForceAccuracy>25</PercentCounterForceAccuracy>	
 		</PRONE_MODIFIERS>		
 	</ITEM>
 	<ITEM>
@@ -58970,7 +58970,7 @@
 		    	<PercentHandling>-50</PercentHandling>
 			<PercentTargetTrackingSpeed>-25</PercentTargetTrackingSpeed>
 			<PercentMaxCounterForce>70</PercentMaxCounterForce>
-			<PercentCounterForceAccuracy>0</PercentCounterForceAccuracy>
+			<PercentCounterForceAccuracy>35</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
@@ -59010,7 +59010,8 @@
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS>
 			<PercentHandling>-25</PercentHandling>
-			<PercentTargetTrackingSpeed>-25</PercentTargetTrackingSpeed>			
+			<PercentTargetTrackingSpeed>-25</PercentTargetTrackingSpeed>
+			<PercentMaxCounterForce>50</PercentMaxCounterForce>			
 			<PercentCounterForceAccuracy>35</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
 	</ITEM>
