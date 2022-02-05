@@ -333,7 +333,7 @@
 	<ENEMYITEMCHOICES>
 		<uiIndex>6</uiIndex>
 		<name>Misc</name>
-		<ubChoices>50</ubChoices>
+		<ubChoices>44</ubChoices>
 		<bItemNo1>49</bItemNo1>
 		<bItemNo2>199</bItemNo2>
 		<bItemNo3>200</bItemNo3>
@@ -374,16 +374,16 @@
 		<bItemNo38>1546</bItemNo38>
 		<bItemNo39>1567</bItemNo39>
 		<bItemNo40>1570</bItemNo40>
-		<bItemNo41>1522</bItemNo41>
-		<bItemNo42>1522</bItemNo42>
-		<bItemNo43>2084</bItemNo43>
-		<bItemNo44>2084</bItemNo44>
-		<bItemNo45>2084</bItemNo45>
-		<bItemNo46>2084</bItemNo46>
-		<bItemNo47>1636</bItemNo47>
-		<bItemNo48>1636</bItemNo48>
-		<bItemNo49>2314</bItemNo49>
-		<bItemNo50>1709</bItemNo50>
+		<bItemNo41>1636</bItemNo41>
+		<bItemNo42>1636</bItemNo42>
+		<bItemNo43>2314</bItemNo43>
+		<bItemNo44>1709</bItemNo44>
+		<bItemNo45>0</bItemNo45>
+		<bItemNo46>0</bItemNo46>
+		<bItemNo47>0</bItemNo47>
+		<bItemNo48>0</bItemNo48>
+		<bItemNo49>0</bItemNo49>
+		<bItemNo50>0</bItemNo50>
 	</ENEMYITEMCHOICES>
 	<ENEMYITEMCHOICES>
 		<uiIndex>7</uiIndex>
