@@ -258,17 +258,27 @@
 	<ATTACHMENT>
 		<attachmentIndex>322</attachmentIndex>
 		<itemIndex>210</itemIndex>
-		<APCost>20</APCost>
+		<APCost>40</APCost>
 	</ATTACHMENT>
 	<ATTACHMENT>
 		<attachmentIndex>322</attachmentIndex>
+		<itemIndex>211</itemIndex>
+		<APCost>40</APCost>
+	</ATTACHMENT>
+	<ATTACHMENT>
+		<attachmentIndex>322</attachmentIndex>
+		<itemIndex>246</itemIndex>
+		<APCost>40</APCost>
+	</ATTACHMENT>	
+	<ATTACHMENT>
+		<attachmentIndex>322</attachmentIndex>
 		<itemIndex>266</itemIndex>
-		<APCost>20</APCost>
+		<APCost>40</APCost>
 	</ATTACHMENT>
 	<ATTACHMENT>
 		<attachmentIndex>322</attachmentIndex>
 		<itemIndex>324</itemIndex>
-		<APCost>20</APCost>
+		<APCost>40</APCost>
 	</ATTACHMENT>
 	<ATTACHMENT>
 		<attachmentIndex>322</attachmentIndex>
@@ -283,27 +293,37 @@
 	<ATTACHMENT>
 		<attachmentIndex>322</attachmentIndex>
 		<itemIndex>950</itemIndex>
-		<APCost>20</APCost>
+		<APCost>40</APCost>
+	</ATTACHMENT>
+	<ATTACHMENT>
+		<attachmentIndex>322</attachmentIndex>
+		<itemIndex>1024</itemIndex>
+		<APCost>40</APCost>
+	</ATTACHMENT>
+	<ATTACHMENT>
+		<attachmentIndex>322</attachmentIndex>
+		<itemIndex>1025</itemIndex>
+		<APCost>40</APCost>
 	</ATTACHMENT>
 	<ATTACHMENT>
 	    <attachmentIndex>322</attachmentIndex>
 		<itemIndex>1626</itemIndex>
-		<APCost>20</APCost>
+		<APCost>40</APCost>
 	</ATTACHMENT>
 	<ATTACHMENT>
 		<attachmentIndex>322</attachmentIndex>
 		<itemIndex>1635</itemIndex>
-		<APCost>20</APCost>
+		<APCost>40</APCost>
 	</ATTACHMENT>
 	<ATTACHMENT>
 		<attachmentIndex>322</attachmentIndex>
 		<itemIndex>1636</itemIndex>
-		<APCost>20</APCost>
+		<APCost>40</APCost>
 	</ATTACHMENT>
 	<ATTACHMENT>
 		<attachmentIndex>322</attachmentIndex>
 		<itemIndex>1637</itemIndex>
-		<APCost>20</APCost>
+		<APCost>40</APCost>
 	</ATTACHMENT>
 	<ATTACHMENT>
 		<attachmentIndex>322</attachmentIndex>

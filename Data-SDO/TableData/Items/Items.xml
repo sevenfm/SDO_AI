@@ -6742,6 +6742,8 @@
 		<Metal>1</Metal>
 		<Attachment>1</Attachment>
 		<Electronic>1</Electronic>
+		<NeedsBatteries>1</NeedsBatteries>
+		<DefaultAttachment>322</DefaultAttachment>
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>-20</ToHitBonus>
@@ -7641,6 +7643,8 @@
 		<Metal>1</Metal>
 		<Attachment>1</Attachment>
 		<Electronic>1</Electronic>
+		<NeedsBatteries>1</NeedsBatteries>
+		<DefaultAttachment>322</DefaultAttachment>
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>-20</ToHitBonus>
@@ -32413,6 +32417,8 @@
 		<Metal>1</Metal>
 		<Attachment>1</Attachment>
 		<Electronic>1</Electronic>
+		<NeedsBatteries>1</NeedsBatteries>
+		<DefaultAttachment>322</DefaultAttachment>
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>-15</ToHitBonus>
@@ -32457,6 +32463,8 @@
 		<Attachment>1</Attachment>
 		<SciFi>1</SciFi>
 		<Electronic>1</Electronic>
+		<NeedsBatteries>1</NeedsBatteries>
+		<DefaultAttachment>322</DefaultAttachment>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>-10</ToHitBonus>
