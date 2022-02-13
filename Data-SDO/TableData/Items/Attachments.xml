@@ -257,6 +257,16 @@
 	</ATTACHMENT>
 	<ATTACHMENT>
 		<attachmentIndex>322</attachmentIndex>
+		<itemIndex>210</itemIndex>
+		<APCost>20</APCost>
+	</ATTACHMENT>
+	<ATTACHMENT>
+		<attachmentIndex>322</attachmentIndex>
+		<itemIndex>266</itemIndex>
+		<APCost>20</APCost>
+	</ATTACHMENT>
+	<ATTACHMENT>
+		<attachmentIndex>322</attachmentIndex>
 		<itemIndex>324</itemIndex>
 		<APCost>20</APCost>
 	</ATTACHMENT>

@@ -6706,6 +6706,8 @@
 		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Electronic>1</Electronic>
+		<NeedsBatteries>1</NeedsBatteries>
+		<DefaultAttachment>322</DefaultAttachment>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<HearingRangeBonus>5</HearingRangeBonus>
@@ -8091,6 +8093,8 @@
 		<Repairable>1</Repairable>
 		<Metal>1</Metal>
 		<Electronic>1</Electronic>
+		<NeedsBatteries>1</NeedsBatteries>
+		<DefaultAttachment>322</DefaultAttachment>
 		<Walkman>1</Walkman>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -9827,7 +9831,7 @@
 		<BR_NewInventory>5</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>1250</BR_ROF>
-		<DefaultAttachment>2107</DefaultAttachment>			
+		<DefaultAttachment>2107</DefaultAttachment>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>8</DamageChance>
 		<DirtIncreaseFactor>70.0</DirtIncreaseFactor>
