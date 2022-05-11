@@ -6505,6 +6505,7 @@
 		<szBRDesc>The Military Wood Camo Compact includes several green and brown nuanced facial paints, and a mirror. This long-lasting, non-running, facial paint can be easily removed with soap and water. The kit also includes a manual that outlines the proper use and care of your compact.</szBRDesc>
 		<usItemClass>8192</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
+		<nasAttachmentClass>1</nasAttachmentClass>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>514</ubGraphicNum>
 		<ubWeight>1</ubWeight>
@@ -6520,6 +6521,8 @@
 		<CamoBonus>100</CamoBonus>
 		<UrbanCamoBonus>0</UrbanCamoBonus>
 		<CamouflageKit>1</CamouflageKit>
+		<Attachment>1</Attachment>
+		<HiddenAddon>1</HiddenAddon>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -9349,7 +9352,6 @@
 		<usItemClass>268435456</usItemClass>
 		<nasAttachmentClass>1</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<nasAttachmentClass>1</nasAttachmentClass>		
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>35</ubGraphicNum>
 		<ItemFlag>524288</ItemFlag>
@@ -9360,6 +9362,8 @@
 		<HiddenAddon>1</HiddenAddon>
 		<NotBuyable>1</NotBuyable>
 		<Unaerodynamic>1</Unaerodynamic>
+		<Attachment>1</Attachment>
+		<HiddenAddon>1</HiddenAddon>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -9744,8 +9748,8 @@
 		<nasLayoutClass>1</nasLayoutClass>
 		<nasAttachmentClass>1</nasAttachmentClass>
 		<ubCursor>23</ubCursor>
-		<ubGraphicType>2</ubGraphicType>
-		<ubGraphicNum>39</ubGraphicNum>
+		<ubGraphicType>7</ubGraphicType>
+		<ubGraphicNum>44</ubGraphicNum>
 		<ubWeight>39</ubWeight>
 		<ItemSize>126</ItemSize>
 		<usPrice>250</usPrice>
@@ -25988,15 +25992,24 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>809</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Ghillie Suit</szLongItemName>
-		<szItemDesc>Index 809</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Napalm</szItemName>
+		<szLongItemName>Napalm Cocktail</szLongItemName>
+		<szItemDesc>Improved Molotov Cocktail.</szItemDesc>
+		<szBRName>Napalm Cocktail</szBRName>
+		<szBRDesc>Improved Molotov Cocktail.</szBRDesc>
+		<usItemClass>256</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<nasAttachmentClass>1</nasAttachmentClass>
+		<ubClassIndex>120</ubClassIndex>
+		<ubCursor>6</ubCursor>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>253</ubGraphicNum>
+		<ubWeight>7</ubWeight>
+		<ubPerPocket>4</ubPerPocket>
+		<ItemSize>91</ItemSize>
+		<usPrice>50</usPrice>
+		<Damageable>1</Damageable>
+		<HiddenAddon>1</HiddenAddon>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -26968,15 +26981,25 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>839</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>SO Helmet</szLongItemName>
-		<szItemDesc>Index 839</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Gas&amp;Oil</szItemName>
+		<szLongItemName>Gasoline-Oil mix</szLongItemName>
+		<szItemDesc>A mix of gasoline and oil. You'd better not use this to refill your car. But maybe there is another use for it.</szItemDesc>
+		<szBRName>Gasoline-Oil mix</szBRName>
+		<szBRDesc>Not for sale through BR.</szBRDesc>
+		<usItemClass>268435456</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<nasAttachmentClass>1</nasAttachmentClass>
+		<ubCursor>23</ubCursor>
+		<ubGraphicType>2</ubGraphicType>
+		<ubGraphicNum>39</ubGraphicNum>
+		<ubWeight>39</ubWeight>
+		<ItemSize>126</ItemSize>
+		<usPrice>250</usPrice>
+		<Damageable>1</Damageable>
+		<GasCan>1</GasCan>
+		<ContainsLiquid>1</ContainsLiquid>
+		<buddyitem>1706</buddyitem>
+		<Attachment>1</Attachment>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -32568,6 +32591,7 @@
 		<szBRDesc>The Military Desert Camo Compact includes light brown, tan and white cream based facial paint, and a mirror. This long-lasting, non-running, facial paint can be easily removed with soap and water. The kit also includes a manual that outlines the proper use and care of your compact.</szBRDesc>
 		<usItemClass>8192</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
+		<nasAttachmentClass>1</nasAttachmentClass>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>58</ubGraphicNum>
 		<ubWeight>1</ubWeight>
@@ -32582,6 +32606,8 @@
 		<BR_NewInventory>3</BR_NewInventory>
 		<DesertCamoBonus>100</DesertCamoBonus>
 		<CamouflageKit>1</CamouflageKit>
+		<Attachment>1</Attachment>
+		<HiddenAddon>1</HiddenAddon>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -50215,16 +50241,16 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1706</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Nothing</szLongItemName>
-		<szItemDesc>Index 1706</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>		
-		<usItemClass>1</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<szItemName>NAPALM_EXPLOSION</szItemName>
+		<szLongItemName>NAPALM_EXPLOSION</szLongItemName>
+		<szItemDesc>NAPALM_EXPLOSION</szItemDesc>
+		<szBRName>NAPALM_EXPLOSION</szBRName>
+		<szBRDesc>NAPALM_EXPLOSION</szBRDesc>
+		<usItemClass>512</usItemClass>
+		<ubClassIndex>121</ubClassIndex>
+		<ubGraphicType>3</ubGraphicType>
+		<ItemSize>135</ItemSize>		
+		<NotBuyable>1</NotBuyable>	
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />

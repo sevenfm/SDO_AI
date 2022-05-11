@@ -669,5 +669,19 @@
 		<usItem>2897</usItem>	
 		<usAttachment1>2856</usAttachment1>
 		<usResult>2064</usResult>
-	</ATTACHMENTCOMBOMERGE>		
+	</ATTACHMENTCOMBOMERGE>
+	<ATTACHMENTCOMBOMERGE>
+		<uiIndex>108</uiIndex>
+		<usItem>1022</usItem>	
+		<usAttachment1>311</usAttachment1>
+		<usAttachment2>205</usAttachment2>
+		<usResult>886</usResult>
+	</ATTACHMENTCOMBOMERGE>
+	<ATTACHMENTCOMBOMERGE>
+		<uiIndex>109</uiIndex>
+		<usItem>1022</usItem>	
+		<usAttachment1>311</usAttachment1>
+		<usAttachment2>1028</usAttachment2>
+		<usResult>885</usResult>
+	</ATTACHMENTCOMBOMERGE>
 </ATTACHMENTCOMBOMERGELIST>
