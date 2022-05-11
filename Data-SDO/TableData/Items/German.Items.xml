@@ -6721,236 +6721,234 @@
     <szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>840</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>SO Vest</szLongItemName>
-    <szItemDesc>Index 840</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>840</uiIndex>
+	<szItemName>Red</szItemName>
+	<szLongItemName>Red pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Red pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>  </ITEM>
+  <ITEM>
+	<uiIndex>841</uiIndex>
+	<szItemName>Grey</szItemName>
+	<szLongItemName>Grey pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Grey pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>841</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>SO Leggings</szLongItemName>
-    <szItemDesc>Index 841</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>842</uiIndex>
+	<szItemName>Brown</szItemName>
+	<szLongItemName>Brown pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Brown pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>842</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Recon Kevlar Vest</szLongItemName>
-    <szItemDesc>Index 842</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>843</uiIndex>
+	<szItemName>Yellow</szItemName>
+	<szLongItemName>Yellow pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Yellow pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>843</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Recon Guardian Vest</szLongItemName>
-    <szItemDesc>Index 843</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>844</uiIndex>
+	<szItemName>Beige</szItemName>
+	<szLongItemName>Beige pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Beige pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>844</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Recon Twaron Vest</szLongItemName>
-    <szItemDesc>Index 844</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>845</uiIndex>
+	<szItemName>Sand</szItemName>
+	<szLongItemName>Sand pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Sand pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>845</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Recon Kevlar Leggings</szLongItemName>
-    <szItemDesc>Index 845</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>846</uiIndex>
+	<szItemName>Purple</szItemName>
+	<szLongItemName>Purple pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Purple pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>846</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Recon Twaron Leggings</szLongItemName>
-    <szItemDesc>Index 846</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>847</uiIndex>
+	<szItemName>Grey Blue</szItemName>
+	<szLongItemName>Grey Blue pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Grey Blue pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>847</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Medic Kevlar Vest</szLongItemName>
-    <szItemDesc>Index 847</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>848</uiIndex>
+	<szItemName>Black Blue</szItemName>
+	<szLongItemName>Black Blue pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Black Blue pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>848</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Medic Guardian Vest</szLongItemName>
-    <szItemDesc>Index 848</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<szItemName>Camo Sand</szItemName>
+	<szLongItemName>Camo Sand pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Sand pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>849</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Medic Twaron Vest</szLongItemName>
-    <szItemDesc>Index 849</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>850</uiIndex>
+	<szItemName>Camo Green</szItemName>
+	<szLongItemName>Camo Green pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Green pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>850</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Medic Spectra Vest</szLongItemName>
-    <szItemDesc>Index 850</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>851</uiIndex>
+	<szItemName>Camo Green2</szItemName>
+	<szLongItemName>Camo Green2 pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Green2 pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>851</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Medic Dyneema Vest</szLongItemName>
-    <szItemDesc>Index 851</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>852</uiIndex>
+	<szItemName>Camo Brown</szItemName>
+	<szLongItemName>Camo Brown pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Brown pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>852</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Medic Kevlar Leggings</szLongItemName>
-    <szItemDesc>Index 852</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>853</uiIndex>
+	<szItemName>Camo Brown2</szItemName>
+	<szLongItemName>Camo Brown2 pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Brown2 pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>853</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Medic Twaron Leggings</szLongItemName>
-    <szItemDesc>Index 853</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>854</uiIndex>
+	<szItemName>Camo Black</szItemName>
+	<szLongItemName>Camo Black pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Black pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>854</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Medic Spectra Leggings</szLongItemName>
-    <szItemDesc>Index 854</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>855</uiIndex>
+	<szItemName>Camo Black-Blue</szItemName>
+	<szLongItemName>Camo Black-Blue pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Black-Blue pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>855</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Medic Dyneema Leggings</szLongItemName>
-    <szItemDesc>Index 855</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>856</uiIndex>
+	<szItemName>Camo Grey</szItemName>
+	<szLongItemName>Camo Grey pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Grey pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>856</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Mechanic Kevlar Vest</szLongItemName>
-    <szItemDesc>Index 856</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>857</uiIndex>
+	<szItemName>Camo Tropic</szItemName>
+	<szLongItemName>Camo Tropic pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Tropic pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>857</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Mechanic Guardian Vest</szLongItemName>
-    <szItemDesc>Index 857</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>858</uiIndex>
+	<szItemName>Camo Tropic2</szItemName>
+	<szLongItemName>Camo Tropic2 pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Tropic2 pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>858</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Mechanic Twaron Vest</szLongItemName>
-    <szItemDesc>Index 858</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>859</uiIndex>
+	<szItemName>Camo Green-Brown</szItemName>
+	<szLongItemName>Camo Green-Brown pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Green-Brown pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>859</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Mechanic Spectra Vest</szLongItemName>
-    <szItemDesc>Index 859</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>860</uiIndex>
+	<szItemName>Camo Fall</szItemName>
+	<szLongItemName>Camo Fall pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Fall pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>860</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Mechanic Dyneema Vest</szLongItemName>
-    <szItemDesc>Index 860</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>861</uiIndex>
+	<szItemName>Camo Fall2</szItemName>
+	<szLongItemName>Camo Fall2 pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Fall2 pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>861</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Mechanic Kevlar Leggings</szLongItemName>
-    <szItemDesc>Index 861</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>862</uiIndex>
+	<szItemName>Camo Grey-Green</szItemName>
+	<szLongItemName>Camo Grey-Green pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Grey-Green pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>862</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Mechanic Twaron Leggings</szLongItemName>
-    <szItemDesc>Index 862</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>863</uiIndex>
+	<szItemName>Camo New</szItemName>
+	<szLongItemName>Camo New pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo New pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>863</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Mechanic Spectra Leggings</szLongItemName>
-    <szItemDesc>Index 863</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>864</uiIndex>
+	<szItemName>Camo Brown-Green</szItemName>
+	<szLongItemName>Camo Brown-Green pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Brown-Green pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>864</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Mechanic Dyneema Leggings</szLongItemName>
-    <szItemDesc>Index 864</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>865</uiIndex>
+	<szItemName>Camo NATO</szItemName>
+	<szLongItemName>Camo Nato pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Nato pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>865</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>FO Kevlar Vest</szLongItemName>
-    <szItemDesc>Index 865</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>866</uiIndex>
+	<szItemName>Camo NATO2</szItemName>
+	<szLongItemName>Camo NATO2 pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo NATO2 pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>866</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>FO Guardian Vest</szLongItemName>
-    <szItemDesc>Index 866</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>867</uiIndex>
+	<szItemName>Camo NATO3</szItemName>
+	<szLongItemName>Camo NATO3 pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo NATO3 pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>867</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>FO Twaron Vest</szLongItemName>
-    <szItemDesc>Index 867</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
-  </ITEM>
-  <ITEM>
-    <uiIndex>868</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>FO Spectra Vest</szLongItemName>
-    <szItemDesc>Index 868</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>868</uiIndex>
+	<szItemName>Camo Winter</szItemName>
+	<szLongItemName>Camo Winter pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Winter pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>869</uiIndex>

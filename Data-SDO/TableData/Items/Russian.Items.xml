@@ -6721,236 +6721,234 @@
     <szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>840</uiIndex>
-    <szItemName>Куртка стэлс</szItemName>
-    <szLongItemName>Куртка для стэлс-отряда</szLongItemName>
-    <szItemDesc>В этой куртке агент будет малозаметен большую часть времени, но уязвим для крупнокалиберного оружия.</szItemDesc>
-    <szBRName>Куртка для стэлс-отряда</szBRName>
-    <szBRDesc>А няма</szBRDesc>
+	<uiIndex>840</uiIndex>
+	<szItemName>Red</szItemName>
+	<szLongItemName>Red pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Red pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>  </ITEM>
+  <ITEM>
+	<uiIndex>841</uiIndex>
+	<szItemName>Grey</szItemName>
+	<szLongItemName>Grey pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Grey pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>841</uiIndex>
-    <szItemName>Штаны стэлс</szItemName>
-    <szLongItemName>Штаны для стэлс-отряда</szLongItemName>
-    <szItemDesc>Не нужно тратить годы на изучение ниндзюцу! Любой агент, надевший эти штаны, мгновенно станет ниндзя.</szItemDesc>
-    <szBRName>Штаны для стэлс-отряда</szBRName>
-    <szBRDesc>А няма</szBRDesc>
+	<uiIndex>842</uiIndex>
+	<szItemName>Brown</szItemName>
+	<szLongItemName>Brown pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Brown pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>842</uiIndex>
-    <szItemName>Жилет Р-К</szItemName>
-    <szLongItemName>Жилет разведчика кевларовый</szLongItemName>
-    <szItemDesc>Этот камуфлированный кевларовый жилет - лучший выбор для любых разведывательных операций.</szItemDesc>
-    <szBRName>Жилет Р-К</szBRName>
-    <szBRDesc>А няма</szBRDesc>
+	<uiIndex>843</uiIndex>
+	<szItemName>Yellow</szItemName>
+	<szLongItemName>Yellow pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Yellow pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>843</uiIndex>
-    <szItemName>Жилет Р О</szItemName>
-    <szLongItemName>Жилет Гардиан разведчика</szLongItemName>
-    <szItemDesc>Этот камуфлированный бронежилет Гардиан лучший выбор для любых разведывательных операций.</szItemDesc>
-    <szBRName>Жилет Р О</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>844</uiIndex>
+	<szItemName>Beige</szItemName>
+	<szLongItemName>Beige pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Beige pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>844</uiIndex>
-    <szItemName>Жилет Р Т</szItemName>
-    <szLongItemName>Жилет разведчика Тварон</szLongItemName>
-    <szItemDesc>Этот камуфлированный жилет из волокон Тварона лучший выбор для любых разведывательных операций.</szItemDesc>
-    <szBRName>Жилет Р Т</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>845</uiIndex>
+	<szItemName>Sand</szItemName>
+	<szLongItemName>Sand pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Sand pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>845</uiIndex>
-    <szItemName>Брюки Р К</szItemName>
-    <szLongItemName>Брюки разведчика Кевлар</szLongItemName>
-    <szItemDesc>Удобные камуфлированные кевларовые брюки созданы в основном для разведывательных операций.</szItemDesc>
-    <szBRName>Брюки Р К</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>846</uiIndex>
+	<szItemName>Purple</szItemName>
+	<szLongItemName>Purple pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Purple pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>846</uiIndex>
-    <szItemName>Брюки Р Т</szItemName>
-    <szLongItemName>Брюки разведчика Тварон</szLongItemName>
-    <szItemDesc>Удобные камуфлированные брюки из волокна Тварон созданы в основном для разведывательных операций.</szItemDesc>
-    <szBRName>Брюки Р Т</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>847</uiIndex>
+	<szItemName>Grey Blue</szItemName>
+	<szLongItemName>Grey Blue pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Grey Blue pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>847</uiIndex>
-    <szItemName>Меджилет К</szItemName>
-    <szLongItemName>Медицинский жилет Кевлар</szLongItemName>
-    <szItemDesc>Такие бронежилеты обычно используют медики в полевых условиях. На жилете есть дополнительные карманы для медицинских инструментов и медикаментов.</szItemDesc>
-    <szBRName>Меджилет К</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>848</uiIndex>
+	<szItemName>Black Blue</szItemName>
+	<szLongItemName>Black Blue pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Black Blue pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>848</uiIndex>
-    <szItemName>Меджилет О</szItemName>
-    <szLongItemName>Медицинский жилет Гардиан</szLongItemName>
-    <szItemDesc>Такие бронежилеты обычно используют медики в полевых условиях. На жилете есть дополнительные карманы для медицинских инструментов и медикаментов.</szItemDesc>
-    <szBRName>Меджилет О</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<szItemName>Camo Sand</szItemName>
+	<szLongItemName>Camo Sand pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Sand pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>849</uiIndex>
-    <szItemName>Меджилет Т</szItemName>
-    <szLongItemName>Медицинский жилет Тварон</szLongItemName>
-    <szItemDesc>Такие бронежилеты обычно используют медики в полевых условиях. На жилете есть дополнительные карманы для медицинских инструментов и медикаментов.</szItemDesc>
-    <szBRName>Меджилет Т</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>850</uiIndex>
+	<szItemName>Camo Green</szItemName>
+	<szLongItemName>Camo Green pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Green pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>850</uiIndex>
-    <szItemName>Меджилет С</szItemName>
-    <szLongItemName>Медицинский жилет Спектра</szLongItemName>
-    <szItemDesc>Такие бронежилеты обычно используют медики в полевых условиях. На жилете есть дополнительные карманы для медицинских инструментов и медикаментов.</szItemDesc>
-    <szBRName>Меджилет С</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>851</uiIndex>
+	<szItemName>Camo Green2</szItemName>
+	<szLongItemName>Camo Green2 pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Green2 pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>851</uiIndex>
-    <szItemName>Меджилет Д</szItemName>
-    <szLongItemName>Медицинский жилет Дайнима</szLongItemName>
-    <szItemDesc>Такие бронежилеты обычно используют медики в полевых условиях. На жилете есть дополнительные карманы для медицинских инструментов и медикаментов.</szItemDesc>
-    <szBRName>Меджилет Д</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>852</uiIndex>
+	<szItemName>Camo Brown</szItemName>
+	<szLongItemName>Camo Brown pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Brown pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>852</uiIndex>
-    <szItemName>Медштаны К</szItemName>
-    <szLongItemName>Медицинские штаны Кевлар</szLongItemName>
-    <szItemDesc>Ничего необычного в этих штанах нет, просто есть карманы для аптечки первой помощи, фляжки с водой и презервативов. Надев их, полезное место карманов будет в вашем распоряжении.</szItemDesc>
-    <szBRName>Медштаны К</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>853</uiIndex>
+	<szItemName>Camo Brown2</szItemName>
+	<szLongItemName>Camo Brown2 pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Brown2 pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>853</uiIndex>
-    <szItemName>Медштаны Т</szItemName>
-    <szLongItemName>Медицинские штаны Тварон</szLongItemName>
-    <szItemDesc>Ничего необычного в этих штанах нет, просто есть карманы для аптечки первой помощи, фляжки с водой и презервативов. Надев их, полезное место карманов будет в вашем распоряжении.</szItemDesc>
-    <szBRName>Медштаны Т</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>854</uiIndex>
+	<szItemName>Camo Black</szItemName>
+	<szLongItemName>Camo Black pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Black pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>854</uiIndex>
-    <szItemName>Медштаны С</szItemName>
-    <szLongItemName>Медицинские штаны Спектра</szLongItemName>
-    <szItemDesc>Ничего необычного в этих штанах нет, просто есть карманы для аптечки первой помощи, фляжки с водой и презервативов. Надев их, полезное место карманов будет в вашем распоряжении.</szItemDesc>
-    <szBRName>Медштаны С</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>855</uiIndex>
+	<szItemName>Camo Black-Blue</szItemName>
+	<szLongItemName>Camo Black-Blue pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Black-Blue pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>855</uiIndex>
-    <szItemName>Медштаны Д</szItemName>
-    <szLongItemName>Медицинские штаны Дайнима</szLongItemName>
-    <szItemDesc>Ничего необычного в этих штанах нет, просто есть карманы для аптечки первой помощи, фляжки с водой и презервативов. Надев их, полезное место карманов будет в вашем распоряжении.</szItemDesc>
-    <szBRName>Медштаны Д</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>856</uiIndex>
+	<szItemName>Camo Grey</szItemName>
+	<szLongItemName>Camo Grey pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Grey pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>856</uiIndex>
-    <szItemName>Жилет М К</szItemName>
-    <szLongItemName>Жилет механика Кевлар</szLongItemName>
-    <szItemDesc>Этот модернизированный бронежилет - голубая мечта всех механиков и подрывников.</szItemDesc>
-    <szBRName>Жилет М К</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>857</uiIndex>
+	<szItemName>Camo Tropic</szItemName>
+	<szLongItemName>Camo Tropic pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Tropic pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>857</uiIndex>
-    <szItemName>Жилет М О</szItemName>
-    <szLongItemName>Жилет механика Гардиан</szLongItemName>
-    <szItemDesc>Этот модернизированный бронежилет - голубая мечта всех механиков и подрывников.</szItemDesc>
-    <szBRName>Жилет М О</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>858</uiIndex>
+	<szItemName>Camo Tropic2</szItemName>
+	<szLongItemName>Camo Tropic2 pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Tropic2 pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>858</uiIndex>
-    <szItemName>Жилет М Т</szItemName>
-    <szLongItemName>Жилет механика Тварон</szLongItemName>
-    <szItemDesc>Этот модернизированный бронежилет - голубая мечта всех механиков и подрывников.</szItemDesc>
-    <szBRName>Жилет М Т</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>859</uiIndex>
+	<szItemName>Camo Green-Brown</szItemName>
+	<szLongItemName>Camo Green-Brown pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Green-Brown pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>859</uiIndex>
-    <szItemName>Жилет М С</szItemName>
-    <szLongItemName>Жилет механика Спектра</szLongItemName>
-    <szItemDesc>Этот модернизированный бронежилет - голубая мечта всех механиков и подрывников.</szItemDesc>
-    <szBRName>Жилет М С</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>860</uiIndex>
+	<szItemName>Camo Fall</szItemName>
+	<szLongItemName>Camo Fall pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Fall pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>860</uiIndex>
-    <szItemName>Жилет М Д</szItemName>
-    <szLongItemName>Жилет механика Дайнима</szLongItemName>
-    <szItemDesc>Этот модернизированный бронежилет - голубая мечта всех механиков и подрывников.</szItemDesc>
-    <szBRName>Жилет М Д</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>861</uiIndex>
+	<szItemName>Camo Fall2</szItemName>
+	<szLongItemName>Camo Fall2 pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Fall2 pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>861</uiIndex>
-    <szItemName>Штаны М К</szItemName>
-    <szLongItemName>Спецштаны механика Кевлар</szLongItemName>
-    <szItemDesc>Специальные штаны модернизированные с целью лучшей службы механикам и взрывникам, чем обыкновенные.</szItemDesc>
-    <szBRName>Штаны М К</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>862</uiIndex>
+	<szItemName>Camo Grey-Green</szItemName>
+	<szLongItemName>Camo Grey-Green pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Grey-Green pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>862</uiIndex>
-    <szItemName>Штаны М Т</szItemName>
-    <szLongItemName>Спецштаны механика Тварон</szLongItemName>
-    <szItemDesc>Специальные штаны модернизированные с целью лучшей службы механикам и взрывникам, чем обыкновенные.</szItemDesc>
-    <szBRName>Штаны М Т</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>863</uiIndex>
+	<szItemName>Camo New</szItemName>
+	<szLongItemName>Camo New pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo New pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>863</uiIndex>
-    <szItemName>Штаны М С</szItemName>
-    <szLongItemName>Спецштаны механика Спектра</szLongItemName>
-    <szItemDesc>Специальные штаны модернизированные с целью лучшей службы механикам и взрывникам, чем обыкновенные.</szItemDesc>
-    <szBRName>Штаны М С</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>864</uiIndex>
+	<szItemName>Camo Brown-Green</szItemName>
+	<szLongItemName>Camo Brown-Green pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Brown-Green pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>864</uiIndex>
-    <szItemName>Штаны М Д</szItemName>
-    <szLongItemName>Спецштаны механика Дайнима</szLongItemName>
-    <szItemDesc>Специальные штаны модернизированные с целью лучшей службы механикам и взрывникам, чем обыкновенные.</szItemDesc>
-    <szBRName>Штаны М Д</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>865</uiIndex>
+	<szItemName>Camo NATO</szItemName>
+	<szLongItemName>Camo Nato pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Nato pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>865</uiIndex>
-    <szItemName>Жилет ПО К</szItemName>
-    <szLongItemName>Жилет для полевых операций Кевлар</szLongItemName>
-    <szItemDesc>Похоже, этот жилет был адаптирован для условий длительных полевых операций и заданий.</szItemDesc>
-    <szBRName>Жилет ПО К</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>866</uiIndex>
+	<szItemName>Camo NATO2</szItemName>
+	<szLongItemName>Camo NATO2 pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo NATO2 pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>866</uiIndex>
-    <szItemName>Жилет ПО О</szItemName>
-    <szLongItemName>Жилет Гардиан для полевых операций</szLongItemName>
-    <szItemDesc>Похоже, этот жилет был адаптирован для условий длительных полевых операций и заданий.</szItemDesc>
-    <szBRName>Жилет ПО О</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>867</uiIndex>
+	<szItemName>Camo NATO3</szItemName>
+	<szLongItemName>Camo NATO3 pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo NATO3 pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>867</uiIndex>
-    <szItemName>Жилет ПО Т</szItemName>
-    <szLongItemName>Жилет для полевых операций Тварон</szLongItemName>
-    <szItemDesc>Похоже, этот жилет был адаптирован для условий длительных полевых операций и заданий.</szItemDesc>
-    <szBRName>Жилет ПО Т</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
-  </ITEM>
-  <ITEM>
-    <uiIndex>868</uiIndex>
-    <szItemName>Жилет ПО С</szItemName>
-    <szLongItemName>Жилет для полевых операций Спектра</szLongItemName>
-    <szItemDesc>Похоже, этот жилет был адаптирован для условий длительных полевых операций и заданий.</szItemDesc>
-    <szBRName>Жилет ПО С</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>868</uiIndex>
+	<szItemName>Camo Winter</szItemName>
+	<szLongItemName>Camo Winter pants</szLongItemName>
+	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
+	<szBRName>Camo Winter pants</szBRName>
+	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>869</uiIndex>
