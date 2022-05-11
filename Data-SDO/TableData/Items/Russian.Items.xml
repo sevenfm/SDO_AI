@@ -6473,12 +6473,12 @@
     <szBRDesc>Индивидуальный перевязочный пакет для остановки кровотечения.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>809</uiIndex>
-    <szItemName>Маскхалат</szItemName>
-    <szLongItemName>Маскхалат</szLongItemName>
-    <szItemDesc>Джутовая нить высокого качества маскирующего цвета вшивается прямо в военную матерчатую жилетку с четырьмя карманами. Маскирующая нить покрывает переднюю и заднюю часть жилета. Сзади присоединен капюшон.</szItemDesc>
-    <szBRName>Маскхалат</szBRName>
-    <szBRDesc>Следишь ты за прекрасной соседкой или прокрадываешься в этом превосходном наряде на вражескую базу - будь уверен, в этом костюме тебя никто не заметит.</szBRDesc>
+	 <uiIndex>809</uiIndex>
+    <szItemName>Напалм</szItemName>
+    <szLongItemName>Улучшенный коктейль Молотова</szLongItemName>
+    <szItemDesc>Улучшенный коктейль Молотова</szItemDesc>
+    <szBRName>Бутылка с напалмом</szBRName>
+    <szBRDesc>Не продается у Бобби Рэя</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>810</uiIndex>
@@ -6714,11 +6714,11 @@
   </ITEM>
   <ITEM>
     <uiIndex>839</uiIndex>
-    <szItemName>Шлем стэлс</szItemName>
-    <szLongItemName>Шлем для стэлс-отряда</szLongItemName>
-    <szItemDesc>Этот шлем прекрасно защитит голову агента от мелкокалиберных пуль, при этом обеспечивая максимальную незаметность. Только для по-настоящему бесшумных спецагентов.</szItemDesc>
-    <szBRName>Шлем для стэлс-отряда</szBRName>
-    <szBRDesc>А няма</szBRDesc>
+    <szItemName>Бензин&amp;Масло</szItemName>
+    <szLongItemName>Смесь бензина и масла</szLongItemName>
+    <szItemDesc>Смесь бензина и масла. Не стоит заправлять ей свой автомобиль, а лучше найти другое применение.</szItemDesc>
+    <szBRName>Смесь бензина и масла</szBRName>
+    <szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>840</uiIndex>

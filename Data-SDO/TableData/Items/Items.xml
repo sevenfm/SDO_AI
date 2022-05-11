@@ -5643,7 +5643,6 @@
 		<BR_NewInventory>5</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>-1</AimBonus>
-		<UrbanCamoBonus>6</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>
 		<HearingRangeBonus>-3</HearingRangeBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -5660,7 +5659,7 @@
 		<szBRDesc>For above average protection, the wise merc always wears the Personal Armor System Ground Troops Helmet. It's made from Kevlar, and has a comfortable suspension system, sweatband and chin strap. It also extends further over the ear and neck than average helmets.</szBRDesc>
 		<usItemClass>2048</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>36028797018963968</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>108086391056891904</AvailableAttachmentPoint>
 		<ubClassIndex>16</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>63</ubGraphicNum>
@@ -5675,8 +5674,8 @@
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>-1</AimBonus>
-		<CamoBonus>4</CamoBonus>
-		<DesertCamoBonus>5</DesertCamoBonus>
+		<CamoBonus>0</CamoBonus>
+		<DesertCamoBonus>3</DesertCamoBonus>
 		<StealthBonus>-5</StealthBonus>
 		<HearingRangeBonus>-3</HearingRangeBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -5693,7 +5692,7 @@
 		<szBRDesc>Made from Kevlar, for above average protection, This Personal Armor System Ground Troops Helmet has been treated with Compound 18 to further enhance its defensive purposes.</szBRDesc>
 		<usItemClass>2048</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>36028797018963968</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>108086391056891904</AvailableAttachmentPoint>
 		<ubClassIndex>17</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>15</ubGraphicNum>
@@ -5707,8 +5706,8 @@
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
 		<AimBonus>-1</AimBonus>
-		<CamoBonus>4</CamoBonus>
-		<DesertCamoBonus>5</DesertCamoBonus>
+		<CamoBonus>0</CamoBonus>
+		<DesertCamoBonus>3</DesertCamoBonus>
 		<StealthBonus>-5</StealthBonus>
 		<HearingRangeBonus>-3</HearingRangeBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -5725,7 +5724,7 @@
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>2048</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>36028797018963968</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>108086391056891904</AvailableAttachmentPoint>
 		<ubClassIndex>18</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>8</ubGraphicNum>
@@ -5738,8 +5737,8 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
-		<CamoBonus>4</CamoBonus>
-		<DesertCamoBonus>5</DesertCamoBonus>
+		<CamoBonus>0</CamoBonus>
+		<DesertCamoBonus>3</DesertCamoBonus>
 		<StealthBonus>-5</StealthBonus>
 		<HearingRangeBonus>-3</HearingRangeBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -5772,7 +5771,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>-1</AimBonus>
-		<UrbanCamoBonus>8</UrbanCamoBonus>
+		<UrbanCamoBonus>6</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>
 		<HearingRangeBonus>-3</HearingRangeBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -5803,7 +5802,7 @@
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
 		<AimBonus>-1</AimBonus>
-		<UrbanCamoBonus>8</UrbanCamoBonus>
+		<UrbanCamoBonus>6</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>
 		<HearingRangeBonus>-3</HearingRangeBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -5833,7 +5832,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
-		<UrbanCamoBonus>8</UrbanCamoBonus>
+		<UrbanCamoBonus>6</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>
 		<HearingRangeBonus>-3</HearingRangeBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -25709,7 +25708,7 @@
 		<szBRDesc>"BOOM! Headshot!" Who cares? With this helmet you are protected from bullets and you'll still score with the ladies.</szBRDesc>
 		<usItemClass>2048</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>108086391056891904</AvailableAttachmentPoint>		
+		<AvailableAttachmentPoint>36028797018963968</AvailableAttachmentPoint>
 		<ubClassIndex>55</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>178</ubGraphicNum>
@@ -25996,7 +25995,7 @@
 		<szLongItemName>Napalm Cocktail</szLongItemName>
 		<szItemDesc>Improved Molotov Cocktail.</szItemDesc>
 		<szBRName>Napalm Cocktail</szBRName>
-		<szBRDesc>Improved Molotov Cocktail.</szBRDesc>
+		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>256</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<nasAttachmentClass>1</nasAttachmentClass>
@@ -26126,7 +26125,7 @@
 		<szBRDesc>Catching a bullet high and inside ruins anyone's day. Prevent it with a C-18 treated helmet.</szBRDesc>
 		<usItemClass>2048</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>108086391056891904</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>36028797018963968</AvailableAttachmentPoint>
 		<ubClassIndex>67</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>43</ubGraphicNum>
@@ -26519,7 +26518,7 @@
 		<szBRDesc>Coating with Crepitus goo makes this item the ultimate in protective head gear.</szBRDesc>
 		<usItemClass>2048</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>108086391056891904</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>36028797018963968</AvailableAttachmentPoint>
 		<ubClassIndex>79</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>46</ubGraphicNum>
@@ -27854,7 +27853,7 @@
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<UrbanCamoBonus>-6</UrbanCamoBonus>
-		<DesertCamoBonus>3</DesertCamoBonus>	
+		<DesertCamoBonus>5</DesertCamoBonus>	
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -27886,7 +27885,7 @@
 		<Attachment>1</Attachment>
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<CamoBonus>3</CamoBonus>
+		<CamoBonus>5</CamoBonus>
 		<UrbanCamoBonus>-6</UrbanCamoBonus>	
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />

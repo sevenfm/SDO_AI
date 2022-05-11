@@ -6474,11 +6474,11 @@
   </ITEM>
   <ITEM>
     <uiIndex>809</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Ghillie Suit</szLongItemName>
-    <szItemDesc>Index 809</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+    <szItemName>Napalm</szItemName>
+    <szLongItemName>Napalm Cocktail</szLongItemName>
+    <szItemDesc>Improved Molotov Cocktail.</szItemDesc>
+    <szBRName>Napalm Cocktail</szBRName>
+    <szBRDesc>Improved Molotov Cocktail.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>810</uiIndex>
@@ -6714,11 +6714,11 @@
   </ITEM>
   <ITEM>
     <uiIndex>839</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>SO Helmet</szLongItemName>
-    <szItemDesc>Index 839</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+    <szItemName>Gas&amp;Oil</szItemName>
+    <szLongItemName>Gasoline-Oil mix</szLongItemName>
+    <szItemDesc>A mix of gasoline and oil. You'd better not use this to refill your car. But maybe there is another use for it.</szItemDesc>
+    <szBRName>Gasoline-Oil mix</szBRName>
+    <szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>840</uiIndex>
