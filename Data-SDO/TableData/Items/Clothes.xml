@@ -236,8 +236,8 @@
 
 	<CLOTHES>
 		<uiIndex>23</uiIndex>
-		<szName>BEIGEPANTS</szName>
-		<Pants>BEIGEPANTS</Pants>
+		<szName>unused</szName>
+		<Pants>unused</Pants>
 	</CLOTHES>
 
 	<CLOTHES>

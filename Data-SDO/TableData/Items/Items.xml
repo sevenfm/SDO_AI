@@ -27106,25 +27106,16 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>844</uiIndex>
-		<szItemName>Beige pants</szItemName>
-		<szLongItemName>Beige pants</szLongItemName>
-		<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
-		<szBRName>Beige pants</szBRName>
-		<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
-		<usItemClass>8192</usItemClass>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>Nada</szLongItemName>
+		<szItemDesc>Index 844</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubGraphicType>2</ubGraphicType>
-		<ubGraphicNum>151</ubGraphicNum>
-		<ubWeight>9</ubWeight>
-		<ubPerPocket>8</ubPerPocket>
-		<ItemSize>13</ItemSize>
-		<usPrice>90</usPrice>
-		<ubCoolness>1</ubCoolness>
-		<Damageable>1</Damageable>
-		<WaterDamages>1</WaterDamages>
-		<ShowStatus>1</ShowStatus>
-		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
-		<clothestype>23</clothestype>
+		<ItemSize>135</ItemSize>
+		<NotBuyable>1</NotBuyable>
+		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
