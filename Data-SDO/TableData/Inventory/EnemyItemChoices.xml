@@ -58,7 +58,7 @@
 	<ENEMYITEMCHOICES>
 		<uiIndex>1</uiIndex>
 		<name>Vests</name>
-		<ubChoices>29</ubChoices>
+		<ubChoices>30</ubChoices>
 		<bItemNo1>164</bItemNo1>
 		<bItemNo2>164</bItemNo2>
 		<bItemNo3>164</bItemNo3>
@@ -85,10 +85,10 @@
 		<bItemNo24>189</bItemNo24>
 		<bItemNo25>189</bItemNo25>
 		<bItemNo26>189</bItemNo26>
-		<bItemNo27>295</bItemNo27>
-		<bItemNo28>2282</bItemNo28>
-		<bItemNo29>2275</bItemNo29>
-		<bItemNo30>0</bItemNo30>
+		<bItemNo27>196</bItemNo27>
+		<bItemNo28>295</bItemNo28>
+		<bItemNo29>2282</bItemNo29>
+		<bItemNo30>2275</bItemNo30>
 		<bItemNo31>0</bItemNo31>
 		<bItemNo32>0</bItemNo32>
 		<bItemNo33>0</bItemNo33>
@@ -113,7 +113,7 @@
 	<ENEMYITEMCHOICES>
 		<uiIndex>2</uiIndex>
 		<name>Leggings</name>
-		<ubChoices>31</ubChoices>
+		<ubChoices>32</ubChoices>
 		<bItemNo1>170</bItemNo1>
 		<bItemNo2>170</bItemNo2>
 		<bItemNo3>811</bItemNo3>
@@ -143,9 +143,9 @@
 		<bItemNo27>294</bItemNo27>
 		<bItemNo28>2281</bItemNo28>
 		<bItemNo29>2276</bItemNo29>
-		<bItemNo30>2283</bItemNo30>
+		<bItemNo30>2277</bItemNo30>
 		<bItemNo31>2283</bItemNo31>
-		<bItemNo32>0</bItemNo32>
+		<bItemNo32>2283</bItemNo32>
 		<bItemNo33>0</bItemNo33>
 		<bItemNo34>0</bItemNo34>
 		<bItemNo35>0</bItemNo35>

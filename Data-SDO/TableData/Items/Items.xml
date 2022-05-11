@@ -827,7 +827,7 @@
 		<szBRName>FN P90</szBRName>
 		<szBRDesc>Chews through Kevlar like it was butter. The FN-P90 is a blowback machine pistol with truly powerful ballistic capabilities. All controls are fully ambidextrous, with a cocking handle fitted on both sides and two open sights.  Comes complete with reflex sight.</szBRDesc>
 		<usItemClass>2</usItemClass>
-		<AttachmentClass>8</AttachmentClass>			
+		<AttachmentClass>128</AttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<AvailableAttachmentPoint>56098816</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>4294967296</AvailableAttachmentPoint>		
@@ -6670,7 +6670,7 @@
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>-5</ToHitBonus>
-		<Bipod>8</Bipod>
+		<Bipod>10</Bipod>
 		<AimBonus>5</AimBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
@@ -6883,6 +6883,8 @@
 		<Metal>1</Metal>
 		<Attachment>1</Attachment>
 		<Electronic>1</Electronic>
+		<NeedsBatteries>1</NeedsBatteries>
+		<DefaultAttachment>322</DefaultAttachment>
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<MetalDetector>1</MetalDetector>
@@ -25810,7 +25812,7 @@
 		<ubWeight>35</ubWeight>
 		<ItemSize>127</ItemSize>
 		<usPrice>2000</usPrice>
-		<ubCoolness>10</ubCoolness>
+		<ubCoolness>7</ubCoolness>
 		<bReliability>1</bReliability>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
@@ -25849,7 +25851,7 @@
 		<ubWeight>48</ubWeight>
 		<ItemSize>127</ItemSize>
 		<usPrice>3500</usPrice>
-		<ubCoolness>10</ubCoolness>
+		<ubCoolness>7</ubCoolness>
 		<bReliability>1</bReliability>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
@@ -25883,7 +25885,7 @@
 		<ubWeight>65</ubWeight>
 		<ItemSize>127</ItemSize>
 		<usPrice>4000</usPrice>
-		<ubCoolness>10</ubCoolness>
+		<ubCoolness>7</ubCoolness>
 		<bReliability>1</bReliability>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
@@ -25958,16 +25960,28 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>808</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Ghillie Pants</szLongItemName>
-		<szItemDesc>Index 808</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<szItemName>Trauma pack</szItemName>
+		<szLongItemName>Trauma pack</szLongItemName>
+		<szItemDesc>An easy-to-use pre-packed sterile emergency bandage for when that wound turns into a gusher.</szItemDesc>
+		<szBRName>Trauma pack</szBRName>
+		<szBRDesc>This emergency bandage is elasticized with a non-adhesive pad sewn in. With it's built-in pressure bar it can apply pressure to any site, can be easily wrapped and secured to almost all wounds.</szBRDesc>
+		<usItemClass>4096</usItemClass>
+		<ubCursor>5</ubCursor>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>252</ubGraphicNum>
+		<ubWeight>3</ubWeight>
+		<ubPerPocket>4</ubPerPocket>
+		<ItemSize>64</ItemSize>
+<!--		<ItemSize>65</ItemSize>	-->
+<!--		<ItemSize>84</ItemSize>	-->
+		<usPrice>40</usPrice>
+		<ubCoolness>1</ubCoolness>
+		<Damageable>1</Damageable>
+		<ShowStatus>1</ShowStatus>
+		<BR_NewInventory>5</BR_NewInventory>
+		<PercentStatusDrainReduction>-400</PercentStatusDrainReduction>
+		<FirstAidKit>1</FirstAidKit>
+		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -29034,7 +29048,7 @@
 		<BR_UsedInventory>0</BR_UsedInventory>
 		<BR_ROF>10</BR_ROF>
 		<RocketLauncher>1</RocketLauncher>
-		<Bipod>8</Bipod>		
+		<Bipod>10</Bipod>		
 		<AimBonus>10</AimBonus>
 		<MinRangeForAimBonus>25</MinRangeForAimBonus>		
 		<PercentTunnelVision>30</PercentTunnelVision>		
@@ -36206,7 +36220,7 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<CamoBonus>0</CamoBonus>		
-		<DesertCamoBonus>8</DesertCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
 		<UrbanCamoBonus>0</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
@@ -48465,6 +48479,7 @@
 		<ToHitBonus>-10</ToHitBonus>		
 		<PercentReadyTimeAPReduction>-25</PercentReadyTimeAPReduction>			
 		<NeedsBatteries>1</NeedsBatteries>		
+<!--		<DefaultAttachment>322</DefaultAttachment>	-->
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
 			<PercentBase>-10</PercentBase>
@@ -58886,7 +58901,7 @@
 		<Attachment>1</Attachment>
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<PercentNoiseReduction>40</PercentNoiseReduction>
+		<PercentNoiseReduction>60</PercentNoiseReduction>
 		<HideMuzzleFlash>1</HideMuzzleFlash>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<overheatCooldownModificator>-0.2</overheatCooldownModificator>
@@ -58923,7 +58938,7 @@
 		<NotInEditor>1</NotInEditor>		
 		<Inseparable>1</Inseparable>
 		<ToHitBonus>-5</ToHitBonus>
-		<Bipod>8</Bipod>
+		<Bipod>10</Bipod>
 		<AimBonus>5</AimBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
@@ -58965,7 +58980,7 @@
 		<NotInEditor>1</NotInEditor>		
 		<Inseparable>1</Inseparable>
 		<ToHitBonus>-10</ToHitBonus>
-		<Bipod>12</Bipod>
+		<Bipod>20</Bipod>
 		<AimBonus>10</AimBonus>
 		<PercentRecoilModifier>-25</PercentRecoilModifier>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -59013,7 +59028,7 @@
 		<Inseparable>1</Inseparable>
 		<ToHitBonus>-5</ToHitBonus>
 		<ToHitBonus>-5</ToHitBonus>
-		<Bipod>8</Bipod>
+		<Bipod>10</Bipod>
 		<AimBonus>5</AimBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
@@ -59746,7 +59761,7 @@
 		<Attachment>1</Attachment>
 		<HiddenAttachment>1</HiddenAttachment>
 		<NotInEditor>1</NotInEditor>		
-		<Bipod>6</Bipod>
+		<Bipod>8</Bipod>
 		<BurstToHitBonus>4</BurstToHitBonus>
 		<AutoFireToHitBonus>4</AutoFireToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>

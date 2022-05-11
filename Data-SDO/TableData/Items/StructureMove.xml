@@ -5,7 +5,7 @@
 		<allowedtile>0</allowedtile>
 		<allowedtile>1</allowedtile>
 	</STRUCTURE>
-	<STRUCTURE><!-- sandbag -->
+	<STRUCTURE><!-- furniture -->
 		<szTileSetDisplayName>Furniture</szTileSetDisplayName>
 		<szTileSetName>BASEFRN1.sti</szTileSetName>
 		<allowedtile>0</allowedtile>
@@ -26,7 +26,7 @@
 		<allowedtile>19</allowedtile>
 		<allowedtile>20</allowedtile>
 	</STRUCTURE>	
-	<STRUCTURE><!-- sandbag -->
+<!--	<STRUCTURE>
 		<szTileSetDisplayName>Sandbags</szTileSetDisplayName>
 		<szTileSetName>sandbag.sti</szTileSetName>
 		<allowedtile>0</allowedtile>
@@ -39,7 +39,7 @@
 		<allowedtile>8</allowedtile>
 		<allowedtile>9</allowedtile>
 	</STRUCTURE>
-	<STRUCTURE><!-- snow sandbag -->
+	<STRUCTURE>
 		<szTileSetDisplayName>Sandbags</szTileSetDisplayName>
 		<szTileSetName>SNOW_BAG.sti</szTileSetName>
 		<allowedtile>0</allowedtile>
@@ -51,7 +51,7 @@
 		<allowedtile>7</allowedtile>
 		<allowedtile>8</allowedtile>
 		<allowedtile>9</allowedtile>
-	</STRUCTURE>
+	</STRUCTURE>	-->
 	<STRUCTURE><!-- winter crates -->
 		<szTileSetDisplayName>Crate</szTileSetDisplayName>
 		<szTileSetName>2CRATE.sti</szTileSetName>
@@ -182,6 +182,7 @@
 		<szTileSetDisplayName>Barrel</szTileSetDisplayName>
 		<szTileSetName>FURN_MIX.sti</szTileSetName>
 		<allowedtile>2</allowedtile>
+		<allowedtile>3</allowedtile>
 	</STRUCTURE>
 	<STRUCTURE><!--  -->
 		<szTileSetDisplayName>Debris</szTileSetDisplayName>

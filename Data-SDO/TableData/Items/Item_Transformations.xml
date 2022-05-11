@@ -5959,6 +5959,14 @@
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
+		<usItem>15</usItem>
+		<usResult1>15</usResult1>			
+		<usAPCost>64</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
 		<usItem>17</usItem>
 		<usResult1>17</usResult1>			
 		<usAPCost>64</usAPCost>
@@ -10536,5 +10544,13 @@
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Open</szMenuRowText>
 		<szTooltipText>Open the gun bag and take the contents.</szTooltipText>
-	</TRANSFORM>	
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1022</usItem>
+		<usResult1>808</usResult1>
+		<usAPCost>64</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Make bandage</szMenuRowText>
+		<szTooltipText>Use rag to make improvised trauma pack.</szTooltipText>
+	</TRANSFORM>
 </TRANSFORMATIONS_LIST>

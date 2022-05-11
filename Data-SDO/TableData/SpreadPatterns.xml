@@ -137,10 +137,10 @@ Doing so makes everything a lot easier to read.
 		<NAME>FlamerSpread</NAME>
 		<DESC>Flamethrower more spread out.  Uses static angles, unchanged from original game.</DESC>
 		<p><x> 0.0000</x><y> 0.0000</y></p>
-		<p><x>-0.1200</x><y> 0.0000</y></p>
-		<p><x>+0.1200</x><y> 0.0000</y></p>
-		<p><x> 0.0000</x><y>-0.1200</y></p>
-		<p><x> 0.0000</x><y>+0.1200</y></p>
+		<p><x>-0.0300</x><y> 0.0000</y></p>
+		<p><x>+0.0300</x><y> 0.0000</y></p>
+		<p><x> 0.0000</x><y>-0.0300</y></p>
+		<p><x> 0.0000</x><y>+0.0300</y></p>
 		<p><x>-0.0080</x><y>-0.0080</y></p>
 		<p><x>-0.0080</x><y>+0.0080</y></p>
 		<p><x>+0.0080</x><y>-0.0080</y></p>

@@ -197,12 +197,13 @@ uiFlags must be of
     <uiIndex>0</uiIndex>			
     <szName>Tony</szName>
     <dBuyModifier>0.75</dBuyModifier>
-    <dSellModifier>1.25</dSellModifier>
+    <dSellModifier>1.5</dSellModifier>
     <ubShopKeeperID>91</ubShopKeeperID>
     <ubTypeOfArmsDealer>0</ubTypeOfArmsDealer>
     <iInitialCash>15000</iInitialCash>
-    <uiFlags>1342177280</uiFlags>
-    <dailyIncrement>3000</dailyIncrement>
+    <uiFlags>1342177280</uiFlags>		<!-- sells used items -->
+    <uiFlags>268435456</uiFlags>		<!-- gives change -->
+    <dailyIncrement>5000</dailyIncrement>
     <dailyMaximum>15000</dailyMaximum>
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
@@ -302,7 +303,7 @@ uiFlags must be of
     <uiIndex>5</uiIndex>
     <szName>Devin</szName>
     <dBuyModifier>0.75</dBuyModifier>
-    <dSellModifier>1.25</dSellModifier>
+    <dSellModifier>2.0</dSellModifier>
     <ubShopKeeperID>61</ubShopKeeperID>
     <ubTypeOfArmsDealer>1</ubTypeOfArmsDealer>
     <iInitialCash>5000</iInitialCash>

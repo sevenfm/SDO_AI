@@ -2901,11 +2901,13 @@
 		<mIndex>179</mIndex>
 		<mName>Skitz</mName>
 		<GEARKIT>
-			<mGearKitName />
+			<mGearKitName>Набор 1</mGearKitName>
 		</GEARKIT>
 		<GEARKIT>
+			<mGearKitName>Пироманьяк</mGearKitName>
 		</GEARKIT>
 		<GEARKIT>
+			<mGearKitName>Набор 3</mGearKitName>
 		</GEARKIT>
 		<GEARKIT>
 			<mGearKitName>Бюджетный</mGearKitName>

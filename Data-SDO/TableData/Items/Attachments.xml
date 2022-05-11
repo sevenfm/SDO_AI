@@ -267,6 +267,11 @@
 	</ATTACHMENT>
 	<ATTACHMENT>
 		<attachmentIndex>322</attachmentIndex>
+		<itemIndex>215</itemIndex>
+		<APCost>40</APCost>
+	</ATTACHMENT>
+	<ATTACHMENT>
+		<attachmentIndex>322</attachmentIndex>
 		<itemIndex>246</itemIndex>
 		<APCost>40</APCost>
 	</ATTACHMENT>	
