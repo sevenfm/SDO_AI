@@ -6951,44 +6951,44 @@
 	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>869</uiIndex>
-    <szItemName>Жилет ПО Д</szItemName>
-    <szLongItemName>Жилет для полевых операций Дайнима</szLongItemName>
-    <szItemDesc>Похоже, этот жилет был адаптирован для условий длительных полевых операций и заданий.</szItemDesc>
-    <szBRName>Жилет ПО Д</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>869</uiIndex>
+	<szItemName>Tan Shirt</szItemName>
+	<szLongItemName>Tan Shirt</szLongItemName>
+	<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+	<szBRName>Tan Shirt</szBRName>
+	<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>870</uiIndex>
-    <szItemName>Брюки ПО К</szItemName>
-    <szLongItemName>Брюки для полевых операций Кевлар</szLongItemName>
-    <szItemDesc>Для людей, которые проводят слишком много времени на полевых заданиях. Эти улучшенные брюки наверняка лучший друг для таких людей.</szItemDesc>
-    <szBRName>Брюки ПО К</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>870</uiIndex>
+	<szItemName>Sand Shirt</szItemName>
+	<szLongItemName>Sand Shirt</szLongItemName>
+	<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+	<szBRName>Sand Shirt</szBRName>
+	<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>871</uiIndex>
-    <szItemName>Брюки ПО Т</szItemName>
-    <szLongItemName>Брюки для полевых операций Тварон</szLongItemName>
-    <szItemDesc>Для людей, которые проводят слишком много времени на полевых заданиях. Эти улучшенные брюки наверняка лучший друг для таких людей.</szItemDesc>
-    <szBRName>Брюки ПО Т</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>871</uiIndex>
+	<szItemName>Grey-Blue Shirt</szItemName>
+	<szLongItemName>Grey-Blue Shirt</szLongItemName>
+	<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+	<szBRName>Grey-Blue Shirt</szBRName>
+	<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>872</uiIndex>
-    <szItemName>Брюки ПО С</szItemName>
-    <szLongItemName>Брюки для полевых операций Спектра</szLongItemName>
-    <szItemDesc>Для людей, которые проводят слишком много времени на полевых заданиях. Эти улучшенные брюки наверняка лучший друг для таких людей.</szItemDesc>
-    <szBRName>Брюки ПО С</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>872</uiIndex>
+	<szItemName>Camo Sand</szItemName>
+	<szLongItemName>Camo Sand</szLongItemName>
+	<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+	<szBRName>Camo Sand</szBRName>
+	<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>873</uiIndex>
-    <szItemName>Брюки ПО Д</szItemName>
-    <szLongItemName>Брюки для полевых операций Дайнима</szLongItemName>
-    <szItemDesc>Для людей, которые проводят слишком много времени на полевых заданиях. Эти улучшенные брюки наверняка лучший друг для таких людей.</szItemDesc>
-    <szBRName>Брюки ПО Д</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>873</uiIndex>
+	<szItemName>Camo Green2</szItemName>
+	<szLongItemName>Camo Green2</szLongItemName>
+	<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+	<szBRName>Camo Green2</szBRName>
+	<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>874</uiIndex>
@@ -8799,100 +8799,100 @@
     <szBRDesc>Если возникла необходимость нести в бой разнообразное снаряжение, этот штурмовой рюкзак - как раз то, что вам нужно.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1100</uiIndex>
-    <szItemName>Шлем СО-18</szItemName>
-    <szLongItemName>Шлем для стэлс отряда, С-18</szLongItemName>
-    <szItemDesc>Этот шлем прекрасно защитит голову агента от мелкокалиберных пуль, при этом обеспечивая максимальную незаметность. Только для по настоящему бесшумных спецагентов. Для повышения класса брони обработан составом-18.</szItemDesc>
-    <szBRName>Шлем СО-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1100</uiIndex>
+	<szItemName>Camo Brown2</szItemName>
+	<szLongItemName>Camo Brown2</szLongItemName>
+	<szItemDesc>A totally unremarkable black T-shirt.</szItemDesc>
+	<szBRName>Camo Brown2</szBRName>
+	<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1101</uiIndex>
-    <szItemName>Куртка СО-18</szItemName>
-    <szLongItemName>Куртка для стэлс отряда, С-18</szLongItemName>
-    <szItemDesc>В этой куртке агент будет малозаметен большую часть времени, но уязвим для крупнокалиберного оружия. Для повышения класса брони обработана составом-18.</szItemDesc>
-    <szBRName>Куртка СО-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1101</uiIndex>
+	<szItemName>Camo Black-Blue</szItemName>
+	<szLongItemName>Camo Black-Blue</szLongItemName>
+	<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+	<szBRName>Camo Black-Blue</szBRName>
+	<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1102</uiIndex>
-    <szItemName>Штаны СО-18</szItemName>
-    <szLongItemName>Штаны для стэлс отряда, С-18</szLongItemName>
-    <szItemDesc>Не нужно тратить годы на изучение ниндзюцу! Любой агент одевший эти штаны мгновенно станет ниндзя. Для повышения класса брони обработаны составом-18.</szItemDesc>
-    <szBRName>Штаны СО-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1102</uiIndex>
+	<szItemName>Camo Tropic</szItemName>
+	<szLongItemName>Camo Tropic</szLongItemName>
+	<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+	<szBRName>Camo Tropic</szBRName>
+	<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1103</uiIndex>
-    <szItemName>Жилет Р К-18</szItemName>
-    <szLongItemName>Жилет разведчика Кевлар, С-18</szLongItemName>
-    <szItemDesc>Этот камуфлированный кевларовый жилет лучший выбор для любых разведывательных операций. Для повышения класса брони обработан составом-18.</szItemDesc>
-    <szBRName>Жилет Р К-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1103</uiIndex>
+	<szItemName>Camo Green-Brown</szItemName>
+	<szLongItemName>Camo Green-Brown</szLongItemName>
+	<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+	<szBRName>Camo Green-Brown</szBRName>
+	<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1104</uiIndex>
-    <szItemName>Жилет Р О-18</szItemName>
-    <szLongItemName>Жилет разведчика Гардиан, С-18</szLongItemName>
-    <szItemDesc>Этот камуфлированный бронежилет Гардиан лучший выбор для любых разведывательных операций. Для повышения класса брони обработана составом-18.</szItemDesc>
-    <szBRName>Жилет Р О-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1104</uiIndex>
+	<szItemName>Camo Fall2</szItemName>
+	<szLongItemName>Camo Fall2</szLongItemName>
+	<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+	<szBRName>Camo Fall2</szBRName>
+	<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1105</uiIndex>
-    <szItemName>Жилет Р Т-18</szItemName>
-    <szLongItemName>Жилет разведчика Тварон, С-18</szLongItemName>
-    <szItemDesc>Этот камуфлированный жилет из волокон Тварона лучший выбор для любых разведывательных операций. Для повышения класса брони обработан составом-18.</szItemDesc>
-    <szBRName>Жилет Р Т-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1105</uiIndex>
+	<szItemName>Camo Gray-Green</szItemName>
+	<szLongItemName>Camo Gray-Green</szLongItemName>
+	<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+	<szBRName>Camo Gray-Green</szBRName>
+	<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1106</uiIndex>
-    <szItemName>Брюки Р К-18</szItemName>
-    <szLongItemName>Брюки разведчика Кевлар, С-18</szLongItemName>
-    <szItemDesc>Удобные камуфлированные кевларовые брюки созданы в основном для разведывательных операций. Для повышения класса брони обработаны составом-18.</szItemDesc>
-    <szBRName>Брюки Р К-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1106</uiIndex>
+	<szItemName>Camo New</szItemName>
+	<szLongItemName>Camo New</szLongItemName>
+	<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+	<szBRName>Camo New</szBRName>
+	<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1107</uiIndex>
-    <szItemName>Брюки Р Т-18</szItemName>
-    <szLongItemName>Брюки разведчика Тварон, С-18</szLongItemName>
-    <szItemDesc>Удобные камуфлированные брюки из волокна Тварон созданы в основном для разведывательных операций. Для повышения класса брони обработаны составом-18.</szItemDesc>
-    <szBRName>Брюки Р Т-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1107</uiIndex>
+	<szItemName>Camo Brown-Green</szItemName>
+	<szLongItemName>Camo Brown-Green</szLongItemName>
+	<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+	<szBRName>Camo Brown-Green</szBRName>
+	<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1108</uiIndex>
-    <szItemName>Меджилет К-18</szItemName>
-    <szLongItemName>Медицинский жилет Кевлар, С-18</szLongItemName>
-    <szItemDesc>Такие бронежилеты обычно используют медики в полевых условиях. На жилете есть дополнительные карманы для медицинских инструментов и медикаментов. Для повышения класса брони обработан составом-18.</szItemDesc>
-    <szBRName>Меджилет К-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1108</uiIndex>
+	<szItemName>Camo NATO</szItemName>
+	<szLongItemName>Camo NATO</szLongItemName>
+	<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+	<szBRName>Camo NATO</szBRName>
+	<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1109</uiIndex>
-    <szItemName>Меджилет О-18</szItemName>
-    <szLongItemName>Медицинский жилет Гардиан, С-18</szLongItemName>
-    <szItemDesc>Такие бронежилеты обычно используют медики в полевых условиях. На жилете есть дополнительные карманы для медицинских инструментов и медикаментов. Для повышения класса брони обработан составом-18.</szItemDesc>
-    <szBRName>Меджилет О-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1109</uiIndex>
+	<szItemName>Camo NATO2</szItemName>
+	<szLongItemName>Camo NATO2</szLongItemName>
+	<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+	<szBRName>Camo NATO2</szBRName>
+	<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1110</uiIndex>
-    <szItemName>Меджилет Т-18</szItemName>
-    <szLongItemName>Медицинский жилет Тварон, С-18</szLongItemName>
-    <szItemDesc>Такие бронежилеты обычно используют медики в полевых условиях. На жилете есть дополнительные карманы для медицинских инструментов и медикаментов. Для повышения класса брони обработан составом-18.</szItemDesc>
-    <szBRName>Меджилет Т-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1110</uiIndex>
+	<szItemName>Camo NATO3</szItemName>
+	<szLongItemName>Camo NATO3</szLongItemName>
+	<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+	<szBRName>Camo NATO3</szBRName>
+	<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1111</uiIndex>
-    <szItemName>Меджилет С-18</szItemName>
-    <szLongItemName>Медицинский жилет Спектра, С-18</szLongItemName>
-    <szItemDesc>Такие бронежилеты обычно используют медики в полевых условиях. На жилете есть дополнительные карманы для медицинских инструментов и медикаментов. Для повышения класса брони обработан составом-18.</szItemDesc>
-    <szBRName>Меджилет С-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1111</uiIndex>
+	<szItemName>Camo Winter</szItemName>
+	<szLongItemName>Camo Winter</szLongItemName>
+	<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+	<szBRName>Camo Winter</szBRName>
+	<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1112</uiIndex>

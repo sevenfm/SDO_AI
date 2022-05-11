@@ -27006,7 +27006,7 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>840</uiIndex>
-		<szItemName>Red</szItemName>
+		<szItemName>Red pants</szItemName>
 		<szLongItemName>Red pants</szLongItemName>
 		<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
 		<szBRName>Red pants</szBRName>
@@ -27019,11 +27019,10 @@
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>13</ItemSize>
 		<usPrice>90</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>19</clothestype>
 		<STAND_MODIFIERS />
@@ -27032,7 +27031,7 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>841</uiIndex>
-		<szItemName>Grey</szItemName>
+		<szItemName>Grey pants</szItemName>
 		<szLongItemName>Grey pants</szLongItemName>
 		<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
 		<szBRName>Grey pants</szBRName>
@@ -27045,11 +27044,10 @@
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>13</ItemSize>
 		<usPrice>90</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>20</clothestype>
 		<STAND_MODIFIERS />
@@ -27058,7 +27056,7 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>842</uiIndex>
-		<szItemName>Brown</szItemName>
+		<szItemName>Brown pants</szItemName>
 		<szLongItemName>Brown pants</szLongItemName>
 		<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
 		<szBRName>Brown pants</szBRName>
@@ -27071,11 +27069,10 @@
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>13</ItemSize>
 		<usPrice>90</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>21</clothestype>
 		<STAND_MODIFIERS />
@@ -27084,7 +27081,7 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>843</uiIndex>
-		<szItemName>Yellow</szItemName>
+		<szItemName>Yellow pants</szItemName>
 		<szLongItemName>Yellow pants</szLongItemName>
 		<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
 		<szBRName>Yellow pants</szBRName>
@@ -27097,11 +27094,10 @@
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>13</ItemSize>
 		<usPrice>90</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>22</clothestype>
 		<STAND_MODIFIERS />
@@ -27110,7 +27106,7 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>844</uiIndex>
-		<szItemName>Beige</szItemName>
+		<szItemName>Beige pants</szItemName>
 		<szLongItemName>Beige pants</szLongItemName>
 		<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
 		<szBRName>Beige pants</szBRName>
@@ -27123,11 +27119,10 @@
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>13</ItemSize>
 		<usPrice>90</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>23</clothestype>
 		<STAND_MODIFIERS />
@@ -27136,7 +27131,7 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>845</uiIndex>
-		<szItemName>Sand</szItemName>
+		<szItemName>Sand pants</szItemName>
 		<szLongItemName>Sand pants</szLongItemName>
 		<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
 		<szBRName>Sand pants</szBRName>
@@ -27149,11 +27144,10 @@
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>13</ItemSize>
 		<usPrice>90</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>24</clothestype>
 		<STAND_MODIFIERS />
@@ -27162,7 +27156,7 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>846</uiIndex>
-		<szItemName>Purple</szItemName>
+		<szItemName>Purple pants</szItemName>
 		<szLongItemName>Purple pants</szLongItemName>
 		<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
 		<szBRName>Purple pants</szBRName>
@@ -27175,11 +27169,10 @@
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>13</ItemSize>
 		<usPrice>90</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>25</clothestype>
 		<STAND_MODIFIERS />
@@ -27188,7 +27181,7 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>847</uiIndex>
-		<szItemName>Grey Blue</szItemName>
+		<szItemName>Grey-Blue pants</szItemName>
 		<szLongItemName>Grey Blue pants</szLongItemName>
 		<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
 		<szBRName>Grey Blue pants</szBRName>
@@ -27201,11 +27194,10 @@
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>13</ItemSize>
 		<usPrice>90</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>26</clothestype>
 		<STAND_MODIFIERS />
@@ -27214,7 +27206,7 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>848</uiIndex>
-		<szItemName>Black Blue</szItemName>
+		<szItemName>Black-Blue pants</szItemName>
 		<szLongItemName>Black Blue pants</szLongItemName>
 		<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
 		<szBRName>Black Blue pants</szBRName>
@@ -27227,11 +27219,10 @@
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>13</ItemSize>
 		<usPrice>90</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>27</clothestype>
 		<STAND_MODIFIERS />
@@ -27257,7 +27248,6 @@
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>0</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>28</clothestype>
 		<STAND_MODIFIERS />
@@ -27283,7 +27273,6 @@
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>0</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>29</clothestype>
 		<STAND_MODIFIERS />
@@ -27309,7 +27298,6 @@
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>0</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>30</clothestype>
 		<STAND_MODIFIERS />
@@ -27335,7 +27323,6 @@
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>0</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>31</clothestype>
 		<STAND_MODIFIERS />
@@ -27361,7 +27348,6 @@
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>0</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>32</clothestype>
 		<STAND_MODIFIERS />
@@ -27387,7 +27373,6 @@
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>0</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>33</clothestype>
 		<STAND_MODIFIERS />
@@ -27413,7 +27398,6 @@
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>0</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>34</clothestype>
 		<STAND_MODIFIERS />
@@ -27439,7 +27423,6 @@
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>0</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>35</clothestype>
 		<STAND_MODIFIERS />
@@ -27465,7 +27448,6 @@
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>0</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>36</clothestype>
 		<STAND_MODIFIERS />
@@ -27491,7 +27473,6 @@
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>0</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>37</clothestype>
 		<STAND_MODIFIERS />
@@ -27517,7 +27498,6 @@
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>0</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>38</clothestype>
 		<STAND_MODIFIERS />
@@ -27543,7 +27523,6 @@
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>0</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>39</clothestype>
 		<STAND_MODIFIERS />
@@ -27569,7 +27548,6 @@
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>0</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>40</clothestype>
 		<STAND_MODIFIERS />
@@ -27595,7 +27573,6 @@
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>0</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>41</clothestype>
 		<STAND_MODIFIERS />
@@ -27621,7 +27598,6 @@
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>0</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>42</clothestype>
 		<STAND_MODIFIERS />
@@ -27647,7 +27623,6 @@
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>0</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>43</clothestype>
 		<STAND_MODIFIERS />
@@ -27673,7 +27648,6 @@
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>0</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>44</clothestype>
 		<STAND_MODIFIERS />
@@ -27699,7 +27673,6 @@
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>0</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>45</clothestype>
 		<STAND_MODIFIERS />
@@ -27725,7 +27698,6 @@
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>0</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>46</clothestype>
 		<STAND_MODIFIERS />
@@ -27751,7 +27723,6 @@
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>0</BR_NewInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<clothestype>47</clothestype>
 		<STAND_MODIFIERS />
@@ -27760,80 +27731,120 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>869</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>FO Dyneema Vest</szLongItemName>
-		<szItemDesc>Index 869</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Tan Shirt</szItemName>
+		<szLongItemName>Tan Shirt</szLongItemName>
+		<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+		<szBRName>Tan Shirt</szBRName>
+		<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
+		<usItemClass>8192</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ubGraphicType>2</ubGraphicType>
+		<ubGraphicNum>137</ubGraphicNum>
+		<ubWeight>3</ubWeight>
+		<ubPerPocket>8</ubPerPocket>
+		<ItemSize>71</ItemSize>
+		<usPrice>20</usPrice>
+		<ubCoolness>1</ubCoolness>
+		<Damageable>1</Damageable>
+		<WaterDamages>0</WaterDamages>
+		<ShowStatus>1</ShowStatus>
+		<clothestype>48</clothestype>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>870</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>FO Kevlar Leggings</szLongItemName>
-		<szItemDesc>Index 870</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Sand Shirt</szItemName>
+		<szLongItemName>Sand Shirt</szLongItemName>
+		<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+		<szBRName>Sand Shirt</szBRName>
+		<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
+		<usItemClass>8192</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ubGraphicType>2</ubGraphicType>
+		<ubGraphicNum>137</ubGraphicNum>
+		<ubWeight>3</ubWeight>
+		<ubPerPocket>8</ubPerPocket>
+		<ItemSize>71</ItemSize>
+		<usPrice>20</usPrice>
+		<ubCoolness>1</ubCoolness>
+		<Damageable>1</Damageable>
+		<WaterDamages>0</WaterDamages>
+		<ShowStatus>1</ShowStatus>
+		<clothestype>49</clothestype>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>871</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>FO Twaron Leggings</szLongItemName>
-		<szItemDesc>Index 871</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Grey-Blue Shirt</szItemName>
+		<szLongItemName>Grey-Blue Shirt</szLongItemName>
+		<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+		<szBRName>Grey-Blue Shirt</szBRName>
+		<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
+		<usItemClass>8192</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ubGraphicType>2</ubGraphicType>
+		<ubGraphicNum>137</ubGraphicNum>
+		<ubWeight>3</ubWeight>
+		<ubPerPocket>8</ubPerPocket>
+		<ItemSize>71</ItemSize>
+		<usPrice>20</usPrice>
+		<ubCoolness>1</ubCoolness>
+		<Damageable>1</Damageable>
+		<WaterDamages>0</WaterDamages>
+		<ShowStatus>1</ShowStatus>
+		<clothestype>50</clothestype>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>872</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>FO Spectra Leggings</szLongItemName>
-		<szItemDesc>Index 872</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Camo Sand</szItemName>
+		<szLongItemName>Camo Sand</szLongItemName>
+		<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+		<szBRName>Camo Sand</szBRName>
+		<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
+		<usItemClass>8192</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ubGraphicType>2</ubGraphicType>
+		<ubGraphicNum>137</ubGraphicNum>
+		<ubWeight>3</ubWeight>
+		<ubPerPocket>8</ubPerPocket>
+		<ItemSize>71</ItemSize>
+		<usPrice>20</usPrice>
+		<ubCoolness>0</ubCoolness>
+		<Damageable>1</Damageable>
+		<WaterDamages>0</WaterDamages>
+		<ShowStatus>1</ShowStatus>
+		<clothestype>51</clothestype>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>873</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>FO Dyneema Leggings</szLongItemName>
-		<szItemDesc>Index 873</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Camo Green2</szItemName>
+		<szLongItemName>Camo Green2</szLongItemName>
+		<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+		<szBRName>Camo Green2</szBRName>
+		<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
+		<usItemClass>8192</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ubGraphicType>2</ubGraphicType>
+		<ubGraphicNum>137</ubGraphicNum>
+		<ubWeight>3</ubWeight>
+		<ubPerPocket>8</ubPerPocket>
+		<ItemSize>71</ItemSize>
+		<usPrice>20</usPrice>
+		<ubCoolness>0</ubCoolness>
+		<Damageable>1</Damageable>
+		<WaterDamages>0</WaterDamages>
+		<ShowStatus>1</ShowStatus>
+		<clothestype>52</clothestype>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -35202,193 +35213,288 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1100</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>SO-18 Helmet</szLongItemName>
-		<szItemDesc>Index 1100</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Camo Brown2</szItemName>
+		<szLongItemName>Camo Brown2</szLongItemName>
+		<szItemDesc>A totally unremarkable black T-shirt.</szItemDesc>
+		<szBRName>Camo Brown2</szBRName>
+		<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
+		<usItemClass>8192</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ubGraphicType>2</ubGraphicType>
+		<ubGraphicNum>137</ubGraphicNum>
+		<ubWeight>3</ubWeight>
+		<ubPerPocket>8</ubPerPocket>
+		<ItemSize>71</ItemSize>
+		<usPrice>20</usPrice>
+		<ubCoolness>0</ubCoolness>
+		<Damageable>1</Damageable>
+		<WaterDamages>0</WaterDamages>
+		<ShowStatus>1</ShowStatus>
+		<clothestype>53</clothestype>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1101</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>SO-18 Vest</szLongItemName>
-		<szItemDesc>Index 1101</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Camo Black-Blue</szItemName>
+		<szLongItemName>Camo Black-Blue</szLongItemName>
+		<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+		<szBRName>Camo Black-Blue</szBRName>
+		<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
+		<usItemClass>8192</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ubGraphicType>2</ubGraphicType>
+		<ubGraphicNum>137</ubGraphicNum>
+		<ubWeight>3</ubWeight>
+		<ubPerPocket>8</ubPerPocket>
+		<ItemSize>71</ItemSize>
+		<usPrice>20</usPrice>
+		<ubCoolness>0</ubCoolness>
+		<Damageable>1</Damageable>
+		<WaterDamages>0</WaterDamages>
+		<ShowStatus>1</ShowStatus>
+		<clothestype>54</clothestype>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1102</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>SO-18 Leggings</szLongItemName>
-		<szItemDesc>Index 1102</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Camo Tropic</szItemName>
+		<szLongItemName>Camo Tropic</szLongItemName>
+		<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+		<szBRName>Camo Tropic</szBRName>
+		<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
+		<usItemClass>8192</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ubGraphicType>2</ubGraphicType>
+		<ubGraphicNum>137</ubGraphicNum>
+		<ubWeight>3</ubWeight>
+		<ubPerPocket>8</ubPerPocket>
+		<ItemSize>71</ItemSize>
+		<usPrice>20</usPrice>
+		<ubCoolness>0</ubCoolness>
+		<Damageable>1</Damageable>
+		<WaterDamages>0</WaterDamages>
+		<ShowStatus>1</ShowStatus>
+		<clothestype>55</clothestype>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1103</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Recon Kevlar Vest</szLongItemName>
-		<szItemDesc>Index 1103</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Camo Green-Brown</szItemName>
+		<szLongItemName>Camo Green-Brown</szLongItemName>
+		<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+		<szBRName>Camo Green-Brown</szBRName>
+		<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
+		<usItemClass>8192</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ubGraphicType>2</ubGraphicType>
+		<ubGraphicNum>137</ubGraphicNum>
+		<ubWeight>3</ubWeight>
+		<ubPerPocket>8</ubPerPocket>
+		<ItemSize>71</ItemSize>
+		<usPrice>20</usPrice>
+		<ubCoolness>0</ubCoolness>
+		<Damageable>1</Damageable>
+		<WaterDamages>0</WaterDamages>
+		<ShowStatus>1</ShowStatus>
+		<clothestype>56</clothestype>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1104</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Recon Guardian Vest</szLongItemName>
-		<szItemDesc>Index 1104</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Camo Fall2</szItemName>
+		<szLongItemName>Camo Fall2</szLongItemName>
+		<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+		<szBRName>Camo Fall2</szBRName>
+		<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
+		<usItemClass>8192</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ubGraphicType>2</ubGraphicType>
+		<ubGraphicNum>137</ubGraphicNum>
+		<ubWeight>3</ubWeight>
+		<ubPerPocket>8</ubPerPocket>
+		<ItemSize>71</ItemSize>
+		<usPrice>20</usPrice>
+		<ubCoolness>0</ubCoolness>
+		<Damageable>1</Damageable>
+		<WaterDamages>0</WaterDamages>
+		<ShowStatus>1</ShowStatus>
+		<clothestype>57</clothestype>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1105</uiIndex>
-		<szLongItemName>Treated Recon Twaron Vest</szLongItemName>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Recon Twaron Vest</szLongItemName>
-		<szItemDesc>Index 1105</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Camo Gray-Green</szItemName>
+		<szLongItemName>Camo Gray-Green</szLongItemName>
+		<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+		<szBRName>Camo Gray-Green</szBRName>
+		<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
+		<usItemClass>8192</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ubGraphicType>2</ubGraphicType>
+		<ubGraphicNum>137</ubGraphicNum>
+		<ubWeight>3</ubWeight>
+		<ubPerPocket>8</ubPerPocket>
+		<ItemSize>71</ItemSize>
+		<usPrice>20</usPrice>
+		<ubCoolness>0</ubCoolness>
+		<Damageable>1</Damageable>
+		<WaterDamages>0</WaterDamages>
+		<ShowStatus>1</ShowStatus>
+		<clothestype>58</clothestype>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1106</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Recon Kevlar Leggings</szLongItemName>
-		<szItemDesc>Index 1106</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Camo New</szItemName>
+		<szLongItemName>Camo New</szLongItemName>
+		<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+		<szBRName>Camo New</szBRName>
+		<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
+		<usItemClass>8192</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ubGraphicType>2</ubGraphicType>
+		<ubGraphicNum>137</ubGraphicNum>
+		<ubWeight>3</ubWeight>
+		<ubPerPocket>8</ubPerPocket>
+		<ItemSize>71</ItemSize>
+		<usPrice>20</usPrice>
+		<ubCoolness>0</ubCoolness>
+		<Damageable>1</Damageable>
+		<WaterDamages>0</WaterDamages>
+		<ShowStatus>1</ShowStatus>
+		<clothestype>59</clothestype>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1107</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Recon Twaron Leggings</szLongItemName>
-		<szItemDesc>Index 1107</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Camo Brown-Green</szItemName>
+		<szLongItemName>Camo Brown-Green</szLongItemName>
+		<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+		<szBRName>Camo Brown-Green</szBRName>
+		<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
+		<usItemClass>8192</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ubGraphicType>2</ubGraphicType>
+		<ubGraphicNum>137</ubGraphicNum>
+		<ubWeight>3</ubWeight>
+		<ubPerPocket>8</ubPerPocket>
+		<ItemSize>71</ItemSize>
+		<usPrice>20</usPrice>
+		<ubCoolness>0</ubCoolness>
+		<Damageable>1</Damageable>
+		<WaterDamages>0</WaterDamages>
+		<ShowStatus>1</ShowStatus>
+		<clothestype>60</clothestype>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1108</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Medic Kevlar Vest</szLongItemName>
-		<szItemDesc>Index 1108</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Camo NATO</szItemName>
+		<szLongItemName>Camo NATO</szLongItemName>
+		<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+		<szBRName>Camo NATO</szBRName>
+		<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
+		<usItemClass>8192</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ubGraphicType>2</ubGraphicType>
+		<ubGraphicNum>137</ubGraphicNum>
+		<ubWeight>3</ubWeight>
+		<ubPerPocket>8</ubPerPocket>
+		<ItemSize>71</ItemSize>
+		<usPrice>20</usPrice>
+		<ubCoolness>0</ubCoolness>
+		<Damageable>1</Damageable>
+		<WaterDamages>0</WaterDamages>
+		<ShowStatus>1</ShowStatus>
+		<clothestype>61</clothestype>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1109</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Medic Guardian Vest</szLongItemName>
-		<szItemDesc>Index 1109</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Camo NATO2</szItemName>
+		<szLongItemName>Camo NATO2</szLongItemName>
+		<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+		<szBRName>Camo NATO2</szBRName>
+		<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
+		<usItemClass>8192</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ubGraphicType>2</ubGraphicType>
+		<ubGraphicNum>137</ubGraphicNum>
+		<ubWeight>3</ubWeight>
+		<ubPerPocket>8</ubPerPocket>
+		<ItemSize>71</ItemSize>
+		<usPrice>20</usPrice>
+		<ubCoolness>0</ubCoolness>
+		<Damageable>1</Damageable>
+		<WaterDamages>0</WaterDamages>
+		<ShowStatus>1</ShowStatus>
+		<clothestype>62</clothestype>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1110</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Medic Twaron Vest</szLongItemName>
-		<szItemDesc>Index 1110</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Camo NATO3</szItemName>
+		<szLongItemName>Camo NATO3</szLongItemName>
+		<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+		<szBRName>Camo NATO3</szBRName>
+		<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
+		<usItemClass>8192</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ubGraphicType>2</ubGraphicType>
+		<ubGraphicNum>137</ubGraphicNum>
+		<ubWeight>3</ubWeight>
+		<ubPerPocket>8</ubPerPocket>
+		<ItemSize>71</ItemSize>
+		<usPrice>20</usPrice>
+		<ubCoolness>0</ubCoolness>
+		<Damageable>1</Damageable>
+		<WaterDamages>0</WaterDamages>
+		<ShowStatus>1</ShowStatus>
+		<clothestype>63</clothestype>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1111</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Medic Spectra Vest</szLongItemName>
-		<szItemDesc>Index 1111</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Camo Winter</szItemName>
+		<szLongItemName>Camo Winter</szLongItemName>
+		<szItemDesc>A totally unremarkable T-shirt.</szItemDesc>
+		<szBRName>Camo Winter</szBRName>
+		<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
+		<usItemClass>8192</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ubGraphicType>2</ubGraphicType>
+		<ubGraphicNum>137</ubGraphicNum>
+		<ubWeight>3</ubWeight>
+		<ubPerPocket>8</ubPerPocket>
+		<ItemSize>71</ItemSize>
+		<usPrice>20</usPrice>
+		<ubCoolness>0</ubCoolness>
+		<Damageable>1</Damageable>
+		<WaterDamages>0</WaterDamages>
+		<ShowStatus>1</ShowStatus>
+		<clothestype>64</clothestype>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -48155,7 +48261,7 @@
 		<uiIndex>1612</uiIndex>
 		<szItemName>White Shirt</szItemName>
 		<szLongItemName>White Shirt</szLongItemName>
-		<szItemDesc>A totally unremarkable yellow T-shirt.</szItemDesc>
+		<szItemDesc>A totally unremarkable white T-shirt.</szItemDesc>
 		<szBRName>White Shirt</szBRName>
 		<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
 		<usItemClass>8192</usItemClass>

@@ -32,6 +32,10 @@
 		BLUEVEST
 		YELLOWVEST
 		WHITEVEST
+		BLACKSHIRT
+		GYELLOWSHIRT
+		PURPLESHIRT
+
 		TANWEST
 		SandWest
 		GreyBlueWest
@@ -379,7 +383,106 @@
 		<szName>camoPantsWinter</szName>
 		<Pants>camoPantsWinter</Pants>
 	</CLOTHES>
-
-<!--
--->
+	
+	<CLOTHES>
+		<uiIndex>48</uiIndex>
+		<szName>TANWEST</szName>
+		<Vest>TANWEST</Vest>
+	</CLOTHES>
+	
+	<CLOTHES>
+		<uiIndex>49</uiIndex>
+		<szName>SandWest</szName>
+		<Vest>SandWest</Vest>
+	</CLOTHES>
+	
+	<CLOTHES>
+		<uiIndex>50</uiIndex>
+		<szName>GreyBlueWest</szName>
+		<Vest>GreyBlueWest</Vest>
+	</CLOTHES>
+	
+	<CLOTHES>
+		<uiIndex>51</uiIndex>
+		<szName>CamoWestSand</szName>
+		<Vest>CamoWestSand</Vest>
+	</CLOTHES>
+	
+	<CLOTHES>
+		<uiIndex>52</uiIndex>
+		<szName>CamoWestGreen2</szName>
+		<Vest>CamoWestGreen2</Vest>
+	</CLOTHES>
+	
+	<CLOTHES>
+		<uiIndex>53</uiIndex>
+		<szName>CamoWestBrown2</szName>
+		<Vest>CamoWestBrown2</Vest>
+	</CLOTHES>
+	
+	<CLOTHES>
+		<uiIndex>54</uiIndex>
+		<szName>CamoWestBlakBlue</szName>
+		<Vest>CamoWestBlakBlue</Vest>
+	</CLOTHES>
+	
+	<CLOTHES>
+		<uiIndex>55</uiIndex>
+		<szName>CamoWestTropic</szName>
+		<Vest>CamoWestTropic</Vest>
+	</CLOTHES>
+	
+	<CLOTHES>
+		<uiIndex>56</uiIndex>
+		<szName>CamoWestGreenBrown</szName>
+		<Vest>CamoWestGreenBrown</Vest>
+	</CLOTHES>
+	
+	<CLOTHES>
+		<uiIndex>57</uiIndex>
+		<szName>CamoWestFall2</szName>
+		<Vest>CamoWestFall2</Vest>
+	</CLOTHES>
+	
+	<CLOTHES>
+		<uiIndex>58</uiIndex>
+		<szName>CamoWestGrayGreen</szName>
+		<Vest>CamoWestGrayGreen</Vest>
+	</CLOTHES>
+	
+	<CLOTHES>
+		<uiIndex>59</uiIndex>
+		<szName>CamoWestNew</szName>
+		<Vest>CamoWestNew</Vest>
+	</CLOTHES>
+	
+	<CLOTHES>
+		<uiIndex>60</uiIndex>
+		<szName>CamoWestBrowmGreen</szName>
+		<Vest>CamoWestBrowmGreen</Vest>
+	</CLOTHES>
+	
+	<CLOTHES>
+		<uiIndex>61</uiIndex>
+		<szName>CamoWestNATO</szName>
+		<Vest>CamoWestNATO</Vest>
+	</CLOTHES>
+	
+	<CLOTHES>
+		<uiIndex>62</uiIndex>
+		<szName>CamoWestNATO2</szName>
+		<Vest>CamoWestNATO2</Vest>
+	</CLOTHES>
+	
+	<CLOTHES>
+		<uiIndex>63</uiIndex>
+		<szName>CamoWestNATO3</szName>
+		<Vest>CamoWestNATO3</Vest>
+	</CLOTHES>
+	
+	<CLOTHES>
+		<uiIndex>64</uiIndex>
+		<szName>camoWestWinter</szName>
+		<Vest>camoWestWinter</Vest>
+	</CLOTHES>
 </CLOTHESLIST>
