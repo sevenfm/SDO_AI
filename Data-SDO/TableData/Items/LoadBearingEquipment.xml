@@ -1710,7 +1710,7 @@
 	<LOADBEARINGEQUIPMENT>
 		<lbeIndex>88</lbeIndex>
 		<lbeClass>3</lbeClass>
-		<lbeCombo>0</lbeCombo>
+		<lbeCombo>1</lbeCombo>
 		<lbeFilledSize>125</lbeFilledSize>	
 		<lbePocketIndex1>0</lbePocketIndex1>
 		<lbePocketIndex2>0</lbePocketIndex2>

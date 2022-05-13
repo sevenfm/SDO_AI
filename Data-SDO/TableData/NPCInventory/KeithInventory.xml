@@ -547,5 +547,15 @@
 		<uiIndex>115</uiIndex>
 		<sItemIndex>1709</sItemIndex>
 		<ubOptimalNumber>1</ubOptimalNumber>		
-	</INVENTORY>	
+	</INVENTORY>
+	<INVENTORY>
+		<uiIndex>116</uiIndex>
+		<sItemIndex>943</sItemIndex>
+		<ubOptimalNumber>1</ubOptimalNumber>		
+	</INVENTORY>
+	<INVENTORY>
+		<uiIndex>117</uiIndex>
+		<sItemIndex>944</sItemIndex>
+		<ubOptimalNumber>1</ubOptimalNumber>		
+	</INVENTORY>
 </INVENTORYLIST>

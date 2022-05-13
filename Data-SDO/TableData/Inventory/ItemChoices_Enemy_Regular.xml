@@ -3,7 +3,7 @@
 	<ENEMYITEMCHOICES>
 		<uiIndex>0</uiIndex>
 		<name>Helmets</name>
-		<ubChoices>24</ubChoices>
+		<ubChoices>25</ubChoices>
 		<bItemNo1>176</bItemNo1>
 		<bItemNo2>176</bItemNo2>
 		<bItemNo3>302</bItemNo3>
@@ -28,7 +28,7 @@
 		<bItemNo22>801</bItemNo22>
 		<bItemNo23>285</bItemNo23>
 		<bItemNo24>285</bItemNo24>
-		<bItemNo25>0</bItemNo25>
+		<bItemNo25>943</bItemNo25>
 		<bItemNo26>0</bItemNo26>
 		<bItemNo27>0</bItemNo27>
 		<bItemNo28>0</bItemNo28>

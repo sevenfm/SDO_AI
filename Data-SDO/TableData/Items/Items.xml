@@ -2558,6 +2558,7 @@
 		<ubWeight>54</ubWeight>
 		<ItemSize>22</ItemSize>
 		<usPrice>652</usPrice>
+		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<WaterDamages>0</WaterDamages>
@@ -8634,7 +8635,7 @@
 		<uiIndex>288</uiIndex>
 		<szItemName>Beret</szItemName>
 		<szLongItemName>Red Beret</szLongItemName>
-		<szItemDesc>Parlay voo francais?  This beret may not be French, but it sure looks gay.</szItemDesc>
+		<szItemDesc>This is a military issue red beret as used by many countries to denote a member of the special forces.</szItemDesc>
 		<szBRName>Red Beret</szBRName>
 		<szBRDesc>Start your own special forces team!</szBRDesc>
 		<usItemClass>2048</usItemClass>
@@ -26988,14 +26989,12 @@
 		<usItemClass>268435456</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<nasAttachmentClass>1</nasAttachmentClass>
-		<ubCursor>23</ubCursor>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>39</ubGraphicNum>
 		<ubWeight>39</ubWeight>
 		<ItemSize>126</ItemSize>
 		<usPrice>250</usPrice>
 		<Damageable>1</Damageable>
-		<GasCan>1</GasCan>
 		<ContainsLiquid>1</ContainsLiquid>
 		<buddyitem>1706</buddyitem>
 		<Attachment>1</Attachment>
@@ -30150,32 +30149,60 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>943</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Nothing</szLongItemName>
-		<szItemDesc>Index 943</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<szItemName>Army Cap</szItemName>
+		<szLongItemName>Army Cap</szLongItemName>
+		<szItemDesc>Standard issue headwear used by paramilitary troops, regular grunts, contractors and everyone else who likes a stylish cap.</szItemDesc>
+		<szBRName>Army Cap</szBRName>
+		<szBRDesc>Standard issue headwear used by paramilitary troops, regular grunts, contractors and everyone else who likes a stylish cap.</szBRDesc>
+		<usItemClass>2048</usItemClass>
+		<ubClassIndex>15</ubClassIndex>
+		<ubGraphicType>7</ubGraphicType>
+		<ubGraphicNum>45</ubGraphicNum>
+		<ubWeight>3</ubWeight>
+		<ubPerPocket>1</ubPerPocket>
+		<ItemSize>83</ItemSize>
+		<usPrice>25</usPrice>
+		<ubCoolness>1</ubCoolness>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<ShowStatus>1</ShowStatus>
+		<BR_NewInventory>3</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
+		<CamoBonus>7</CamoBonus>
+		<DesertCamoBonus>4</DesertCamoBonus>
+		<StealthBonus>2</StealthBonus>
+		<BrightLightVisionRangeBonus>0</BrightLightVisionRangeBonus>
+		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>944</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Nothing</szLongItemName>
-		<szItemDesc>Index 944</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<szItemName>Baseball Cap</szItemName>
+		<szLongItemName>Baseball Cap</szLongItemName>
+		<szItemDesc>This baseball cap is the perfect headwear if your helmet gets too hot. Provides limited camouflage and protects the eyes from bright sun light.</szItemDesc>
+		<szBRName>Baseball Cap</szBRName>
+		<szBRDesc>This baseball cap is the perfect headwear if your helmet gets too hot. Provides limited camouflage and protects the eyes from bright sun light.</szBRDesc>
+		<usItemClass>2048</usItemClass>
+		<ubClassIndex>16</ubClassIndex>
+		<ItemFlag>16384</ItemFlag>
+		<ubGraphicType>7</ubGraphicType>
+		<ubGraphicNum>46</ubGraphicNum>
+		<ubWeight>2</ubWeight>
+		<ubPerPocket>1</ubPerPocket>
+		<ItemSize>83</ItemSize>
+		<usPrice>40</usPrice>
+		<ubCoolness>1</ubCoolness>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<ShowStatus>1</ShowStatus>
+		<BR_NewInventory>3</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<StealthBonus>2</StealthBonus>
+		<BrightLightVisionRangeBonus>0</BrightLightVisionRangeBonus>
+		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />

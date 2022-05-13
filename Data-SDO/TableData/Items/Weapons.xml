@@ -2118,7 +2118,7 @@
 		<ubImpact>32</ubImpact>
 		<ubDeadliness>47</ubDeadliness>
 		<bAccuracy>3</bAccuracy>
-		<usRange>120</usRange>
+		<usRange>160</usRange>
 		<usReloadDelay>200</usReloadDelay>
 		<BurstAniDelay>100</BurstAniDelay>
 		<ubAttackVolume>20</ubAttackVolume>

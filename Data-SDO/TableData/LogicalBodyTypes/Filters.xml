@@ -90,7 +90,7 @@
 	</Filter>
 	<Filter name="Longsleeves">
 		<OR>
-			<VESTPOS op="in">283, 284, 295, 806, 818, 821, 830, 833, 2275</VESTPOS>
+			<VESTPOS op="in">188, 189, 90, 191, 283, 284, 295, 806, 818, 821, 830, 833, 2275</VESTPOS>
 			<UNDERARMOR_SHIRT>1</UNDERARMOR_SHIRT>
 		</OR>
 	</Filter>
@@ -419,7 +419,7 @@
 	</Filter>
 	<Filter name="IsWearingBallcap">
 		<AND>
-			<HELMETPOS op="in">287, 289, 290, 292</HELMETPOS>
+			<HELMETPOS op="in">287, 292, 943, 944</HELMETPOS>
 		</AND>
 	</Filter>
 	<Filter name="IsWearingBallcapAndHasPistol">

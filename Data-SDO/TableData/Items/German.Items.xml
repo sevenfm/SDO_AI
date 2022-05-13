@@ -2305,12 +2305,12 @@
     <szBRDesc>A marine officer's hat.  Comes with free beer-hat.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>288</uiIndex>
-    <szItemName>Beret</szItemName>
-    <szLongItemName>Red Beret</szLongItemName>
-    <szItemDesc>Parlay voo francais?  This beret may not be French, but it sure looks gay.</szItemDesc>
-    <szBRName>Red Beret</szBRName>
-    <szBRDesc>Start your own special forces team!</szBRDesc>
+	<uiIndex>288</uiIndex>
+	<szItemName>Beret</szItemName>
+	<szLongItemName>Red Beret</szLongItemName>
+	<szItemDesc>This is a military issue red beret as used by many countries to denote a member of the special forces.</szItemDesc>
+	<szBRName>Red Beret</szBRName>
+	<szBRDesc>Start your own special forces team!</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>289</uiIndex>
@@ -6792,6 +6792,7 @@
 	<szBRDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szBRDesc>
   </ITEM>
   <ITEM>
+	<uiIndex>849</uiIndex>
 	<szItemName>Camo Sand</szItemName>
 	<szLongItemName>Camo Sand pants</szLongItemName>
 	<szItemDesc>Pants. Of limited use as a weapon, if you ask me. But you propably don't, I know you.</szItemDesc>
@@ -7543,20 +7544,19 @@
     <szBRDesc>If you need crowd control, try these 60mm Tear Gas mortar shells.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>943</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 943</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
-  </ITEM>
+	<uiIndex>943</uiIndex>
+	<szItemName>Army Cap</szItemName>
+	<szLongItemName>Army Cap</szLongItemName>
+	<szItemDesc>Standard issue headwear used by paramilitary troops, regular grunts, contractors and everyone else who likes a stylish cap.</szItemDesc>
+	<szBRName>Army Cap</szBRName>
+	<szBRDesc>Standard issue headwear used by paramilitary troops, regular grunts, contractors and everyone else who likes a stylish cap.</szBRDesc>  </ITEM>
   <ITEM>
-    <uiIndex>944</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 944</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>944</uiIndex>
+	<szItemName>Baseball Cap</szItemName>
+	<szLongItemName>Baseball Cap</szLongItemName>
+	<szItemDesc>This baseball cap is the perfect headwear if your helmet gets too hot. Provides limited camouflage and protects the eyes from bright sun light.</szItemDesc>
+	<szBRName>Baseball Cap</szBRName>
+	<szBRDesc>This baseball cap is the perfect headwear if your helmet gets too hot. Provides limited camouflage and protects the eyes from bright sun light.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>945</uiIndex>
