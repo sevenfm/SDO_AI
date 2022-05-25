@@ -8895,20 +8895,20 @@
 	<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1112</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Medic Dyneema Vest</szLongItemName>
-    <szItemDesc>Index 1112</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1112</uiIndex>
+	<szItemName>TNT stick</szItemName>
+	<szLongItemName>TNT stick</szLongItemName>
+	<szItemDesc>Good old reliable trinitrotoluene.</szItemDesc>
+	<szBRName>TNT stick</szBRName>
+	<szBRDesc>Not for sale.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1113</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Medic Kevlar Leggings</szLongItemName>
-    <szItemDesc>Index 1113</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<szItemName>HMX stick</szItemName>
+	<szLongItemName>HMX stick</szLongItemName>
+	<szItemDesc>50%%%% TNT plus 50%%%% RDX = a heap of whoop-ass!</szItemDesc>
+	<szBRName>HMX stick</szBRName>
+	<szBRDesc>Not for sale.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1114</uiIndex>

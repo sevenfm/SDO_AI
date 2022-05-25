@@ -35536,15 +35536,29 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1112</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Medic Dyneema Vest</szLongItemName>
-		<szItemDesc>Index 1112</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>TNT stick</szItemName>
+		<szLongItemName>TNT stick</szLongItemName>
+		<szItemDesc>Good old reliable trinitrotoluene.</szItemDesc>
+		<szBRName>TNT stick</szBRName>
+		<szBRDesc>Not for sale.</szBRDesc>
+		<usItemClass>256</usItemClass>
+		<ubCursor>6</ubCursor>
+		<ubClassIndex>123</ubClassIndex>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<nasAttachmentClass>1</nasAttachmentClass>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>255</ubGraphicNum>
+		<ubWeight>4</ubWeight>
+		<ubPerPocket>4</ubPerPocket>
+		<ItemSize>77</ItemSize>
+		<usPrice>150</usPrice>
+		<ubCoolness>2</ubCoolness>
+		<bRepairEase>-4</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>0</Repairable>
+		<Sinks>1</Sinks>
+		<Attachment>1</Attachment>
+		<HiddenAddon>1</HiddenAddon>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -35552,15 +35566,29 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1113</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Medic Kevlar Leggings</szLongItemName>
-		<szItemDesc>Index 1113</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>HMX stick</szItemName>
+		<szLongItemName>HMX stick</szLongItemName>
+		<szItemDesc>50%%%% TNT plus 50%%%% RDX = a heap of whoop-ass!</szItemDesc>
+		<szBRName>HMX stick</szBRName>
+		<szBRDesc>A handy HMX stick with all the usual pontency you get when mixing TNT and RDX but in a smaller, manageable package.</szBRDesc>
+		<usItemClass>256</usItemClass>
+		<ubCursor>6</ubCursor>
+		<ubClassIndex>124</ubClassIndex>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<nasAttachmentClass>1</nasAttachmentClass>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>256</ubGraphicNum>
+		<ubWeight>4</ubWeight>
+		<ubPerPocket>1</ubPerPocket>
+		<ItemSize>77</ItemSize>
+		<usPrice>250</usPrice>
+		<ubCoolness>2</ubCoolness>
+		<bRepairEase>-4</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>0</Repairable>
+		<Sinks>1</Sinks>
+		<Attachment>1</Attachment>
+		<HiddenAddon>1</HiddenAddon>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />

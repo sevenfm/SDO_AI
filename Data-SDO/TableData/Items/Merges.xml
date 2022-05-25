@@ -365,7 +365,7 @@
 		<secondItemIndex>137</secondItemIndex>
 		<firstResultingItemIndex>138</firstResultingItemIndex>
 		<secondResultingItemIndex>0</secondResultingItemIndex>
-		<mergeType>3</mergeType>
+		<mergeType>9</mergeType>
 		<APCost>32</APCost>
 	</MERGE>
 	<MERGE>
@@ -373,7 +373,16 @@
 		<secondItemIndex>139</secondItemIndex>
 		<firstResultingItemIndex>142</firstResultingItemIndex>
 		<secondResultingItemIndex>0</secondResultingItemIndex>
-		<mergeType>3</mergeType>
+		<mergeType>9</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
+	<MERGE>
+		<firstItemIndex>136</firstItemIndex>
+		<secondItemIndex>1112</secondItemIndex>
+		<firstResultingItemIndex>1113</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>9</mergeType>
+		<PointsUsed>25</PointsUsed>
 		<APCost>32</APCost>
 	</MERGE>
 	<MERGE>

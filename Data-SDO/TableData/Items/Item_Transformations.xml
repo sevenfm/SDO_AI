@@ -10553,4 +10553,38 @@
 		<szMenuRowText>Make bandage</szMenuRowText>
 		<szTooltipText>Use rag to make improvised trauma pack.</szTooltipText>
 	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>137</usItem>
+		<usResult1>1112</usResult1>
+		<usResult2>1112</usResult2>
+		<usResult3>1112</usResult3>
+		<usResult4>1112</usResult4>
+		<usResult5>0</usResult5>
+		<usResult6>0</usResult6>
+		<usResult7>0</usResult7>
+		<usResult8>0</usResult8>
+		<usResult9>0</usResult9>
+		<usResult10>0</usResult10>
+		<usAPCost>64</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Make TNT sticks</szMenuRowText>
+		<szTooltipText>Make TNT sticks.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>138</usItem>
+		<usResult1>1113</usResult1>
+		<usResult2>1113</usResult2>
+		<usResult3>1113</usResult3>
+		<usResult4>1113</usResult4>
+		<usResult5>0</usResult5>
+		<usResult6>0</usResult6>
+		<usResult7>0</usResult7>
+		<usResult8>0</usResult8>
+		<usResult9>0</usResult9>
+		<usResult10>0</usResult10>
+		<usAPCost>64</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Make HMX sticks</szMenuRowText>
+		<szTooltipText>Make HMX sticks.</szTooltipText>
+	</TRANSFORM>
 </TRANSFORMATIONS_LIST>

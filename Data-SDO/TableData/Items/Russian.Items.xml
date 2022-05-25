@@ -8895,20 +8895,20 @@
 	<szBRDesc>Apparently we sell clothes now. Well, this is a T-shirt, you know?</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1112</uiIndex>
-    <szItemName>Меджилет Д-18</szItemName>
-    <szLongItemName>Медицинский жилет Дайнима, С-18</szLongItemName>
-    <szItemDesc>Такие бронежилеты обычно используют медики в полевых условиях. На жилете есть дополнительные карманы для медицинских инструментов и медикаментов. Для повышения класса брони обработан составом-18.</szItemDesc>
-    <szBRName>Меджилет Д-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1112</uiIndex>
+	<szItemName>Тротил шашка</szItemName>
+	<szLongItemName>Тротил шашка</szLongItemName>
+	<szItemDesc>Старый добрый тринитротолуол.</szItemDesc>
+	<szBRName>Тротил шашка</szBRName>
+	<szBRDesc>Not for sale.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1113</uiIndex>
-    <szItemName>Медштаны К-18</szItemName>
-    <szLongItemName>Медицинские штаны Кевлар, С-18</szLongItemName>
-    <szItemDesc>Ничего необычного в этих штанах нет, просто есть карманы для аптечки первой помощи, фляжки с водой и презервативов. Надев их, полезное место карманов будет в вашем распоряжении. Для повышения класса брони обработаны составом-18.</szItemDesc>
-    <szBRName>Медштаны К-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<szItemName>Октоген шашка</szItemName>
+	<szLongItemName>Октоген шашка</szLongItemName>
+	<szItemDesc>Смесь тротила и гексогена в весовом соотношении 1:1. Обладает более слабой, по сравнению с гексогеном взрывной мощью, зато гораздо более стабильна.</szItemDesc>
+	<szBRName>Октоген шашка</szBRName>
+	<szBRDesc>Not for sale.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1114</uiIndex>
