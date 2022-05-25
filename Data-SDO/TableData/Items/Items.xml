@@ -27105,16 +27105,33 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>844</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Nada</szLongItemName>
-		<szItemDesc>Index 844</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<szItemName>RGO Grenade</szItemName>
+		<szLongItemName>RGO Defensive Grenade</szLongItemName>
+		<szItemDesc>Small and compact Russian defensive mini grenade. Very lethal in a limited area of effect.</szItemDesc>
+		<szBRName>RGO Defensive Grenade</szBRName>
+		<szBRDesc>The hard to get RGO hand grenade is a defensive Russian fragmentation hand grenade. It consists of a double layered aluminium pre-fragmented body. The fragments produced by the grenade generate a lethal radius of between 6 and 30 meters</szBRDesc>
+		<usItemClass>256</usItemClass>
+		<nasAttachmentClass>1</nasAttachmentClass>
+		<ubClassIndex>122</ubClassIndex>
+		<ubCursor>6</ubCursor>
+		<ubGraphicType>5</ubGraphicType>
+		<ubGraphicNum>116</ubGraphicNum>
+		<ubWeight>5</ubWeight>
+		<ubPerPocket>6</ubPerPocket>
+		<ItemSize>69</ItemSize>
+		<usPrice>250</usPrice>
+		<ubCoolness>5</ubCoolness>
+		<bRepairEase>-4</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<Attachment>1</Attachment>
+		<HiddenAddon>1</HiddenAddon>
+		<TripWireActivation>1</TripWireActivation>
+		<BR_NewInventory>2</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
+		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -30171,7 +30188,7 @@
 		<CamoBonus>7</CamoBonus>
 		<DesertCamoBonus>4</DesertCamoBonus>
 		<StealthBonus>2</StealthBonus>
-		<BrightLightVisionRangeBonus>0</BrightLightVisionRangeBonus>
+		<BrightLightVisionRangeBonus>5</BrightLightVisionRangeBonus>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -30201,7 +30218,7 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<DesertCamoBonus>0</DesertCamoBonus>
 		<StealthBonus>2</StealthBonus>
-		<BrightLightVisionRangeBonus>0</BrightLightVisionRangeBonus>
+		<BrightLightVisionRangeBonus>5</BrightLightVisionRangeBonus>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -64741,7 +64758,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>64</ItemSize>
 		<usPrice>250</usPrice>
-		<ubCoolness>4</ubCoolness>
+		<ubCoolness>3</ubCoolness>
 		<bRepairEase>3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -64751,7 +64768,7 @@
 		<NightVisionRangeBonus>0</NightVisionRangeBonus>
 		<DayVisionRangeBonus>0</DayVisionRangeBonus>
 		<CaveVisionRangeBonus>0</CaveVisionRangeBonus>
-		<BrightLightVisionRangeBonus>5</BrightLightVisionRangeBonus>
+		<BrightLightVisionRangeBonus>1</BrightLightVisionRangeBonus>	<!-- only for the purpose of swapping day/night goggles -->
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS />

@@ -6753,11 +6753,11 @@
   </ITEM>
   <ITEM>
 	<uiIndex>844</uiIndex>
-	<szItemName>Nada</szItemName>
-	<szLongItemName>Nothing</szLongItemName>
-	<szItemDesc>Index 844</szItemDesc>
-	<szBRName>Nothing</szBRName>
-	<szBRDesc>Nothing</szBRDesc>
+	<szItemName>РГО граната</szItemName>
+	<szLongItemName>РГО оборонительная граната</szLongItemName>
+	<szItemDesc>Компактная оборонительная мини-граната. Смертельный эффект в небольшом радиусе.</szItemDesc>
+	<szBRName>РГО оборонительная граната</szBRName>
+	<szBRDesc>Эту ручную оборонительную гранату сложно найти. Корпус гранаты состоит из двойных алюминиевых полусфер с насечками. Граната оснащена запалом ударного действия</szBRDesc>
   </ITEM>
   <ITEM>
 	<uiIndex>845</uiIndex>

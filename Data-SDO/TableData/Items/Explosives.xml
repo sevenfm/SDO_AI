@@ -92,8 +92,8 @@
 	<EXPLOSIVE>	<!-- Mini Grenade -->
 		<uiIndex>3</uiIndex>
 		<ubType>0</ubType>
-		<ubDamage>25</ubDamage>
-		<ubStunDamage>25</ubStunDamage>
+		<ubDamage>20</ubDamage>
+		<ubStunDamage>20</ubStunDamage>
 		<ubRadius>3</ubRadius>
 		<ubVolume>60</ubVolume>
 		<ubVolatility>1</ubVolatility>
@@ -2587,5 +2587,26 @@
 		<ubHorizontalDegree>0</ubHorizontalDegree>
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.25</bIndoorModifier>			
+	</EXPLOSIVE>
+	<EXPLOSIVE>	<!-- RGO Defensive Grenade -->	
+		<uiIndex>122</uiIndex>
+		<ubType>0</ubType>
+		<ubDamage>20</ubDamage>
+		<ubStunDamage>25</ubStunDamage>
+		<ubRadius>3</ubRadius>
+		<ubVolume>70</ubVolume>
+		<ubVolatility>1</ubVolatility>
+		<ubAnimationID>1</ubAnimationID>
+		<ubDuration>0</ubDuration>
+		<ubStartRadius>0</ubStartRadius>
+		<ubMagSize>1</ubMagSize>
+		<fExplodeOnImpact>1</fExplodeOnImpact>
+		<usNumFragments>100</usNumFragments>
+		<ubFragType>0</ubFragType>
+		<ubFragDamage>4</ubFragDamage>
+		<ubFragRange>50</ubFragRange>
+		<ubHorizontalDegree>0</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
+		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
 </EXPLOSIVELIST>

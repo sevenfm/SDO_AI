@@ -6753,11 +6753,11 @@
   </ITEM>
   <ITEM>
 	<uiIndex>844</uiIndex>
-	<szItemName>Nada</szItemName>
-	<szLongItemName>Nothing</szLongItemName>
-	<szItemDesc>Index 844</szItemDesc>
-	<szBRName>Nothing</szBRName>
-	<szBRDesc>Nothing</szBRDesc>
+	<szItemName>RGO Grenade</szItemName>
+	<szLongItemName>RGO Defensive Grenade</szLongItemName>
+	<szItemDesc>Small and compact Russian defensive mini grenade. Very lethal in a limited area of effect.</szItemDesc>
+	<szBRName>RGO Defensive Grenade</szBRName>
+	<szBRDesc>The hard to get RGO hand grenade is a defensive Russian fragmentation hand grenade. It consists of a double layered aluminium pre-fragmented body. The fragments produced by the grenade generate a lethal radius of between 6 and 30 meters</szBRDesc>
   </ITEM>
   <ITEM>
 	<uiIndex>845</uiIndex>
