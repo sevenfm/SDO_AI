@@ -378,6 +378,26 @@
 	</MERGE>
 	<MERGE>
 		<firstItemIndex>136</firstItemIndex>
+		<secondItemIndex>255</secondItemIndex>
+		<firstResultingItemIndex>923</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<ExtraItem>839</ExtraItem>
+		<ExtraItemPointsUsed>10</ExtraItemPointsUsed>
+		<mergeType>9</mergeType>
+		<APCost>64</APCost>
+	</MERGE>
+	<MERGE>
+		<firstItemIndex>136</firstItemIndex>
+		<secondItemIndex>256</secondItemIndex>
+		<firstResultingItemIndex>809</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<ExtraItem>839</ExtraItem>
+		<ExtraItemPointsUsed>10</ExtraItemPointsUsed>
+		<mergeType>9</mergeType>
+		<APCost>64</APCost>
+	</MERGE>
+	<MERGE>
+		<firstItemIndex>136</firstItemIndex>
 		<secondItemIndex>1112</secondItemIndex>
 		<firstResultingItemIndex>1113</firstResultingItemIndex>
 		<secondResultingItemIndex>0</secondResultingItemIndex>
@@ -2947,26 +2967,6 @@
 		<secondResultingItemIndex>0</secondResultingItemIndex>
 		<mergeType>4</mergeType>
 		<APCost>32</APCost>
-	</MERGE>
-	<MERGE>
-		<firstItemIndex>1022</firstItemIndex>
-		<secondItemIndex>255</secondItemIndex>
-		<firstResultingItemIndex>809</firstResultingItemIndex>
-		<secondResultingItemIndex>0</secondResultingItemIndex>
-		<ExtraItem>839</ExtraItem>
-		<ExtraItemPointsUsed>10</ExtraItemPointsUsed>
-		<mergeType>4</mergeType>
-		<APCost>64</APCost>
-	</MERGE>
-	<MERGE>
-		<firstItemIndex>1022</firstItemIndex>
-		<secondItemIndex>256</secondItemIndex>
-		<firstResultingItemIndex>809</firstResultingItemIndex>
-		<secondResultingItemIndex>0</secondResultingItemIndex>
-		<ExtraItem>839</ExtraItem>
-		<ExtraItemPointsUsed>10</ExtraItemPointsUsed>
-		<mergeType>4</mergeType>
-		<APCost>64</APCost>
 	</MERGE>
 	<MERGE>
 		<firstItemIndex>1027</firstItemIndex>

@@ -1,22 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <TRANSFORMATIONS_LIST>
-	<TRANSFORM>
-		<usItem>923</usItem>
-		<usResult1>923</usResult1>
-		<usResult2>0</usResult2>
-		<usResult3>0</usResult3>
-		<usResult4>0</usResult4>
-		<usResult5>0</usResult5>
-		<usResult6>0</usResult6>
-		<usResult7>0</usResult7>
-		<usResult8>0</usResult8>
-		<usResult9>0</usResult9>		
-		<usResult10>0</usResult10>				
-		<usAPCost>64</usAPCost>
-		<iBPCost>0</iBPCost>
-		<szMenuRowText>Itemgenerator</szMenuRowText>
-		<szTooltipText>Itemgenerator for testing purposes.</szTooltipText>
-	</TRANSFORM>
 <!-- Shotgun Operation Modes -->
 	<TRANSFORM>
 		<usItem>32</usItem>
