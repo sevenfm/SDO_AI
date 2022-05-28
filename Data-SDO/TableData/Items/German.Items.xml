@@ -8543,12 +8543,12 @@
     <szBRDesc>The built-in foregrip on this older Beretta SMG lets you handle the gun easily even if the folding stock has not been deployed.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1068</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>40mm Grenade Panel</szLongItemName>
-    <szItemDesc>Index 1068</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1068</uiIndex>
+	<szItemName>Improvised Mortar</szItemName>
+	<szLongItemName>Improvised Mortar</szLongItemName>
+	<szItemDesc>This improvised mortar is capable of launching napalm filled bottles.</szItemDesc>
+	<szBRName>Improvised Mortar</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1069</uiIndex>

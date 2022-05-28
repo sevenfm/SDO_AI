@@ -684,4 +684,13 @@
 		<usAttachment2>1028</usAttachment2>
 		<usResult>885</usResult>
 	</ATTACHMENTCOMBOMERGE>
+	<ATTACHMENTCOMBOMERGE>
+		<uiIndex>110</uiIndex>
+		<usItem>247</usItem>
+		<usAttachment1>303</usAttachment1>
+		<usAttachment2>304</usAttachment2>
+		<usAttachment3>308</usAttachment3>
+		<usAttachment4>305</usAttachment4>
+		<usResult>1068</usResult>
+	</ATTACHMENTCOMBOMERGE>
 </ATTACHMENTCOMBOMERGELIST>

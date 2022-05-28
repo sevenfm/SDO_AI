@@ -7687,6 +7687,8 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
+		<Attachment>1</Attachment>
+		<HiddenAddon>1</HiddenAddon>
 		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -9124,6 +9126,7 @@
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
+		<nasAttachmentClass>1</nasAttachmentClass>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>31</ubGraphicNum>
 		<ubWeight>4</ubWeight>
@@ -9132,6 +9135,8 @@
 		<ubCoolness>2</ubCoolness>
 		<Damageable>1</Damageable>
 		<Metal>1</Metal>
+		<Attachment>1</Attachment>
+		<HiddenAddon>1</HiddenAddon>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -9171,6 +9176,7 @@
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
+		<nasAttachmentClass>1</nasAttachmentClass>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>28</ubGraphicNum>
 		<ubWeight>3</ubWeight>
@@ -9238,7 +9244,7 @@
 		<Sinks>1</Sinks>
 		<NotBuyable>1</NotBuyable>
 		<Attachment>1</Attachment>
-		<HiddenAttachment>1</HiddenAttachment>		
+		<HiddenAttachment>1</HiddenAttachment>
 		<Inseparable>1</Inseparable>
 		<BurstToHitBonus>-8</BurstToHitBonus>
 		<AutoFireToHitBonus>-10</AutoFireToHitBonus>
@@ -9260,6 +9266,7 @@
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
+		<nasAttachmentClass>1</nasAttachmentClass>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>133</ubGraphicNum>
 		<ubWeight>4</ubWeight>
@@ -9270,6 +9277,7 @@
 		<Damageable>1</Damageable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
+		<Attachment>1</Attachment>
 		<HiddenAddon>1</HiddenAddon>
 		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -26010,6 +26018,7 @@
 		<usPrice>50</usPrice>
 		<Damageable>1</Damageable>
 		<HiddenAddon>1</HiddenAddon>
+		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -29687,6 +29696,7 @@
 		<Repairable>1</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
+		<NotBuyable>1</NotBuyable>
 		<Attachment>1</Attachment>
 		<BR_NewInventory>0</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
@@ -34155,16 +34165,38 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1068</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>40mm Grenade Panel</szLongItemName>
-		<szItemDesc>Index 1068</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Improvised Mortar</szItemName>
+		<szLongItemName>Improvised Mortar</szLongItemName>
+		<szItemDesc>This improvised mortar is capable of launching napalm filled bottles.</szItemDesc>
+		<szBRName>Improvised Mortar</szBRName>
+		<szBRDesc>Not for sale through BR.</szBRDesc>
+		<usItemClass>16</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
+		<ubClassIndex>1068</ubClassIndex>
+		<ubCursor>20</ubCursor>
+		<ubGraphicType>5</ubGraphicType>
+		<ubGraphicNum>117</ubGraphicNum>
+		<ubWeight>60</ubWeight>
+		<ItemSize>58</ItemSize>
+		<usPrice>9200</usPrice>
+		<ubCoolness>3</ubCoolness>
+		<bRepairEase>-3</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<WaterDamages>0</WaterDamages>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<ShowStatus>1</ShowStatus>
+		<TwoHanded>1</TwoHanded>
 		<NotBuyable>1</NotBuyable>
+		<BR_NewInventory>0</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
+		<BR_ROF>12</BR_ROF>
+		<Mortar>1</Mortar>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<DamageChance>20</DamageChance>
+		<DirtIncreaseFactor>65.0</DirtIncreaseFactor>
+		<ItemChoiceTimeSetting>0</ItemChoiceTimeSetting>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
