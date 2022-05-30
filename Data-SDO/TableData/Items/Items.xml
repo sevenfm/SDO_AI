@@ -7076,8 +7076,8 @@
 		<usItemClass>268435456</usItemClass>
 		<AttachmentClass>65536</AttachmentClass>
 		<nasAttachmentClass>1</nasAttachmentClass>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>47</ubGraphicNum>
+		<ubGraphicType>7</ubGraphicType>
+		<ubGraphicNum>50</ubGraphicNum>
 		<ubWeight>1</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>64</ItemSize>
@@ -7105,8 +7105,8 @@
 		<usItemClass>268435456</usItemClass>
 		<AttachmentClass>1048576</AttachmentClass>
 		<nasAttachmentClass>1</nasAttachmentClass>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>47</ubGraphicNum>
+		<ubGraphicType>7</ubGraphicType>
+		<ubGraphicNum>51</ubGraphicNum>
 		<ubWeight>1</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>64</ItemSize>
@@ -46120,8 +46120,8 @@
 		<usItemClass>268435456</usItemClass>
 		<AttachmentClass>2097152</AttachmentClass>
 		<nasAttachmentClass>1</nasAttachmentClass>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>47</ubGraphicNum>
+		<ubGraphicType>7</ubGraphicType>
+		<ubGraphicNum>52</ubGraphicNum>
 		<ubWeight>1</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>64</ItemSize>
@@ -46150,8 +46150,8 @@
 		<usItemClass>268435456</usItemClass>
 		<AttachmentClass>3145728</AttachmentClass>
 		<nasAttachmentClass>1</nasAttachmentClass>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>47</ubGraphicNum>
+		<ubGraphicType>7</ubGraphicType>
+		<ubGraphicNum>53</ubGraphicNum>
 		<ubWeight>1</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>64</ItemSize>
