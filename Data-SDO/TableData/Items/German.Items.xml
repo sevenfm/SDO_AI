@@ -8544,10 +8544,10 @@
   </ITEM>
   <ITEM>
 	<uiIndex>1068</uiIndex>
-	<szItemName>Improvised Mortar</szItemName>
-	<szLongItemName>Improvised Mortar</szLongItemName>
-	<szItemDesc>This improvised mortar is capable of launching napalm filled bottles.</szItemDesc>
-	<szBRName>Improvised Mortar</szBRName>
+	<szItemName>Ampulomet</szItemName>
+	<szLongItemName>Improvised Ampulomet</szLongItemName>
+	<szItemDesc>This improvised ampulomet is capable of launching napalm filled bottles.</szItemDesc>
+	<szBRName>Improvised Ampulomet</szBRName>
 	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>

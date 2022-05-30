@@ -9756,8 +9756,8 @@
 		<nasLayoutClass>1</nasLayoutClass>
 		<nasAttachmentClass>1</nasAttachmentClass>
 		<ubCursor>23</ubCursor>
-		<ubGraphicType>7</ubGraphicType>
-		<ubGraphicNum>44</ubGraphicNum>
+		<ubGraphicType>2</ubGraphicType>
+		<ubGraphicNum>39</ubGraphicNum>
 		<ubWeight>39</ubWeight>
 		<ItemSize>126</ItemSize>
 		<usPrice>250</usPrice>
@@ -26998,8 +26998,8 @@
 		<usItemClass>268435456</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<nasAttachmentClass>1</nasAttachmentClass>
-		<ubGraphicType>2</ubGraphicType>
-		<ubGraphicNum>39</ubGraphicNum>
+		<ubGraphicType>7</ubGraphicType>
+		<ubGraphicNum>48</ubGraphicNum>
 		<ubWeight>39</ubWeight>
 		<ItemSize>126</ItemSize>
 		<usPrice>250</usPrice>
@@ -34165,10 +34165,10 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1068</uiIndex>
-		<szItemName>Improvised Mortar</szItemName>
-		<szLongItemName>Improvised Mortar</szLongItemName>
-		<szItemDesc>This improvised mortar is capable of launching napalm filled bottles.</szItemDesc>
-		<szBRName>Improvised Mortar</szBRName>
+		<szItemName>Ampulomet</szItemName>
+		<szLongItemName>Improvised Ampulomet</szLongItemName>
+		<szItemDesc>This improvised ampulomet is capable of launching napalm filled bottles.</szItemDesc>
+		<szBRName>Ampulomet</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>16</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
@@ -34177,7 +34177,7 @@
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>117</ubGraphicNum>
 		<ubWeight>60</ubWeight>
-		<ItemSize>58</ItemSize>
+		<ItemSize>49</ItemSize>
 		<usPrice>9200</usPrice>
 		<ubCoolness>3</ubCoolness>
 		<bRepairEase>-3</bRepairEase>

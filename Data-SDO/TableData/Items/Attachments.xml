@@ -226,7 +226,8 @@
 		<APCost>20</APCost>
 	</ATTACHMENT>
 	<ATTACHMENT>
-		<attachmentIndex>305</attachmentIndex>
+<!--		<attachmentIndex>305</attachmentIndex>	-->
+		<attachmentIndex>209</attachmentIndex>
 		<itemIndex>247</itemIndex>
 		<APCost>64</APCost>
 	</ATTACHMENT>

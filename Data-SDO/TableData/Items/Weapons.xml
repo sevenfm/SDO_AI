@@ -11738,7 +11738,7 @@
 		<ubDeadliness>90</ubDeadliness>
 		<bAccuracy>0</bAccuracy>
 		<ubMagSize>1</ubMagSize>
-		<usRange>1000</usRange>
+		<usRange>800</usRange>
 		<usReloadDelay>200</usReloadDelay>
 		<BurstAniDelay>100</BurstAniDelay>
 		<ubAttackVolume>100</ubAttackVolume>
