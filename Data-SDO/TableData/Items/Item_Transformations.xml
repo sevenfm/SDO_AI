@@ -189,7 +189,7 @@
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Tear apart</szMenuRowText>
-		<szTooltipText>Tear this Shirt into two pieces of cloth.</szTooltipText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>1607</usItem>
@@ -198,7 +198,7 @@
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Tear apart</szMenuRowText>
-		<szTooltipText>Tear this Shirt into two pieces of cloth.</szTooltipText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1608</usItem>
@@ -207,7 +207,7 @@
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Tear apart</szMenuRowText>
-		<szTooltipText>Tear this Shirt into two pieces of cloth.</szTooltipText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1609</usItem>
@@ -216,7 +216,7 @@
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Tear apart</szMenuRowText>
-		<szTooltipText>Tear this Shirt into two pieces of cloth.</szTooltipText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1610</usItem>
@@ -225,7 +225,7 @@
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Tear apart</szMenuRowText>
-		<szTooltipText>Tear this Shirt into two pieces of cloth.</szTooltipText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1611</usItem>
@@ -234,7 +234,7 @@
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Tear apart</szMenuRowText>
-		<szTooltipText>Tear this Shirt into two pieces of cloth.</szTooltipText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1612</usItem>
@@ -243,7 +243,7 @@
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Tear apart</szMenuRowText>
-		<szTooltipText>Tear this Shirt into two pieces of cloth.</szTooltipText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1613</usItem>
@@ -252,7 +252,7 @@
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Tear apart</szMenuRowText>
-		<szTooltipText>Tear this Shirt into two pieces of cloth.</szTooltipText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1614</usItem>
@@ -261,7 +261,7 @@
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Tear apart</szMenuRowText>
-		<szTooltipText>Tear this Shirt into two pieces of cloth.</szTooltipText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1615</usItem>
@@ -270,7 +270,7 @@
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Tear apart</szMenuRowText>
-		<szTooltipText>Tear this Shirt into two pieces of cloth.</szTooltipText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1616</usItem>
@@ -279,8 +279,163 @@
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Tear apart</szMenuRowText>
-		<szTooltipText>Tear this Shirt into two pieces of cloth.</szTooltipText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
 	</TRANSFORM>	
+<!-- New shirt colors -->
+	<TRANSFORM>
+		<usItem>869</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>870</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>871</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>872</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>873</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1100</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1101</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1102</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1103</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1104</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1105</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1106</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1107</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1108</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1109</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1110</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1111</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear this shirt into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>
+<!-- Pants -->
 	<TRANSFORM>
 		<usItem>1617</usItem>
 		<usResult1>1022</usResult1>
@@ -288,7 +443,7 @@
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Tear apart</szMenuRowText>
-		<szTooltipText>Tear this Pants into two pieces of cloth.</szTooltipText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>1618</usItem>
@@ -297,7 +452,7 @@
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Tear apart</szMenuRowText>
-		<szTooltipText>Tear this Pants into two pieces of cloth.</szTooltipText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1619</usItem>
@@ -306,7 +461,7 @@
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Tear apart</szMenuRowText>
-		<szTooltipText>Tear this Pants into two pieces of cloth.</szTooltipText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1620</usItem>
@@ -315,7 +470,7 @@
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Tear apart</szMenuRowText>
-		<szTooltipText>Tear this Pants into two pieces of cloth.</szTooltipText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1621</usItem>
@@ -324,7 +479,7 @@
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Tear apart</szMenuRowText>
-		<szTooltipText>Tear this Pants into two pieces of cloth.</szTooltipText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1622</usItem>
@@ -333,9 +488,9 @@
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Tear apart</szMenuRowText>
-		<szTooltipText>Tear this Pants into two pieces of cloth.</szTooltipText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
 	</TRANSFORM>		
-	<TRANSFORM>
+	<TRANSFORM>	<!-- Camo Leggins -->
 		<usItem>2276</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
@@ -344,7 +499,7 @@
 		<szMenuRowText>Tear apart</szMenuRowText>
 		<szTooltipText>Tear into two pieces of cloth.</szTooltipText>
 	</TRANSFORM>
-	<TRANSFORM>
+	<TRANSFORM>	<!-- Camo Uniform -->
 		<usItem>2275</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
@@ -353,7 +508,259 @@
 		<szMenuRowText>Tear apart</szMenuRowText>
 		<szTooltipText>Tear into two pieces of cloth.</szTooltipText>
 	</TRANSFORM>
-
+<!-- New pants colors -->
+	<TRANSFORM>
+		<usItem>840</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>841</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>842</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>843</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>845</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>846</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>847</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>848</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>849</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>850</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>851</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>852</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>853</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>854</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>855</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>856</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>857</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>858</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>859</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>860</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>861</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>862</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>863</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>864</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>865</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>866</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>867</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>868</usItem>
+		<usResult1>1022</usResult1>
+		<usResult2>1022</usResult2>
+		<usAPCost>40</usAPCost>
+		<iBPCost>20</iBPCost>
+		<szMenuRowText>Tear apart</szMenuRowText>
+		<szTooltipText>Tear these pants into two pieces of cloth.</szTooltipText>
+	</TRANSFORM>
 <!-- Sniper Scope 9x Magnifications -->
 	<TRANSFORM>
 		<usItem>208</usItem>
@@ -7897,6 +8304,296 @@
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>296</usItem>
+		<usResult1>1540</usResult1>
+		<usResult2>0</usResult2>
+		<usResult3>0</usResult3>
+		<usResult4>0</usResult4>
+		<usResult5>0</usResult5>
+		<usResult6>0</usResult6>
+		<usResult7>0</usResult7>
+		<usResult8>0</usResult8>
+		<usResult9>0</usResult9>
+		<usResult10>0</usResult10>
+		<usAPCost>64</usAPCost>
+		<iBPCost>10</iBPCost>
+		<szMenuRowText>Make sandbag</szMenuRowText>
+		<szTooltipText>Make improvised sandbag.</szTooltipText>
+	</TRANSFORM>
+<!-- New shirt colors -->
+	<TRANSFORM>
+		<usItem>869</usItem>
+		<usResult1>1540</usResult1>
+		<usResult2>0</usResult2>
+		<usResult3>0</usResult3>
+		<usResult4>0</usResult4>
+		<usResult5>0</usResult5>
+		<usResult6>0</usResult6>
+		<usResult7>0</usResult7>
+		<usResult8>0</usResult8>
+		<usResult9>0</usResult9>
+		<usResult10>0</usResult10>
+		<usAPCost>64</usAPCost>
+		<iBPCost>10</iBPCost>
+		<szMenuRowText>Make sandbag</szMenuRowText>
+		<szTooltipText>Make improvised sandbag.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>870</usItem>
+		<usResult1>1540</usResult1>
+		<usResult2>0</usResult2>
+		<usResult3>0</usResult3>
+		<usResult4>0</usResult4>
+		<usResult5>0</usResult5>
+		<usResult6>0</usResult6>
+		<usResult7>0</usResult7>
+		<usResult8>0</usResult8>
+		<usResult9>0</usResult9>
+		<usResult10>0</usResult10>
+		<usAPCost>64</usAPCost>
+		<iBPCost>10</iBPCost>
+		<szMenuRowText>Make sandbag</szMenuRowText>
+		<szTooltipText>Make improvised sandbag.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>871</usItem>
+		<usResult1>1540</usResult1>
+		<usResult2>0</usResult2>
+		<usResult3>0</usResult3>
+		<usResult4>0</usResult4>
+		<usResult5>0</usResult5>
+		<usResult6>0</usResult6>
+		<usResult7>0</usResult7>
+		<usResult8>0</usResult8>
+		<usResult9>0</usResult9>
+		<usResult10>0</usResult10>
+		<usAPCost>64</usAPCost>
+		<iBPCost>10</iBPCost>
+		<szMenuRowText>Make sandbag</szMenuRowText>
+		<szTooltipText>Make improvised sandbag.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>872</usItem>
+		<usResult1>1540</usResult1>
+		<usResult2>0</usResult2>
+		<usResult3>0</usResult3>
+		<usResult4>0</usResult4>
+		<usResult5>0</usResult5>
+		<usResult6>0</usResult6>
+		<usResult7>0</usResult7>
+		<usResult8>0</usResult8>
+		<usResult9>0</usResult9>
+		<usResult10>0</usResult10>
+		<usAPCost>64</usAPCost>
+		<iBPCost>10</iBPCost>
+		<szMenuRowText>Make sandbag</szMenuRowText>
+		<szTooltipText>Make improvised sandbag.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>873</usItem>
+		<usResult1>1540</usResult1>
+		<usResult2>0</usResult2>
+		<usResult3>0</usResult3>
+		<usResult4>0</usResult4>
+		<usResult5>0</usResult5>
+		<usResult6>0</usResult6>
+		<usResult7>0</usResult7>
+		<usResult8>0</usResult8>
+		<usResult9>0</usResult9>
+		<usResult10>0</usResult10>
+		<usAPCost>64</usAPCost>
+		<iBPCost>10</iBPCost>
+		<szMenuRowText>Make sandbag</szMenuRowText>
+		<szTooltipText>Make improvised sandbag.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1100</usItem>
+		<usResult1>1540</usResult1>
+		<usResult2>0</usResult2>
+		<usResult3>0</usResult3>
+		<usResult4>0</usResult4>
+		<usResult5>0</usResult5>
+		<usResult6>0</usResult6>
+		<usResult7>0</usResult7>
+		<usResult8>0</usResult8>
+		<usResult9>0</usResult9>
+		<usResult10>0</usResult10>
+		<usAPCost>64</usAPCost>
+		<iBPCost>10</iBPCost>
+		<szMenuRowText>Make sandbag</szMenuRowText>
+		<szTooltipText>Make improvised sandbag.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1101</usItem>
+		<usResult1>1540</usResult1>
+		<usResult2>0</usResult2>
+		<usResult3>0</usResult3>
+		<usResult4>0</usResult4>
+		<usResult5>0</usResult5>
+		<usResult6>0</usResult6>
+		<usResult7>0</usResult7>
+		<usResult8>0</usResult8>
+		<usResult9>0</usResult9>
+		<usResult10>0</usResult10>
+		<usAPCost>64</usAPCost>
+		<iBPCost>10</iBPCost>
+		<szMenuRowText>Make sandbag</szMenuRowText>
+		<szTooltipText>Make improvised sandbag.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1102</usItem>
+		<usResult1>1540</usResult1>
+		<usResult2>0</usResult2>
+		<usResult3>0</usResult3>
+		<usResult4>0</usResult4>
+		<usResult5>0</usResult5>
+		<usResult6>0</usResult6>
+		<usResult7>0</usResult7>
+		<usResult8>0</usResult8>
+		<usResult9>0</usResult9>
+		<usResult10>0</usResult10>
+		<usAPCost>64</usAPCost>
+		<iBPCost>10</iBPCost>
+		<szMenuRowText>Make sandbag</szMenuRowText>
+		<szTooltipText>Make improvised sandbag.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>        
+		<usItem>1103</usItem>
+		<usResult1>1540</usResult1>
+		<usResult2>0</usResult2>
+		<usResult3>0</usResult3>
+		<usResult4>0</usResult4>
+		<usResult5>0</usResult5>
+		<usResult6>0</usResult6>
+		<usResult7>0</usResult7>
+		<usResult8>0</usResult8>
+		<usResult9>0</usResult9>
+		<usResult10>0</usResult10>
+		<usAPCost>64</usAPCost>
+		<iBPCost>10</iBPCost>
+		<szMenuRowText>Make sandbag</szMenuRowText>
+		<szTooltipText>Make improvised sandbag.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1104</usItem>
+		<usResult1>1540</usResult1>
+		<usResult2>0</usResult2>
+		<usResult3>0</usResult3>
+		<usResult4>0</usResult4>
+		<usResult5>0</usResult5>
+		<usResult6>0</usResult6>
+		<usResult7>0</usResult7>
+		<usResult8>0</usResult8>
+		<usResult9>0</usResult9>
+		<usResult10>0</usResult10>
+		<usAPCost>64</usAPCost>
+		<iBPCost>10</iBPCost>
+		<szMenuRowText>Make sandbag</szMenuRowText>
+		<szTooltipText>Make improvised sandbag.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1105</usItem>
+		<usResult1>1540</usResult1>
+		<usResult2>0</usResult2>
+		<usResult3>0</usResult3>
+		<usResult4>0</usResult4>
+		<usResult5>0</usResult5>
+		<usResult6>0</usResult6>
+		<usResult7>0</usResult7>
+		<usResult8>0</usResult8>
+		<usResult9>0</usResult9>
+		<usResult10>0</usResult10>
+		<usAPCost>64</usAPCost>
+		<iBPCost>10</iBPCost>
+		<szMenuRowText>Make sandbag</szMenuRowText>
+		<szTooltipText>Make improvised sandbag.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1106</usItem>
+		<usResult1>1540</usResult1>
+		<usResult2>0</usResult2>
+		<usResult3>0</usResult3>
+		<usResult4>0</usResult4>
+		<usResult5>0</usResult5>
+		<usResult6>0</usResult6>
+		<usResult7>0</usResult7>
+		<usResult8>0</usResult8>
+		<usResult9>0</usResult9>
+		<usResult10>0</usResult10>
+		<usAPCost>64</usAPCost>
+		<iBPCost>10</iBPCost>
+		<szMenuRowText>Make sandbag</szMenuRowText>
+		<szTooltipText>Make improvised sandbag.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1107</usItem>
+		<usResult1>1540</usResult1>
+		<usResult2>0</usResult2>
+		<usResult3>0</usResult3>
+		<usResult4>0</usResult4>
+		<usResult5>0</usResult5>
+		<usResult6>0</usResult6>
+		<usResult7>0</usResult7>
+		<usResult8>0</usResult8>
+		<usResult9>0</usResult9>
+		<usResult10>0</usResult10>
+		<usAPCost>64</usAPCost>
+		<iBPCost>10</iBPCost>
+		<szMenuRowText>Make sandbag</szMenuRowText>
+		<szTooltipText>Make improvised sandbag.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1108</usItem>
+		<usResult1>1540</usResult1>
+		<usResult2>0</usResult2>
+		<usResult3>0</usResult3>
+		<usResult4>0</usResult4>
+		<usResult5>0</usResult5>
+		<usResult6>0</usResult6>
+		<usResult7>0</usResult7>
+		<usResult8>0</usResult8>
+		<usResult9>0</usResult9>
+		<usResult10>0</usResult10>
+		<usAPCost>64</usAPCost>
+		<iBPCost>10</iBPCost>
+		<szMenuRowText>Make sandbag</szMenuRowText>
+		<szTooltipText>Make improvised sandbag.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1109</usItem>
+		<usResult1>1540</usResult1>
+		<usResult2>0</usResult2>
+		<usResult3>0</usResult3>
+		<usResult4>0</usResult4>
+		<usResult5>0</usResult5>
+		<usResult6>0</usResult6>
+		<usResult7>0</usResult7>
+		<usResult8>0</usResult8>
+		<usResult9>0</usResult9>
+		<usResult10>0</usResult10>
+		<usAPCost>64</usAPCost>
+		<iBPCost>10</iBPCost>
+		<szMenuRowText>Make sandbag</szMenuRowText>
+		<szTooltipText>Make improvised sandbag.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1110</usItem>
+		<usResult1>1540</usResult1>
+		<usResult2>0</usResult2>
+		<usResult3>0</usResult3>
+		<usResult4>0</usResult4>
+		<usResult5>0</usResult5>
+		<usResult6>0</usResult6>
+		<usResult7>0</usResult7>
+		<usResult8>0</usResult8>
+		<usResult9>0</usResult9>
+		<usResult10>0</usResult10>
+		<usAPCost>64</usAPCost>
+		<iBPCost>10</iBPCost>
+		<szMenuRowText>Make sandbag</szMenuRowText>
+		<szTooltipText>Make improvised sandbag.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1101</usItem>
 		<usResult1>1540</usResult1>
 		<usResult2>0</usResult2>
 		<usResult3>0</usResult3>

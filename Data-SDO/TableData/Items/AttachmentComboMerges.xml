@@ -706,4 +706,10 @@
 		<usAttachment1>316</usAttachment1>
 		<usResult>1527</usResult>
 	</ATTACHMENTCOMBOMERGE>
+	<ATTACHMENTCOMBOMERGE>	<!-- Remote Defuse + Copper Wire = Remote Combo -->
+		<uiIndex>113</uiIndex>
+		<usItem>1526</usItem>
+		<usAttachment1>316</usAttachment1>
+		<usResult>1527</usResult>
+	</ATTACHMENTCOMBOMERGE>
 </ATTACHMENTCOMBOMERGELIST>
