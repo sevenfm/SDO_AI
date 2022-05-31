@@ -7633,6 +7633,7 @@
 		<Alcohol>1</Alcohol>
 		<DrugType>2</DrugType>
 		<buddyitem>979</buddyitem>
+		<Attachment>1</Attachment>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -26028,7 +26029,7 @@
 		<ubCursor>6</ubCursor>
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>257</ubGraphicNum>
-		<ubWeight>7</ubWeight>
+		<ubWeight>6</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>91</ItemSize>
 		<usPrice>50</usPrice>
@@ -31306,7 +31307,7 @@
 		<ubCursor>6</ubCursor>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>200</ubGraphicNum>
-		<ubWeight>8</ubWeight>
+		<ubWeight>7</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>91</ItemSize>
 		<usPrice>50</usPrice>
@@ -32712,6 +32713,7 @@
 		<szBRName>Oil</szBRName>
 		<szBRDesc>We believe it is safe to say that this oil can is uncontestably the best oil can on the market today. (One year warranty, void if tampered with)</szBRDesc>
 		<usItemClass>268435456</usItemClass>
+		<nasAttachmentClass>1</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>205</ubGraphicNum>
@@ -32719,6 +32721,8 @@
 		<ubPerPocket>1</ubPerPocket>
 		<ItemSize>89</ItemSize>
 		<usPrice>25</usPrice>
+		<buddyitem>1707</buddyitem>
+		<Attachment>1</Attachment>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -50791,16 +50795,16 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1707</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Nothing</szLongItemName>
-		<szItemDesc>Index 1707</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>		
-		<usItemClass>1</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<szItemName>OIL_EXPLOSION</szItemName>
+		<szLongItemName>OIL_EXPLOSION</szLongItemName>
+		<szItemDesc>OIL_EXPLOSION</szItemDesc>
+		<szBRName>OIL_EXPLOSION</szBRName>
+		<szBRDesc>OIL_EXPLOSION</szBRDesc>
+		<usItemClass>512</usItemClass>
+		<ubClassIndex>127</ubClassIndex>
+		<ubGraphicType>3</ubGraphicType>
+		<ItemSize>135</ItemSize>		
+		<NotBuyable>1</NotBuyable>	
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />

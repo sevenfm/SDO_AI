@@ -132,7 +132,7 @@
 	</EXPDATA>
 	<EXPDATA>
 		<uiIndex>13</uiIndex>
-		<name>Flame</name>
+		<name>Flame (no sound)</name>
 		<TransKeyFrame>1</TransKeyFrame>
 		<DamageKeyFrame>18</DamageKeyFrame>
 		<ExplosionSoundID>503</ExplosionSoundID>
@@ -299,5 +299,15 @@
 		<AltExplosionSoundID>-1</AltExplosionSoundID>
 		<BlastFilename>TILECACHE\SignalMine.sti</BlastFilename>
 		<BlastSpeed>40</BlastSpeed>
+	</EXPDATA>
+	<EXPDATA>
+		<uiIndex>30</uiIndex>
+		<name>Flame (burn sound)</name>
+		<TransKeyFrame>1</TransKeyFrame>
+		<DamageKeyFrame>18</DamageKeyFrame>
+		<ExplosionSoundID>505</ExplosionSoundID>
+		<AltExplosionSoundID>-1</AltExplosionSoundID>
+		<BlastFilename>TILECACHE\FLAM_EXP.STI</BlastFilename>
+		<BlastSpeed>80</BlastSpeed>
 	</EXPDATA>
 </EXPDATALIST>
