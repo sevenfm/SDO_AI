@@ -5136,15 +5136,31 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>160</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Grenade Panel</szLongItemName>
-		<szItemDesc>Index 160</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Shaped Charge C4</szItemName>
+		<szLongItemName>Shaped Charge C4</szLongItemName>
+		<szItemDesc>Place this small tungsten-backed plastique explosive against any door to blow the lock right off.</szItemDesc>
+		<szBRName>Shaped Charge C4</szBRName>
+		<szBRDesc>Don't get left out in the cold just because you forgot your key. This trusty shaped-charge will solve all your problems. Place this small tungsten-backed plastique explosive against any door to blow the lock right off.</szBRDesc>
+		<usItemClass>512</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<nasAttachmentClass>1</nasAttachmentClass>
+		<ubClassIndex>126</ubClassIndex>		
+		<ubGraphicType>1</ubGraphicType>
+		<ubGraphicNum>897</ubGraphicNum>
+		<ubWeight>2</ubWeight>
+		<ubPerPocket>4</ubPerPocket>
+		<ItemSize>84</ItemSize>
+		<usPrice>350</usPrice>
+		<ubCoolness>4</ubCoolness>
+		<bRepairEase>-4</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Metal>1</Metal>
+		<Attachment>1</Attachment>
+		<HiddenAddon>1</HiddenAddon>
+		<BR_NewInventory>0</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
+		<LockBomb>1</LockBomb>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
