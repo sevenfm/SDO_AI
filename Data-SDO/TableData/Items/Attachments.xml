@@ -997,6 +997,16 @@
 		<APCost>64</APCost>
 	</ATTACHMENT>		
 	<ATTACHMENT>
+		<attachmentIndex>996</attachmentIndex>
+		<itemIndex>137</itemIndex>
+		<APCost>32</APCost>
+	</ATTACHMENT>
+	<ATTACHMENT>
+		<attachmentIndex>996</attachmentIndex>
+		<itemIndex>138</itemIndex>
+		<APCost>32</APCost>
+	</ATTACHMENT>
+	<ATTACHMENT>
 		<attachmentIndex>998</attachmentIndex>
 		<itemIndex>340</itemIndex>
 		<APCost>64</APCost>

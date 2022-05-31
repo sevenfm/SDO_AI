@@ -7967,12 +7967,12 @@
     <szBRDesc>The M583A1 illumination grenade.provides battlefield illumination from most 40mm grenade launchers. Longer range and more candlepower than a breaklight!</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>996</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 996</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>996</uiIndex>
+	<szItemName>Fuse</szItemName>
+	<szLongItemName>Improvised Fuse</szLongItemName>
+	<szItemDesc>Use to blow up TNT.</szItemDesc>
+	<szBRName>Fuse</szBRName>
+	<szBRDesc>Use to blow up TNT.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>997</uiIndex>

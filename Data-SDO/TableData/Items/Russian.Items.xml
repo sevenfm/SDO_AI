@@ -7967,12 +7967,12 @@
     <szBRDesc>С помощью этой осветительной гранаты M583A1, подходящей к больнинству 40-мм гранатомётов, вы сможете рассеять ночную пелену, в которой укрывается противник. Действие гранаты значительно дольше обычного осветителя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>996</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 996</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>996</uiIndex>
+	<szItemName>Фитиль</szItemName>
+	<szLongItemName>Испровизированный фитиль</szLongItemName>
+	<szItemDesc>Используйте для подрыва динамита.</szItemDesc>
+	<szBRName>Фитиль</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>997</uiIndex>
