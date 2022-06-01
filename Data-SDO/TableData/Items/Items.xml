@@ -6412,7 +6412,7 @@
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
-		<BR_NewInventory>5</BR_NewInventory>
+		<BR_NewInventory>4</BR_NewInventory>
 		<Medical>1</Medical>
 		<FirstAidKit>1</FirstAidKit>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -6439,7 +6439,7 @@
 		<Damageable>1</Damageable>
 		<WaterDamages>1</WaterDamages>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>5</BR_NewInventory>
+		<BR_NewInventory>3</BR_NewInventory>
 		<Medical>1</Medical>
 		<MedicalKit>1</MedicalKit>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -9776,7 +9776,7 @@
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>39</ubGraphicNum>
 		<ubWeight>39</ubWeight>
-		<ItemSize>126</ItemSize>
+		<ItemSize>123</ItemSize>
 		<usPrice>250</usPrice>
 		<Damageable>1</Damageable>
 		<GasCan>1</GasCan>
@@ -26007,8 +26007,8 @@
 		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
 		<ShowStatus>1</ShowStatus>
-		<BR_NewInventory>5</BR_NewInventory>
-		<PercentStatusDrainReduction>-400</PercentStatusDrainReduction>
+		<BR_NewInventory>4</BR_NewInventory>
+		<PercentStatusDrainReduction>-300</PercentStatusDrainReduction>
 		<FirstAidKit>1</FirstAidKit>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -27018,7 +27018,7 @@
 		<ubGraphicType>7</ubGraphicType>
 		<ubGraphicNum>48</ubGraphicNum>
 		<ubWeight>39</ubWeight>
-		<ItemSize>126</ItemSize>
+		<ItemSize>123</ItemSize>
 		<usPrice>250</usPrice>
 		<Damageable>1</Damageable>
 		<ContainsLiquid>1</ContainsLiquid>
@@ -29700,6 +29700,7 @@
 		<AttachmentClass>1024</AttachmentClass>
 		<nasAttachmentClass>1024</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
+<!--		<ubCursor>6</ubCursor>		-->
 		<ubClassIndex>125</ubClassIndex>
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>253</ubGraphicNum>
@@ -35676,30 +35677,59 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1114</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Medic Twaron Leggings</szLongItemName>
-		<szItemDesc>Index 1114</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>C1 Small</szItemName>
+		<szLongItemName>C1 Small</szLongItemName>
+		<szItemDesc>Composition C1 is a solution of RDX and a small amount of mineral oil. This combination retains the explosive power of RDX while increasing its stability.</szItemDesc>
+		<szBRName>C1 Small</szBRName>
+		<szBRDesc>Composition C1 is a highly explosive solution of RDX, mixed with a small amount of mineral oil. This composition is just as effective as straight RDX, but it won't accidentally blow up in your face.</szBRDesc>
+		<usItemClass>512</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<nasAttachmentClass>1</nasAttachmentClass>
+		<ubClassIndex>8</ubClassIndex>		
+		<ubGraphicType>5</ubGraphicType>
+		<ubGraphicNum>118</ubGraphicNum>
+		<ubWeight>6</ubWeight>
+		<ubPerPocket>1</ubPerPocket>
+		<ItemSize>84</ItemSize>
+		<usPrice>1000</usPrice>
+		<ubCoolness>6</ubCoolness>
+		<bRepairEase>-4</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Sinks>1</Sinks>
+		<HiddenAddon>1</HiddenAddon>
+		<BR_NewInventory>0</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />	</ITEM>
+		<PRONE_MODIFIERS />
+	</ITEM>
 	<ITEM>
 		<uiIndex>1115</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Medic Spectra Leggings</szLongItemName>
-		<szItemDesc>Index 1115</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>C4 Small</szItemName>
+		<szLongItemName>C4 Small</szLongItemName>
+		<szItemDesc>Composition C4 is a white plastic explosive that is more powerful than TNT. This plastic-covered block has a threaded-cap-well at each end. Unlike C1, its sister composition, this one's odorless.</szItemDesc>
+		<szBRName>C4 Small</szBRName>
+		<szBRDesc>This white plastic explosive packs a bigger punch than TNT. Composition C4 comes in a plastic-covered block with a threaded-cap-well at each end. Unlike C1, its sister composition, this one's odorless.</szBRDesc>
+		<usItemClass>512</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<nasAttachmentClass>1</nasAttachmentClass>
+		<ubClassIndex>11</ubClassIndex>	
+		<ubGraphicType>5</ubGraphicType>
+		<ubGraphicNum>119</ubGraphicNum>
+		<ubWeight>6</ubWeight>
+		<ubPerPocket>1</ubPerPocket>
+		<ItemSize>84</ItemSize>
+		<usPrice>1500</usPrice>
+		<ubCoolness>7</ubCoolness>
+		<bRepairEase>-4</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Sinks>1</Sinks>
+		<HiddenAddon>1</HiddenAddon>
+		<BR_NewInventory>0</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />

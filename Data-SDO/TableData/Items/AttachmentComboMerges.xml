@@ -712,4 +712,11 @@
 		<usAttachment1>316</usAttachment1>
 		<usResult>1527</usResult>
 	</ATTACHMENTCOMBOMERGE>
+	<ATTACHMENTCOMBOMERGE>	<!-- C4 Small + Detonator + Copper Wire = Shaped Charge -->
+		<uiIndex>114</uiIndex>
+		<usItem>1115</usItem>
+		<usAttachment1>223</usAttachment1>
+		<usAttachment2>316</usAttachment2>
+		<usResult>145</usResult>
+	</ATTACHMENTCOMBOMERGE>
 </ATTACHMENTCOMBOMERGELIST>

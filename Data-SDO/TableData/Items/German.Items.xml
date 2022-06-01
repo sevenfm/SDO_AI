@@ -8911,20 +8911,20 @@
 	<szBRDesc>Not for sale.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1114</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Medic Twaron Leggings</szLongItemName>
-    <szItemDesc>Index 1114</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1114</uiIndex>
+	<szItemName>C1 Small</szItemName>
+	<szLongItemName>C1 Small</szLongItemName>
+	<szItemDesc>Composition C1 is a solution of RDX and a small amount of mineral oil. This combination retains the explosive power of RDX while increasing its stability.</szItemDesc>
+	<szBRName>C1 Small</szBRName>
+	<szBRDesc>Composition C1 is a highly explosive solution of RDX, mixed with a small amount of mineral oil. This composition is just as effective as straight RDX, but it won't accidentally blow up in your face.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1115</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Medic Spectra Leggings</szLongItemName>
-    <szItemDesc>Index 1115</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1115</uiIndex>
+	<szItemName>C4 Small</szItemName>
+	<szLongItemName>C4 Small</szLongItemName>
+	<szItemDesc>Composition C4 is a white plastic explosive that is more powerful than TNT. This plastic-covered block has a threaded-cap-well at each end. Unlike C1, its sister composition, this one's odorless.</szItemDesc>
+	<szBRName>C4 Small</szBRName>
+	<szBRDesc>This white plastic explosive packs a bigger punch than TNT. Composition C4 comes in a plastic-covered block with a threaded-cap-well at each end. Unlike C1, its sister composition, this one's odorless.</szBRDesc>  
   </ITEM>
   <ITEM>
     <uiIndex>1116</uiIndex>

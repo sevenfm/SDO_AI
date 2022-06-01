@@ -11225,6 +11225,7 @@
 		<szMenuRowText>Open</szMenuRowText>
 		<szTooltipText>Open the gun bag and take the contents.</szTooltipText>
 	</TRANSFORM>
+<!--
 	<TRANSFORM>
 		<usItem>1022</usItem>
 		<usResult1>808</usResult1>
@@ -11233,6 +11234,7 @@
 		<szMenuRowText>Make bandage</szMenuRowText>
 		<szTooltipText>Use rag to make improvised trauma pack.</szTooltipText>
 	</TRANSFORM>
+-->
 	<TRANSFORM>
 		<usItem>137</usItem>
 		<usResult1>1112</usResult1>
@@ -11251,20 +11253,21 @@
 		<szTooltipText>Make TNT sticks.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
-		<usItem>138</usItem>
-		<usResult1>1113</usResult1>
-		<usResult2>1113</usResult2>
-		<usResult3>1113</usResult3>
-		<usResult4>1113</usResult4>
-		<usResult5>0</usResult5>
-		<usResult6>0</usResult6>
-		<usResult7>0</usResult7>
-		<usResult8>0</usResult8>
-		<usResult9>0</usResult9>
-		<usResult10>0</usResult10>
+		<usItem>139</usItem>
+		<usResult1>1114</usResult1>
+		<usResult2>1114</usResult2>
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Make HMX sticks</szMenuRowText>
-		<szTooltipText>Make HMX sticks.</szTooltipText>
+		<szMenuRowText>Split</szMenuRowText>
+		<szTooltipText>Split into C1 small.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>142</usItem>
+		<usResult1>1115</usResult1>
+		<usResult2>1115</usResult2>
+		<usAPCost>64</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Split</szMenuRowText>
+		<szTooltipText>Split into C4 small.</szTooltipText>
 	</TRANSFORM>
 </TRANSFORMATIONS_LIST>
