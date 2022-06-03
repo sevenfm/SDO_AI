@@ -2714,4 +2714,46 @@
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.25</bIndoorModifier>			
 	</EXPLOSIVE>
+	<EXPLOSIVE>	<!-- C1 Small -->	
+		<uiIndex>128</uiIndex>
+		<ubType>0</ubType>
+		<ubDamage>35</ubDamage>
+		<ubStunDamage>15</ubStunDamage>
+		<ubRadius>2</ubRadius>
+		<ubVolume>50</ubVolume>
+		<ubVolatility>1</ubVolatility>
+		<ubAnimationID>1</ubAnimationID>
+		<ubDuration>0</ubDuration>
+		<ubStartRadius>0</ubStartRadius>
+		<ubMagSize>1</ubMagSize>
+		<fExplodeOnImpact>0</fExplodeOnImpact>
+		<usNumFragments>0</usNumFragments>
+		<ubFragType>0</ubFragType>
+		<ubFragDamage>0</ubFragDamage>
+		<ubFragRange>0</ubFragRange>
+		<ubHorizontalDegree>0</ubHorizontalDegree>
+		<ubVerticalDegree>0</ubVerticalDegree>
+		<bIndoorModifier>0.00</bIndoorModifier>
+	</EXPLOSIVE>
+	<EXPLOSIVE>	<!-- C4 Small -->
+		<uiIndex>129</uiIndex>
+		<ubType>0</ubType>
+		<ubDamage>40</ubDamage>
+		<ubStunDamage>20</ubStunDamage>
+		<ubRadius>3</ubRadius>
+		<ubVolume>60</ubVolume>
+		<ubVolatility>1</ubVolatility>
+		<ubAnimationID>1</ubAnimationID>
+		<ubDuration>0</ubDuration>
+		<ubStartRadius>0</ubStartRadius>
+		<ubMagSize>1</ubMagSize>
+		<fExplodeOnImpact>0</fExplodeOnImpact>
+		<usNumFragments>0</usNumFragments>
+		<ubFragType>0</ubFragType>
+		<ubFragDamage>0</ubFragDamage>
+		<ubFragRange>0</ubFragRange>
+		<ubHorizontalDegree>0</ubHorizontalDegree>
+		<ubVerticalDegree>0</ubVerticalDegree>
+		<bIndoorModifier>0.00</bIndoorModifier>
+	</EXPLOSIVE>
 </EXPLOSIVELIST>

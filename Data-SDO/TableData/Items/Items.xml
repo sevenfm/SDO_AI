@@ -35685,7 +35685,7 @@
 		<usItemClass>512</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<nasAttachmentClass>1</nasAttachmentClass>
-		<ubClassIndex>8</ubClassIndex>		
+		<ubClassIndex>128</ubClassIndex>		
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>118</ubGraphicNum>
 		<ubWeight>6</ubWeight>
@@ -35715,7 +35715,7 @@
 		<usItemClass>512</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<nasAttachmentClass>1</nasAttachmentClass>
-		<ubClassIndex>11</ubClassIndex>	
+		<ubClassIndex>129</ubClassIndex>	
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>119</ubGraphicNum>
 		<ubWeight>6</ubWeight>

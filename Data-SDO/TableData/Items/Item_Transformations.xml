@@ -11270,4 +11270,61 @@
 		<szMenuRowText>Split</szMenuRowText>
 		<szTooltipText>Split into C4 small.</szTooltipText>
 	</TRANSFORM>
+<!-- Normalize Claymore -->
+	<TRANSFORM>
+		<usItem>1584</usItem>
+		<usResult1>1523</usResult1>
+		<usAPCost>0</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Normalize</szMenuRowText>
+		<szTooltipText>Transform into regular Claymore item that can be ised.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1585</usItem>
+		<usResult1>1523</usResult1>
+		<usAPCost>0</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Normalize</szMenuRowText>
+		<szTooltipText>Transform into regular Claymore item that can be ised.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1586</usItem>
+		<usResult1>1523</usResult1>
+		<usAPCost>0</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Normalize</szMenuRowText>
+		<szTooltipText>Transform into regular Claymore item that can be ised.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1587</usItem>
+		<usResult1>1523</usResult1>
+		<usAPCost>0</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Normalize</szMenuRowText>
+		<szTooltipText>Transform into regular Claymore item that can be ised.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1588</usItem>
+		<usResult1>1523</usResult1>
+		<usAPCost>0</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Normalize</szMenuRowText>
+		<szTooltipText>Transform into regular Claymore item that can be ised.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1589</usItem>
+		<usResult1>1523</usResult1>
+		<usAPCost>0</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Normalize</szMenuRowText>
+		<szTooltipText>Transform into regular Claymore item that can be ised.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1590</usItem>
+		<usResult1>1523</usResult1>
+		<usAPCost>0</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Normalize</szMenuRowText>
+		<szTooltipText>Transform into regular Claymore item that can be ised.</szTooltipText>
+	</TRANSFORM>
 </TRANSFORMATIONS_LIST>
