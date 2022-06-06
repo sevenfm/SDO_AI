@@ -11277,7 +11277,7 @@
 		<usAPCost>0</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Normalize</szMenuRowText>
-		<szTooltipText>Transform into regular Claymore item that can be ised.</szTooltipText>
+		<szTooltipText>Transform into regular Claymore item that can be used.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1585</usItem>
@@ -11285,7 +11285,7 @@
 		<usAPCost>0</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Normalize</szMenuRowText>
-		<szTooltipText>Transform into regular Claymore item that can be ised.</szTooltipText>
+		<szTooltipText>Transform into regular Claymore item that can be used.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1586</usItem>
@@ -11293,7 +11293,7 @@
 		<usAPCost>0</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Normalize</szMenuRowText>
-		<szTooltipText>Transform into regular Claymore item that can be ised.</szTooltipText>
+		<szTooltipText>Transform into regular Claymore item that can be used.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1587</usItem>
@@ -11301,7 +11301,7 @@
 		<usAPCost>0</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Normalize</szMenuRowText>
-		<szTooltipText>Transform into regular Claymore item that can be ised.</szTooltipText>
+		<szTooltipText>Transform into regular Claymore item that can be used.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1588</usItem>
@@ -11309,7 +11309,7 @@
 		<usAPCost>0</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Normalize</szMenuRowText>
-		<szTooltipText>Transform into regular Claymore item that can be ised.</szTooltipText>
+		<szTooltipText>Transform into regular Claymore item that can be used.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1589</usItem>
@@ -11317,7 +11317,7 @@
 		<usAPCost>0</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Normalize</szMenuRowText>
-		<szTooltipText>Transform into regular Claymore item that can be ised.</szTooltipText>
+		<szTooltipText>Transform into regular Claymore item that can be used.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1590</usItem>
@@ -11325,6 +11325,6 @@
 		<usAPCost>0</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Normalize</szMenuRowText>
-		<szTooltipText>Transform into regular Claymore item that can be ised.</szTooltipText>
+		<szTooltipText>Transform into regular Claymore item that can be used.</szTooltipText>
 	</TRANSFORM>
 </TRANSFORMATIONS_LIST>

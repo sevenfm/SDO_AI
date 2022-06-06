@@ -1640,6 +1640,32 @@
 		<mergeType>9</mergeType>
 		<APCost>32</APCost>
 	</MERGE>
+	<MERGE>		<!-- String + Platinum Watch = Garotte -->
+		<firstItemIndex>311</firstItemIndex>
+		<secondItemIndex>264</secondItemIndex>
+		<firstResultingItemIndex>1579</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>4</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
+<!--
+	<MERGE>
+		<firstItemIndex>311</firstItemIndex>
+		<secondItemIndex>305</secondItemIndex>
+		<firstResultingItemIndex>1579</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>4</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
+	<MERGE>
+		<firstItemIndex>311</firstItemIndex>
+		<secondItemIndex>308</secondItemIndex>
+		<firstResultingItemIndex>1579</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>4</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
+-->
 	<MERGE>
 		<firstItemIndex>311</firstItemIndex>
 		<secondItemIndex>312</secondItemIndex>
