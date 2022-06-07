@@ -689,28 +689,8 @@
 		<usItem>247</usItem>
 		<usAttachment1>303</usAttachment1>
 		<usAttachment2>304</usAttachment2>
-<!--		<usAttachment3>308</usAttachment3>	steel tube -->
-<!--		<usAttachment4>305</usAttachment4>	aluminium rod -->
 		<usAttachment4>209</usAttachment4>
 		<usResult>1068</usResult>
-	</ATTACHMENTCOMBOMERGE>
-	<ATTACHMENTCOMBOMERGE>	<!-- Detonator + Copper Wire = Remote Detonator -->
-		<uiIndex>111</uiIndex>
-		<usItem>223</usItem>
-		<usAttachment1>316</usAttachment1>
-		<usResult>224</usResult>
-	</ATTACHMENTCOMBOMERGE>
-	<ATTACHMENTCOMBOMERGE>	<!-- Remote Detonator + Copper Wire = Remote Combo -->
-		<uiIndex>112</uiIndex>
-		<usItem>224</usItem>
-		<usAttachment1>316</usAttachment1>
-		<usResult>1527</usResult>
-	</ATTACHMENTCOMBOMERGE>
-	<ATTACHMENTCOMBOMERGE>	<!-- Remote Defuse + Copper Wire = Remote Combo -->
-		<uiIndex>113</uiIndex>
-		<usItem>1526</usItem>
-		<usAttachment1>316</usAttachment1>
-		<usResult>1527</usResult>
 	</ATTACHMENTCOMBOMERGE>
 	<ATTACHMENTCOMBOMERGE>	<!-- C4 Small + Detonator + Copper Wire = Shaped Charge -->
 		<uiIndex>114</uiIndex>
