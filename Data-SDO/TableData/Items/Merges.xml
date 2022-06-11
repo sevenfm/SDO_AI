@@ -1082,14 +1082,6 @@
 	</MERGE>
 	<MERGE>
 		<firstItemIndex>299</firstItemIndex>
-		<secondItemIndex>1526</secondItemIndex>
-		<firstResultingItemIndex>224</firstResultingItemIndex>		
-		<mergeType>6</mergeType>
-		<SkillCheck>2</SkillCheck>
-		<APCost>64</APCost>
-	</MERGE>
-	<MERGE>
-		<firstItemIndex>299</firstItemIndex>
 		<secondItemIndex>1606</secondItemIndex>
 		<firstResultingItemIndex>1022</firstResultingItemIndex>
 		<secondResultingItemIndex>1022</secondResultingItemIndex>
