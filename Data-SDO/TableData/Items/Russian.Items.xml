@@ -17352,11 +17352,11 @@
   </ITEM>
   <ITEM>
     <uiIndex>2169</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 2169</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+    <szItemName>Коллиматорный прицел</szItemName>
+    <szLongItemName>Коллиматорный прицел RMR</szLongItemName>
+    <szItemDesc>Этот коллиматорный прицел с двойной подсветкой установил новый стандарт для повышения точности в условиях любого освещения.</szItemDesc>
+    <szBRName>Не продаётся у Бобби Рея.</szBRName>
+    <szBRDesc>Этот коллиматорный прицел с двойной подсветкой установил новый стандарт для повышения точности в условиях любого освещения. Позволит вам быстро и точно прицеливаться.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2170</uiIndex>

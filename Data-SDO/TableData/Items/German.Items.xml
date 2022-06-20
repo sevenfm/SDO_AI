@@ -17352,11 +17352,11 @@
   </ITEM>
   <ITEM>
     <uiIndex>2169</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 2169</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+    <szItemName>Reflex Sight</szItemName>
+    <szLongItemName>Reflex Sight RMR</szLongItemName>
+    <szItemDesc>This reflex dual-illuminated advanced combat gun sight is the new standard for instant any-light shooting accuracy.</szItemDesc>
+    <szBRName>Not for sale through BR.</szBRName>
+    <szBRDesc>This reflex dual-illuminated advanced combat gun sight is the new standard for instant any-light shooting accuracy.  It gives you maximum accuracy and true-to-life targeting, instantly.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2170</uiIndex>

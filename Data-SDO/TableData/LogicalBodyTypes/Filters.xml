@@ -221,7 +221,8 @@
 	</Filter>
 	<Filter name="HasSMGInHand">
 		<AND>
-			<WEAPON_TYPE>GUN_SMG</WEAPON_TYPE>
+			<WEAPON_CLASS>SMGCLASS</WEAPON_CLASS>
+<!--		<WEAPON_TYPE>GUN_SMG</WEAPON_TYPE>	-->
 		</AND>
 	</Filter>
 	<Filter name="HasP90InHand">

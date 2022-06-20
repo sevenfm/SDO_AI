@@ -825,7 +825,7 @@
 		<szLongItemName>FN P90</szLongItemName>
 		<szItemDesc>This Belgian weapon is one of the most advanced submachine guns in the world and is highly coveted by several special forces.</szItemDesc>
 		<szBRName>FN P90</szBRName>
-		<szBRDesc>Chews through Kevlar like it was butter. The FN-P90 is a blowback machine pistol with truly powerful ballistic capabilities. All controls are fully ambidextrous, with a cocking handle fitted on both sides and two open sights.  Comes complete with reflex sight.</szBRDesc>
+		<szBRDesc>Chews through Kevlar like it was butter. The FN-P90 is a blowback machine pistol with truly powerful ballistic capabilities. All controls are fully ambidextrous, with a cocking handle fitted on both sides and two open sights. Comes complete with reflex sight.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
@@ -852,17 +852,13 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>900</BR_ROF>
-		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>
-		<PercentAPReduction>20</PercentAPReduction>		
 		<DefaultAttachment>2137</DefaultAttachment>		
-		<ScopeMagFactor>1.0</ScopeMagFactor>		
-		<AimBonus>5</AimBonus>
+		<DefaultAttachment>2169</DefaultAttachment>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>45.0</DirtIncreaseFactor>
 		<STAND_MODIFIERS>
-			<PercentBase>10</PercentBase>
-			<PercentTargetTrackingSpeed>15</PercentTargetTrackingSpeed>
+			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 			<PercentMaxCounterForce>-20</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>-25</PercentCounterForceAccuracy>
 		</STAND_MODIFIERS>		
@@ -61217,17 +61213,43 @@
 	</ITEM>	
 	<ITEM>
 		<uiIndex>2169</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Nothing</szLongItemName>
-		<szItemDesc>Index 2169</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>		
-		<usItemClass>1</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
+		<szItemName>Reflex Sight</szItemName>
+		<szLongItemName>Reflex Sight</szLongItemName>
+		<szItemDesc>This reflex dual-illuminated advanced combat gun sight is the new standard for instant any-light shooting accuracy.</szItemDesc>
+		<szBRName>Not for sale through BR.</szBRName>
+		<szBRDesc>This reflex dual-illuminated advanced combat gun sight is the new standard for instant any-light shooting accuracy. It gives you maximum accuracy and true-to-life targeting, instantly.</szBRDesc>
+		<usItemClass>268435456</usItemClass>
+		<AttachmentClass>8</AttachmentClass>
+		<nasAttachmentClass>16</nasAttachmentClass>
+<!--		<AttachmentPoint>2</AttachmentPoint>	-->
+<!--		<AttachToPointAPCost>64</AttachToPointAPCost>	-->
+		<ubGraphicType>1</ubGraphicType>
+		<ubGraphicNum>156</ubGraphicNum>
+		<ubWeight>1</ubWeight>
+		<ubPerPocket>4</ubPerPocket>
+		<ItemSize>72</ItemSize>
+		<usPrice>800</usPrice>
+		<ubCoolness>5</ubCoolness>
+		<bRepairEase>-4</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
 		<NotBuyable>1</NotBuyable>
+		<Attachment>1</Attachment>
+		<BlockIronSight>1</BlockIronSight>
+		<Electronic>1</Electronic>
+		<Inseparable>1</Inseparable>
+		<HiddenAttachment>1</HiddenAttachment>
+		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>
+		<PercentAPReduction>20</PercentAPReduction>
+		<AimBonus>5</AimBonus>
+		<ScopeMagFactor>1.0</ScopeMagFactor>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS />
+		<STAND_MODIFIERS>
+			<PercentBase>10</PercentBase>
+			<PercentTargetTrackingSpeed>10</PercentTargetTrackingSpeed>
+		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>	
