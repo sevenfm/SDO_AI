@@ -8927,29 +8927,27 @@
 	<szBRDesc>This white plastic explosive packs a bigger punch than TNT. Composition C4 comes in a plastic-covered block with a threaded-cap-well at each end. Unlike C1, its sister composition, this one's odorless.</szBRDesc>  
   </ITEM>
   <ITEM>
-    <uiIndex>1116</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Medic Dyneema Leggings</szLongItemName>
-    <szItemDesc>Index 1116</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1116</uiIndex>
+	<szItemName>Mk2 Bomb</szItemName>
+	<szLongItemName>Improvised mortar bomb</szLongItemName>
+	<szItemDesc>Improvised mortar bomb made from grenade and glass jar. Jar breaks when bomb hits the ground, releasing grenade fuse which activates explosion</szItemDesc>
+	<szBRName>Mk2 Bomb</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>  </ITEM>
+  <ITEM>
+	<uiIndex>1117</uiIndex>
+	<szItemName>Jar C1 Bomb</szItemName>
+	<szLongItemName>Improvised jar C1 bomb</szLongItemName>
+	<szItemDesc>Improvised jar bomb made from C1 and electronic parts</szItemDesc>
+	<szBRName>Jar C1 Bomb</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1117</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Mechanic Kevlar Vest</szLongItemName>
-    <szItemDesc>Index 1117</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
-  </ITEM>
-  <ITEM>
-    <uiIndex>1118</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Mechanic Guardian Vest</szLongItemName>
-    <szItemDesc>Index 1118</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
-  </ITEM>
+	<uiIndex>1118</uiIndex>
+	<szItemName>Jar C4 Bomb</szItemName>
+	<szLongItemName>Improvised jar C4 bomb</szLongItemName>
+	<szItemDesc>Improvised jar bomb made from C4 and electronic parts</szItemDesc>
+	<szBRName>Jar C4 Bomb</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>  </ITEM>
   <ITEM>
     <uiIndex>1119</uiIndex>
     <szItemName>Nada</szItemName>

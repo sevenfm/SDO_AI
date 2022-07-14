@@ -8927,29 +8927,29 @@
 	<szBRDesc>В этом заряде заложена большая мощь, чем в TNT. Смесь C4 поставляется в пластиковом корпусе, герметично закрытом с обоих концов крышкой. В отличии от C1, родной сестры C4, C4 не имеет запаха.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1116</uiIndex>
-    <szItemName>Медштаны Д-18</szItemName>
-    <szLongItemName>Медицинские штаны Дайнима, С-18</szLongItemName>
-    <szItemDesc>Ничего необычного в этих штанах нет, просто есть карманы для аптечки первой помощи, фляжки с водой и презервативов. Надев их, полезное место карманов будет в вашем распоряжении. Для повышения класса брони обработаны составом-18.</szItemDesc>
-    <szBRName>Медштаны Д-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1116</uiIndex>
+	<szItemName>Mk2 бомба</szItemName>
+	<szLongItemName>Импровизированная бомба для ампуломета</szLongItemName>
+	<szItemDesc>Импровизированная бомба, изготовлена из гранаты и стеклянной банки. При ударе о землю банка разбивается, освобождая рычаг гранаты, активирующий подрыв</szItemDesc>
+	<szBRName>Mk2 бомба</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>  
   </ITEM>
   <ITEM>
-    <uiIndex>1117</uiIndex>
-    <szItemName>Жилет М К-18</szItemName>
-    <szLongItemName>Жилет механика Кевлар, С-18</szLongItemName>
-    <szItemDesc>Этот модернизированный бронежилет - голубая мечта всех механиков и подрывников. Для повышения класса брони обработан составом-18.</szItemDesc>
-    <szBRName>Жилет М К-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1117</uiIndex>
+	<szItemName>C1 бомба</szItemName>
+	<szLongItemName>Импровизированная бомба из малого C1, банки и электронных компонентов</szLongItemName>
+	<szItemDesc>Импровизированная бомба из малого C1, банки и электронных компонентов</szItemDesc>
+	<szBRName>C1 бомба</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1118</uiIndex>
-    <szItemName>Жилет М О-18</szItemName>
-    <szLongItemName>Жилет механика Гардиан, С-18</szLongItemName>
-    <szItemDesc>Этот модернизированный бронежилет - голубая мечта всех механиков и подрывников. Для повышения класса брони обработан составом-18.</szItemDesc>
-    <szBRName>Жилет М О-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
-  </ITEM>
+	<uiIndex>1118</uiIndex>
+	<szItemName>C4 бомба</szItemName>
+	<szLongItemName>Импровизированная бомба из малого C4, банки и электронных компонентов</szLongItemName>
+	<szItemDesc>Импровизированная бомба из малого C4, банки и электронных компонентов</szItemDesc>
+	<szBRName>C4 бомба</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
+  <ITEM>
   <ITEM>
     <uiIndex>1119</uiIndex>
     <szItemName>Жилет М Т-18</szItemName>

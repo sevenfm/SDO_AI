@@ -310,4 +310,14 @@
 		<BlastFilename>TILECACHE\FLAM_EXP.STI</BlastFilename>
 		<BlastSpeed>80</BlastSpeed>
 	</EXPDATA>
+		<EXPDATA>
+		<uiIndex>31</uiIndex>
+		<name>GrenadeGlass</name>
+		<TransKeyFrame>12</TransKeyFrame>
+		<DamageKeyFrame>3</DamageKeyFrame>
+		<ExplosionSoundID>515</ExplosionSoundID>
+		<AltExplosionSoundID>-1</AltExplosionSoundID>
+		<BlastFilename>TILECACHE\grenade.sti</BlastFilename>
+		<BlastSpeed>40</BlastSpeed>
+	</EXPDATA>
 </EXPDATALIST>

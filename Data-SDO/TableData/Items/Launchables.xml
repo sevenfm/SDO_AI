@@ -189,6 +189,10 @@
 		<itemIndex>60</itemIndex>
 	</LAUNCHABLE>
 	<LAUNCHABLE>
+		<launchableIndex>809</launchableIndex>
+		<itemIndex>1068</itemIndex>	
+	</LAUNCHABLE>
+	<LAUNCHABLE>
 		<launchableIndex>923</launchableIndex>
 		<itemIndex>1068</itemIndex>
 	</LAUNCHABLE>
@@ -511,6 +515,18 @@
 	<LAUNCHABLE>
 		<launchableIndex>995</launchableIndex>
 		<itemIndex>1581</itemIndex>	
+	</LAUNCHABLE>
+	<LAUNCHABLE>
+		<launchableIndex>1116</launchableIndex>
+		<itemIndex>1068</itemIndex>	
+	</LAUNCHABLE>
+	<LAUNCHABLE>
+		<launchableIndex>1117</launchableIndex>
+		<itemIndex>1068</itemIndex>	
+	</LAUNCHABLE>
+	<LAUNCHABLE>
+		<launchableIndex>1118</launchableIndex>
+		<itemIndex>1068</itemIndex>	
 	</LAUNCHABLE>
 	<LAUNCHABLE>
 		<launchableIndex>1370</launchableIndex>

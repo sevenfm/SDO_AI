@@ -29692,11 +29692,11 @@
 		<szItemDesc>A red hot surprise for your enemies, home made of course. You better take cover for this one and be ready for a barbecue!</szItemDesc>
 		<szBRName>Napalm Bomb</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
-		<usItemClass>512</usItemClass>
+		<usItemClass>256</usItemClass>
 		<AttachmentClass>1024</AttachmentClass>
 		<nasAttachmentClass>1024</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
-<!--		<ubCursor>6</ubCursor>		-->
+		<ubCursor>6</ubCursor>
 		<ubClassIndex>125</ubClassIndex>
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>253</ubGraphicNum>
@@ -35733,14 +35733,30 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1116</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Medic Dyneema Leggings</szLongItemName>
-		<szItemDesc>Index 1116</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Mk2 Bomb</szItemName>
+		<szLongItemName>Improvised bomb</szLongItemName>
+		<szItemDesc>Improvised bomb made from grenade and glass jar. Jar breaks when bomb hits the ground, releasing grenade fuse which activates explosion</szItemDesc>
+		<szBRName>Mk2 Bomb</szBRName>
+		<szBRDesc>Not for sale through BR.</szBRDesc>
+		<usItemClass>256</usItemClass>
+		<AttachmentClass>1024</AttachmentClass>
+		<nasAttachmentClass>1024</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
+		<ubClassIndex>130</ubClassIndex>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>259</ubGraphicNum>
+		<ubCursor>6</ubCursor>
+		<ubWeight>7</ubWeight>
+		<ubPerPocket>2</ubPerPocket>
+		<ItemSize>89</ItemSize>
+		<usPrice>210</usPrice>
+		<ubCoolness>1</ubCoolness>
+		<bRepairEase>-4</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<Attachment>1</Attachment>
 		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -35749,14 +35765,30 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1117</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Mechanic Kevlar Vest</szLongItemName>
-		<szItemDesc>Index 1117</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Jar C1 Bomb</szItemName>
+		<szLongItemName>Improvised jar C1 bomb</szLongItemName>
+		<szItemDesc>Improvised jar bomb made from C1 and electronic parts</szItemDesc>
+		<szBRName>Jar C1 Bomb</szBRName>
+		<szBRDesc>Not for sale through BR.</szBRDesc>
+		<usItemClass>256</usItemClass>
+		<AttachmentClass>1024</AttachmentClass>
+		<nasAttachmentClass>1024</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
+		<ubClassIndex>131</ubClassIndex>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>260</ubGraphicNum>
+		<ubCursor>6</ubCursor>
+		<ubWeight>8</ubWeight>
+		<ubPerPocket>2</ubPerPocket>
+		<ItemSize>89</ItemSize>
+		<usPrice>450</usPrice>
+		<ubCoolness>1</ubCoolness>
+		<bRepairEase>-4</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<Attachment>1</Attachment>
 		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -35765,14 +35797,30 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1118</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Mechanic Guardian Vest</szLongItemName>
-		<szItemDesc>Index 1118</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Jar C4 Bomb</szItemName>
+		<szLongItemName>Improvised jar C4 bomb</szLongItemName>
+		<szItemDesc>Improvised jar bomb made from C4 and electronic parts</szItemDesc>
+		<szBRName>Jar C4 Bomb</szBRName>
+		<szBRDesc>Not for sale through BR.</szBRDesc>
+		<usItemClass>256</usItemClass>
+		<AttachmentClass>1024</AttachmentClass>
+		<nasAttachmentClass>1024</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
+		<ubClassIndex>132</ubClassIndex>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>260</ubGraphicNum>
+		<ubCursor>6</ubCursor>
+		<ubWeight>8</ubWeight>
+		<ubPerPocket>2</ubPerPocket>
+		<ItemSize>89</ItemSize>
+		<usPrice>650</usPrice>
+		<ubCoolness>1</ubCoolness>
+		<bRepairEase>-4</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<Attachment>1</Attachment>
 		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
