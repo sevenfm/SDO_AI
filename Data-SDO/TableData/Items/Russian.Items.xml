@@ -8929,7 +8929,7 @@
   <ITEM>
 	<uiIndex>1116</uiIndex>
 	<szItemName>Mk2 бомба</szItemName>
-	<szLongItemName>Импровизированная бомба для ампуломета</szLongItemName>
+	<szLongItemName>Импровизированная Mk2 бомба</szLongItemName>
 	<szItemDesc>Импровизированная бомба, изготовлена из гранаты и стеклянной банки. При ударе о землю банка разбивается, освобождая рычаг гранаты, активирующий подрыв</szItemDesc>
 	<szBRName>Mk2 бомба</szBRName>
 	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>  
@@ -8937,7 +8937,7 @@
   <ITEM>
 	<uiIndex>1117</uiIndex>
 	<szItemName>C1 бомба</szItemName>
-	<szLongItemName>Импровизированная бомба из малого C1, банки и электронных компонентов</szLongItemName>
+	<szLongItemName>Импровизированная C1 бомба</szLongItemName>
 	<szItemDesc>Импровизированная бомба из малого C1, банки и электронных компонентов</szItemDesc>
 	<szBRName>C1 бомба</szBRName>
 	<szBRDesc>Not for sale through BR.</szBRDesc>
@@ -8945,18 +8945,18 @@
   <ITEM>
 	<uiIndex>1118</uiIndex>
 	<szItemName>C4 бомба</szItemName>
-	<szLongItemName>Импровизированная бомба из малого C4, банки и электронных компонентов</szLongItemName>
+	<szLongItemName>Импровизированная C4 бомба</szLongItemName>
 	<szItemDesc>Импровизированная бомба из малого C4, банки и электронных компонентов</szItemDesc>
 	<szBRName>C4 бомба</szBRName>
 	<szBRDesc>Not for sale through BR.</szBRDesc>
   <ITEM>
   <ITEM>
-    <uiIndex>1119</uiIndex>
-    <szItemName>Жилет М Т-18</szItemName>
-    <szLongItemName>Жилет механика Тварон, С-18</szLongItemName>
-    <szItemDesc>Этот модернизированный бронежилет - голубая мечта всех механиков и подрывников. Для повышения класса брони обработан составом-18.</szItemDesc>
-    <szBRName>Жилет М Т-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1119</uiIndex>
+	<szItemName>Гексоген бомба</szItemName>
+	<szLongItemName>Импровизированная гексоген бомба</szLongItemName>
+	<szItemDesc>Импровизированная бомба из гексогена и стеклянных шариков</szItemDesc>
+	<szBRName>Гексоген бомба</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1120</uiIndex>

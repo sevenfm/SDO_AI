@@ -8949,12 +8949,12 @@
 	<szBRName>Jar C4 Bomb</szBRName>
 	<szBRDesc>Not for sale through BR.</szBRDesc>  </ITEM>
   <ITEM>
-    <uiIndex>1119</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Mechanic Twaron Vest</szLongItemName>
-    <szItemDesc>Index 1119</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1119</uiIndex>
+	<szItemName>RDX Bomb</szItemName>
+	<szLongItemName>Improvised RDX bomb</szLongItemName>
+	<szItemDesc>Improvised RDX bomb made from RDX and marbles</szItemDesc>
+	<szBRName>RDX Bomb</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1120</uiIndex>
