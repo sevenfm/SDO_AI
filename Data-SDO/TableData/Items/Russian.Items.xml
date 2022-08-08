@@ -8949,7 +8949,7 @@
 	<szItemDesc>Импровизированная бомба из малого C4, банки и электронных компонентов</szItemDesc>
 	<szBRName>C4 бомба</szBRName>
 	<szBRDesc>Not for sale through BR.</szBRDesc>
-  <ITEM>
+  </ITEM>
   <ITEM>
 	<uiIndex>1119</uiIndex>
 	<szItemName>Гексоген бомба</szItemName>

@@ -4456,7 +4456,7 @@
 		<ubClassIndex>5</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>3</ubGraphicNum>
-		<ubWeight>11</ubWeight>
+		<ubWeight>6</ubWeight>
 		<ubPerPocket>2</ubPerPocket>
 		<ItemSize>89</ItemSize>
 		<usPrice>600</usPrice>
@@ -6721,8 +6721,8 @@
 		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Electronic>1</Electronic>
-		<NeedsBatteries>1</NeedsBatteries>
-		<DefaultAttachment>322</DefaultAttachment>
+<!--		<NeedsBatteries>1</NeedsBatteries>
+		<DefaultAttachment>322</DefaultAttachment>	-->
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<HearingRangeBonus>5</HearingRangeBonus>
@@ -6757,11 +6757,11 @@
 		<Metal>1</Metal>
 		<Attachment>1</Attachment>
 		<Electronic>1</Electronic>
-		<NeedsBatteries>1</NeedsBatteries>
-		<DefaultAttachment>322</DefaultAttachment>
+<!--		<NeedsBatteries>1</NeedsBatteries>
+		<DefaultAttachment>322</DefaultAttachment>	-->
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<ToHitBonus>-20</ToHitBonus>
+		<AimBonus>-10</AimBonus>
 		<NightVisionRangeBonus>25</NightVisionRangeBonus>
 		<DayVisionRangeBonus>-30</DayVisionRangeBonus>
 		<CaveVisionRangeBonus>5</CaveVisionRangeBonus>		
@@ -7661,11 +7661,11 @@
 		<Metal>1</Metal>
 		<Attachment>1</Attachment>
 		<Electronic>1</Electronic>
-		<NeedsBatteries>1</NeedsBatteries>
-		<DefaultAttachment>322</DefaultAttachment>
+<!--		<NeedsBatteries>1</NeedsBatteries>
+		<DefaultAttachment>322</DefaultAttachment>	-->
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<ToHitBonus>-20</ToHitBonus>
+		<AimBonus>-10</AimBonus>
 		<NightVisionRangeBonus>45</NightVisionRangeBonus>
 		<DayVisionRangeBonus>-25</DayVisionRangeBonus>
 		<CaveVisionRangeBonus>15</CaveVisionRangeBonus>
@@ -8117,8 +8117,8 @@
 		<Repairable>1</Repairable>
 		<Metal>1</Metal>
 		<Electronic>1</Electronic>
-		<NeedsBatteries>1</NeedsBatteries>
-		<DefaultAttachment>322</DefaultAttachment>
+<!--		<NeedsBatteries>1</NeedsBatteries>
+		<DefaultAttachment>322</DefaultAttachment>	-->
 		<Walkman>1</Walkman>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -32844,11 +32844,11 @@
 		<Metal>1</Metal>
 		<Attachment>1</Attachment>
 		<Electronic>1</Electronic>
-		<NeedsBatteries>1</NeedsBatteries>
-		<DefaultAttachment>322</DefaultAttachment>
+<!--		<NeedsBatteries>1</NeedsBatteries>
+		<DefaultAttachment>322</DefaultAttachment>	-->
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<ToHitBonus>-15</ToHitBonus>
+		<AimBonus>-5</AimBonus>
 		<NightVisionRangeBonus>65</NightVisionRangeBonus>
 		<DayVisionRangeBonus>-20</DayVisionRangeBonus>
 		<CaveVisionRangeBonus>20</CaveVisionRangeBonus>
@@ -32890,11 +32890,11 @@
 		<Attachment>1</Attachment>
 		<SciFi>1</SciFi>
 		<Electronic>1</Electronic>
-		<NeedsBatteries>1</NeedsBatteries>
-		<DefaultAttachment>322</DefaultAttachment>
+<!--		<NeedsBatteries>1</NeedsBatteries>
+		<DefaultAttachment>322</DefaultAttachment>	-->
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<ToHitBonus>-10</ToHitBonus>
+		<AimBonus>-5</AimBonus>
 		<NightVisionRangeBonus>65</NightVisionRangeBonus>
 		<DayVisionRangeBonus>-15</DayVisionRangeBonus>
 		<CaveVisionRangeBonus>25</CaveVisionRangeBonus>
@@ -35841,7 +35841,7 @@
 		<ubClassIndex>133</ubClassIndex>
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>262</ubGraphicNum>
-		<ubWeight>11</ubWeight>
+		<ubWeight>9</ubWeight>
 		<ubCursor>6</ubCursor>
 		<ubWeight>12</ubWeight>
 		<ubPerPocket>2</ubPerPocket>
@@ -48856,7 +48856,7 @@
 		<BR_ROF>30</BR_ROF>
 		<BrassKnuckles>1</BrassKnuckles>
 		<NeedsBatteries>1</NeedsBatteries>	
-        <usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>		
+        	<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>		
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -49135,7 +49135,6 @@
 		<ToHitBonus>-10</ToHitBonus>		
 		<PercentReadyTimeAPReduction>-25</PercentReadyTimeAPReduction>			
 		<NeedsBatteries>1</NeedsBatteries>		
-<!--		<DefaultAttachment>322</DefaultAttachment>	-->
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
 			<PercentBase>-10</PercentBase>
@@ -50676,7 +50675,6 @@
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<DefaultAttachment>1698</DefaultAttachment>
-		<NeedsBatteries>1</NeedsBatteries>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -64932,7 +64930,6 @@
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
 		<DefaultAttachment>1698</DefaultAttachment>
-		<NeedsBatteries>1</NeedsBatteries>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />

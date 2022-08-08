@@ -2098,9 +2098,9 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>1</ubMagSize>
 		<fExplodeOnImpact>0</fExplodeOnImpact>
-		<usNumFragments>30</usNumFragments>
+		<usNumFragments>50</usNumFragments>
 		<ubFragType>0</ubFragType>
-		<ubFragDamage>3</ubFragDamage>
+		<ubFragDamage>4</ubFragDamage>
 		<ubFragRange>40</ubFragRange>
 		<ubHorizontalDegree>0</ubHorizontalDegree>
 		<ubVerticalDegree>5</ubVerticalDegree>
@@ -2790,7 +2790,7 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>1</ubMagSize>
 		<fExplodeOnImpact>1</fExplodeOnImpact>
-		<usNumFragments>30</usNumFragments>
+		<usNumFragments>50</usNumFragments>
 		<ubFragType>0</ubFragType>
 		<ubFragDamage>3</ubFragDamage>
 		<ubFragRange>30</ubFragRange>
@@ -2811,7 +2811,7 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>1</ubMagSize>
 		<fExplodeOnImpact>1</fExplodeOnImpact>
-		<usNumFragments>30</usNumFragments>
+		<usNumFragments>50</usNumFragments>
 		<ubFragType>0</ubFragType>
 		<ubFragDamage>3</ubFragDamage>
 		<ubFragRange>30</ubFragRange>
@@ -2826,15 +2826,15 @@
 		<ubStunDamage>12</ubStunDamage>
 		<ubRadius>2</ubRadius>
 		<ubVolume>65</ubVolume>
-		<ubVolatility>10</ubVolatility>
+		<ubVolatility>30</ubVolatility>
 		<ubAnimationID>31</ubAnimationID>
 		<ubDuration>0</ubDuration>
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>1</ubMagSize>
 		<fExplodeOnImpact>1</fExplodeOnImpact>
-		<usNumFragments>30</usNumFragments>
+		<usNumFragments>50</usNumFragments>
 		<ubFragType>0</ubFragType>
-		<ubFragDamage>6</ubFragDamage>
+		<ubFragDamage>4</ubFragDamage>
 		<ubFragRange>40</ubFragRange>
 		<ubHorizontalDegree>0</ubHorizontalDegree>
 		<ubVerticalDegree>5</ubVerticalDegree>
