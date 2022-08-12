@@ -615,17 +615,17 @@
 			<usPerformance>70</usPerformance>
 			<CONDITIONS>
 			</CONDITIONS>
-		</ASSIGNMENT>		
+		</ASSIGNMENT>
 	</FACILITYTYPE>
 	
 	<FACILITYTYPE>
 		<ubIndex>23</ubIndex>
-		<szFacilityName>Freddo's Workshop</szFacilityName>
+		<szFacilityName>Fredo's Workshop</szFacilityName>
 		<szFacilityShortName>Workshop</szFacilityShortName>
 		<ubTotalStaffLimit>1</ubTotalStaffLimit>	
 		<ASSIGNMENT>
 			<ubAssignmentType>PRACTICE_DEXTERITY</ubAssignmentType>
-			<szTooltipText>For a price Freddo is willing to teach you in repairs of fine electronics. The delicate work makes for a steadier hand. Staff#: 1, Cost d/h: 4320/180$, 200% Practice Dexterity effectiveness, 5% chance of MEC gain, Req.: DEX-40 WIS-50</szTooltipText>
+			<szTooltipText>For a price Fredo is willing to teach you in repairs of fine electronics. The delicate work makes for a steadier hand. Staff#: 1, Cost d/h: 4320/180$, 200% Practice Dexterity effectiveness, 5% chance of MEC gain, Req.: DEX-40 WIS-50</szTooltipText>
 			<ubStaffLimit>1</ubStaffLimit>
 			<sCostPerHour>180</sCostPerHour>
 			<usPerformance>300</usPerformance>
@@ -762,5 +762,4 @@
 			</STRENGTH>
 		</ASSIGNMENT>
 	</FACILITYTYPE>	
-			
 </FACILITYTYPES>
