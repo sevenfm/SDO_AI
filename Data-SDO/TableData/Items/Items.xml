@@ -25852,7 +25852,7 @@
 		<APBonus>-5</APBonus>		
 		<FlakJacket>1</FlakJacket>
 		<HearingRangeBonus>-10</HearingRangeBonus>
-		<PercentTunnelVision>5</PercentTunnelVision>		
+		<PercentTunnelVision>15</PercentTunnelVision>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentCap>-6</PercentCap>
