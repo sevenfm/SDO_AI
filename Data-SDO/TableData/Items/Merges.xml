@@ -2818,6 +2818,14 @@
 		<APCost>25</APCost>
 	</MERGE>	
 	<MERGE>
+		<firstItemIndex>809</firstItemIndex>
+		<secondItemIndex>140</secondItemIndex>
+		<firstResultingItemIndex>1120</firstResultingItemIndex>
+		<secondResultingItemIndex>1114</secondResultingItemIndex>
+		<mergeType>9</mergeType>
+		<APCost>64</APCost>
+	</MERGE>	
+	<MERGE>
 		<firstItemIndex>895</firstItemIndex>
 		<secondItemIndex>27</secondItemIndex>
 		<firstResultingItemIndex>896</firstResultingItemIndex>
@@ -2863,6 +2871,14 @@
 		<mergeType>4</mergeType>
 		<APCost>80</APCost>
 	</MERGE>
+	<MERGE>
+		<firstItemIndex>923</firstItemIndex>
+		<secondItemIndex>140</secondItemIndex>
+		<firstResultingItemIndex>1120</firstResultingItemIndex>
+		<secondResultingItemIndex>1114</secondResultingItemIndex>
+		<mergeType>9</mergeType>
+		<APCost>64</APCost>
+	</MERGE>	
 	<MERGE>
 		<firstItemIndex>952</firstItemIndex>
 		<secondItemIndex>952</secondItemIndex>

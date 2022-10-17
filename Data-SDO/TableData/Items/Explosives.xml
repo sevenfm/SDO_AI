@@ -1558,7 +1558,7 @@
 		<ubFragRange>0</ubFragRange>
 		<ubHorizontalDegree>0</ubHorizontalDegree>
 		<ubVerticalDegree>0</ubVerticalDegree>
-		<bIndoorModifier>0.25</bIndoorModifier>			
+		<bIndoorModifier>0.25</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- 40mm Napalm Cylinder -->
 		<uiIndex>73</uiIndex>
@@ -2839,5 +2839,26 @@
 		<ubHorizontalDegree>0</ubHorizontalDegree>
 		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
+	</EXPLOSIVE>
+	<EXPLOSIVE>     <!-- 60mm Napalm Shell -->
+		<uiIndex>134</uiIndex>
+		<ubType>8</ubType>
+		<ubDamage>40</ubDamage>
+		<ubStunDamage>20</ubStunDamage>
+		<ubRadius>4</ubRadius>
+		<ubVolume>75</ubVolume>
+		<ubVolatility>2</ubVolatility>
+		<ubAnimationID>19</ubAnimationID>
+		<ubDuration>3</ubDuration>
+		<ubStartRadius>4</ubStartRadius>
+		<ubMagSize>1</ubMagSize>
+		<fExplodeOnImpact>0</fExplodeOnImpact>
+		<usNumFragments>0</usNumFragments>
+		<ubFragType>0</ubFragType>
+		<ubFragDamage>0</ubFragDamage>
+		<ubFragRange>0</ubFragRange>
+		<ubHorizontalDegree>0</ubHorizontalDegree>
+		<ubVerticalDegree>0</ubVerticalDegree>
+		<bIndoorModifier>0.25</bIndoorModifier>
 	</EXPLOSIVE>
 </EXPLOSIVELIST>

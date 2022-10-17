@@ -35862,19 +35862,36 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1120</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Mechanic Spectra Vest</szLongItemName>
-		<szItemDesc>Index 1120</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Napalm Shell</szItemName>
+		<szLongItemName>60mm Napalm Shell</szLongItemName>
+		<szItemDesc>A red hot 60mm surprise for your enemies, home made of course. You better take cover for this one and be ready for a barbecue!</szItemDesc>
+		<szBRName>60mm Napalm Shell</szBRName>
+		<szBRDesc>A red hot 60mm surprise for your enemies, home made of course. You better take cover for this one and be ready for a barbecue!</szBRDesc>
+		<usItemClass>512</usItemClass>
+		<AttachmentClass>1024</AttachmentClass>
+		<nasAttachmentClass>1024</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<ubClassIndex>134</ubClassIndex>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>258</ubGraphicNum>
+		<ubWeight>17</ubWeight>
+		<ubPerPocket>2</ubPerPocket>
+		<ItemSize>122</ItemSize>
+		<usPrice>900</usPrice>
+		<ubCoolness>8</ubCoolness>
+		<bRepairEase>-4</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<Attachment>1</Attachment>
+		<BR_NewInventory>0</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />	</ITEM>
+		<PRONE_MODIFIERS />
+	</ITEM>
 	<ITEM>
 		<uiIndex>1121</uiIndex>
 		<szItemName>Nada</szItemName>

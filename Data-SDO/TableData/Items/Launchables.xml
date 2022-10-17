@@ -530,7 +530,15 @@
 	</LAUNCHABLE>
 	<LAUNCHABLE>
 		<launchableIndex>1119</launchableIndex>
-		<itemIndex>1068</itemIndex>	
+		<itemIndex>1068</itemIndex>
+	</LAUNCHABLE>
+	<LAUNCHABLE>
+		<launchableIndex>1120</launchableIndex>
+		<itemIndex>41</itemIndex>
+	</LAUNCHABLE>
+	<LAUNCHABLE>
+		<launchableIndex>1120</launchableIndex>
+		<itemIndex>901</itemIndex>
 	</LAUNCHABLE>
 	<LAUNCHABLE>
 		<launchableIndex>1370</launchableIndex>
