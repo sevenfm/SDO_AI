@@ -2861,4 +2861,25 @@
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0.25</bIndoorModifier>
 	</EXPLOSIVE>
+	<EXPLOSIVE>	<!-- S-Mine -->	
+		<uiIndex>135</uiIndex>
+		<ubType>0</ubType>
+		<ubDamage>30</ubDamage>
+		<ubStunDamage>30</ubStunDamage>
+		<ubRadius>2</ubRadius>
+		<ubVolume>80</ubVolume>
+		<ubVolatility>2</ubVolatility>
+		<ubAnimationID>18</ubAnimationID>
+		<ubDuration>0</ubDuration>
+		<ubStartRadius>0</ubStartRadius>
+		<ubMagSize>1</ubMagSize>
+		<fExplodeOnImpact>0</fExplodeOnImpact>
+		<usNumFragments>240</usNumFragments>
+		<ubFragType>0</ubFragType>
+		<ubFragDamage>5</ubFragDamage>
+		<ubFragRange>70</ubFragRange>
+		<ubHorizontalDegree>0</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
+		<bIndoorModifier>0.00</bIndoorModifier>
+	</EXPLOSIVE>
 </EXPLOSIVELIST>

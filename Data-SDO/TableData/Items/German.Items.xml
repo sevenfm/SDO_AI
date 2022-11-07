@@ -8957,20 +8957,20 @@
 	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1120</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Mechanic Spectra Vest</szLongItemName>
-    <szItemDesc>Index 1120</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1120</uiIndex>
+	<szItemName>Napalm Shell</szItemName>
+	<szLongItemName>60mm Napalm Shell</szLongItemName>
+	<szItemDesc>A red hot 60mm surprise for your enemies, home made of course. You better take cover for this one and be ready for a barbecue!</szItemDesc>
+	<szBRName>Napalm Shell</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1121</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Mechanic Dyneema Vest</szLongItemName>
-    <szItemDesc>Index 1121</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1121</uiIndex>
+	<szItemName>S-Mine</szItemName>
+	<szLongItemName>S-Mine</szLongItemName>
+	<szItemDesc>The German S-mine, also known as the Bouncing Betty, is the best-known version of a class of mines known as bounding mines. The explosion projects a lethal spray of steel balls and fragments in all directions.</szItemDesc>
+	<szBRName>S-Mine</szBRName>
+	<szBRDesc>The German S-mine, also known as the Bouncing Betty, is the best-known version of a class of mines known as bounding mines. The explosion projects a lethal spray of steel balls and fragments in all directions.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1122</uiIndex>

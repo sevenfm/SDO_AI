@@ -8959,20 +8959,20 @@
 	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1120</uiIndex>
-    <szItemName>Жилет М С-18</szItemName>
-    <szLongItemName>Жилет механика Спектра, С-18</szLongItemName>
-    <szItemDesc>Этот модернизированный бронежилет - голубая мечта всех механиков и подрывников. Для повышения класса брони обработан составом-18.</szItemDesc>
-    <szBRName>Жилет М С-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1120</uiIndex>
+	<szItemName>60мм напалм</szItemName>
+	<szLongItemName>60мм снаряд с напалмом</szLongItemName>
+	<szItemDesc>Модифицированный минометный снаряд 60мм, начиненный напалмом. Устрой врагам барбекю с доставкой на дом!</szItemDesc>
+	<szBRName>60мм напалм</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1121</uiIndex>
-    <szItemName>Жилет М Д-18</szItemName>
-    <szLongItemName>Жилет механика Дайнима, С-18</szLongItemName>
-    <szItemDesc>Этот модернизированный бронежилет - голубая мечта всех механиков и подрывников. Для повышения класса брони обработан составом-18.</szItemDesc>
-    <szBRName>Жилет М Д-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1121</uiIndex>
+	<szItemName>Прыгающая мина</szItemName>
+	<szLongItemName>Прыгающая мина</szLongItemName>
+	<szItemDesc>Немецкая прыгающая мина, также известная как мина-лягушка. Вышибной заряд подбрасывает мину на высоту около метра, после чего срабатывает основной заряд. Осколочное поле создается за счет 360 готовых поражающих элементов.</szItemDesc>
+	<szBRName>Прыгающая мина</szBRName>
+	<szBRDesc>Немецкая прыгающая мина, также известная как мина-лягушка. Вышибной заряд подбрасывает мину на высоту около метра, после чего срабатывает основной заряд. Осколочное поле создается за счет 360 готовых поражающих элементов.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1122</uiIndex>
@@ -16920,11 +16920,11 @@
   </ITEM>
   <ITEM>
     <uiIndex>2115</uiIndex>
-    <szItemName>Elcan C79 4x</szItemName>
-    <szLongItemName>Elcan C79 4x</szLongItemName>
-    <szItemDesc>Боевой прицел с увеличением 4x, предназначенный для самых типичных дистнаций огневого контакта современной пехоты.</szItemDesc>
-    <szBRName>Elcan C79 4x</szBRName>
-    <szBRDesc>Боевой прицел с увеличением 4x, предназначенный для самых типичных дистнаций огневого контакта современной пехоты.</szBRDesc>
+    <szItemName>Elcan C79 3.4x</szItemName>
+    <szLongItemName>Elcan C79 3.4x</szLongItemName>
+    <szItemDesc>Боевой прицел с увеличением 3.4x, предназначенный для самых типичных дистнаций огневого контакта современной пехоты.</szItemDesc>
+    <szBRName>Elcan C79 3.4x</szBRName>
+    <szBRDesc>Боевой прицел с увеличением 3.4x, предназначенный для самых типичных дистнаций огневого контакта современной пехоты.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>2116</uiIndex>
@@ -18177,7 +18177,7 @@
   <ITEM>
     <uiIndex>2272</uiIndex>
     <szItemName>Рюкзак туриста</szItemName>
-    <szLongItemName>Рюкзак туристаk</szLongItemName>
+    <szLongItemName>Рюкзак туриста</szLongItemName>
     <szItemDesc>Этит рюкзак позволяет переносить много снаряжения не привлекая к нему внимания.</szItemDesc>
     <szBRName>Рюкзак туриста</szBRName>
     <szBRDesc>Этит рюкзак позволяет переносить много снаряжения не привлекая к нему внимания.</szBRDesc>

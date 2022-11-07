@@ -1117,8 +1117,10 @@
 		<lbePocketIndex2>38</lbePocketIndex2>
 		<lbePocketIndex3>35</lbePocketIndex3>
 		<lbePocketIndex4>35</lbePocketIndex4>
-		<lbePocketIndex5>31</lbePocketIndex5>
-		<lbePocketIndex6>30</lbePocketIndex6>
+<!--		<lbePocketIndex5>31</lbePocketIndex5>
+		<lbePocketIndex6>30</lbePocketIndex6>	-->
+		<lbePocketIndex5>32</lbePocketIndex5>
+		<lbePocketIndex6>31</lbePocketIndex6>
 		<lbePocketIndex7>0</lbePocketIndex7>
 		<lbePocketIndex8>0</lbePocketIndex8>
 		<lbePocketIndex9>0</lbePocketIndex9>

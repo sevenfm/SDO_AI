@@ -35894,15 +35894,34 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1121</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Mechanic Dyneema Vest</szLongItemName>
-		<szItemDesc>Index 1121</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>S-Mine</szItemName>
+		<szLongItemName>S-Mine</szLongItemName>
+		<szItemDesc>The German S-mine, also known as the Bouncing Betty, is the best-known version of a class of mines known as bounding mines. The explosion projects a lethal spray of steel balls and fragments in all directions.</szItemDesc>
+		<szBRName>S-Mine</szBRName>
+		<szBRDesc>The German S-mine, also known as the Bouncing Betty, is the best-known version of a class of mines known as bounding mines. The explosion projects a lethal spray of steel balls and fragments in all directions.</szBRDesc>
+		<usItemClass>512</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<nasAttachmentClass>1</nasAttachmentClass>
+		<ubClassIndex>135</ubClassIndex>
+		<ubCursor>18</ubCursor>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>261</ubGraphicNum>
+		<ItemFlag>262144</ItemFlag>
+		<ubWeight>8</ubWeight>
+		<ubPerPocket>1</ubPerPocket>
+		<ItemSize>110</ItemSize>
+		<usPrice>300</usPrice>
+		<ubCoolness>6</ubCoolness>
+		<bRepairEase>-4</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Metal>1</Metal>
+		<Attachment>1</Attachment>
+		<HiddenAddon>1</HiddenAddon>
+		<BR_NewInventory>0</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
+		<Mine>1</Mine>
+		<TripWireActivation>1</TripWireActivation>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />

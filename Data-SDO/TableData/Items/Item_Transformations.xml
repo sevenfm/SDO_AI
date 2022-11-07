@@ -6281,7 +6281,7 @@
 		<usResult1>1</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6289,7 +6289,7 @@
 		<usResult1>2</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6297,7 +6297,7 @@
 		<usResult1>3</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6305,7 +6305,7 @@
 		<usResult1>4</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6313,7 +6313,7 @@
 		<usResult1>5</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6321,7 +6321,7 @@
 		<usResult1>6</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6329,7 +6329,7 @@
 		<usResult1>7</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6337,7 +6337,7 @@
 		<usResult1>8</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6345,7 +6345,7 @@
 		<usResult1>11</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6353,7 +6353,7 @@
 		<usResult1>15</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6361,7 +6361,7 @@
 		<usResult1>17</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6369,7 +6369,7 @@
 		<usResult1>18</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6377,7 +6377,7 @@
 		<usResult1>19</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6385,7 +6385,7 @@
 		<usResult1>20</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6393,7 +6393,7 @@
 		<usResult1>21</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6401,7 +6401,7 @@
 		<usResult1>22</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6409,7 +6409,7 @@
 		<usResult1>24</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6417,7 +6417,7 @@
 		<usResult1>25</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6425,7 +6425,7 @@
 		<usResult1>26</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6433,7 +6433,7 @@
 		<usResult1>27</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6441,7 +6441,7 @@
 		<usResult1>28</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6449,7 +6449,7 @@
 		<usResult1>29</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6457,7 +6457,7 @@
 		<usResult1>30</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6465,7 +6465,7 @@
 		<usResult1>31</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6473,7 +6473,7 @@
 		<usResult1>33</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6481,7 +6481,7 @@
 		<usResult1>35</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6489,7 +6489,7 @@
 		<usResult1>55</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6497,7 +6497,7 @@
 		<usResult1>56</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6505,7 +6505,7 @@
 		<usResult1>61</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6513,7 +6513,7 @@
 		<usResult1>65</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6521,7 +6521,7 @@
 		<usResult1>67</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6529,7 +6529,7 @@
 		<usResult1>68</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6537,7 +6537,7 @@
 		<usResult1>331</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6545,7 +6545,7 @@
 		<usResult1>332</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6553,7 +6553,7 @@
 		<usResult1>333</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6561,7 +6561,7 @@
 		<usResult1>334</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6569,7 +6569,7 @@
 		<usResult1>335</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6577,7 +6577,7 @@
 		<usResult1>336</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6585,7 +6585,7 @@
 		<usResult1>337</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6593,7 +6593,7 @@
 		<usResult1>338</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6601,7 +6601,7 @@
 		<usResult1>339</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6609,7 +6609,7 @@
 		<usResult1>342</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6617,7 +6617,7 @@
 		<usResult1>344</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6625,7 +6625,7 @@
 		<usResult1>347</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6633,7 +6633,7 @@
 		<usResult1>348</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6641,7 +6641,7 @@
 		<usResult1>397</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6649,7 +6649,7 @@
 		<usResult1>605</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6657,7 +6657,7 @@
 		<usResult1>615</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6665,7 +6665,7 @@
 		<usResult1>618</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6673,7 +6673,7 @@
 		<usResult1>620</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6681,7 +6681,7 @@
 		<usResult1>622</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6689,7 +6689,7 @@
 		<usResult1>623</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6697,7 +6697,7 @@
 		<usResult1>624</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6705,7 +6705,7 @@
 		<usResult1>625</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6713,7 +6713,7 @@
 		<usResult1>629</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6722,7 +6722,7 @@
 		<usResult2>0</usResult2>		
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6730,7 +6730,7 @@
 		<usResult1>631</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6738,7 +6738,7 @@
 		<usResult1>632</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6746,7 +6746,7 @@
 		<usResult1>634</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6754,7 +6754,7 @@
 		<usResult1>635</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6762,7 +6762,7 @@
 		<usResult1>636</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6770,7 +6770,7 @@
 		<usResult1>637</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6778,7 +6778,7 @@
 		<usResult1>638</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6786,7 +6786,7 @@
 		<usResult1>639</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6794,7 +6794,7 @@
 		<usResult1>640</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6802,7 +6802,7 @@
 		<usResult1>644</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6810,7 +6810,7 @@
 		<usResult1>645</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6818,7 +6818,7 @@
 		<usResult1>646</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6826,7 +6826,7 @@
 		<usResult1>647</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6835,7 +6835,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6844,7 +6844,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6853,7 +6853,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6861,7 +6861,7 @@
 		<usResult1>654</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6869,7 +6869,7 @@
 		<usResult1>657</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6877,7 +6877,7 @@
 		<usResult1>658</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6885,7 +6885,7 @@
 		<usResult1>659</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6893,7 +6893,7 @@
 		<usResult1>660</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6902,7 +6902,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6910,7 +6910,7 @@
 		<usResult1>663</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6918,7 +6918,7 @@
 		<usResult1>670</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6926,7 +6926,7 @@
 		<usResult1>674</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6934,7 +6934,7 @@
 		<usResult1>675</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6943,7 +6943,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6951,7 +6951,7 @@
 		<usResult1>678</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6959,7 +6959,7 @@
 		<usResult1>679</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6967,7 +6967,7 @@
 		<usResult1>680</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6975,7 +6975,7 @@
 		<usResult1>681</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6983,7 +6983,7 @@
 		<usResult1>682</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6991,7 +6991,7 @@
 		<usResult1>683</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -6999,7 +6999,7 @@
 		<usResult1>684</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7007,7 +7007,7 @@
 		<usResult1>685</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7015,7 +7015,7 @@
 		<usResult1>686</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7023,7 +7023,7 @@
 		<usResult1>689</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7031,7 +7031,7 @@
 		<usResult1>690</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7039,7 +7039,7 @@
 		<usResult1>693</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7047,7 +7047,7 @@
 		<usResult1>694</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7055,7 +7055,7 @@
 		<usResult1>695</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7063,7 +7063,7 @@
 		<usResult1>696</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7071,7 +7071,7 @@
 		<usResult1>697</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7079,7 +7079,7 @@
 		<usResult1>698</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7087,7 +7087,7 @@
 		<usResult1>702</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7095,7 +7095,7 @@
 		<usResult1>703</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7103,7 +7103,7 @@
 		<usResult1>704</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7111,7 +7111,7 @@
 		<usResult1>705</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7119,7 +7119,7 @@
 		<usResult1>706</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7127,7 +7127,7 @@
 		<usResult1>707</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7135,7 +7135,7 @@
 		<usResult1>709</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7143,7 +7143,7 @@
 		<usResult1>710</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7151,7 +7151,7 @@
 		<usResult1>711</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7159,7 +7159,7 @@
 		<usResult1>712</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7167,7 +7167,7 @@
 		<usResult1>716</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7175,7 +7175,7 @@
 		<usResult1>717</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7183,7 +7183,7 @@
 		<usResult1>718</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7191,7 +7191,7 @@
 		<usResult1>719</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7199,7 +7199,7 @@
 		<usResult1>721</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7207,7 +7207,7 @@
 		<usResult1>722</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7215,7 +7215,7 @@
 		<usResult1>723</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7223,7 +7223,7 @@
 		<usResult1>724</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7231,7 +7231,7 @@
 		<usResult1>728</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7239,7 +7239,7 @@
 		<usResult1>729</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7247,7 +7247,7 @@
 		<usResult1>732</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7255,7 +7255,7 @@
 		<usResult1>733</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7263,7 +7263,7 @@
 		<usResult1>735</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7271,7 +7271,7 @@
 		<usResult1>736</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7279,7 +7279,7 @@
 		<usResult1>737</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7287,7 +7287,7 @@
 		<usResult1>738</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7295,7 +7295,7 @@
 		<usResult1>739</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7303,7 +7303,7 @@
 		<usResult1>740</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7311,7 +7311,7 @@
 		<usResult1>741</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7319,7 +7319,7 @@
 		<usResult1>743</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7327,7 +7327,7 @@
 		<usResult1>744</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7335,7 +7335,7 @@
 		<usResult1>745</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7343,7 +7343,7 @@
 		<usResult1>746</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7351,7 +7351,7 @@
 		<usResult1>747</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7359,7 +7359,7 @@
 		<usResult1>748</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7367,7 +7367,7 @@
 		<usResult1>751</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7375,7 +7375,7 @@
 		<usResult1>753</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7383,7 +7383,7 @@
 		<usResult1>754</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7391,7 +7391,7 @@
 		<usResult1>757</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7399,7 +7399,7 @@
 		<usResult1>758</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7407,7 +7407,7 @@
 		<usResult1>759</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7416,7 +7416,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7424,7 +7424,7 @@
 		<usResult1>762</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7432,7 +7432,7 @@
 		<usResult1>764</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7440,7 +7440,7 @@
 		<usResult1>765</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7448,7 +7448,7 @@
 		<usResult1>766</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7456,7 +7456,7 @@
 		<usResult1>767</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7464,7 +7464,7 @@
 		<usResult1>768</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7472,7 +7472,7 @@
 		<usResult1>769</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7480,7 +7480,7 @@
 		<usResult1>770</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7488,7 +7488,7 @@
 		<usResult1>771</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7496,7 +7496,7 @@
 		<usResult1>772</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7504,7 +7504,7 @@
 		<usResult1>773</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7512,7 +7512,7 @@
 		<usResult1>774</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7520,7 +7520,7 @@
 		<usResult1>776</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7528,7 +7528,7 @@
 		<usResult1>777</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7536,7 +7536,7 @@
 		<usResult1>778</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7544,7 +7544,7 @@
 		<usResult1>779</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7552,7 +7552,7 @@
 		<usResult1>780</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7561,7 +7561,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7570,7 +7570,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7578,7 +7578,7 @@
 		<usResult1>783</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7586,7 +7586,7 @@
 		<usResult1>784</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7594,7 +7594,7 @@
 		<usResult1>786</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7603,7 +7603,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7612,7 +7612,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7620,7 +7620,7 @@
 		<usResult1>789</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7629,7 +7629,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7638,7 +7638,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7647,7 +7647,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7656,7 +7656,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7665,7 +7665,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7674,7 +7674,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7682,7 +7682,7 @@
 		<usResult1>798</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7690,7 +7690,7 @@
 		<usResult1>799</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7698,7 +7698,7 @@
 		<usResult1>800</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7706,7 +7706,7 @@
 		<usResult1>887</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7714,7 +7714,7 @@
 		<usResult1>888</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7722,7 +7722,7 @@
 		<usResult1>889</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7730,7 +7730,7 @@
 		<usResult1>890</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7738,7 +7738,7 @@
 		<usResult1>891</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7746,7 +7746,7 @@
 		<usResult1>892</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7754,7 +7754,7 @@
 		<usResult1>893</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7762,7 +7762,7 @@
 		<usResult1>894</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7771,7 +7771,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7780,7 +7780,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7788,7 +7788,7 @@
 		<usResult1>898</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7796,7 +7796,7 @@
 		<usResult1>899</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7804,7 +7804,7 @@
 		<usResult1>900</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7812,7 +7812,7 @@
 		<usResult1>908</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7820,7 +7820,7 @@
 		<usResult1>1064</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7829,7 +7829,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7838,7 +7838,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7847,7 +7847,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7855,7 +7855,7 @@
 		<usResult1>1071</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
@@ -7864,7 +7864,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7872,7 +7872,7 @@
 		<usResult1>1073</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7880,7 +7880,7 @@
 		<usResult1>1074</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7889,7 +7889,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7897,7 +7897,7 @@
 		<usResult1>1078</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7905,7 +7905,7 @@
 		<usResult1>1179</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7914,7 +7914,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7923,7 +7923,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7931,7 +7931,7 @@
 		<usResult1>1192</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7939,7 +7939,7 @@
 		<usResult1>1193</usResult1>			
 		<usAPCost>15</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7947,7 +7947,7 @@
 		<usResult1>1194</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7956,7 +7956,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7965,7 +7965,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7974,7 +7974,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7983,7 +7983,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -7992,7 +7992,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -8001,7 +8001,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -8010,7 +8010,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -8019,7 +8019,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -8028,7 +8028,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -8036,7 +8036,7 @@
 		<usResult1>2079</usResult1>				
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -8044,7 +8044,7 @@
 		<usResult1>2080</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -8052,7 +8052,7 @@
 		<usResult1>2083</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -8061,7 +8061,7 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -8069,7 +8069,7 @@
 		<usResult1>2087</usResult1>				
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
@@ -8077,7 +8077,7 @@
 		<usResult1>2089</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Generate missing Attachments</szMenuRowText>
+		<szMenuRowText>Fix attachments</szMenuRowText>
 		<szTooltipText>Only use this, if the weapon is missing its default attachments, like iron sights or integral scopes etc.</szTooltipText>
 	</TRANSFORM>
 	<!-- Transform T-shirt into improvised sandbag -->
