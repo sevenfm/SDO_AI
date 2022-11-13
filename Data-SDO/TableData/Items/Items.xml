@@ -9159,7 +9159,7 @@
 		<uiIndex>304</uiIndex>
 		<szItemName>Duct Tape</szItemName>
 		<szLongItemName>Duct Tape</szLongItemName>
-		<szItemDesc>This roll of gray, 2-inch wide heavy-duty tape is great for patching holes and keeping things together.</szItemDesc>
+		<szItemDesc>This roll of gray, 2-inch wide heavy-duty tape is great for patching holes and keeping things together. Use utility knife to cut off small pieces.</szItemDesc>
 		<szBRName>Duct Tape</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
