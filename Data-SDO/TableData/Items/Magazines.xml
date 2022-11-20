@@ -4305,35 +4305,35 @@
 		<ubAmmoType>30</ubAmmoType>
 		<ubMagType>0</ubMagType>
 	</MAGAZINE>
-	<MAGAZINE>
+	<MAGAZINE>	<!-- 25mm HEAB Clip -->
 		<uiIndex>615</uiIndex>
 		<ubCalibre>50</ubCalibre>
 		<ubMagSize>6</ubMagSize>
 		<ubAmmoType>45</ubAmmoType>
 		<ubMagType>0</ubMagType>
 	</MAGAZINE>
-	<MAGAZINE>
+	<MAGAZINE>	<!-- 25mm Thermobaric -->
 		<uiIndex>616</uiIndex>
 		<ubCalibre>50</ubCalibre>
 		<ubMagSize>6</ubMagSize>
 		<ubAmmoType>46</ubAmmoType>
 		<ubMagType>0</ubMagType>
 	</MAGAZINE>
-	<MAGAZINE>
+	<MAGAZINE>	<!-- 25mm HEAT -->
 		<uiIndex>617</uiIndex>
 		<ubCalibre>50</ubCalibre>
 		<ubMagSize>6</ubMagSize>
 		<ubAmmoType>47</ubAmmoType>
 		<ubMagType>0</ubMagType>
 	</MAGAZINE>
-	<MAGAZINE>
+	<MAGAZINE>	<!-- 25mm Door Breacher -->
 		<uiIndex>618</uiIndex>
 		<ubCalibre>50</ubCalibre>
 		<ubMagSize>6</ubMagSize>
 		<ubAmmoType>48</ubAmmoType>
 		<ubMagType>0</ubMagType>
 	</MAGAZINE>
-	<MAGAZINE>
+	<MAGAZINE>	<!-- 25mm Non-Lethal -->
 		<uiIndex>619</uiIndex>
 		<ubCalibre>50</ubCalibre>
 		<ubMagSize>6</ubMagSize>
@@ -4347,7 +4347,7 @@
 		<ubAmmoType>50</ubAmmoType>
 		<ubMagType>0</ubMagType>
 	</MAGAZINE>
-	<MAGAZINE>
+	<MAGAZINE>	<!-- 25mm Flechette -->
 		<uiIndex>621</uiIndex>
 		<ubCalibre>50</ubCalibre>
 		<ubMagSize>6</ubMagSize>
