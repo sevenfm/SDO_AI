@@ -8682,7 +8682,7 @@
 		<uiIndex>735</uiIndex>
 		<szWeaponName>SVU</szWeaponName>
 		<ubWeaponClass>3</ubWeaponClass>
-		<ubWeaponType>4</ubWeaponType>
+		<ubWeaponType>5</ubWeaponType>
 		<ubCalibre>24</ubCalibre>
 		<ubReadyTime>15</ubReadyTime>
 		<ubShotsPer4Turns>12.95</ubShotsPer4Turns>

@@ -184,6 +184,9 @@
 		<buddyitem>0</buddyitem>
 		<SleepModifier>0</SleepModifier>	
 		<usSpotting>0</usSpotting>
+		<ubJamChance>0</ubJamChance>
+		<ubDifficulty>0</ubDifficulty>
+		<bDifficultyBonus>0</bDifficultyBonus>
 		<STAND_MODIFIERS>
 			<FlatBase>0</FlatBase>
 			<PercentBase>0</PercentBase>

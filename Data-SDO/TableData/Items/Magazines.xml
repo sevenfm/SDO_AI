@@ -210,7 +210,7 @@
 		<ubAmmoType>1</ubAmmoType>
 		<ubMagType>0</ubMagType>
 	</MAGAZINE>
-	<MAGAZINE>
+	<MAGAZINE>	<!-- 9x19mm Mag 15 AP -->
 		<uiIndex>30</uiIndex>
 		<ubCalibre>2</ubCalibre>
 		<ubMagSize>15</ubMagSize>
