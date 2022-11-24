@@ -12583,9 +12583,9 @@
 	</WEAPON>
 	<WEAPON>
 		<uiIndex>1068</uiIndex>
-		<szWeaponName>Improvised Mortar</szWeaponName>
+		<szWeaponName>Ampulomet</szWeaponName>
 		<ubWeaponClass>3</ubWeaponClass>
-		<ubShotsPer4Turns>4</ubShotsPer4Turns>
+		<ubShotsPer4Turns>5</ubShotsPer4Turns>
 		<ubBurstPenalty>0</ubBurstPenalty>
 		<ubBulletSpeed>30</ubBulletSpeed>
 		<ubDeadliness>60</ubDeadliness>

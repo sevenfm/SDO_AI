@@ -310,7 +310,7 @@
 		<BlastFilename>TILECACHE\FLAM_EXP.STI</BlastFilename>
 		<BlastSpeed>80</BlastSpeed>
 	</EXPDATA>
-		<EXPDATA>
+	<EXPDATA>
 		<uiIndex>31</uiIndex>
 		<name>GrenadeGlass</name>
 		<TransKeyFrame>12</TransKeyFrame>
@@ -319,5 +319,15 @@
 		<AltExplosionSoundID>-1</AltExplosionSoundID>
 		<BlastFilename>TILECACHE\grenade.sti</BlastFilename>
 		<BlastSpeed>40</BlastSpeed>
+	</EXPDATA>
+	<EXPDATA>
+		<uiIndex>32</uiIndex>
+		<name>StunGrenadeGlass</name>
+		<TransKeyFrame>1</TransKeyFrame>
+		<DamageKeyFrame>5</DamageKeyFrame>
+		<ExplosionSoundID>515</ExplosionSoundID>
+		<AltExplosionSoundID>-1</AltExplosionSoundID>
+		<BlastFilename>TILECACHE\shckwave.STI</BlastFilename>
+		<BlastSpeed>20</BlastSpeed>
 	</EXPDATA>
 </EXPDATALIST>

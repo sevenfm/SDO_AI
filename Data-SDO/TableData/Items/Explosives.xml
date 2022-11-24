@@ -2900,6 +2900,27 @@
 		<ubFragDamage>5</ubFragDamage>
 		<ubFragRange>30</ubFragRange>
 		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
+	</EXPLOSIVE>
+	<EXPLOSIVE>	<!-- Jar Stun Bomb -->	
+		<uiIndex>137</uiIndex>
+		<ubType>1</ubType>
+		<ubDamage>1</ubDamage>
+		<ubStunDamage>140</ubStunDamage>
+		<ubRadius>2</ubRadius>
+		<ubVolume>70</ubVolume>
+		<ubVolatility>0</ubVolatility>
+		<ubAnimationID>32</ubAnimationID>
+		<ubDuration>0</ubDuration>
+		<ubStartRadius>0</ubStartRadius>
+		<ubMagSize>1</ubMagSize>
+		<fExplodeOnImpact>1</fExplodeOnImpact>
+		<usNumFragments>10</usNumFragments>
+		<ubFragType>0</ubFragType>
+		<ubFragDamage>5</ubFragDamage>
+		<ubFragRange>30</ubFragRange>
+		<ubHorizontalDegree>0</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
+		<bIndoorModifier>0.50</bIndoorModifier>
 	</EXPLOSIVE>
 </EXPLOSIVELIST>

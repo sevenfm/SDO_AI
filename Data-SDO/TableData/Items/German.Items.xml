@@ -8929,7 +8929,7 @@
   <ITEM>
 	<uiIndex>1116</uiIndex>
 	<szItemName>Jar Mk2 Bomb</szItemName>
-	<szLongItemName>Improvised mortar bomb</szLongItemName>
+	<szLongItemName>Improvised Mk2 mortar bomb</szLongItemName>
 	<szItemDesc>Improvised mortar bomb made from Mk2 grenade and glass jar. Jar breaks when bomb hits the ground, releasing grenade fuse which activates explosion</szItemDesc>
 	<szBRName>Jar Mk2 Bomb</szBRName>
 	<szBRDesc>Not for sale through BR.</szBRDesc>  </ITEM>
@@ -8973,20 +8973,20 @@
 	<szBRDesc>The German S-mine, also known as the Bouncing Betty, is the best-known version of a class of mines known as bounding mines. The explosion projects a lethal spray of steel balls and fragments in all directions.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1122</uiIndex>
+	<uiIndex>1122</uiIndex>
 	<szItemName>Jar Mini Bomb</szItemName>
-	<szLongItemName>Improvised mortar bomb</szLongItemName>
-	<szItemDesc>Improvised mortar bomb made from mini grenade and glass jar. Jar breaks when bomb hits the ground, releasing grenade fuse which activates explosion</szItemDesc>
+	<szLongItemName>Improvised Mini mortar bomb</szLongItemName>
+	<szItemDesc>Improvised mortar bomb made from Mini grenade and glass jar. Jar breaks when bomb hits the ground, releasing grenade fuse which activates explosion</szItemDesc>
 	<szBRName>Jar Mini Bomb</szBRName>
 	<szBRDesc>Not for sale through BR.</szBRDesc>  </ITEM>
   </ITEM>
   <ITEM>
     <uiIndex>1123</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Mechanic Twaron Leggings</szLongItemName>
-    <szItemDesc>Index 1123</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<szItemName>Jar Stun Bomb</szItemName>
+	<szLongItemName>Improvised Stun mortar bomb</szLongItemName>
+	<szItemDesc>Improvised mortar bomb made from Stun grenade and glass jar. Jar breaks when bomb hits the ground, releasing grenade fuse which activates explosion</szItemDesc>
+	<szBRName>Jar Mini Bomb</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>  </ITEM>
   </ITEM>
   <ITEM>
     <uiIndex>1124</uiIndex>

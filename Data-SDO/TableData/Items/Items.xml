@@ -35737,7 +35737,7 @@
 	<ITEM>
 		<uiIndex>1116</uiIndex>
 		<szItemName>Jar Mk2 Bomb</szItemName>
-		<szLongItemName>Improvised bomb</szLongItemName>
+		<szLongItemName>Improvised Mk2 bomb</szLongItemName>
 		<szItemDesc>Improvised bomb made from Mk2 grenade and glass jar. Jar breaks when bomb hits the ground, releasing grenade fuse which activates explosion</szItemDesc>
 		<szBRName>Mk2 Bomb</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
@@ -35933,7 +35933,7 @@
 	<ITEM>
 		<uiIndex>1122</uiIndex>
 		<szItemName>Jar Mini Bomb</szItemName>
-		<szLongItemName>Improvised bomb</szLongItemName>
+		<szLongItemName>Improvised Mini bomb</szLongItemName>
 		<szItemDesc>Improvised bomb made from Mini grenade and glass jar. Jar breaks when bomb hits the ground, releasing grenade fuse which activates explosion</szItemDesc>
 		<szBRName>Mk2 Bomb</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
@@ -35964,14 +35964,30 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1123</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Mechanic Twaron Leggings</szLongItemName>
-		<szItemDesc>Index 1123</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Jar Stun Bomb</szItemName>
+		<szLongItemName>Improvised Stun bomb</szLongItemName>
+		<szItemDesc>Improvised bomb made from Stun grenade and glass jar. Jar breaks when bomb hits the ground, releasing grenade fuse which activates explosion</szItemDesc>
+		<szBRName>Mk2 Bomb</szBRName>
+		<szBRDesc>Not for sale through BR.</szBRDesc>
+		<usItemClass>256</usItemClass>
+		<AttachmentClass>1024</AttachmentClass>
+		<nasAttachmentClass>1024</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
+		<ubClassIndex>137</ubClassIndex>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>264</ubGraphicNum>
+		<ubCursor>6</ubCursor>
+		<ubWeight>7</ubWeight>
+		<ubPerPocket>2</ubPerPocket>
+		<ItemSize>89</ItemSize>
+		<usPrice>110</usPrice>
+		<ubCoolness>1</ubCoolness>
+		<bRepairEase>-4</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<Attachment>1</Attachment>
 		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
