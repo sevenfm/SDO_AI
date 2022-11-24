@@ -8928,10 +8928,10 @@
   </ITEM>
   <ITEM>
 	<uiIndex>1116</uiIndex>
-	<szItemName>Mk2 Bomb</szItemName>
+	<szItemName>Jar Mk2 Bomb</szItemName>
 	<szLongItemName>Improvised mortar bomb</szLongItemName>
-	<szItemDesc>Improvised mortar bomb made from grenade and glass jar. Jar breaks when bomb hits the ground, releasing grenade fuse which activates explosion</szItemDesc>
-	<szBRName>Mk2 Bomb</szBRName>
+	<szItemDesc>Improvised mortar bomb made from Mk2 grenade and glass jar. Jar breaks when bomb hits the ground, releasing grenade fuse which activates explosion</szItemDesc>
+	<szBRName>Jar Mk2 Bomb</szBRName>
 	<szBRDesc>Not for sale through BR.</szBRDesc>  </ITEM>
   <ITEM>
 	<uiIndex>1117</uiIndex>
@@ -8974,11 +8974,11 @@
   </ITEM>
   <ITEM>
     <uiIndex>1122</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Mechanic Kevlar Leggings</szLongItemName>
-    <szItemDesc>Index 1122</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<szItemName>Jar Mini Bomb</szItemName>
+	<szLongItemName>Improvised mortar bomb</szLongItemName>
+	<szItemDesc>Improvised mortar bomb made from mini grenade and glass jar. Jar breaks when bomb hits the ground, releasing grenade fuse which activates explosion</szItemDesc>
+	<szBRName>Jar Mini Bomb</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>  </ITEM>
   </ITEM>
   <ITEM>
     <uiIndex>1123</uiIndex>

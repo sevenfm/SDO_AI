@@ -35736,9 +35736,9 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1116</uiIndex>
-		<szItemName>Mk2 Bomb</szItemName>
+		<szItemName>Jar Mk2 Bomb</szItemName>
 		<szLongItemName>Improvised bomb</szLongItemName>
-		<szItemDesc>Improvised bomb made from grenade and glass jar. Jar breaks when bomb hits the ground, releasing grenade fuse which activates explosion</szItemDesc>
+		<szItemDesc>Improvised bomb made from Mk2 grenade and glass jar. Jar breaks when bomb hits the ground, releasing grenade fuse which activates explosion</szItemDesc>
 		<szBRName>Mk2 Bomb</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>256</usItemClass>
@@ -35932,14 +35932,30 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1122</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Mechanic Kevlar Leggings</szLongItemName>
-		<szItemDesc>Index 1122</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Jar Mini Bomb</szItemName>
+		<szLongItemName>Improvised bomb</szLongItemName>
+		<szItemDesc>Improvised bomb made from Mini grenade and glass jar. Jar breaks when bomb hits the ground, releasing grenade fuse which activates explosion</szItemDesc>
+		<szBRName>Mk2 Bomb</szBRName>
+		<szBRDesc>Not for sale through BR.</szBRDesc>
+		<usItemClass>256</usItemClass>
+		<AttachmentClass>1024</AttachmentClass>
+		<nasAttachmentClass>1024</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
+		<ubClassIndex>136</ubClassIndex>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>263</ubGraphicNum>
+		<ubCursor>6</ubCursor>
+		<ubWeight>4</ubWeight>
+		<ubPerPocket>2</ubPerPocket>
+		<ItemSize>89</ItemSize>
+		<usPrice>160</usPrice>
+		<ubCoolness>1</ubCoolness>
+		<bRepairEase>-4</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<Attachment>1</Attachment>
 		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -61242,6 +61258,7 @@
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>For the use in combination with the Scope 2x.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
+		<AttachmentClass>8</AttachmentClass>
 		<nasAttachmentClass>8</nasAttachmentClass>
 		<AttachmentPoint>8</AttachmentPoint>
 		<AttachToPointAPCost>64</AttachToPointAPCost>
@@ -61269,7 +61286,7 @@
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>10</PercentBase>
-			<PercentTargetTrackingSpeed>15</PercentTargetTrackingSpeed>
+			<PercentTargetTrackingSpeed>10</PercentTargetTrackingSpeed>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -61308,8 +61325,8 @@
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>10</PercentBase>		
-			<PercentCap>-5</PercentCap>			
-			<PercentTargetTrackingSpeed>15</PercentTargetTrackingSpeed>
+<!--			<PercentCap>-5</PercentCap>			-->
+			<PercentTargetTrackingSpeed>10</PercentTargetTrackingSpeed>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />		

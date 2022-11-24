@@ -8976,11 +8976,11 @@
   </ITEM>
   <ITEM>
     <uiIndex>1122</uiIndex>
-    <szItemName>Штаны М К-18</szItemName>
-    <szLongItemName>Спецштаны механика Кевлар, С-18</szLongItemName>
-    <szItemDesc>Специальные штаны модернизированные с целью лучшей службы механикам и взрывникам, чем обыкновенные. Для повышения класса брони обработаны составом-18.</szItemDesc>
-    <szBRName>Штаны М К-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<szItemName>Мини бомба</szItemName>
+	<szLongItemName>Импровизированная Mini бомба</szLongItemName>
+	<szItemDesc>Импровизированная бомба, изготовлена из Мини гранаты и стеклянной банки. При ударе о землю банка разбивается, освобождая рычаг гранаты, активирующий подрыв</szItemDesc>
+	<szBRName>Мини бомба</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>  
   </ITEM>
   <ITEM>
     <uiIndex>1123</uiIndex>
