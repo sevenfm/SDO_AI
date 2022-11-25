@@ -2201,18 +2201,18 @@
 		<szTooltipText>Disable external Belt feed.</szTooltipText>
 	</TRANSFORM>	
 <!-- Holographic Sight -->	
-	<TRANSFORM>
+<!--	<TRANSFORM>
 		<usItem>2123</usItem>
 		<usResult1>2153</usResult1>
-		<usAPCost>64</usAPCost>
+		<usAPCost>32</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Combo Variant</szMenuRowText>
 		<szTooltipText>Enable the mounting in front of a magnifier.</szTooltipText>
-	</TRANSFORM>	
+	</TRANSFORM>	-->
 	<TRANSFORM>
 		<usItem>2153</usItem>
 		<usResult1>2123</usResult1>
-		<usAPCost>64</usAPCost>
+		<usAPCost>32</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Standalone Variant</szMenuRowText>
 		<szTooltipText>For the use without a magnifier.</szTooltipText>
