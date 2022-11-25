@@ -1931,11 +1931,11 @@
 		<itemIndex>2119</itemIndex>
 		<APCost>64</APCost>
 	</ATTACHMENT>	
-	<ATTACHMENT>
+<!--	<ATTACHMENT>	attach acog to box of tracers?
 		<attachmentIndex>2168</attachmentIndex>
 		<itemIndex>2195</itemIndex>
 		<APCost>64</APCost>
-	</ATTACHMENT>
+	</ATTACHMENT>	-->
 	<ATTACHMENT>
 		<attachmentIndex>2169</attachmentIndex>
 		<itemIndex>15</itemIndex>

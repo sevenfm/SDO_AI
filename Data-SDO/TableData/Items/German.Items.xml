@@ -8985,16 +8985,16 @@
 	<szItemName>Jar Stun Bomb</szItemName>
 	<szLongItemName>Improvised Stun mortar bomb</szLongItemName>
 	<szItemDesc>Improvised mortar bomb made from Stun grenade and glass jar. Jar breaks when bomb hits the ground, releasing grenade fuse which activates explosion</szItemDesc>
-	<szBRName>Jar Mini Bomb</szBRName>
+	<szBRName>Jar Stun Bomb</szBRName>
 	<szBRDesc>Not for sale through BR.</szBRDesc>  </ITEM>
   </ITEM>
   <ITEM>
-    <uiIndex>1124</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Mechanic Spectra Leggings</szLongItemName>
-    <szItemDesc>Index 1124</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1124</uiIndex>
+	<szItemName>Jar RGO Bomb</szItemName>
+	<szLongItemName>Improvised RGO mortar bomb</szLongItemName>
+	<szItemDesc>Improvised mortar bomb made from RGO grenade and glass jar. Jar breaks when bomb hits the ground, releasing grenade fuse which activates explosion</szItemDesc>
+	<szBRName>Jar RGO Bomb</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>  </ITEM>
   </ITEM>
   <ITEM>
     <uiIndex>1125</uiIndex>
