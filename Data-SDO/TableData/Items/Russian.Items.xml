@@ -7570,7 +7570,7 @@
     <uiIndex>946</uiIndex>
     <szItemName>ISM-V-IR</szItemName>
     <szLongItemName>ISM-V-IR</szLongItemName>
-    <szItemDesc>Это устройство совмещает в себе коллиматорный прицел и лазерный целеуказатель (включая ИК-целеуказатель).</szItemDesc>
+    <szItemDesc>Это устройство совмещает в себе коллиматорный прицел и ИК лазерный целеуказатель.</szItemDesc>
     <szBRName>ISM-V-IR</szBRName>
     <szBRDesc>Если вы не хотите, чтобы ваша любимая винтовка обросла всевозможными навесными приспособлениями, тогда вы обязаны купить эту удачную комбинацию коллиматорного прицела с ИК лазерным целеуказателем. Установить оптику вместе с ISM-V-IR невозможно.</szBRDesc>
   </ITEM>
@@ -9008,11 +9008,11 @@
   </ITEM>
   <ITEM>
     <uiIndex>1126</uiIndex>
-    <szItemName>Жилет ПО К-18</szItemName>
-    <szLongItemName>Жилет для полевых операций Кевлар, С-18</szLongItemName>
-    <szItemDesc>Похоже, этот жилет был адаптирован для условий длительных полевых операций и заданий. Для повышения класса брони обработан составом-18.</szItemDesc>
-    <szBRName>Жилет ПО К-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+    <szItemName>LAM-200 свет</szItemName>
+    <szLongItemName>Insight LAM-200 свет</szLongItemName>
+    <szItemDesc>Когда стандартного лазерного указателя недостаточно, LAM-200 обеспечит подсветку инфракрасного излучения, чтобы усилить видимость в ночи.</szItemDesc>
+    <szBRName>Insight LAM-200</szBRName>
+    <szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1127</uiIndex>

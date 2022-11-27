@@ -7570,7 +7570,7 @@
     <uiIndex>946</uiIndex>
     <szItemName>ISM-V-IR</szItemName>
     <szLongItemName>ISM-V-IR</szLongItemName>
-    <szItemDesc>A combination of a red dot sight with an aiming laser (including IR).</szItemDesc>
+    <szItemDesc>A combination of a red dot sight with an IR aiming laser.</szItemDesc>
     <szBRName>ISM-V-IR</szBRName>
     <szBRDesc>If you do not want your gun overcrowded with attachments, here is a combination of a red-dot sight with an IR-laser sight. Precludes mounting of scopes, though.</szBRDesc>
   </ITEM>
@@ -9005,12 +9005,12 @@
 	<szBRDesc>You won't lose sight of your target when using one of these. The Universal Night Laser projects a highly visible IR spot at a rather significant range. Requires NVG to operate. In a stainless steel housing, it fits onto the trigger guard of most weapons.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1126</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Field Operative Kevlar Vest</szLongItemName>
-    <szItemDesc>Index 1126</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1126</uiIndex>
+	<szItemName>LAM-200 Light</szItemName>
+	<szLongItemName>Insight LAM-200 Light</szLongItemName>
+	<szItemDesc>When a standard laser sight isn't enough, the LAM-200 adds Infrared to increase nighttime visibility.</szItemDesc>
+	<szBRName>Insight LAM-200 Light</szBRName>
+	<szBRDesc>The LAM-200 is a combination of Laser, IR-Laser, visible Combat-Light and IR-Combat-Light. Essential for night operations specialists.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1127</uiIndex>

@@ -7515,11 +7515,13 @@
 		<ToHitBonus>20</ToHitBonus>
 		<BestLaserRange>90</BestLaserRange>
 		<ubLaserType>0</ubLaserType>
+<!--		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>
+		<PercentAPReduction>20</PercentAPReduction>	-->
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
-			<AimLevels>-1</AimLevels>
-			<PercentTargetTrackingSpeed>-30</PercentTargetTrackingSpeed>
+			<PercentTargetTrackingSpeed>-50</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>-30</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -30317,9 +30319,9 @@
 		<BestLaserRange>300</BestLaserRange>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
-			<AimLevels>-1</AimLevels>
-			<PercentTargetTrackingSpeed>-30</PercentTargetTrackingSpeed>
+			<PercentTargetTrackingSpeed>-50</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>-30</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -30328,7 +30330,7 @@
 		<uiIndex>946</uiIndex>
 		<szItemName>ISM-V-IR</szItemName>
 		<szLongItemName>ISM-V-IR</szLongItemName>
-		<szItemDesc>A combination of a red dot sight with an aiming laser (including IR).</szItemDesc>
+		<szItemDesc>A combination of a red dot sight with an IR aiming laser</szItemDesc>
 		<szBRName>ISM-V-IR</szBRName>
 		<szBRDesc>If you do not want your gun overcrowded with attachments, here is a combination of a red-dot sight with an IR-laser sight. Precludes mounting of scopes, though.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
@@ -30357,7 +30359,8 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>5</AimBonus>
 		<ToHitBonus>25</ToHitBonus>
-		<BestLaserRange>300</BestLaserRange>
+		<BestLaserRange>250</BestLaserRange>
+		<ubLaserType>2</ubLaserType>
 		<PercentReadyTimeAPReduction>15</PercentReadyTimeAPReduction>
 		<PercentAPReduction>20</PercentAPReduction>
 		<DayVisionRangeBonus>0</DayVisionRangeBonus>		
@@ -30489,9 +30492,9 @@
 		<BestLaserRange>250</BestLaserRange>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
-			<AimLevels>-1</AimLevels>
-			<PercentTargetTrackingSpeed>-30</PercentTargetTrackingSpeed>
+			<PercentTargetTrackingSpeed>-50</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>-30</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -30530,9 +30533,9 @@
 		<ubLaserType>2</ubLaserType>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
-			<AimLevels>-1</AimLevels>
-			<PercentTargetTrackingSpeed>-30</PercentTargetTrackingSpeed>
+			<PercentTargetTrackingSpeed>-50</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>-30</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -32325,9 +32328,9 @@
 		<ubLaserType>2</ubLaserType>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
-			<AimLevels>-1</AimLevels>
-			<PercentTargetTrackingSpeed>-30</PercentTargetTrackingSpeed>
+			<PercentTargetTrackingSpeed>-50</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>-30</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -36120,26 +36123,53 @@
 		<ubLaserType>2</ubLaserType>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
-			<AimLevels>-1</AimLevels>
-			<PercentTargetTrackingSpeed>-30</PercentTargetTrackingSpeed>
+			<PercentTargetTrackingSpeed>-50</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>-30</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1126</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Field Operative Twaron Vest</szLongItemName>
-		<szItemDesc>Index 1128</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
+		<szItemName>LAM-200 Light</szItemName>
+		<szLongItemName>Insight LAM-200 Light</szLongItemName>
+		<szItemDesc>When a standard laser sight isn't enough, the LAM-200 adds Infrared to increase nighttime visibility.</szItemDesc>
+		<szBRName>Insight LAM-200 Light</szBRName>
+		<szBRDesc>The LAM-200 is a combination of Laser, IR-Laser, visible Combat-Light and IR-Combat-Light. Essential for night operations specialists.</szBRDesc>
+		<usItemClass>268435456</usItemClass>
+<!--		<AttachmentClass>4</AttachmentClass>	-->
+		<AttachmentClass>4194304</AttachmentClass>
+		<nasAttachmentClass>4</nasAttachmentClass>
+		<AttachmentPoint>1048576</AttachmentPoint>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>268</ubGraphicNum>
+		<ubWeight>2</ubWeight>
+		<ubPerPocket>4</ubPerPocket>
+		<ItemSize>83</ItemSize>
+		<usPrice>1400</usPrice>
+		<ubCoolness>7</ubCoolness>
+		<bRepairEase>-2</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<WaterDamages>1</WaterDamages>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<Attachment>1</Attachment>
+		<Electronic>1</Electronic>
+		<BR_NewInventory>0</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
+		<ToHitBonus>20</ToHitBonus>
+		<BestLaserRange>140</BestLaserRange>
+		<ubLaserType>3</ubLaserType>
 		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS />
+		<STAND_MODIFIERS>
+			<PercentTargetTrackingSpeed>-25</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>-15</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
+		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
@@ -49272,9 +49302,9 @@
 		<ubLaserType>1</ubLaserType>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
-			<AimLevels>-1</AimLevels>
-			<PercentTargetTrackingSpeed>-30</PercentTargetTrackingSpeed>
+			<PercentTargetTrackingSpeed>-50</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>-30</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -58439,7 +58469,7 @@
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentCap>2</PercentCap>
-			<PercentTargetTrackingSpeed>-12</PercentTargetTrackingSpeed>	
+			<PercentTargetTrackingSpeed>-12</PercentTargetTrackingSpeed>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -59313,7 +59343,7 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>25</ToHitBonus>
 		<AimBonus>5</AimBonus>
-		<BestLaserRange>300</BestLaserRange>
+		<BestLaserRange>250</BestLaserRange>
 		<PercentReadyTimeAPReduction>15</PercentReadyTimeAPReduction>
 		<PercentAPReduction>20</PercentAPReduction>
 		<PercentTunnelVision>10</PercentTunnelVision>
@@ -59673,9 +59703,9 @@
 		<BestLaserRange>200</BestLaserRange>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
-			<AimLevels>-1</AimLevels>
-			<PercentTargetTrackingSpeed>-30</PercentTargetTrackingSpeed>
+			<PercentTargetTrackingSpeed>-50</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>-30</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -60054,9 +60084,9 @@
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
-			<AimLevels>-1</AimLevels>
-			<PercentTargetTrackingSpeed>-30</PercentTargetTrackingSpeed>
+			<PercentTargetTrackingSpeed>-50</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>-30</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -60097,9 +60127,9 @@
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<FlashLightRange>14</FlashLightRange>		
 		<STAND_MODIFIERS>
-			<AimLevels>-1</AimLevels>
-			<PercentTargetTrackingSpeed>-30</PercentTargetTrackingSpeed>
+			<PercentTargetTrackingSpeed>-50</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>-30</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />

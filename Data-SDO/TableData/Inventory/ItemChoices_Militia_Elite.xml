@@ -910,25 +910,25 @@
 		<bItemNo24>1030</bItemNo24>
 		<bItemNo25>2120</bItemNo25>
 		<bItemNo26>2120</bItemNo26>
-		<bItemNo27>2124</bItemNo27>
-		<bItemNo28>2182</bItemNo28>
-		<bItemNo29>2182</bItemNo29>
-		<bItemNo30>2182</bItemNo30>
-		<bItemNo31>2124</bItemNo31>
-		<bItemNo32>2124</bItemNo32>
-		<bItemNo33>2124</bItemNo33>
-		<bItemNo34>2126</bItemNo34>
-		<bItemNo35>2126</bItemNo35>
+		<bItemNo27>241</bItemNo27>	<!-- Laser Sight -->
+		<bItemNo28>949</bItemNo28> 	<!-- Rifle LAM -->
+		<bItemNo29>950</bItemNo29>	<!-- Rifle LAM IR -->
+		<bItemNo30>1635</bItemNo30>	<!-- Rifle LAM Green -->
+		<bItemNo31>1005</bItemNo31>	<!-- LAM-200 IR -->
+		<bItemNo32>1126</bItemNo32>	<!-- LAM-200 Light -->
+		<bItemNo33>2130</bItemNo33>	<!-- CORSAK -->
+		<bItemNo34>2139</bItemNo34>	<!-- LAM-1000 -->
+		<bItemNo35>1125</bItemNo35>	<!-- Laser Sight IR -->
 		<bItemNo36>2119</bItemNo36>
 		<bItemNo37>2119</bItemNo37>
 		<bItemNo38>1007</bItemNo38>
 		<bItemNo39>1007</bItemNo39>
 		<bItemNo40>2155</bItemNo40>
-		<bItemNo41>2145</bItemNo41>
-		<bItemNo42>2145</bItemNo42>
-		<bItemNo43>2145</bItemNo43>
-		<bItemNo44>2145</bItemNo44>
-		<bItemNo45>2145</bItemNo45>
+		<bItemNo41>2141</bItemNo41>
+		<bItemNo42>2142</bItemNo42>
+		<bItemNo43>2143</bItemNo43>
+		<bItemNo44>2144</bItemNo44>
+		<bItemNo45>2144</bItemNo45>
 		<bItemNo46>2112</bItemNo46>
 		<bItemNo47>1000</bItemNo47>
 		<bItemNo48>1000</bItemNo48>
@@ -952,8 +952,8 @@
 		<bItemNo11>2115</bItemNo11>
 		<bItemNo12>1030</bItemNo12>
 		<bItemNo13>2120</bItemNo13>
-		<bItemNo14>2124</bItemNo14>
-		<bItemNo15>2126</bItemNo15>
+		<bItemNo14>1126</bItemNo14>	<!-- LAM-200 Light --> 
+		<bItemNo15>2130</bItemNo15>	<!-- CORSAK -->
 		<bItemNo16>2119</bItemNo16>
 		<bItemNo17>1007</bItemNo17>
 		<bItemNo18>2112</bItemNo18>

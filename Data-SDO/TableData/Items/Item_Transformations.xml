@@ -940,6 +940,22 @@
 		<szMenuRowText>IR Laser</szMenuRowText>
 		<szTooltipText>Switch to IR laser mode.</szTooltipText>
 	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1005</usItem>
+		<usResult1>1126</usResult1>
+		<usAPCost>20</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Light mode</szMenuRowText>
+		<szTooltipText>Switch to light mode.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1126</usItem>
+		<usResult1>1005</usResult1>
+		<usAPCost>20</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>IR Laser</szMenuRowText>
+		<szTooltipText>Switch to IR laser mode.</szTooltipText>
+	</TRANSFORM>
 <!-- Modern AKs: Top <-> Side Mount --> 	
 	<TRANSFORM>
 		<usItem>606</usItem>
