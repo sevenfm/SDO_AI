@@ -7559,12 +7559,12 @@
 	<szBRDesc>This baseball cap is the perfect headwear if your helmet gets too hot. Provides limited camouflage and protects the eyes from bright sun light.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>945</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 945</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>945</uiIndex>
+    	<szItemName>Встроенный ЛЦУ</szItemName>
+	<szLongItemName>Встроенный ЛЦУ</szLongItemName>
+	<szItemDesc>Этот ЛЦУ является частью оружия.</szItemDesc>
+	<szBRName>Встроенный ЛЦУ</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>946</uiIndex>
@@ -7600,11 +7600,11 @@
   </ITEM>
   <ITEM>
     <uiIndex>950</uiIndex>
-    <szItemName>ЛЦМ-фонарь</szItemName>
-    <szLongItemName>ЛЦМ с фонарем</szLongItemName>
-    <szItemDesc>Этот лазерный целеуказательный модуль, скомбинированный с тактическим фонарем, предназначен для установки на винтовки с современной рельсовой системой.</szItemDesc>
-    <szBRName>ЛЦМ-фонарь</szBRName>
-    <szBRDesc>Этот лазерный целеуказательный модуль, скомбинированный с тактическим фонарем, предназначен для установки на винтовки с современной рельсовой системой.</szBRDesc>
+    <szItemName>ЛЦУ ИК</szItemName>
+    <szLongItemName>ЛЦУ ИК</szLongItemName>
+    <szItemDesc>Этот лазерный целеуказательный модуль использует ИК лазер, хороши видимый в ПНВ, предназначен для установки на винтовки с современной рельсовой системой.</szItemDesc>
+    <szBRName>ЛЦУ ИК</szBRName>
+    <szBRDesc>Этот лазерный целеуказательный модуль использует ИК лазер, хороши видимый в ПНВ, предназначен для установки на винтовки с современной рельсовой системой.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>951</uiIndex>
@@ -8040,8 +8040,8 @@
   </ITEM>
   <ITEM>
     <uiIndex>1005</uiIndex>
-    <szItemName>LAM-200</szItemName>
-    <szLongItemName>Insight LAM-200</szLongItemName>
+    <szItemName>LAM-200 IR</szItemName>
+    <szLongItemName>Insight LAM-200 IR</szLongItemName>
     <szItemDesc>Когда стандартного лазерного указателя недостаточно, LAM-200 обеспечит подсветку инфракрасного излучения, чтобы усилить видимость в ночи.</szItemDesc>
     <szBRName>Insight LAM-200</szBRName>
     <szBRDesc>LAM-200 - это комбинация лазера, инфракрасного лазера, обычного и инфракрасного тактического фонаря. Главный и незаменимый предмет амуниции специалиста по ночным операциям.</szBRDesc>
@@ -9000,11 +9000,11 @@
   </ITEM>
   <ITEM>
     <uiIndex>1125</uiIndex>
-    <szItemName>Штаны М Д-18</szItemName>
-    <szLongItemName>Спецштаны механика Дайнима, С-18</szLongItemName>
-    <szItemDesc>Специальные штаны модернизированные с целью лучшей службы механикам и взрывникам, чем обыкновенные. Для повышения класса брони обработаны составом-18.</szItemDesc>
-    <szBRName>Штаны М Д-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+    <szItemName>Лазерный прицел ИК</szItemName>
+    <szLongItemName>Лазерный прицел ИК</szLongItemName>
+    <szItemDesc>Универсальный ночной лазерный прицел. Проектирует хорошо заметную в ПНВ ИК точку на значительное расстояние. Корпус выполнен из нержавеющей стали. Подходит к большинству пистолетов и автоматов.</szItemDesc>
+    <szBRName>Лазерный прицел ИК</szBRName>
+    <szBRDesc>Цель всегда будет как на ладони. Луч лазера проектирует заметную в ПНВ ИК точку на значительное расстояние. Устройство из нержавеющей стали подходит почти для любой марки оружия.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1126</uiIndex>
@@ -13080,11 +13080,11 @@
   </ITEM>
   <ITEM>
     <uiIndex>1635</uiIndex>
-    <szItemName>ЛЦУ-фонарь</szItemName>
-    <szLongItemName>ЛЦУ-фонарь</szLongItemName>
-    <szItemDesc>Этот комплект ЛЦУ и тактического фонаря может устанавливаться на рельсовую систему современных винтовок.</szItemDesc>
-    <szBRName>ЛЦУ-фонарь</szBRName>
-    <szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
+    <szItemName>ЛЦУ зеленый</szItemName>
+    <szLongItemName>ЛЦУ зеленый</szLongItemName>
+    <szItemDesc>Этот ЛЦУ использует хорошо видимый днем зеленый лазер и может устанавливаться на рельсовую систему современных винтовок.</szItemDesc>
+    <szBRName>ЛЦУ зеленый</szBRName>
+    <szBRDesc>Этот ЛЦУ использует хорошо видимый днем зеленый лазер и может устанавливаться на рельсовую систему современных винтовок.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1636</uiIndex>

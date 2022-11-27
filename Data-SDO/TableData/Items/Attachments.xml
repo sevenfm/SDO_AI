@@ -361,11 +361,11 @@
 		<itemIndex>648</itemIndex>
 		<APCost>64</APCost>
 	</ATTACHMENT>	
-	<ATTACHMENT>
+<!--	<ATTACHMENT>
 		<attachmentIndex>322</attachmentIndex>
 		<itemIndex>950</itemIndex>
 		<APCost>40</APCost>
-	</ATTACHMENT>
+	</ATTACHMENT>	-->
 <!--	<ATTACHMENT>
 		<attachmentIndex>322</attachmentIndex>
 		<itemIndex>1024</itemIndex>
@@ -381,11 +381,11 @@
 		<itemIndex>1626</itemIndex>
 		<APCost>40</APCost>
 	</ATTACHMENT>
-	<ATTACHMENT>
+<!--	<ATTACHMENT>
 		<attachmentIndex>322</attachmentIndex>
 		<itemIndex>1635</itemIndex>
 		<APCost>40</APCost>
-	</ATTACHMENT>
+	</ATTACHMENT>	-->
 	<ATTACHMENT>
 		<attachmentIndex>322</attachmentIndex>
 		<itemIndex>1636</itemIndex>
@@ -937,6 +937,21 @@
 		<APCost>64</APCost>
 	</ATTACHMENT>		
 	<ATTACHMENT>
+<!--		<attachmentIndex>945</attachmentIndex>
+		<itemIndex>55</itemIndex>
+		<APCost>64</APCost>
+	</ATTACHMENT>		
+	<ATTACHMENT>
+		<attachmentIndex>945</attachmentIndex>
+		<itemIndex>65</itemIndex>
+		<APCost>64</APCost>
+	</ATTACHMENT>		
+	<ATTACHMENT>
+		<attachmentIndex>945</attachmentIndex>
+		<itemIndex>908</itemIndex>
+		<APCost>64</APCost>
+	</ATTACHMENT>		
+	<ATTACHMENT>	-->
 		<attachmentIndex>948</attachmentIndex>
 		<itemIndex>342</itemIndex>
 		<APCost>64</APCost>

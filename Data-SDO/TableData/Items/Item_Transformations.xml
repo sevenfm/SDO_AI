@@ -843,7 +843,7 @@
 		<szMenuRowText>Light off</szMenuRowText>
 		<szTooltipText>Switch off flashlight.</szTooltipText>
 	</TRANSFORM>		
-	<TRANSFORM>
+<!--	<TRANSFORM>
 		<usItem>950</usItem>
 		<usResult1>1635</usResult1>
 		<usAPCost>20</usAPCost>
@@ -858,7 +858,7 @@
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Light off</szMenuRowText>
 		<szTooltipText>Switch off flashlight.</szTooltipText>
-	</TRANSFORM>
+	</TRANSFORM>	-->
 	<TRANSFORM>
 		<usItem>1636</usItem>
 		<usResult1>1637</usResult1>
@@ -923,6 +923,23 @@
 		<szMenuRowText>Light off</szMenuRowText>
 		<szTooltipText>Switch off flashlight.</szTooltipText>
 	</TRANSFORM>	
+<!-- Laser transformations -->
+	<TRANSFORM>
+		<usItem>950</usItem>
+		<usResult1>1635</usResult1>
+		<usAPCost>20</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Green Laser</szMenuRowText>
+		<szTooltipText>Switch to green laser mode.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1635</usItem>
+		<usResult1>950</usResult1>
+		<usAPCost>20</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>IR Laser</szMenuRowText>
+		<szTooltipText>Switch to IR laser mode.</szTooltipText>
+	</TRANSFORM>
 <!-- Modern AKs: Top <-> Side Mount --> 	
 	<TRANSFORM>
 		<usItem>606</usItem>

@@ -187,6 +187,7 @@
 		<ubJamChance>0</ubJamChance>
 		<ubDifficulty>0</ubDifficulty>
 		<bDifficultyBonus>0</bDifficultyBonus>
+		<ubLaserType>0</ubLaserType>
 		<STAND_MODIFIERS>
 			<FlatBase>0</FlatBase>
 			<PercentBase>0</PercentBase>
@@ -2327,8 +2328,10 @@
 		<ToHitBonus>19</ToHitBonus>
 		<BestLaserRange>300</BestLaserRange>
 		<RocketRifle>1</RocketRifle>	
+		<BlockIronSight>1</BlockIronSight>
 		<DefaultAttachment>2137</DefaultAttachment>
-		<DefaultAttachment>2166</DefaultAttachment>		
+		<DefaultAttachment>2166</DefaultAttachment>
+<!--		<DefaultAttachment>945</DefaultAttachment>	-->
 		<FingerPrintID>1</FingerPrintID>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
@@ -2640,12 +2643,14 @@
 		<TwoHanded>1</TwoHanded>
 		<SciFi>1</SciFi>
 		<Electronic>1</Electronic>
+		<BlockIronSight>1</BlockIronSight>
 		<BR_ROF>30</BR_ROF>
 		<ToHitBonus>19</ToHitBonus>
 		<BestLaserRange>300</BestLaserRange>
 		<RocketRifle>1</RocketRifle>		
 		<DefaultAttachment>2137</DefaultAttachment>	
 		<DefaultAttachment>2166</DefaultAttachment>		
+<!--		<DefaultAttachment>945</DefaultAttachment>	-->
 		<FingerPrintID>1</FingerPrintID>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
@@ -7486,7 +7491,8 @@
 		<szBRName>Laser Sight</szBRName>
 		<szBRDesc>You won't lose sight of your target when using one of these. The Universal Daylight Laser projects a highly visible red spot upt to 100ft during the day and over 1,000ft at night. In a stainless steel housing, it fits onto the trigger guard of most weapons.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
-		<AttachmentClass>4</AttachmentClass>
+<!--		<AttachmentClass>4</AttachmentClass>	-->
+		<AttachmentClass>4194304</AttachmentClass>
 		<nasAttachmentClass>4</nasAttachmentClass>
 		<AttachmentPoint>524288</AttachmentPoint>
 		<AttachToPointAPCost>64</AttachToPointAPCost>
@@ -7508,8 +7514,13 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>20</ToHitBonus>
 		<BestLaserRange>90</BestLaserRange>
+		<ubLaserType>0</ubLaserType>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS />
+		<STAND_MODIFIERS>
+			<AimLevels>-1</AimLevels>
+			<PercentTargetTrackingSpeed>-30</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>-30</PercentDropCompensation>
+		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
@@ -29112,9 +29123,12 @@
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>18</BR_ROF>
-		<ToHitBonus>15</ToHitBonus>
+		<BlockIronSight>1</BlockIronSight>
+		<ToHitBonus>25</ToHitBonus>
 		<BestLaserRange>400</BestLaserRange>
 		<DefaultAttachment>2166</DefaultAttachment>
+		<DefaultAttachment>2137</DefaultAttachment>
+<!--		<DefaultAttachment>945</DefaultAttachment>	-->
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>45.0</DirtIncreaseFactor>
@@ -30269,17 +30283,44 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>945</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Nothing</szLongItemName>
-		<szItemDesc>Index 945</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
+		<szItemName>Integral LAM</szItemName>
+		<szLongItemName>Integral LAM</szLongItemName>
+		<szItemDesc>This Laser Aiming Module is integrated into weapon.</szItemDesc>
+		<szBRName>Integral LAM</szBRName>
+		<szBRDesc>This Laser Aiming Module is integrated into weapon.</szBRDesc>
+		<usItemClass>268435456</usItemClass>
+<!--		<AttachmentClass>4</AttachmentClass>	-->
+		<AttachmentClass>4194304</AttachmentClass>
+		<nasAttachmentClass>4</nasAttachmentClass>
+		<AttachmentPoint>2097152</AttachmentPoint>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
+		<ubGraphicType>1</ubGraphicType>
+		<ubGraphicNum>565</ubGraphicNum>
+		<ubWeight>3</ubWeight>
+		<ubPerPocket>2</ubPerPocket>
+		<ItemSize>97</ItemSize>
+		<usPrice>650</usPrice>
+		<ubCoolness>1</ubCoolness>
+		<bRepairEase>-2</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<WaterDamages>1</WaterDamages>
+		<Metal>1</Metal>
+		<Attachment>1</Attachment>
+		<Electronic>1</Electronic>
 		<NotBuyable>1</NotBuyable>
+		<Inseparable>1</Inseparable>
+		<HiddenAttachment>1</HiddenAttachment>
+		<BR_NewInventory>0</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>		
+		<ToHitBonus>20</ToHitBonus>
+		<BestLaserRange>300</BestLaserRange>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS />
+		<STAND_MODIFIERS>
+			<AimLevels>-1</AimLevels>
+			<PercentTargetTrackingSpeed>-30</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>-30</PercentDropCompensation>
+		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
@@ -30315,7 +30356,7 @@
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>5</AimBonus>
-		<ToHitBonus>20</ToHitBonus>
+		<ToHitBonus>25</ToHitBonus>
 		<BestLaserRange>300</BestLaserRange>
 		<PercentReadyTimeAPReduction>15</PercentReadyTimeAPReduction>
 		<PercentAPReduction>20</PercentAPReduction>
@@ -30404,6 +30445,7 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>25</ToHitBonus>
 		<BestLaserRange>180</BestLaserRange>
+		<ubLaserType>3</ubLaserType>
 		<PercentReadyTimeAPReduction>15</PercentReadyTimeAPReduction>		
 		<PercentAPReduction>10</PercentAPReduction>
 		<ScopeMagFactor>1.0</ScopeMagFactor>
@@ -30422,7 +30464,8 @@
 		<szBRName>Rifle LAM</szBRName>
 		<szBRDesc>This Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
-		<AttachmentClass>4</AttachmentClass>
+<!--		<AttachmentClass>4</AttachmentClass>	-->
+		<AttachmentClass>4194304</AttachmentClass>
 		<nasAttachmentClass>4</nasAttachmentClass>
 		<AttachmentPoint>2097152</AttachmentPoint>
 		<AttachToPointAPCost>64</AttachToPointAPCost>
@@ -30445,28 +30488,34 @@
 		<ToHitBonus>20</ToHitBonus>
 		<BestLaserRange>250</BestLaserRange>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS />
+		<STAND_MODIFIERS>
+			<AimLevels>-1</AimLevels>
+			<PercentTargetTrackingSpeed>-30</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>-30</PercentDropCompensation>
+		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>950</uiIndex>
-		<szItemName>LAM-Flashlight</szItemName>
-		<szLongItemName>Rifle LAM-Flashlight Combo</szLongItemName>
-		<szItemDesc>This Laser Aiming Module and tactical flashlight combination is meant to fit on modern rifle rail interface systems.</szItemDesc>
-		<szBRName>Rifle LAM-Flashlight</szBRName>
-		<szBRDesc>This Laser Aiming Module and tactical flashlight combination is meant to fit on modern rifle rail interface systems.</szBRDesc>
+		<szItemName>Rifle LAM IR</szItemName>
+		<szLongItemName>Rifle LAM IR</szLongItemName>
+		<szItemDesc>This IR Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types. Requires NVG to operate.</szItemDesc>
+		<szBRName>Rifle LAM IR</szBRName>
+		<szBRDesc>This IR Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types. Requires NVG to operate.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
-		<AttachmentClass>4</AttachmentClass>
+<!--		<AttachmentClass>4</AttachmentClass>	-->
+		<AttachmentClass>4194304</AttachmentClass>
 		<nasAttachmentClass>4</nasAttachmentClass>
 		<AttachmentPoint>2097152</AttachmentPoint>
 		<AttachToPointAPCost>64</AttachToPointAPCost>
-		<ubGraphicNum>341</ubGraphicNum>
-		<ubWeight>4</ubWeight>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>269</ubGraphicNum>
+		<ubWeight>3</ubWeight>
 		<ubPerPocket>2</ubPerPocket>
 		<ItemSize>97</ItemSize>
-		<usPrice>2250</usPrice>
-		<ubCoolness>7</ubCoolness>
+		<usPrice>2450</usPrice>
+		<ubCoolness>8</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -30474,13 +30523,17 @@
 		<Metal>1</Metal>
 		<Attachment>1</Attachment>
 		<Electronic>1</Electronic>
-		<BR_NewInventory>2</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_NewInventory>1</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<ToHitBonus>20</ToHitBonus>
-		<BestLaserRange>250</BestLaserRange>
+		<BestLaserRange>300</BestLaserRange>
+		<ubLaserType>2</ubLaserType>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
-		<STAND_MODIFIERS />
+		<STAND_MODIFIERS>
+			<AimLevels>-1</AimLevels>
+			<PercentTargetTrackingSpeed>-30</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>-30</PercentDropCompensation>
+		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
@@ -32239,23 +32292,24 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1005</uiIndex>
-		<szItemName>LAM-200</szItemName>
-		<szLongItemName>Insight LAM-200</szLongItemName>
+		<szItemName>LAM-200 IR</szItemName>
+		<szLongItemName>Insight LAM-200 IR</szLongItemName>
 		<szItemDesc>When a standard laser sight isn't enough, the LAM-200 adds Infrared to increase nighttime visibility.</szItemDesc>
-		<szBRName>Insight LAM-200</szBRName>
-		<szBRDesc>The LAM-200 is a combination of Laser, IR-Laser, visible Combat-Light and IR-Combat-Light. Essential for night operations specialists.</szBRDesc>
+		<szBRName>Insight LAM-200 IR</szBRName>
+		<szBRDesc>The LAM-200 IR is a combination of Laser, IR-Laser, visible Combat-Light and IR-Combat-Light. Essential for night operations specialists.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
-		<AttachmentClass>4</AttachmentClass>
+<!--		<AttachmentClass>4</AttachmentClass>	-->
+		<AttachmentClass>4194304</AttachmentClass>
 		<nasAttachmentClass>4</nasAttachmentClass>
 		<AttachmentPoint>1048576</AttachmentPoint>
 		<AttachToPointAPCost>64</AttachToPointAPCost>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>179</ubGraphicNum>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>268</ubGraphicNum>
 		<ubWeight>2</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>83</ItemSize>
-		<usPrice>900</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<usPrice>1400</usPrice>
+		<ubCoolness>7</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -32265,11 +32319,16 @@
 		<Attachment>1</Attachment>
 		<Electronic>1</Electronic>
 		<BR_NewInventory>1</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<ToHitBonus>20</ToHitBonus>
-		<BestLaserRange>120</BestLaserRange>		
+		<BestLaserRange>160</BestLaserRange>
+		<ubLaserType>2</ubLaserType>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS />
+		<STAND_MODIFIERS>
+			<AimLevels>-1</AimLevels>
+			<PercentTargetTrackingSpeed>-30</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>-30</PercentDropCompensation>
+		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
@@ -33090,6 +33149,7 @@
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>		
 		<Electronic>1</Electronic>
+		<BlockIronSight>1</BlockIronSight>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>12</AimBonus>		
@@ -36028,25 +36088,50 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1125</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Mechanic Dyneema Leggings</szLongItemName>
-		<szItemDesc>Index 1125</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<szItemName>Laser Sight IR</szItemName>
+		<szLongItemName>Laser Sight IR</szLongItemName>
+		<szItemDesc>The Universal Night Laser projects a highly visible IR spot at a rather significant range. Requires NVG to operate. In a stainless steel housing, it fits onto the trigger guard of most sub-machine guns and pistols.</szItemDesc>
+		<szBRName>Laser Sight IR</szBRName>
+		<szBRDesc>You won't lose sight of your target when using one of these. The Universal Night Laser projects a highly visible IR spot at a rather significant range. Requires NVG to operate. In a stainless steel housing, it fits onto the trigger guard of most weapons.</szBRDesc>
+		<usItemClass>268435456</usItemClass>
+<!--		<AttachmentClass>4</AttachmentClass>	-->
+		<AttachmentClass>4194304</AttachmentClass>
+		<nasAttachmentClass>4</nasAttachmentClass>
+		<AttachmentPoint>524288</AttachmentPoint>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>266</ubGraphicNum>
+		<ubWeight>1</ubWeight>
+		<ubPerPocket>4</ubPerPocket>
+		<ItemSize>64</ItemSize>
+		<usPrice>1250</usPrice>
+		<ubCoolness>6</ubCoolness>
+		<bRepairEase>-1</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<WaterDamages>1</WaterDamages>		
+		<Metal>1</Metal>
+		<Attachment>1</Attachment>
+		<Electronic>1</Electronic>
+		<BR_NewInventory>1</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
+		<ToHitBonus>20</ToHitBonus>
+		<BestLaserRange>120</BestLaserRange>
+		<ubLaserType>2</ubLaserType>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS />
+		<STAND_MODIFIERS>
+			<AimLevels>-1</AimLevels>
+			<PercentTargetTrackingSpeed>-30</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>-30</PercentDropCompensation>
+		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1126</uiIndex>
 		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Field Operative Kevlar Vest</szLongItemName>
-		<szItemDesc>Index 1126</szItemDesc>
+		<szLongItemName>Treated Field Operative Twaron Vest</szLongItemName>
+		<szItemDesc>Index 1128</szItemDesc>
 		<szBRName>Nothing</szBRName>
 		<szBRDesc>Nothing</szBRDesc>
 		<usItemClass>1</usItemClass>
@@ -36061,8 +36146,8 @@
 	<ITEM>
 		<uiIndex>1127</uiIndex>
 		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Field Operative Guardian Vest</szLongItemName>
-		<szItemDesc>Index 1127</szItemDesc>
+		<szLongItemName>Treated Field Operative Twaron Vest</szLongItemName>
+		<szItemDesc>Index 1128</szItemDesc>
 		<szBRName>Nothing</szBRName>
 		<szBRDesc>Nothing</szBRDesc>
 		<usItemClass>1</usItemClass>
@@ -49155,36 +49240,42 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1635</uiIndex>
-		<szItemName>LAM-Flashlight</szItemName>
-		<szLongItemName>Rifle LAM-Flashlight Combo =)</szLongItemName>
-		<szItemDesc>This Laser Aiming Module and tactical flashlight combination is meant to fit on modern rifle rail interface systems. Flashlight is ON.</szItemDesc>
-		<szBRName>Rifle LAM-Flashlight with flashlight activated.</szBRName>
-		<szBRDesc>Not for sale through BR.</szBRDesc>
+		<szItemName>Rifle LAM G</szItemName>
+		<szLongItemName>Rifle LAM Green</szLongItemName>
+		<szItemDesc>This Green Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types. Requires NVG to operate.</szItemDesc>
+		<szBRName>Rifle LAM Green</szBRName>
+		<szBRDesc>This Green Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
-		<AttachmentClass>4</AttachmentClass>
+<!--		<AttachmentClass>4</AttachmentClass>	-->
+		<AttachmentClass>4194304</AttachmentClass>
 		<nasAttachmentClass>4</nasAttachmentClass>
 		<AttachmentPoint>2097152</AttachmentPoint>
-		<AttachToPointAPCost>64</AttachToPointAPCost>		
-		<ubGraphicNum>341</ubGraphicNum>
-		<ubWeight>4</ubWeight>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>270</ubGraphicNum>
+		<ubWeight>3</ubWeight>
 		<ubPerPocket>2</ubPerPocket>
 		<ItemSize>97</ItemSize>
-		<usPrice>2250</usPrice>
-		<ubCoolness>1</ubCoolness>
+		<usPrice>2450</usPrice>
+		<ubCoolness>8</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Attachment>1</Attachment>
-		<HiddenAttachment>1</HiddenAttachment>		
 		<Electronic>1</Electronic>
+		<BR_NewInventory>1</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<ToHitBonus>20</ToHitBonus>
 		<BestLaserRange>250</BestLaserRange>
-		<NeedsBatteries>1</NeedsBatteries>		
-		<FlashLightRange>19</FlashLightRange>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>		
-		<STAND_MODIFIERS />
+		<ubLaserType>1</ubLaserType>
+		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<STAND_MODIFIERS>
+			<AimLevels>-1</AimLevels>
+			<PercentTargetTrackingSpeed>-30</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>-30</PercentDropCompensation>
+		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>	
@@ -58170,7 +58261,7 @@
 		<BlockIronSight>1</BlockIronSight>
 		<NotInEditor>1</NotInEditor>		
 		<Inseparable>1</Inseparable>	
-		<PercentAPReduction>-5</PercentAPReduction>		
+		<PercentAPReduction>-5</PercentAPReduction>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentCap>2</PercentCap>
@@ -58309,8 +58400,12 @@
 		<NotInEditor>1</NotInEditor>		
 		<Inseparable>1</Inseparable>	
 		<BlockIronSight>1</BlockIronSight>
+		<PercentAPReduction>-5</PercentAPReduction>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS />
+		<STAND_MODIFIERS>
+			<PercentCap>2</PercentCap>
+			<PercentTargetTrackingSpeed>-12</PercentTargetTrackingSpeed>	
+		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>	
@@ -58340,8 +58435,12 @@
 		<NotInEditor>1</NotInEditor>		
 		<Inseparable>1</Inseparable>	
 		<BlockIronSight>1</BlockIronSight>
+		<PercentAPReduction>-5</PercentAPReduction>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS />
+		<STAND_MODIFIERS>
+			<PercentCap>2</PercentCap>
+			<PercentTargetTrackingSpeed>-12</PercentTargetTrackingSpeed>	
+		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>	
@@ -59023,6 +59122,7 @@
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
 		<Electronic>1</Electronic>
+		<BlockIronSight>1</BlockIronSight>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>15</AimBonus>
@@ -59211,7 +59311,7 @@
 		<Electronic>1</Electronic>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<ToHitBonus>20</ToHitBonus>
+		<ToHitBonus>25</ToHitBonus>
 		<AimBonus>5</AimBonus>
 		<BestLaserRange>300</BestLaserRange>
 		<PercentReadyTimeAPReduction>15</PercentReadyTimeAPReduction>
@@ -59270,7 +59370,7 @@
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
-	<ITEM>
+	<ITEM>	<!-- not working concept -->
 		<uiIndex>2124</uiIndex>
 		<szItemName>Magnifier 3x</szItemName>
 		<szLongItemName>STS Magnifier 3x</szLongItemName>
@@ -59330,7 +59430,7 @@
 			<AimLevels>1</AimLevels>
 		</PRONE_MODIFIERS>
 	</ITEM>	
-	<ITEM>
+	<ITEM>	<!-- not working concept -->
 		<uiIndex>2125</uiIndex>
 		<szItemName>Magnifier 3x^</szItemName>
 		<szLongItemName>STS Magnifier 3x^</szLongItemName>
@@ -59362,7 +59462,7 @@
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
-	<ITEM>
+	<ITEM>	<!-- not working concept -->
 		<uiIndex>2126</uiIndex>
 		<szItemName>Magnifier 6x</szItemName>
 		<szLongItemName>STS Magnifier 6x</szLongItemName>
@@ -59426,7 +59526,7 @@
 			<AimLevels>2</AimLevels>
 		</PRONE_MODIFIERS>
 	</ITEM>
-	<ITEM>
+	<ITEM>	<!-- not working concept -->
 		<uiIndex>2127</uiIndex>
 		<szItemName>Magnifier 6x^</szItemName>
 		<szLongItemName>STS Magnifier 6x^</szLongItemName>
@@ -59549,7 +59649,8 @@
 		<szBRName>CORSAK LAM</szBRName>
 		<szBRDesc>This barrel-mounted Laser Aiming Module of russian origin provides a longer useful range than most Trigger Guard mounted types.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
-		<AttachmentClass>4</AttachmentClass>
+<!--		<AttachmentClass>4</AttachmentClass>	-->
+		<AttachmentClass>4194304</AttachmentClass>
 		<nasAttachmentClass>4</nasAttachmentClass>
 		<AttachmentPoint>262144</AttachmentPoint>
 		<AttachToPointAPCost>64</AttachToPointAPCost>		
@@ -59571,7 +59672,11 @@
 		<ToHitBonus>20</ToHitBonus>
 		<BestLaserRange>200</BestLaserRange>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS />
+		<STAND_MODIFIERS>
+			<AimLevels>-1</AimLevels>
+			<PercentTargetTrackingSpeed>-30</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>-30</PercentDropCompensation>
+		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
@@ -59922,7 +60027,8 @@
 		<szBRName>Insight LAM-1000</szBRName>
 		<szBRDesc>The LAM-1000 combines a laser aiming module and a tactical flashlight to one compact single attachment. Essential for night operations specialists.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
-		<AttachmentClass>4</AttachmentClass>
+<!--		<AttachmentClass>4</AttachmentClass>	-->
+		<AttachmentClass>4194304</AttachmentClass>
 		<nasAttachmentClass>4</nasAttachmentClass>
 		<AttachmentPoint>1048576</AttachmentPoint>
 		<AttachToPointAPCost>64</AttachToPointAPCost>
@@ -59947,7 +60053,11 @@
 		<BestLaserRange>120</BestLaserRange>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
-		<STAND_MODIFIERS />
+		<STAND_MODIFIERS>
+			<AimLevels>-1</AimLevels>
+			<PercentTargetTrackingSpeed>-30</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>-30</PercentDropCompensation>
+		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
@@ -59959,7 +60069,8 @@
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>The LAM-1000 combines a laser aiming module and a tactical flashlight to one compact single attachment. Essential for night operations specialists. Flashlight is on.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
-		<AttachmentClass>4</AttachmentClass>
+<!--		<AttachmentClass>4</AttachmentClass>	-->
+		<AttachmentClass>4194304</AttachmentClass>
 		<nasAttachmentClass>4</nasAttachmentClass>
 		<AttachmentPoint>1048576</AttachmentPoint>
 		<AttachToPointAPCost>64</AttachToPointAPCost>
@@ -59985,7 +60096,11 @@
 		<BestLaserRange>120</BestLaserRange>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<FlashLightRange>14</FlashLightRange>		
-		<STAND_MODIFIERS />
+		<STAND_MODIFIERS>
+			<AimLevels>-1</AimLevels>
+			<PercentTargetTrackingSpeed>-30</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>-30</PercentDropCompensation>
+		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
@@ -60277,7 +60392,7 @@
 			<AimLevels>2</AimLevels>
 		</PRONE_MODIFIERS>
 	</ITEM>
-	<ITEM>
+	<ITEM>	<!-- not working concept -->
 		<uiIndex>2145</uiIndex>
 		<szItemName>AN/PVS-24</szItemName>
 		<szLongItemName>AN/PVS-24</szLongItemName>
@@ -60285,7 +60400,7 @@
 		<szBRName>AN/PVS-24 NV Sight</szBRName>
 		<szBRDesc>This third generation device allows any scope to get full night combat capability while being lightweight and easily detached.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
-		<AttachmentClass>4</AttachmentClass>		
+		<AttachmentClass>4</AttachmentClass>
 		<nasAttachmentClass>8</nasAttachmentClass>	
 		<AttachmentPoint>16384</AttachmentPoint>
 		<AttachToPointAPCost>64</AttachToPointAPCost>		
@@ -60295,7 +60410,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>83</ItemSize>
 		<usPrice>9500</usPrice>
-		<ubCoolness>10</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -61148,7 +61263,7 @@
 		<PercentReadyTimeAPReduction>-10</PercentReadyTimeAPReduction>		
 		<PercentTunnelVision>40</PercentTunnelVision>
 		<ScopeMagFactor>2.0</ScopeMagFactor>
-		<ToHitBonus>-4</ToHitBonus>
+<!--		<ToHitBonus>-4</ToHitBonus>	-->
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentHandling>20</PercentHandling>
@@ -61203,7 +61318,7 @@
 		<PercentAPReduction>-10</PercentAPReduction>
 		<PercentTunnelVision>50</PercentTunnelVision>
 		<ScopeMagFactor>4.0</ScopeMagFactor>
-		<ToHitBonus>-8</ToHitBonus>
+<!--		<ToHitBonus>-8</ToHitBonus>	-->
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentHandling>40</PercentHandling>
@@ -61258,7 +61373,9 @@
 		<BrightLightVisionRangeBonus>60</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>60</PercentTunnelVision>
 		<ScopeMagFactor>6.0</ScopeMagFactor>
-		<ToHitBonus>-12</ToHitBonus>
+<!--		<ToHitBonus>20</ToHitBonus>
+		<BestLaserRange>300</BestLaserRange>	-->
+<!--		<ToHitBonus>-12</ToHitBonus>	-->
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentHandling>60</PercentHandling>
@@ -65765,7 +65882,7 @@
 		<NotBuyable>1</NotBuyable>
 		<Attachment>1</Attachment>
 		<HiddenAttachment>1</HiddenAttachment>
-		<BlockIronSight>1</BlockIronSight>		
+		<BlockIronSight>1</BlockIronSight>
 		<NotInEditor>1</NotInEditor>
 		<Inseparable>1</Inseparable>
 		<ScopeMagFactor>1.0</ScopeMagFactor>

@@ -7559,12 +7559,12 @@
 	<szBRDesc>This baseball cap is the perfect headwear if your helmet gets too hot. Provides limited camouflage and protects the eyes from bright sun light.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>945</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 945</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>945</uiIndex>
+	<szItemName>Integral LAM</szItemName>
+	<szLongItemName>Integral LAM</szLongItemName>
+	<szItemDesc>This Laser Aiming Module is integrated into weapon.</szItemDesc>
+	<szBRName>Integral LAM</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>946</uiIndex>
@@ -7599,12 +7599,12 @@
     <szBRDesc>This Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>950</uiIndex>
-    <szItemName>LAM-Flashlight</szItemName>
-    <szLongItemName>Rifle LAM-Flashlight Combo</szLongItemName>
-    <szItemDesc>This Laser Aiming Module and tactical flashlight combination is meant to fit on modern rifle rail interface systems.</szItemDesc>
-    <szBRName>Rifle LAM-Flashlight</szBRName>
-    <szBRDesc>This Laser Aiming Module and tactical flashlight combination is meant to fit on modern rifle rail interface systems.</szBRDesc>
+	<uiIndex>950</uiIndex>
+	<szItemName>Rifle LAM IR</szItemName>
+	<szLongItemName>Rifle LAM IR</szLongItemName>
+	<szItemDesc>This IR Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types. Requires NVG to operate.</szItemDesc>
+	<szBRName>Rifle LAM IR</szBRName>
+	<szBRDesc>This IR Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types. Requires NVG to operate.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>951</uiIndex>
@@ -8039,12 +8039,12 @@
     <szBRDesc>Trijicon Advanced Combat Gunscope with 4x magnification, adapter-mounted rear holosight for close-combat sighting.  Includes flat top adapter, backup iron sights and dust cover.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1005</uiIndex>
-    <szItemName>LAM-200</szItemName>
-    <szLongItemName>Insight LAM-200</szLongItemName>
-    <szItemDesc>When a standard laser sight isn't enough, the LAM-200 adds Infrared to increase nighttime visibility.</szItemDesc>
-    <szBRName>Insight LAM-200</szBRName>
-    <szBRDesc>The LAM-200 is a combination of Laser, IR-Laser, visible Combat-Light and IR-Combat-Light. Essential for night operations specialists.</szBRDesc>
+	<uiIndex>1005</uiIndex>
+	<szItemName>LAM-200 IR</szItemName>
+	<szLongItemName>Insight LAM-200 IR</szLongItemName>
+	<szItemDesc>When a standard laser sight isn't enough, the LAM-200 adds Infrared to increase nighttime visibility.</szItemDesc>
+	<szBRName>Insight LAM-200 IR</szBRName>
+	<szBRDesc>The LAM-200 IR is a combination of Laser, IR-Laser, visible Combat-Light and IR-Combat-Light. Essential for night operations specialists.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1006</uiIndex>
@@ -8997,12 +8997,12 @@
 	<szBRDesc>Not for sale through BR.</szBRDesc>  </ITEM>
   </ITEM>
   <ITEM>
-    <uiIndex>1125</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Mechanic Dyneema Leggings</szLongItemName>
-    <szItemDesc>Index 1125</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1125</uiIndex>
+	<szItemName>Laser Sight IR</szItemName>
+	<szLongItemName>Laser Sight IR</szLongItemName>
+	<szItemDesc>The Universal Night Laser projects a highly visible IR spot at a rather significant range. Requires NVG to operate. In a stainless steel housing, it fits onto the trigger guard of most sub-machine guns and pistols.</szItemDesc>
+	<szBRName>Laser Sight IR</szBRName>
+	<szBRDesc>You won't lose sight of your target when using one of these. The Universal Night Laser projects a highly visible IR spot at a rather significant range. Requires NVG to operate. In a stainless steel housing, it fits onto the trigger guard of most weapons.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1126</uiIndex>
@@ -13077,12 +13077,12 @@
     <szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1635</uiIndex>
-    <szItemName>LAM-Flashlight</szItemName>
-    <szLongItemName>Rifle LAM-Flashlight Combo =)</szLongItemName>
-    <szItemDesc>This Laser Aiming Module and tactical flashlight combination is meant to fit on modern rifle rail interface systems. Flashlight is ON.</szItemDesc>
-    <szBRName>Rifle LAM-Flashlight with flashlight activated.</szBRName>
-    <szBRDesc>Not for sale through BR.</szBRDesc>
+	<uiIndex>1635</uiIndex>
+	<szItemName>Rifle LAM G</szItemName>
+	<szLongItemName>Rifle LAM Green</szLongItemName>
+	<szItemDesc>This Green Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types. Requires NVG to operate.</szItemDesc>
+	<szBRName>Rifle LAM Green</szBRName>
+	<szBRDesc>This Green Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1636</uiIndex>

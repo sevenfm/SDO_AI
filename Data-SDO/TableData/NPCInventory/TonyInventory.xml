@@ -159,12 +159,12 @@
 	<INVENTORY>
 		<uiIndex>36</uiIndex>
 		<sItemIndex>37</sItemIndex>
-		<ubOptimalNumber>3</ubOptimalNumber>
+		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>37</uiIndex>
 		<sItemIndex>38</sItemIndex>
-		<ubOptimalNumber>6</ubOptimalNumber>
+		<ubOptimalNumber>4</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>38</uiIndex>
@@ -386,7 +386,7 @@
 	<INVENTORY>
 		<uiIndex>91</uiIndex>
 		<sItemIndex>111</sItemIndex>
-		<ubOptimalNumber>3</ubOptimalNumber>
+		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>92</uiIndex>
@@ -475,17 +475,17 @@
 	<INVENTORY>
 		<uiIndex>112</uiIndex>
 		<sItemIndex>133</sItemIndex>
-		<ubOptimalNumber>3</ubOptimalNumber>
+		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>113</uiIndex>
 		<sItemIndex>134</sItemIndex>
-		<ubOptimalNumber>6</ubOptimalNumber>
+		<ubOptimalNumber>4</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>114</uiIndex>
 		<sItemIndex>135</sItemIndex>
-		<ubOptimalNumber>4</ubOptimalNumber>
+		<ubOptimalNumber>3</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>115</uiIndex>
@@ -525,27 +525,27 @@
 	<INVENTORY>
 		<uiIndex>122</uiIndex>
 		<sItemIndex>207</sItemIndex>
-		<ubOptimalNumber>3</ubOptimalNumber>
+		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>123</uiIndex>
 		<sItemIndex>208</sItemIndex>
-		<ubOptimalNumber>3</ubOptimalNumber>
+		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>124</uiIndex>
 		<sItemIndex>209</sItemIndex>
-		<ubOptimalNumber>3</ubOptimalNumber>
+		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>125</uiIndex>
 		<sItemIndex>241</sItemIndex>
-		<ubOptimalNumber>2</ubOptimalNumber>
+		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>126</uiIndex>
 		<sItemIndex>244</sItemIndex>
-		<ubOptimalNumber>3</ubOptimalNumber>
+		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>127</uiIndex>
@@ -568,7 +568,7 @@
 	<INVENTORY>
 		<uiIndex>131</uiIndex>
 		<sItemIndex>299</sItemIndex>
-		<ubOptimalNumber>3</ubOptimalNumber>
+		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>132</uiIndex>
@@ -1452,7 +1452,7 @@
 	<INVENTORY>
 		<uiIndex>348</uiIndex>
 		<sItemIndex>544</sItemIndex>
-		<ubOptimalNumber>4</ubOptimalNumber>
+		<ubOptimalNumber>3</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>349</uiIndex>
@@ -2373,7 +2373,7 @@
 	<INVENTORY>
 		<uiIndex>558</uiIndex>
 		<sItemIndex>759</sItemIndex>
-		<ubOptimalNumber>3</ubOptimalNumber>
+		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>559</uiIndex>
@@ -2980,7 +2980,7 @@
 	<INVENTORY>
 		<uiIndex>687</uiIndex>
 		<sItemIndex>1003</sItemIndex>
-		<ubOptimalNumber>3</ubOptimalNumber>
+		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>688</uiIndex>
@@ -2989,7 +2989,7 @@
 	<INVENTORY>
 		<uiIndex>689</uiIndex>
 		<sItemIndex>1005</sItemIndex>
-		<ubOptimalNumber>2</ubOptimalNumber>
+		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>690</uiIndex>
@@ -3018,7 +3018,7 @@
 	<INVENTORY>
 		<uiIndex>695</uiIndex>
 		<sItemIndex>1011</sItemIndex>
-		<ubOptimalNumber>3</ubOptimalNumber>
+		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>696</uiIndex>
@@ -3033,7 +3033,7 @@
 	<INVENTORY>
 		<uiIndex>698</uiIndex>
 		<sItemIndex>1029</sItemIndex>
-		<ubOptimalNumber>3</ubOptimalNumber>
+		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>699</uiIndex>
@@ -3130,7 +3130,7 @@
 	<INVENTORY>
 		<uiIndex>722</uiIndex>
 		<sItemIndex>1053</sItemIndex>
-		<ubOptimalNumber>6</ubOptimalNumber>
+		<ubOptimalNumber>4</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>723</uiIndex>
@@ -3869,7 +3869,7 @@
 	<INVENTORY>
 		<uiIndex>902</uiIndex>
 		<sItemIndex>1371</sItemIndex>
-		<ubOptimalNumber>3</ubOptimalNumber>
+		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>903</uiIndex>
@@ -3879,7 +3879,7 @@
 	<INVENTORY>
 		<uiIndex>904</uiIndex>
 		<sItemIndex>1373</sItemIndex>
-		<ubOptimalNumber>4</ubOptimalNumber>
+		<ubOptimalNumber>3</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>905</uiIndex>
@@ -3894,7 +3894,7 @@
 	<INVENTORY>
 		<uiIndex>907</uiIndex>
 		<sItemIndex>1376</sItemIndex>
-		<ubOptimalNumber>3</ubOptimalNumber>
+		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>908</uiIndex>
@@ -3914,7 +3914,7 @@
 	<INVENTORY>
 		<uiIndex>911</uiIndex>
 		<sItemIndex>1524</sItemIndex>
-		<ubOptimalNumber>6</ubOptimalNumber>
+		<ubOptimalNumber>4</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>912</uiIndex>
@@ -3994,7 +3994,7 @@
 	<INVENTORY>
 		<uiIndex>927</uiIndex>
 		<sItemIndex>1421</sItemIndex>
-		<ubOptimalNumber>3</ubOptimalNumber>
+		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>928</uiIndex>
@@ -4017,7 +4017,7 @@
 	<INVENTORY>
 		<uiIndex>932</uiIndex>
 		<sItemIndex>1432</sItemIndex>
-		<ubOptimalNumber>3</ubOptimalNumber>
+		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>933</uiIndex>
@@ -4082,7 +4082,7 @@
 	<INVENTORY>
 		<uiIndex>945</uiIndex>
 		<sItemIndex>1446</sItemIndex>
-		<ubOptimalNumber>4</ubOptimalNumber>
+		<ubOptimalNumber>3</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>946</uiIndex>
@@ -4173,7 +4173,7 @@
 	<INVENTORY>
 		<uiIndex>964</uiIndex>
 		<sItemIndex>1461</sItemIndex>
-		<ubOptimalNumber>3</ubOptimalNumber>
+		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>965</uiIndex>
@@ -4498,7 +4498,7 @@
 	<INVENTORY>
 		<uiIndex>1030</uiIndex>
 		<sItemIndex>1628</sItemIndex>
-		<ubOptimalNumber>3</ubOptimalNumber>
+		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>1031</uiIndex>
@@ -4579,7 +4579,7 @@
 	<INVENTORY>
 		<uiIndex>1048</uiIndex>
 		<sItemIndex>2131</sItemIndex>
-		<ubOptimalNumber>3</ubOptimalNumber>
+		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>	
 	<INVENTORY>
 		<uiIndex>1049</uiIndex>
@@ -4856,7 +4856,7 @@
 	<INVENTORY>
 		<uiIndex>1115</uiIndex>
 		<sItemIndex>2259</sItemIndex>
-		<ubOptimalNumber>3</ubOptimalNumber>		
+		<ubOptimalNumber>2</ubOptimalNumber>		
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>1116</uiIndex>
@@ -5890,7 +5890,8 @@
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>1372</uiIndex>
-		<sItemIndex>2130</sItemIndex>		
+		<sItemIndex>2130</sItemIndex>
+		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>	
 	<INVENTORY>
 		<uiIndex>1373</uiIndex>
@@ -6450,7 +6451,7 @@
 	<INVENTORY>
 		<uiIndex>1503</uiIndex>
 		<sItemIndex>2856</sItemIndex>		
-		<ubOptimalNumber>4</ubOptimalNumber>		
+		<ubOptimalNumber>3</ubOptimalNumber>		
 	</INVENTORY>	
 	<INVENTORY>
 		<uiIndex>1504</uiIndex>
@@ -6674,4 +6675,25 @@
 		<uiIndex>1549</uiIndex>
 		<sItemIndex>2162</sItemIndex>
 	</INVENTORY>	
+	<INVENTORY>
+		<uiIndex>1550</uiIndex>
+		<sItemIndex>949</sItemIndex>
+	</INVENTORY>	
+	<INVENTORY>
+		<uiIndex>1541</uiIndex>
+		<sItemIndex>950</sItemIndex>
+	</INVENTORY>	
+	<INVENTORY>
+		<uiIndex>1542</uiIndex>
+		<sItemIndex>1635</sItemIndex>
+	</INVENTORY>
+	<INVENTORY>
+		<uiIndex>1543</uiIndex>
+		<sItemIndex>1125</sItemIndex>
+		<ubOptimalNumber>1</ubOptimalNumber>
+	</INVENTORY>
+	<INVENTORY>
+		<uiIndex>1544</uiIndex>
+		<sItemIndex>948</sItemIndex>
+	</INVENTORY>
 </INVENTORYLIST>

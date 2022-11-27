@@ -229,7 +229,7 @@ uiFlags must be of
     <dailyRetained>0</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
-    <addToCoolness>1</addToCoolness>
+    <addToCoolness>2</addToCoolness>
     <coolnessProgressRate>10</coolnessProgressRate>
     <daysDelayMin>1</daysDelayMin>
     <daysDelayMax>2</daysDelayMax>
