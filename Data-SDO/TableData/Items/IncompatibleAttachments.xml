@@ -218,6 +218,38 @@
 	</INCOMPATIBLEATTACHMENT>	
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>241</itemIndex>
+		<incompatibleattachmentIndex>1126</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>	
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>241</itemIndex>
+		<incompatibleattachmentIndex>2122</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1125</itemIndex>
+		<incompatibleattachmentIndex>948</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1125</itemIndex>
+		<incompatibleattachmentIndex>950</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1125</itemIndex>
+		<incompatibleattachmentIndex>949</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1125</itemIndex>
+		<incompatibleattachmentIndex>946</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1125</itemIndex>
+		<incompatibleattachmentIndex>1005</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>	
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1125</itemIndex>
+		<incompatibleattachmentIndex>1126</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>	
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1125</itemIndex>
 		<incompatibleattachmentIndex>2122</incompatibleattachmentIndex>
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
@@ -778,6 +810,10 @@
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>946</itemIndex>
+		<incompatibleattachmentIndex>1125</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>946</itemIndex>
 		<incompatibleattachmentIndex>948</incompatibleattachmentIndex>
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
@@ -787,6 +823,14 @@
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>946</itemIndex>
 		<incompatibleattachmentIndex>950</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>946</itemIndex>
+		<incompatibleattachmentIndex>1005</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>946</itemIndex>
+		<incompatibleattachmentIndex>1126</incompatibleattachmentIndex>
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>946</itemIndex>
@@ -870,6 +914,10 @@
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>948</itemIndex>
+		<incompatibleattachmentIndex>1125</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>948</itemIndex>
 		<incompatibleattachmentIndex>946</incompatibleattachmentIndex>
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
@@ -883,6 +931,10 @@
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>948</itemIndex>
 		<incompatibleattachmentIndex>1005</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>	
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>948</itemIndex>
+		<incompatibleattachmentIndex>1126</incompatibleattachmentIndex>
 	</INCOMPATIBLEATTACHMENT>	
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>948</itemIndex>
@@ -910,11 +962,19 @@
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>949</itemIndex>
+		<incompatibleattachmentIndex>1125</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>949</itemIndex>
 		<incompatibleattachmentIndex>950</incompatibleattachmentIndex>
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>949</itemIndex>
 		<incompatibleattachmentIndex>1005</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>949</itemIndex>
+		<incompatibleattachmentIndex>1126</incompatibleattachmentIndex>
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>949</itemIndex>
@@ -934,11 +994,19 @@
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>950</itemIndex>
+		<incompatibleattachmentIndex>1125</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>950</itemIndex>
 		<incompatibleattachmentIndex>949</incompatibleattachmentIndex>
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>950</itemIndex>
 		<incompatibleattachmentIndex>1005</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>950</itemIndex>
+		<incompatibleattachmentIndex>1126</incompatibleattachmentIndex>
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>950</itemIndex>
@@ -986,15 +1054,7 @@
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>1005</itemIndex>
-		<incompatibleattachmentIndex>948</incompatibleattachmentIndex>
-	</INCOMPATIBLEATTACHMENT>
-	<INCOMPATIBLEATTACHMENT>
-		<itemIndex>1005</itemIndex>
-		<incompatibleattachmentIndex>950</incompatibleattachmentIndex>
-	</INCOMPATIBLEATTACHMENT>
-	<INCOMPATIBLEATTACHMENT>
-		<itemIndex>1005</itemIndex>
-		<incompatibleattachmentIndex>949</incompatibleattachmentIndex>
+		<incompatibleattachmentIndex>1125</incompatibleattachmentIndex>
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>1005</itemIndex>
@@ -1002,6 +1062,46 @@
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>1005</itemIndex>
+		<incompatibleattachmentIndex>948</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1005</itemIndex>
+		<incompatibleattachmentIndex>949</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1005</itemIndex>
+		<incompatibleattachmentIndex>950</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1005</itemIndex>
+		<incompatibleattachmentIndex>2122</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1126</itemIndex>
+		<incompatibleattachmentIndex>241</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1126</itemIndex>
+		<incompatibleattachmentIndex>946</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1126</itemIndex>
+		<incompatibleattachmentIndex>948</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1126</itemIndex>
+		<incompatibleattachmentIndex>949</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1126</itemIndex>
+		<incompatibleattachmentIndex>950</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1126</itemIndex>
+		<incompatibleattachmentIndex>1125</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1126</itemIndex>
 		<incompatibleattachmentIndex>2122</incompatibleattachmentIndex>
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
@@ -1690,6 +1790,10 @@
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>2122</itemIndex>
+		<incompatibleattachmentIndex>1125</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>2122</itemIndex>
 		<incompatibleattachmentIndex>948</incompatibleattachmentIndex>
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
@@ -1703,6 +1807,10 @@
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>2122</itemIndex>
 		<incompatibleattachmentIndex>1005</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>2122</itemIndex>
+		<incompatibleattachmentIndex>1126</incompatibleattachmentIndex>
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>2122</itemIndex>

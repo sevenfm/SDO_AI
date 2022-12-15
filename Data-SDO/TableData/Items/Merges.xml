@@ -989,6 +989,14 @@
 		<APCost>32</APCost>
 	</MERGE>
 	<MERGE>
+		<firstItemIndex>245</firstItemIndex>
+		<secondItemIndex>1022</secondItemIndex>
+		<firstResultingItemIndex>1127</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>4</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
+	<MERGE>
 		<firstItemIndex>255</firstItemIndex>
 		<secondItemIndex>255</secondItemIndex>
 		<firstResultingItemIndex>255</firstResultingItemIndex>
@@ -1745,8 +1753,16 @@
 		<APCost>32</APCost>
 	</MERGE>
 	<MERGE>
+		<firstItemIndex>304</firstItemIndex>
+		<secondItemIndex>1127</secondItemIndex>
+		<firstResultingItemIndex>808</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>4</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
+	<MERGE>
 		<firstItemIndex>323</firstItemIndex>
-		<secondItemIndex>1022</secondItemIndex>
+		<secondItemIndex>1127</secondItemIndex>
 		<firstResultingItemIndex>808</firstResultingItemIndex>
 		<secondResultingItemIndex>0</secondResultingItemIndex>
 		<mergeType>4</mergeType>
@@ -3543,6 +3559,22 @@
 		<mergeType>13</mergeType>
 		<APCost>25</APCost>
 	</MERGE>	
+	<MERGE>	<!-- Sterile Rag + Rubber Band = Trauma Pack -->
+		<firstItemIndex>1127</firstItemIndex>
+		<secondItemIndex>304</secondItemIndex>
+		<firstResultingItemIndex>808</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>4</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
+	<MERGE>	<!-- Sterile Rag + Duct Tape = Trauma Pack -->
+		<firstItemIndex>1127</firstItemIndex>
+		<secondItemIndex>323</secondItemIndex>
+		<firstResultingItemIndex>808</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>4</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
 	<MERGE>
 		<firstItemIndex>1185</firstItemIndex>
 		<secondItemIndex>348</secondItemIndex>

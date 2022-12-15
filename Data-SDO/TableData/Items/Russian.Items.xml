@@ -7600,10 +7600,10 @@
   </ITEM>
   <ITEM>
     <uiIndex>950</uiIndex>
-    <szItemName>ЛЦУ ИК</szItemName>
-    <szLongItemName>ЛЦУ ИК</szLongItemName>
+    <szItemName>Twin Beam</szItemName>
+    <szLongItemName>Twin Beam ИК</szLongItemName>
     <szItemDesc>Этот лазерный целеуказательный модуль использует ИК лазер, хороши видимый в ПНВ, предназначен для установки на винтовки с современной рельсовой системой.</szItemDesc>
-    <szBRName>ЛЦУ ИК</szBRName>
+    <szBRName>Twin Beam Target Laser</szBRName>
     <szBRDesc>Этот лазерный целеуказательный модуль использует ИК лазер, хороши видимый в ПНВ, предназначен для установки на винтовки с современной рельсовой системой.</szBRDesc>
   </ITEM>
   <ITEM>
@@ -8040,7 +8040,7 @@
   </ITEM>
   <ITEM>
     <uiIndex>1005</uiIndex>
-    <szItemName>LAM-200 IR</szItemName>
+    <szItemName>LAM-200</szItemName>
     <szLongItemName>Insight LAM-200 IR</szLongItemName>
     <szItemDesc>Когда стандартного лазерного указателя недостаточно, LAM-200 обеспечит подсветку инфракрасного излучения, чтобы усилить видимость в ночи.</szItemDesc>
     <szBRName>Insight LAM-200</szBRName>
@@ -8178,7 +8178,7 @@
     <uiIndex>1022</uiIndex>
     <szItemName>Тряпка</szItemName>
     <szLongItemName>Тряпка</szLongItemName>
-    <szItemDesc>Лоскуток чьей-то одежды. И совсем не испачкан соплями...</szItemDesc>
+    <szItemDesc>Лоскуток чьей-то одежды. Можно использовать, чтобы стереть камуфляж, или перевязать рану, но опасайтесь инфекции!</szItemDesc>
     <szBRName>Тряпка</szBRName>
     <szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
@@ -9000,27 +9000,27 @@
   </ITEM>
   <ITEM>
     <uiIndex>1125</uiIndex>
-    <szItemName>Лазерный прицел ИК</szItemName>
-    <szLongItemName>Лазерный прицел ИК</szLongItemName>
-    <szItemDesc>Универсальный ночной лазерный прицел. Проектирует хорошо заметную в ПНВ ИК точку на значительное расстояние. Корпус выполнен из нержавеющей стали. Подходит к большинству пистолетов и автоматов.</szItemDesc>
-    <szBRName>Лазерный прицел ИК</szBRName>
+    <szItemName>CRL Laser Sight</szItemName>
+    <szLongItemName>CRL Laser Sight</szLongItemName>
+    <szItemDesc>CRL Laser Sight. Проектирует хорошо заметную в ПНВ ИК точку на значительное расстояние. Корпус выполнен из нержавеющей стали. Подходит к большинству пистолетов и автоматов.</szItemDesc>
+    <szBRName>Sightmark CRL Triple duty Laser</szBRName>
     <szBRDesc>Цель всегда будет как на ладони. Луч лазера проектирует заметную в ПНВ ИК точку на значительное расстояние. Устройство из нержавеющей стали подходит почти для любой марки оружия.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1126</uiIndex>
-    <szItemName>LAM-200 свет</szItemName>
+    <szItemName>LAM-200</szItemName>
     <szLongItemName>Insight LAM-200 свет</szLongItemName>
     <szItemDesc>Когда стандартного лазерного указателя недостаточно, LAM-200 обеспечит подсветку инфракрасного излучения, чтобы усилить видимость в ночи.</szItemDesc>
     <szBRName>Insight LAM-200</szBRName>
     <szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1127</uiIndex>
-    <szItemName>Жилет ПО О-18</szItemName>
-    <szLongItemName>Жилет Гардиан для полевых операций, С-18</szLongItemName>
-    <szItemDesc>Похоже, этот жилет был адаптирован для условий длительных полевых операций и заданий. Для повышения класса брони обработан составом-18.</szItemDesc>
-    <szBRName>Жилет ПО О-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1127</uiIndex>
+	<szItemName>Стерильная тряпка</szItemName>
+	<szLongItemName>Стерильная тряпка</szLongItemName>
+	<szItemDesc>Тряпка, стерилизованная с помощью алкоголя. Можно безопасно использовать для перевязки ран.</szItemDesc>
+	<szBRName>Стерильная тряпка</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1128</uiIndex>
@@ -13080,10 +13080,10 @@
   </ITEM>
   <ITEM>
     <uiIndex>1635</uiIndex>
-    <szItemName>ЛЦУ зеленый</szItemName>
-    <szLongItemName>ЛЦУ зеленый</szLongItemName>
+    <szItemName>Twin Beam</szItemName>
+    <szLongItemName>Twin Beam Target Laser зеленый</szLongItemName>
     <szItemDesc>Этот ЛЦУ использует хорошо видимый днем зеленый лазер и может устанавливаться на рельсовую систему современных винтовок.</szItemDesc>
-    <szBRName>ЛЦУ зеленый</szBRName>
+    <szBRName>Twin Beam Target Laser</szBRName>
     <szBRDesc>Этот ЛЦУ использует хорошо видимый днем зеленый лазер и может устанавливаться на рельсовую систему современных винтовок.</szBRDesc>
   </ITEM>
   <ITEM>

@@ -7600,11 +7600,11 @@
   </ITEM>
   <ITEM>
 	<uiIndex>950</uiIndex>
-	<szItemName>Rifle LAM IR</szItemName>
-	<szLongItemName>Rifle LAM IR</szLongItemName>
-	<szItemDesc>This IR Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types. Requires NVG to operate.</szItemDesc>
-	<szBRName>Rifle LAM IR</szBRName>
-	<szBRDesc>This IR Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types. Requires NVG to operate.</szBRDesc>
+	<szItemName>Twin Beam</szItemName>
+	<szLongItemName>Twin Beam IR</szLongItemName>
+	<szItemDesc>This Twin Beam Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types. Requires NVG to operate.</szItemDesc>
+	<szBRName>Twin Beam Target Laser</szBRName>
+	<szBRDesc>This Twin Beam Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types. Requires NVG to operate.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>951</uiIndex>
@@ -8040,7 +8040,7 @@
   </ITEM>
   <ITEM>
 	<uiIndex>1005</uiIndex>
-	<szItemName>LAM-200 IR</szItemName>
+	<szItemName>LAM-200</szItemName>
 	<szLongItemName>Insight LAM-200 IR</szLongItemName>
 	<szItemDesc>When a standard laser sight isn't enough, the LAM-200 adds Infrared to increase nighttime visibility.</szItemDesc>
 	<szBRName>Insight LAM-200 IR</szBRName>
@@ -8178,7 +8178,7 @@
     <uiIndex>1022</uiIndex>
     <szItemName>Rag</szItemName>
     <szLongItemName>Rag</szLongItemName>
-    <szItemDesc>A torn scrap of cloth.  Completely devoid of snot.</szItemDesc>
+    <szItemDesc>A torn scrap of cloth. Can be used to remove camo or as a makeshift bandage, but beware of infection!</szItemDesc>
     <szBRName>Rag</szBRName>
     <szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
@@ -8998,27 +8998,27 @@
   </ITEM>
   <ITEM>
 	<uiIndex>1125</uiIndex>
-	<szItemName>Laser Sight IR</szItemName>
-	<szLongItemName>Laser Sight IR</szLongItemName>
-	<szItemDesc>The Universal Night Laser projects a highly visible IR spot at a rather significant range. Requires NVG to operate. In a stainless steel housing, it fits onto the trigger guard of most sub-machine guns and pistols.</szItemDesc>
-	<szBRName>Laser Sight IR</szBRName>
-	<szBRDesc>You won't lose sight of your target when using one of these. The Universal Night Laser projects a highly visible IR spot at a rather significant range. Requires NVG to operate. In a stainless steel housing, it fits onto the trigger guard of most weapons.</szBRDesc>
+	<szItemName>CRL Laser Sight</szItemName>
+	<szLongItemName>CRL Laser Sight</szLongItemName>
+	<szItemDesc>The CRL Laser Sight projects a highly visible IR spot at a rather significant range. Requires NVG to operate. In a stainless steel housing, it fits onto the trigger guard of most sub-machine guns and pistols.</szItemDesc>
+	<szBRName>Sightmark CRL Triple duty Laser</szBRName>
+	<szBRDesc>You won't lose sight of your target when using one of these. The CRL Laser Sight projects a highly visible IR spot at a rather significant range. Requires NVG to operate. In a stainless steel housing, it fits onto the trigger guard of most weapons.</szBRDesc>
   </ITEM>
   <ITEM>
 	<uiIndex>1126</uiIndex>
-	<szItemName>LAM-200 Light</szItemName>
+	<szItemName>LAM-200</szItemName>
 	<szLongItemName>Insight LAM-200 Light</szLongItemName>
 	<szItemDesc>When a standard laser sight isn't enough, the LAM-200 adds Infrared to increase nighttime visibility.</szItemDesc>
 	<szBRName>Insight LAM-200 Light</szBRName>
 	<szBRDesc>The LAM-200 is a combination of Laser, IR-Laser, visible Combat-Light and IR-Combat-Light. Essential for night operations specialists.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1127</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Field Operative Guardian Vest</szLongItemName>
-    <szItemDesc>Index 1127</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1127</uiIndex>
+	<szItemName>Sterile Rag</szItemName>
+	<szLongItemName>Sterile Rag</szLongItemName>
+	<szItemDesc>A rag sterilized with alcohol. Can be safely used to bandage wounds.</szItemDesc>
+	<szBRName>Sterile Rag</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1128</uiIndex>
@@ -13078,11 +13078,11 @@
   </ITEM>
   <ITEM>
 	<uiIndex>1635</uiIndex>
-	<szItemName>Rifle LAM G</szItemName>
-	<szLongItemName>Rifle LAM Green</szLongItemName>
-	<szItemDesc>This Green Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types. Requires NVG to operate.</szItemDesc>
-	<szBRName>Rifle LAM Green</szBRName>
-	<szBRDesc>This Green Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types.</szBRDesc>
+	<szItemName>Twin Beam</szItemName>
+	<szLongItemName>Twin Beam Green</szLongItemName>
+	<szItemDesc>This Twin Beam Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types. Requires NVG to operate.</szItemDesc>
+	<szBRName>Twin Beam Target Laser</szBRName>
+	<szBRDesc>This Twin Beam Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1636</uiIndex>

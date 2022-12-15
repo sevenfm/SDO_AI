@@ -187,7 +187,7 @@
 		<ubJamChance>0</ubJamChance>
 		<ubDifficulty>0</ubDifficulty>
 		<bDifficultyBonus>0</bDifficultyBonus>
-		<ubLaserType>0</ubLaserType>
+		<usLaserType>0</usLaserType>
 		<STAND_MODIFIERS>
 			<FlatBase>0</FlatBase>
 			<PercentBase>0</PercentBase>
@@ -2326,7 +2326,7 @@
 		<Electronic>1</Electronic>
 		<BR_ROF>30</BR_ROF>
 		<ToHitBonus>19</ToHitBonus>
-		<BestLaserRange>300</BestLaserRange>
+		<BestLaserRange>250</BestLaserRange>
 		<RocketRifle>1</RocketRifle>	
 		<BlockIronSight>1</BlockIronSight>
 		<DefaultAttachment>2137</DefaultAttachment>
@@ -2646,7 +2646,7 @@
 		<BlockIronSight>1</BlockIronSight>
 		<BR_ROF>30</BR_ROF>
 		<ToHitBonus>19</ToHitBonus>
-		<BestLaserRange>300</BestLaserRange>
+		<BestLaserRange>250</BestLaserRange>
 		<RocketRifle>1</RocketRifle>		
 		<DefaultAttachment>2137</DefaultAttachment>	
 		<DefaultAttachment>2166</DefaultAttachment>		
@@ -29127,7 +29127,7 @@
 		<BR_ROF>18</BR_ROF>
 		<BlockIronSight>1</BlockIronSight>
 		<ToHitBonus>25</ToHitBonus>
-		<BestLaserRange>400</BestLaserRange>
+		<BestLaserRange>300</BestLaserRange>
 		<DefaultAttachment>2166</DefaultAttachment>
 		<DefaultAttachment>2137</DefaultAttachment>
 <!--		<DefaultAttachment>945</DefaultAttachment>	-->
@@ -30359,7 +30359,7 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>5</AimBonus>
 		<ToHitBonus>25</ToHitBonus>
-		<BestLaserRange>250</BestLaserRange>
+		<BestLaserRange>220</BestLaserRange>
 		<ubLaserType>2</ubLaserType>
 		<PercentReadyTimeAPReduction>15</PercentReadyTimeAPReduction>
 		<PercentAPReduction>20</PercentAPReduction>
@@ -30427,7 +30427,8 @@
 		<szBRName>Old Aimpoint Projector</szBRName>
 		<szBRDesc>Hard to find these days, the eye safety warning on this Aim Point Projector is indicative of its useful range. Fits older HK rifles.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
-		<AttachmentClass>12</AttachmentClass>
+<!--		<AttachmentClass>12</AttachmentClass>	-->
+		<AttachmentClass>4194304</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>
 		<AttachmentPoint>268435456</AttachmentPoint>
 		<AttachToPointAPCost>64</AttachToPointAPCost>
@@ -30449,12 +30450,13 @@
 		<ToHitBonus>25</ToHitBonus>
 		<BestLaserRange>180</BestLaserRange>
 		<ubLaserType>3</ubLaserType>
-		<PercentReadyTimeAPReduction>15</PercentReadyTimeAPReduction>		
+		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>		
 		<PercentAPReduction>10</PercentAPReduction>
-		<ScopeMagFactor>1.0</ScopeMagFactor>
+<!--		<ScopeMagFactor>1.0</ScopeMagFactor>	-->
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>		
-			<PercentTargetTrackingSpeed>35</PercentTargetTrackingSpeed>
+			<PercentTargetTrackingSpeed>15</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>-15</PercentDropCompensation>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -30477,7 +30479,7 @@
 		<ubWeight>3</ubWeight>
 		<ubPerPocket>2</ubPerPocket>
 		<ItemSize>97</ItemSize>
-		<usPrice>1750</usPrice>
+		<usPrice>2100</usPrice>
 		<ubCoolness>6</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
@@ -30501,11 +30503,11 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>950</uiIndex>
-		<szItemName>Rifle LAM IR</szItemName>
-		<szLongItemName>Rifle LAM IR</szLongItemName>
-		<szItemDesc>This IR Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types. Requires NVG to operate.</szItemDesc>
-		<szBRName>Rifle LAM IR</szBRName>
-		<szBRDesc>This IR Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types. Requires NVG to operate.</szBRDesc>
+		<szItemName>Twin Beam</szItemName>
+		<szLongItemName>Twin Beam IR</szLongItemName>
+		<szItemDesc>This Twin Beam Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types. Requires NVG to operate.</szItemDesc>
+		<szBRName>Twin Beam Target Laser</szBRName>
+		<szBRDesc>This Twin Beam Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types. Requires NVG to operate.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 <!--		<AttachmentClass>4</AttachmentClass>	-->
 		<AttachmentClass>4194304</AttachmentClass>
@@ -30529,7 +30531,7 @@
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
 		<ToHitBonus>20</ToHitBonus>
-		<BestLaserRange>300</BestLaserRange>
+		<BestLaserRange>240</BestLaserRange>
 		<ubLaserType>2</ubLaserType>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
@@ -32295,7 +32297,7 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1005</uiIndex>
-		<szItemName>LAM-200 IR</szItemName>
+		<szItemName>LAM-200</szItemName>
 		<szLongItemName>Insight LAM-200 IR</szLongItemName>
 		<szItemDesc>When a standard laser sight isn't enough, the LAM-200 adds Infrared to increase nighttime visibility.</szItemDesc>
 		<szBRName>Insight LAM-200 IR</szBRName>
@@ -32307,7 +32309,7 @@
 		<AttachmentPoint>1048576</AttachmentPoint>
 		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>6</ubGraphicType>
-		<ubGraphicNum>268</ubGraphicNum>
+		<ubGraphicNum>267</ubGraphicNum>
 		<ubWeight>2</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>83</ItemSize>
@@ -32321,10 +32323,11 @@
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
 		<Electronic>1</Electronic>
+		<HiddenAttachment>1</HiddenAttachment>	
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
 		<ToHitBonus>20</ToHitBonus>
-		<BestLaserRange>160</BestLaserRange>
+		<BestLaserRange>140</BestLaserRange>
 		<ubLaserType>2</ubLaserType>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
@@ -32841,15 +32844,16 @@
 		<uiIndex>1022</uiIndex>
 		<szItemName>Rag</szItemName>
 		<szLongItemName>Rag</szLongItemName>
-		<szItemDesc>A torn scrap of cloth.  Completely devoid of snot.</szItemDesc>
+		<szItemDesc>A torn scrap of cloth. Can be used to remove camo or as a makeshift bandage, but beware of infection!</szItemDesc>
 		<szBRName>Rag</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
-		<usItemClass>4096</usItemClass>
+		<usItemClass>4096</usItemClass>		
+<!--		<usItemClass>268435456</usItemClass>	-->
 		<nasLayoutClass>1</nasLayoutClass>
 		<ubCursor>5</ubCursor>
 		<ItemFlag>1024</ItemFlag>		
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>204</ubGraphicNum>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>271</ubGraphicNum>
 		<ubWeight>1</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>60</ItemSize>
@@ -32857,6 +32861,7 @@
 		<ubCoolness>1</ubCoolness>
 		<Unaerodynamic>1</Unaerodynamic>
 		<FirstAidKit>1</FirstAidKit>
+		<PoisonPercentage>2</PoisonPercentage>
 		<PercentStatusDrainReduction>-700</PercentStatusDrainReduction>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -36091,11 +36096,11 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1125</uiIndex>
-		<szItemName>Laser Sight IR</szItemName>
-		<szLongItemName>Laser Sight IR</szLongItemName>
-		<szItemDesc>The Universal Night Laser projects a highly visible IR spot at a rather significant range. Requires NVG to operate. In a stainless steel housing, it fits onto the trigger guard of most sub-machine guns and pistols.</szItemDesc>
-		<szBRName>Laser Sight IR</szBRName>
-		<szBRDesc>You won't lose sight of your target when using one of these. The Universal Night Laser projects a highly visible IR spot at a rather significant range. Requires NVG to operate. In a stainless steel housing, it fits onto the trigger guard of most weapons.</szBRDesc>
+		<szItemName>CRL Laser Sight</szItemName>
+		<szLongItemName>CRL Laser Sight</szLongItemName>
+		<szItemDesc>The CRL Laser Sight projects a highly visible IR spot at a rather significant range. Requires NVG to operate. In a stainless steel housing, it fits onto the trigger guard of most sub-machine guns and pistols.</szItemDesc>
+		<szBRName>Sightmark CRL Triple duty Laser</szBRName>
+		<szBRDesc>You won't lose sight of your target when using one of these. The CRL Laser Sight projects a highly visible IR spot at a rather significant range. Requires NVG to operate. In a stainless steel housing, it fits onto the trigger guard of most weapons.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 <!--		<AttachmentClass>4</AttachmentClass>	-->
 		<AttachmentClass>4194304</AttachmentClass>
@@ -36132,7 +36137,7 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1126</uiIndex>
-		<szItemName>LAM-200 Light</szItemName>
+		<szItemName>LAM-200</szItemName>
 		<szLongItemName>Insight LAM-200 Light</szLongItemName>
 		<szItemDesc>When a standard laser sight isn't enough, the LAM-200 adds Infrared to increase nighttime visibility.</szItemDesc>
 		<szBRName>Insight LAM-200 Light</szBRName>
@@ -36144,7 +36149,7 @@
 		<AttachmentPoint>1048576</AttachmentPoint>
 		<AttachToPointAPCost>64</AttachToPointAPCost>
 		<ubGraphicType>6</ubGraphicType>
-		<ubGraphicNum>268</ubGraphicNum>
+		<ubGraphicNum>267</ubGraphicNum>
 		<ubWeight>2</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>83</ItemSize>
@@ -36161,29 +36166,41 @@
 		<BR_NewInventory>0</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
 		<ToHitBonus>20</ToHitBonus>
-		<BestLaserRange>140</BestLaserRange>
+		<BestLaserRange>120</BestLaserRange>
 		<ubLaserType>3</ubLaserType>
+		<PercentReadyTimeAPReduction>10</PercentReadyTimeAPReduction>		
+		<PercentAPReduction>20</PercentAPReduction>
 		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
-			<PercentTargetTrackingSpeed>-25</PercentTargetTrackingSpeed>
+			<PercentTargetTrackingSpeed>15</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>-15</PercentDropCompensation>
-			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1127</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Field Operative Twaron Vest</szLongItemName>
-		<szItemDesc>Index 1128</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Sterile Rag</szItemName>
+		<szLongItemName>Sterile Rag</szLongItemName>
+		<szItemDesc>A rag sterilized with alcohol. Can be safely used to bandage wounds.</szItemDesc>
+		<szBRName>Sterile Rag</szBRName>
+		<szBRDesc>Not for sale through BR.</szBRDesc>
+		<usItemClass>4096</usItemClass>
+<!--		<usItemClass>268435456</usItemClass>	-->
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<ubCursor>5</ubCursor>
+		<ItemFlag>1024</ItemFlag>		
+		<ubGraphicType>1</ubGraphicType>
+		<ubGraphicNum>204</ubGraphicNum>
+		<ubWeight>1</ubWeight>
+		<ubPerPocket>4</ubPerPocket>
+		<ItemSize>60</ItemSize>
+		<usPrice>1</usPrice>
+		<ubCoolness>1</ubCoolness>
+		<Unaerodynamic>1</Unaerodynamic>
+		<FirstAidKit>1</FirstAidKit>
+		<PercentStatusDrainReduction>-700</PercentStatusDrainReduction>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -49270,11 +49287,11 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1635</uiIndex>
-		<szItemName>Rifle LAM G</szItemName>
-		<szLongItemName>Rifle LAM Green</szLongItemName>
-		<szItemDesc>This Green Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types. Requires NVG to operate.</szItemDesc>
-		<szBRName>Rifle LAM Green</szBRName>
-		<szBRDesc>This Green Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types.</szBRDesc>
+		<szItemName>Twin Beam</szItemName>
+		<szLongItemName>Twin Beam Green</szLongItemName>
+		<szItemDesc>This Twin Beam Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types. Requires NVG to operate.</szItemDesc>
+		<szBRName>Twin Beam Target Laser</szBRName>
+		<szBRDesc>This Twin Beam Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 <!--		<AttachmentClass>4</AttachmentClass>	-->
 		<AttachmentClass>4194304</AttachmentClass>
@@ -49295,10 +49312,11 @@
 		<Metal>1</Metal>
 		<Attachment>1</Attachment>
 		<Electronic>1</Electronic>
+		<HiddenAttachment>1</HiddenAttachment>	
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
 		<ToHitBonus>20</ToHitBonus>
-		<BestLaserRange>250</BestLaserRange>
+		<BestLaserRange>200</BestLaserRange>
 		<ubLaserType>1</ubLaserType>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
@@ -58395,11 +58413,11 @@
 		<BlockIronSight>1</BlockIronSight>
 		<NotInEditor>1</NotInEditor>
 		<Inseparable>1</Inseparable>
-		<PercentAPReduction>5</PercentAPReduction>		
+		<PercentAPReduction>5</PercentAPReduction>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentCap>-2</PercentCap>
-			<PercentTargetTrackingSpeed>12</PercentTargetTrackingSpeed>		
+			<PercentTargetTrackingSpeed>12</PercentTargetTrackingSpeed>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -59343,7 +59361,7 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>25</ToHitBonus>
 		<AimBonus>5</AimBonus>
-		<BestLaserRange>250</BestLaserRange>
+		<BestLaserRange>220</BestLaserRange>
 		<PercentReadyTimeAPReduction>15</PercentReadyTimeAPReduction>
 		<PercentAPReduction>20</PercentAPReduction>
 		<PercentTunnelVision>10</PercentTunnelVision>
@@ -60062,12 +60080,12 @@
 		<nasAttachmentClass>4</nasAttachmentClass>
 		<AttachmentPoint>1048576</AttachmentPoint>
 		<AttachToPointAPCost>64</AttachToPointAPCost>
-		<ubGraphicType>5</ubGraphicType>
-		<ubGraphicNum>27</ubGraphicNum>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>268</ubGraphicNum>
 		<ubWeight>2</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>84</ItemSize>
-		<usPrice>1000</usPrice>
+		<usPrice>1800</usPrice>
 		<ubCoolness>6</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
@@ -60080,7 +60098,7 @@
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>20</ToHitBonus>
-		<BestLaserRange>120</BestLaserRange>
+		<BestLaserRange>160</BestLaserRange>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -60104,12 +60122,12 @@
 		<nasAttachmentClass>4</nasAttachmentClass>
 		<AttachmentPoint>1048576</AttachmentPoint>
 		<AttachToPointAPCost>64</AttachToPointAPCost>
-		<ubGraphicType>5</ubGraphicType>
-		<ubGraphicNum>27</ubGraphicNum>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>268</ubGraphicNum>
 		<ubWeight>2</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>84</ItemSize>
-		<usPrice>1000</usPrice>
+		<usPrice>1800</usPrice>
 		<ubCoolness>1</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
@@ -60123,7 +60141,7 @@
 		<NotInEditor>1</NotInEditor>		
 		<Electronic>1</Electronic>
 		<ToHitBonus>20</ToHitBonus>
-		<BestLaserRange>120</BestLaserRange>
+		<BestLaserRange>160</BestLaserRange>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<FlashLightRange>14</FlashLightRange>		
 		<STAND_MODIFIERS>
