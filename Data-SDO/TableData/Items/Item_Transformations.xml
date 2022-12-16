@@ -11360,4 +11360,37 @@
 		<szMenuRowText>Normalize</szMenuRowText>
 		<szTooltipText>Transform into regular Claymore item that can be used.</szTooltipText>
 	</TRANSFORM>
+<!-- Empty jar -->
+	<TRANSFORM>
+		<usItem>136</usItem>
+		<usResult1>220</usResult1>
+		<usAPCost>20</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Empty jar</szMenuRowText>
+		<szTooltipText>Remove jar contents.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>218</usItem>
+		<usResult1>220</usResult1>
+		<usAPCost>20</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Empty jar</szMenuRowText>
+		<szTooltipText>Remove jar contents.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>221</usItem>
+		<usResult1>220</usResult1>
+		<usAPCost>20</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Empty jar</szMenuRowText>
+		<szTooltipText>Remove jar contents.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>239</usItem>
+		<usResult1>220</usResult1>
+		<usAPCost>20</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Empty jar</szMenuRowText>
+		<szTooltipText>Remove jar contents.</szTooltipText>
+	</TRANSFORM>
 </TRANSFORMATIONS_LIST>

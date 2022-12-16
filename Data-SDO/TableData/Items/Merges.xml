@@ -425,7 +425,7 @@
 		<secondItemIndex>1022</secondItemIndex>
 		<firstResultingItemIndex>996</firstResultingItemIndex>
 		<secondResultingItemIndex>0</secondResultingItemIndex>
-		<PointsUsed>10</PointsUsed>
+		<PointsUsed>20</PointsUsed>
 		<SkillCheck>3</SkillCheck>
 		<mergeType>6</mergeType>
 		<APCost>64</APCost>
@@ -465,7 +465,7 @@
 		<secondItemIndex>1127</secondItemIndex>
 		<firstResultingItemIndex>996</firstResultingItemIndex>
 		<secondResultingItemIndex>0</secondResultingItemIndex>
-		<PointsUsed>10</PointsUsed>
+		<PointsUsed>20</PointsUsed>
 		<SkillCheck>3</SkillCheck>
 		<mergeType>6</mergeType>
 		<APCost>64</APCost>
@@ -1011,7 +1011,8 @@
 		<secondItemIndex>1022</secondItemIndex>
 		<firstResultingItemIndex>1127</firstResultingItemIndex>
 		<secondResultingItemIndex>0</secondResultingItemIndex>
-		<mergeType>4</mergeType>
+		<PointsUsed>30</PointsUsed>
+		<mergeType>6</mergeType>
 		<APCost>32</APCost>
 	</MERGE>
 	<MERGE>
@@ -1607,7 +1608,15 @@
 		<secondResultingItemIndex>0</secondResultingItemIndex>
 		<mergeType>1</mergeType>
 		<APCost>25</APCost>
-	</MERGE>	
+	</MERGE>
+	<MERGE>
+		<firstItemIndex>304</firstItemIndex>
+		<secondItemIndex>1127</secondItemIndex>
+		<firstResultingItemIndex>808</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>4</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
 	<MERGE>
 		<firstItemIndex>311</firstItemIndex>
 		<secondItemIndex>131</secondItemIndex>
@@ -1768,14 +1777,6 @@
 		<firstResultingItemIndex>324</firstResultingItemIndex>
 		<secondResultingItemIndex>0</secondResultingItemIndex>
 		<mergeType>5</mergeType>
-		<APCost>32</APCost>
-	</MERGE>
-	<MERGE>
-		<firstItemIndex>304</firstItemIndex>
-		<secondItemIndex>1127</secondItemIndex>
-		<firstResultingItemIndex>808</firstResultingItemIndex>
-		<secondResultingItemIndex>0</secondResultingItemIndex>
-		<mergeType>4</mergeType>
 		<APCost>32</APCost>
 	</MERGE>
 	<MERGE>
@@ -3570,7 +3571,7 @@
 		<APCost>25</APCost>
 	</MERGE>	
 	<MERGE>	<!-- Sterile Rag + Alcohol = Molotov Cocktail -->
-		<firstItemIndex>1027</firstItemIndex>
+		<firstItemIndex>1127</firstItemIndex>
 		<secondItemIndex>245</secondItemIndex>
 		<firstResultingItemIndex>979</firstResultingItemIndex>
 		<secondResultingItemIndex>0</secondResultingItemIndex>

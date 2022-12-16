@@ -7450,8 +7450,8 @@
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>72</ubGraphicNum>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>272</ubGraphicNum>
 		<ubWeight>5</ubWeight>
 		<ubPerPocket>2</ubPerPocket>
 		<ItemSize>89</ItemSize>
