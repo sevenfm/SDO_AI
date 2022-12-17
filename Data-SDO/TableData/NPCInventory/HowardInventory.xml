@@ -105,4 +105,9 @@
 		<sItemIndex>1634</sItemIndex>
 		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>
+	<INVENTORY>	<!-- Syringe -->
+		<uiIndex>21</uiIndex>
+		<sItemIndex>236</sItemIndex>
+		<ubOptimalNumber>1</ubOptimalNumber>
+	</INVENTORY>
 </INVENTORYLIST>

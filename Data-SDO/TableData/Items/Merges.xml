@@ -1609,14 +1609,14 @@
 		<mergeType>1</mergeType>
 		<APCost>25</APCost>
 	</MERGE>
-	<MERGE>
+<!--	<MERGE>
 		<firstItemIndex>304</firstItemIndex>
 		<secondItemIndex>1127</secondItemIndex>
 		<firstResultingItemIndex>808</firstResultingItemIndex>
 		<secondResultingItemIndex>0</secondResultingItemIndex>
 		<mergeType>4</mergeType>
 		<APCost>32</APCost>
-	</MERGE>
+	</MERGE> -->
 	<MERGE>
 		<firstItemIndex>311</firstItemIndex>
 		<secondItemIndex>131</secondItemIndex>

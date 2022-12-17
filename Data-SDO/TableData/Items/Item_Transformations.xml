@@ -11398,4 +11398,25 @@
 		<szMenuRowText>Empty jar</szMenuRowText>
 		<szTooltipText>Remove jar contents.</szTooltipText>
 	</TRANSFORM>
+<!-- Take apart	-->
+	<TRANSFORM>
+		<usItem>808</usItem>
+		<usResult1>323</usResult1>
+		<usResult2>1127</usResult2>
+		<usAPCost>32</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Take apart</szMenuRowText>
+		<szTooltipText>Take apart into pieces.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>201</usItem>
+		<usResult1>323</usResult1>
+		<usResult2>236</usResult2>
+		<usResult3>1127</usResult3>
+		<usResult4>1127</usResult4>
+		<usAPCost>32</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Take apart</szMenuRowText>
+		<szTooltipText>Take apart into pieces.</szTooltipText>
+	</TRANSFORM>
 </TRANSFORMATIONS_LIST>
