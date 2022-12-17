@@ -320,11 +320,11 @@
 		<itemIndex>315</itemIndex>
 		<APCost>20</APCost>
 	</ATTACHMENT>
-	<ATTACHMENT>
+<!--	<ATTACHMENT>
 		<attachmentIndex>316</attachmentIndex>
 		<itemIndex>1115</itemIndex>
 		<APCost>32</APCost>
-	</ATTACHMENT>
+	</ATTACHMENT>	-->
 	<ATTACHMENT>
 		<attachmentIndex>316</attachmentIndex>
 		<itemIndex>1360</itemIndex>

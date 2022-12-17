@@ -720,13 +720,14 @@
 		<usAttachment4>308</usAttachment4>
 		<usResult>1068</usResult>
 	</ATTACHMENTCOMBOMERGE>
-	<ATTACHMENTCOMBOMERGE>	<!-- C4 Small + Detonator + Copper Wire = Shaped Charge -->
+	<!-- C4 Small + Detonator + Copper Wire = Shaped Charge -->
+<!--	<ATTACHMENTCOMBOMERGE>	
 		<uiIndex>114</uiIndex>
 		<usItem>1115</usItem>
 		<usAttachment1>223</usAttachment1>
 		<usAttachment2>316</usAttachment2>
 		<usResult>145</usResult>
-	</ATTACHMENTCOMBOMERGE>
+	</ATTACHMENTCOMBOMERGE>	-->
 	<ATTACHMENTCOMBOMERGE>	<!-- Jar + C1 Small + Copper Wire = Jar C1 Bomb -->
 		<uiIndex>115</uiIndex>
 		<usItem>220</usItem>

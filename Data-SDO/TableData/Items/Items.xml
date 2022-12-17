@@ -6957,7 +6957,7 @@
 		<usPrice>2500</usPrice>
 		<Damageable>1</Damageable>
 		<NotBuyable>1</NotBuyable>
-		<Jar>1</Jar>
+<!--		<Jar>1</Jar>	-->
 		<ContainsLiquid>1</ContainsLiquid>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -7069,8 +7069,8 @@
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>70</ubGraphicNum>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>274</ubGraphicNum>
 		<ubWeight>1</ubWeight>
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>62</ItemSize>
@@ -7387,8 +7387,8 @@
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>70</ubGraphicNum>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>278</ubGraphicNum>
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>62</ItemSize>
 		<NotBuyable>1</NotBuyable>
@@ -7408,8 +7408,8 @@
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>70</ubGraphicNum>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>278</ubGraphicNum>
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>62</ItemSize>
 		<NotBuyable>1</NotBuyable>
@@ -7429,8 +7429,8 @@
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>70</ubGraphicNum>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>278</ubGraphicNum>
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>62</ItemSize>
 		<NotBuyable>1</NotBuyable>
@@ -46745,8 +46745,8 @@
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>70</ubGraphicNum>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>280</ubGraphicNum>
 		<ubWeight>1</ubWeight>
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>62</ItemSize>
@@ -46772,8 +46772,8 @@
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>70</ubGraphicNum>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>279</ubGraphicNum>
 		<ubWeight>1</ubWeight>
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>62</ItemSize>
@@ -46799,8 +46799,8 @@
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>70</ubGraphicNum>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>281</ubGraphicNum>
 		<ubWeight>1</ubWeight>
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>62</ItemSize>
@@ -46826,8 +46826,8 @@
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>70</ubGraphicNum>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>276</ubGraphicNum>
 		<ubWeight>1</ubWeight>
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>62</ItemSize>
@@ -46853,8 +46853,8 @@
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>70</ubGraphicNum>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>275</ubGraphicNum>
 		<ubWeight>1</ubWeight>
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>62</ItemSize>
@@ -49270,8 +49270,8 @@
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>70</ubGraphicNum>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>277</ubGraphicNum>
 		<ubWeight>1</ubWeight>
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>62</ItemSize>
