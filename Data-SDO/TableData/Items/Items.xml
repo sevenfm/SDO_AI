@@ -1628,9 +1628,10 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
-		<SciFi>1</SciFi>
-		<BR_NewInventory>1</BR_NewInventory>
-		<BR_UsedInventory>1</BR_UsedInventory>
+		<SciFi>0</SciFi>
+		<BR_NewInventory>0</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
+		<NotBuyable>1</NotBuyable>
 		<BR_ROF>240</BR_ROF>
 		<DefaultAttachment>1029</DefaultAttachment>
 		<DefaultAttachment>2103</DefaultAttachment>		
@@ -3772,9 +3773,10 @@
 		<ubPerPocket>6</ubPerPocket>
 		<ItemSize>82</ItemSize>
 		<usPrice>300</usPrice>
-		<ubCoolness>7</ubCoolness>
+		<ubCoolness>6</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
+		<SciFi>0</SciFi>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -3796,9 +3798,10 @@
 		<ubPerPocket>6</ubPerPocket>
 		<ItemSize>82</ItemSize>
 		<usPrice>300</usPrice>
-		<ubCoolness>7</ubCoolness>
+		<ubCoolness>6</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
+		<SciFi>0</SciFi>
 		<PercentRangeBonus>-25</PercentRangeBonus>
 		<PercentAccuracyModifier>-15</PercentAccuracyModifier>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -43029,9 +43032,10 @@
 		<ubWeight>800</ubWeight>
 		<ItemSize>127</ItemSize>
 		<usPrice>24000</usPrice>
-		<ubCoolness>8</ubCoolness>
+		<ubCoolness>6</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
+		<SciFi>0</SciFi>
 		<TwoHanded>1</TwoHanded>
 		<RangeBonus>50</RangeBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -43054,9 +43058,10 @@
 		<ubWeight>800</ubWeight>
 		<ItemSize>127</ItemSize>
 		<usPrice>24000</usPrice>
-		<ubCoolness>8</ubCoolness>
+		<ubCoolness>6</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
+		<SciFi>0</SciFi>
 		<TwoHanded>1</TwoHanded>
 		<PercentAccuracyModifier>-15</PercentAccuracyModifier>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -43911,6 +43916,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
+		<SciFi>0</SciFi>
 		<BR_NewInventory>1</BR_NewInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -43935,6 +43941,7 @@
 		<ubCoolness>6</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
+		<SciFi>0</SciFi>
 		<BR_NewInventory>1</BR_NewInventory>
 		<PercentRangeBonus>-25</PercentRangeBonus>
 		<PercentAccuracyModifier>-15</PercentAccuracyModifier>
