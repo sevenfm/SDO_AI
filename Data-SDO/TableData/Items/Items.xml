@@ -36211,32 +36211,68 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1128</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Field Operative Twaron Vest</szLongItemName>
-		<szItemDesc>Index 1128</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Balaclava</szItemName>
+		<szLongItemName>Balaclava</szLongItemName>
+		<szItemDesc>The Balaclava is widely used by many special forces in the world to conceal their identities. Made from fire resistant materials this offers you some degrees of face protection.</szItemDesc>
+		<szBRName>Balaclava</szBRName>
+		<szBRDesc>The Balaclava is widely used by many special forces in the world to conceal their identities. Made from fire resistant materials this offers you some degrees of face protection.</szBRDesc>
+		<usItemClass>2048</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<AvailableAttachmentPoint>36028797018963968</AvailableAttachmentPoint>
+		<ubClassIndex>208</ubClassIndex>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>282</ubGraphicNum>
+		<ubWeight>1</ubWeight>
+		<ubPerPocket>1</ubPerPocket>
+		<ItemSize>66</ItemSize>
+		<usPrice>75</usPrice>
+		<ubCoolness>1</ubCoolness>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Sinks>1</Sinks>
+		<ShowStatus>1</ShowStatus>
+		<BR_NewInventory>2</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>		
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>12</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<StealthBonus>18</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1129</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Field Operative Spectra Vest</szLongItemName>
-		<szItemDesc>Index 1129</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Woodland Balaclava</szItemName>
+		<szLongItemName>Woodland Camo Balaclava</szLongItemName>
+		<szItemDesc>This camouflaged balaclava is a must in stealth ops, as it covers the face and blurs the contours of the head.</szItemDesc>
+		<szBRName>Woodland Balaclava</szBRName>
+		<szBRDesc>This camouflaged balaclava is a must in stealth ops, as it covers the face and blurs the contours of the head.</szBRDesc>
+		<usItemClass>2048</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<AvailableAttachmentPoint>36028797018963968</AvailableAttachmentPoint>
+		<ubClassIndex>209</ubClassIndex>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>283</ubGraphicNum>
+		<ubWeight>1</ubWeight>
+		<ubPerPocket>1</ubPerPocket>
+		<ItemSize>66</ItemSize>
+		<usPrice>75</usPrice>
+		<ubCoolness>1</ubCoolness>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Sinks>1</Sinks>
+		<ShowStatus>1</ShowStatus>
+		<BR_NewInventory>2</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>		
+		<CamoBonus>12</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>12</DesertCamoBonus>
+		<StealthBonus>18</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />

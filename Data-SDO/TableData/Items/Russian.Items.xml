@@ -9023,20 +9023,20 @@
 	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1128</uiIndex>
-    <szItemName>Жилет ПО Т-18</szItemName>
-    <szLongItemName>Жилет для полевых операций Тварон, С-18</szLongItemName>
-    <szItemDesc>Похоже, этот жилет был адаптирован для условий длительных полевых операций и заданий. Для повышения класса брони обработан составом-18.</szItemDesc>
-    <szBRName>Жилет ПО Т-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1128</uiIndex>
+	<szItemName>Балаклава</szItemName>
+	<szLongItemName>Балаклава</szLongItemName>
+	<szItemDesc>Балаклава широко используется спецподразделениями мира, чтобы избежать идентификации личности. Изготовлена из огнестойких материалов, обеспечивает защиту лица.</szItemDesc>
+	<szBRName>Балаклава</szBRName>
+	<szBRDesc>Балаклава широко используется спецподразделениями мира, чтобы избежать идентификации личности. Изготовлена из огнестойких материалов, обеспечивает защиту лица.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1129</uiIndex>
-    <szItemName>Жилет ПО С-18</szItemName>
-    <szLongItemName>Жилет для полевых операций Спектра, С-18</szLongItemName>
-    <szItemDesc>Похоже, этот жилет был адаптирован для условий длительных полевых операций и заданий. Для повышения класса брони обработан составом-18.</szItemDesc>
-    <szBRName>Жилет ПО С-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1129</uiIndex>
+	<szItemName>Балаклава лес</szItemName>
+	<szLongItemName>Балаклава лесной камуфляж</szLongItemName>
+	<szItemDesc>Эта камуфляжная балаклава незаменима в скрытных операциях, так как она закрывает лицо и размывает контуры головы.</szItemDesc>
+	<szBRName>Балаклава лес</szBRName>
+	<szBRDesc>Эта камуфляжная балаклава незаменима в скрытных операциях, так как она закрывает лицо и размывает контуры головы.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1130</uiIndex>

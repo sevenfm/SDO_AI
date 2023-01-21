@@ -266,11 +266,11 @@
 		<ubCoverage>85</ubCoverage>
 		<ubDegradePercent>8</ubDegradePercent>
 	</ARMOUR>
-	<ARMOUR>
+	<ARMOUR>	<!-- Black Cap -->
 		<uiIndex>38</uiIndex>
 		<ubArmourClass>0</ubArmourClass>
 		<ubProtection>1</ubProtection>
-		<ubCoverage>99</ubCoverage>
+		<ubCoverage>45</ubCoverage>
 		<ubDegradePercent>25</ubDegradePercent>
 	</ARMOUR>
 	<ARMOUR>
@@ -1455,5 +1455,19 @@
 		<ubProtection>20</ubProtection>
 		<ubCoverage>80</ubCoverage>
 		<ubDegradePercent>30</ubDegradePercent>
-	</ARMOUR>	
+	</ARMOUR>
+	<ARMOUR>	<!-- Balaclava -->
+		<uiIndex>208</uiIndex>
+		<ubArmourClass>0</ubArmourClass>
+		<ubProtection>1</ubProtection>
+		<ubCoverage>98</ubCoverage>
+		<ubDegradePercent>25</ubDegradePercent>
+	</ARMOUR>
+	<ARMOUR>	<!-- Woodland Balaclava -->
+		<uiIndex>209</uiIndex>
+		<ubArmourClass>0</ubArmourClass>
+		<ubProtection>1</ubProtection>
+		<ubCoverage>98</ubCoverage>
+		<ubDegradePercent>25</ubDegradePercent>
+	</ARMOUR>
 </ARMOURLIST>

@@ -9021,20 +9021,20 @@
 	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1128</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Field Operative Twaron Vest</szLongItemName>
-    <szItemDesc>Index 1128</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1128</uiIndex>
+	<szItemName>Balaclava</szItemName>
+	<szLongItemName>Balaclava</szLongItemName>
+	<szItemDesc>The Balaclava is widely used by many special forces in the world to conceal their identities. Made from fire resistant materials this offers you some degrees of face protection.</szItemDesc>
+	<szBRName>Balaclava</szBRName>
+	<szBRDesc>The Balaclava is widely used by many special forces in the world to conceal their identities. Made from fire resistant materials this offers you some degrees of face protection.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1129</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Field Operative Spectra Vest</szLongItemName>
-    <szItemDesc>Index 1129</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1129</uiIndex>
+	<szItemName>Woodland Balaclava</szItemName>
+	<szLongItemName>Woodland Camo Balaclava</szLongItemName>
+	<szItemDesc>This camouflaged balaclava is a must in stealth ops, as it covers the face and blurs the contours of the head.</szItemDesc>
+	<szBRName>Woodland Balaclava</szBRName>
+	<szBRDesc>This camouflaged balaclava is a must in stealth ops, as it covers the face and blurs the contours of the head.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1130</uiIndex>

@@ -162,6 +162,40 @@
 			<FILTER>HasRifleTypeWeaponInHand</FILTER>
 		</AND>
 	</Filter>
+	<Filter name="Holster">
+		<AND>
+			<RTHIGHPOCKPOS op="in">1091, 1092, 1093</RTHIGHPOCKPOS>
+		</AND>
+	</Filter>
+	<Filter name="HasHolsterAndPistol">
+		<AND>
+			<FILTER>Holster</FILTER>
+			<FILTER>HasPistolOrMPistolInRightHand</FILTER>
+		</AND>
+	</Filter>
+	<Filter name="HasHolsterAndRifle">
+		<AND>
+			<FILTER>Holster</FILTER>
+			<FILTER>HasRifleTypeWeaponInHand</FILTER>
+		</AND>
+	</Filter>
+	<Filter name="HolsterLeft">
+		<AND>
+			<LTHIGHPOCKPOS op="in">1091, 1092, 1093</LTHIGHPOCKPOS>
+		</AND>
+	</Filter>
+	<Filter name="HasLeftHolsterAndPistol">
+		<AND>
+			<FILTER>HolsterLeft</FILTER>
+			<FILTER>HasPistolOrMPistolInRightHand</FILTER>
+		</AND>
+	</Filter>
+	<Filter name="HasLeftHolsterAndRifle">
+		<AND>
+			<FILTER>HolsterLeft</FILTER>
+			<FILTER>HasRifleTypeWeaponInHand</FILTER>
+		</AND>
+	</Filter>
 	<Filter name="IsWearingBackpack">
 		<OR>
 			<WEARING_BACKPACK>1</WEARING_BACKPACK> <!-- Checks simply whether there is anything in the merc's backpack slot -->
@@ -439,7 +473,7 @@
 	</Filter>
 	<Filter name="IsWearingBallcap">
 		<AND>
-			<HELMETPOS op="in">287, 292, 943, 944</HELMETPOS>
+			<HELMETPOS op="in">287, 289, 290, 292</HELMETPOS>
 		</AND>
 	</Filter>
 	<Filter name="IsWearingBallcapAndHasPistol">
@@ -454,9 +488,30 @@
 			<FILTER>HasRifleTypeWeaponInHand</FILTER>
 		</AND>
 	</Filter>
+		<Filter name="Balaclava">
+		<OR>
+			<HELMETPOS op="in">1128, 1129</HELMETPOS>
+			<HELMETPOSATTACHMENT0 op="in">1128, 1129</HELMETPOSATTACHMENT0>
+			<HELMETPOSATTACHMENT1 op="in">1128, 1129</HELMETPOSATTACHMENT1>
+			<HELMETPOSATTACHMENT2 op="in">1128, 1129</HELMETPOSATTACHMENT2>
+			<HELMETPOSATTACHMENT3 op="in">1128, 1129</HELMETPOSATTACHMENT3>
+		</OR>
+	</Filter>
+	<Filter name="IsWearingBalaclavaAndHasPistol">
+		<AND>
+			<FILTER>Balaclava</FILTER>
+			<FILTER>HasPistolOrMPistolInRightHand</FILTER>
+		</AND>
+	</Filter>
+	<Filter name="IsWearingBalaclavaAndHasRifle">
+		<AND>
+			<FILTER>Balaclava</FILTER>
+			<FILTER>HasRifleTypeWeaponInHand</FILTER>
+		</AND>
+	</Filter>
 	<Filter name="FlakJacket">
 		<OR>
-			<VESTPOS op="in">161, 162, 163, 164, 165, 166, 167, 168, 169, 196, 197, 198, 283, 284, 295, 803, 806, 812, 815, 818, 821, 824, 827, 830, 833, 836</VESTPOS>
+			<VESTPOS op="in">161, 162, 163, 283</VESTPOS>
 		</OR>
 	</Filter>
 	<Filter name="IsWearingFlakJacketAndHasPistol">
@@ -468,6 +523,110 @@
 	<Filter name="IsWearingFlakJacketAndHasRifle">
 		<AND>
 			<FILTER>FlakJacket</FILTER>
+			<FILTER>HasRifleTypeWeaponInHand</FILTER>
+		</AND>
+	</Filter>
+	<Filter name="KevlarVest">
+		<OR>
+			<VESTPOS op="in">164, 165, 166, 196, 197, 198, 812, 824, 836</VESTPOS>
+		</OR>
+	</Filter>
+	<Filter name="IsWearingKevlarAndHasPistol">
+		<AND>
+			<FILTER>KevlarVest</FILTER>
+			<FILTER>HasPistolOrMPistolInRightHand</FILTER>
+		</AND>
+	</Filter>
+	<Filter name="IsWearingKevlarAndHasRifle">
+		<AND>
+			<FILTER>KevlarVest</FILTER>
+			<FILTER>HasRifleTypeWeaponInHand</FILTER>
+		</AND>
+	</Filter>
+	<Filter name="SpectraVest">
+		<OR>
+			<VESTPOS op="in">167, 168, 169, 295, 803, 815, 818, 821, 827, 830, 833, 850</VESTPOS>
+		</OR>
+	</Filter>
+	<Filter name="IsWearingSpectraAndHasPistol">
+		<AND>
+			<FILTER>SpectraVest</FILTER>
+			<FILTER>HasPistolOrMPistolInRightHand</FILTER>
+		</AND>
+	</Filter>
+	<Filter name="IsWearingSpectraAndHasRifle">
+		<AND>
+			<FILTER>SpectraVest</FILTER>
+			<FILTER>HasRifleTypeWeaponInHand</FILTER>
+		</AND>
+	</Filter>
+		<Filter name="EODvest">
+		<OR>
+			<VESTPOS op="in">806, 818, 830</VESTPOS>
+		</OR>
+	</Filter>
+	<Filter name="EODpants">
+		<AND>
+			<LEGPOS op="in">805, 817, 829</LEGPOS>
+		</AND>
+	</Filter>
+	<Filter name="EODhelmet">
+		<OR>
+			<HELMETPOS op="in">804, 816, 828</HELMETPOS>
+		</OR>
+	</Filter>
+	<Filter name="EODvestAndPistol">
+		<AND>
+			<FILTER>EODvest</FILTER>
+			<FILTER>HasPistolOrMPistolInRightHand</FILTER>
+		</AND>
+	</Filter>
+	<Filter name="EODvestAndRifle">
+		<AND>
+			<FILTER>EODvest</FILTER>
+			<FILTER>HasRifleTypeWeaponInHand</FILTER>
+		</AND>
+	</Filter>
+	<Filter name="EODpantsAndPistol">
+		<AND>
+			<FILTER>EODpants</FILTER>
+			<FILTER>HasPistolOrMPistolInRightHand</FILTER>
+		</AND>
+	</Filter>
+	<Filter name="EODpantsAndPistolLeft">
+		<AND>
+			<FILTER>EODpants</FILTER>
+			<FILTER>HasPistolOrMPistolInLeftHand</FILTER>
+		</AND>
+	</Filter>
+	<Filter name="EODpantsAndRifle">
+		<AND>
+			<FILTER>EODpants</FILTER>
+			<FILTER>HasRifleTypeWeaponInHand</FILTER>
+		</AND>
+	</Filter>
+	<Filter name="EODhelmetAndPistol">
+		<AND>
+			<FILTER>EODhelmet</FILTER>
+			<FILTER>HasPistolOrMPistolInRightHand</FILTER>
+		</AND>
+	</Filter>
+	<Filter name="EODhelmetAndRifle">
+		<AND>
+			<FILTER>EODhelmet</FILTER>
+			<FILTER>HasRifleTypeWeaponInHand</FILTER>
+		</AND>
+	</Filter>
+	<Filter name="EODhelmetAndVest">
+		<AND>
+			<FILTER>EODhelmet</FILTER>
+			<FILTER>EODvest</FILTER>
+		</AND>
+	</Filter>
+	<Filter name="EODhelmetVestAndRifle">
+		<AND>
+			<FILTER>EODhelmet</FILTER>
+			<FILTER>EODvest</FILTER>
 			<FILTER>HasRifleTypeWeaponInHand</FILTER>
 		</AND>
 	</Filter>
@@ -574,5 +733,11 @@
 			<FILTER>IsFox</FILTER>
 			<FILTER>IsWearingNVG</FILTER>
 		</AND>
+	</Filter>
+	<Filter name="IsElite">
+		<OR>
+			<SOLDIER_CLASS>SOLDIER_CLASS_ELITE</SOLDIER_CLASS>
+			<FACEINDEX>10</FACEINDEX> <!-- Shadow -->
+		</OR>
 	</Filter>
 </Filters>
