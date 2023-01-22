@@ -49531,8 +49531,8 @@
 		<ItemFlag>16777216</ItemFlag>		
 		<ubCursor>18</ubCursor>
 		<ubGraphicType>6</ubGraphicType>
-		<ubGraphicNum>284</ubGraphicNum>
-		<ubWeight>3</ubWeight>
+		<ubGraphicNum>286</ubGraphicNum>
+		<ubWeight>8</ubWeight>
 		<ItemSize>114</ItemSize>
 		<usPrice>200</usPrice>
 		<ubCoolness>3</ubCoolness>
@@ -49544,6 +49544,7 @@
 		<Mine>1</Mine>
 		<TripWireActivation>1</TripWireActivation>
 		<TripWire>1</TripWire>
+		<HiddenAddon>1</HiddenAddon>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<usActionItemFlag>17</usActionItemFlag> <!-- net 1, lvl 1-->
 		<buddyitem>1524</buddyitem>
