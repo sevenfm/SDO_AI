@@ -48189,8 +48189,8 @@
 		<nasLayoutClass>1</nasLayoutClass>
 		<ubClassIndex>86</ubClassIndex>
 		<ubCursor>18</ubCursor>
-		<ubGraphicType>2</ubGraphicType>
-		<ubGraphicNum>66</ubGraphicNum>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>285</ubGraphicNum>
 		<ubWeight>1</ubWeight>
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>60</ItemSize>
@@ -49530,8 +49530,8 @@
 		<ubClassIndex>86</ubClassIndex>
 		<ItemFlag>16777216</ItemFlag>		
 		<ubCursor>18</ubCursor>
-		<ubGraphicType>2</ubGraphicType>
-		<ubGraphicNum>66</ubGraphicNum>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>284</ubGraphicNum>
 		<ubWeight>3</ubWeight>
 		<ItemSize>114</ItemSize>
 		<usPrice>200</usPrice>
