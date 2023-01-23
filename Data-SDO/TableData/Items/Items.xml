@@ -36279,14 +36279,32 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1130</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Field Operative Dyneema Vest</szLongItemName>
-		<szItemDesc>Index 1130</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Khattabka</szItemName>
+		<szLongItemName>Khattabka VOG-25</szLongItemName>
+		<szItemDesc>Khattabka is a popular homemade hand grenade widely used by insurgents during Chechen war. It is made by combining hand grenade fuse with VOG-25 40mm grenade.</szItemDesc>
+		<szBRName>Khattabka VOG-25</szBRName>
+		<szBRDesc>Not for sale through BR.</szBRDesc>
+		<usItemClass>256</usItemClass>
+		<AttachmentClass>1024</AttachmentClass>
+		<nasAttachmentClass>1024</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
+		<ubClassIndex>61</ubClassIndex>
+		<ubCursor>6</ubCursor>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>287</ubGraphicNum>
+		<ubWeight>4</ubWeight>
+		<ubPerPocket>4</ubPerPocket>
+		<ItemSize>94</ItemSize>
+		<usPrice>400</usPrice>
+		<ubCoolness>5</ubCoolness>
+		<bRepairEase>-5</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<Attachment>1</Attachment>
+		<BR_NewInventory>0</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -36295,14 +36313,33 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1131</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Field Ops Kevlar Leggings</szLongItemName>
-		<szItemDesc>Index 1131</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Khattabka</szItemName>
+		<szLongItemName>Khattabka VOG-25P</szLongItemName>
+		<szItemDesc>Khattabka is a popular homemade hand grenade widely used by insurgents during Chechen war. It is made by combining hand grenade fuse with VOG-25P 40mm grenade.</szItemDesc>
+		<szBRName>Khattabka VOG-25P</szBRName>
+		<szBRDesc>Not for sale through BR.</szBRDesc>
+		<usItemClass>256</usItemClass>
+		<AttachmentClass>1024</AttachmentClass>
+		<nasAttachmentClass>1024</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
+		<ubClassIndex>62</ubClassIndex>
+		<ubCursor>6</ubCursor>
+		<ItemFlag>262144</ItemFlag>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>288</ubGraphicNum>
+		<ubWeight>4</ubWeight>
+		<ubPerPocket>4</ubPerPocket>
+		<ItemSize>94</ItemSize>
+		<usPrice>540</usPrice>
+		<ubCoolness>6</ubCoolness>
+		<bRepairEase>-4</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<Attachment>1</Attachment>
+		<BR_NewInventory>0</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />

@@ -9037,20 +9037,20 @@
 	<szBRDesc>This camouflaged balaclava is a must in stealth ops, as it covers the face and blurs the contours of the head.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1130</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Field Operative Dyneema Vest</szLongItemName>
-    <szItemDesc>Index 1130</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1130</uiIndex>
+	<szItemName>Khattabka</szItemName>
+	<szLongItemName>Khattabka VOG-25</szLongItemName>
+	<szItemDesc>Khattabka is a popular homemade hand grenade widely used by insurgents during Chechen war. It is made by combining hand grenade fuse with VOG-25 40mm grenade.</szItemDesc>
+	<szBRName>Khattabka VOG-25</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1131</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Field Ops Kevlar Leggings</szLongItemName>
-    <szItemDesc>Index 1131</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1131</uiIndex>
+	<szItemName>Khattabka</szItemName>
+	<szLongItemName>Khattabka VOG-25P</szLongItemName>
+	<szItemDesc>Khattabka is a popular homemade hand grenade widely used by insurgents during Chechen war. It is made by combining hand grenade fuse with VOG-25P 40mm grenade.</szItemDesc>
+	<szBRName>Khattabka VOG-25P</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1132</uiIndex>

@@ -9039,20 +9039,20 @@
 	<szBRDesc>Эта камуфляжная балаклава незаменима в скрытных операциях, так как она закрывает лицо и размывает контуры головы.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1130</uiIndex>
-    <szItemName>Жилет ПО Д-18</szItemName>
-    <szLongItemName>Жилет для полевых операций Дайнима, С-18</szLongItemName>
-    <szItemDesc>Похоже, этот жилет был адаптирован для условий длительных полевых операций и заданий. Для повышения класса брони обработан составом-18.</szItemDesc>
-    <szBRName>Жилет ПО Д-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1130</uiIndex>
+	<szItemName>Хаттабка</szItemName>
+	<szLongItemName>Хаттабка ВОГ-25</szLongItemName>
+	<szItemDesc>Хаттабка — самодельная ручная граната на базе гранатометного выстрела ВОГ-25. Широко использовалась боевиками во время чеченского конфликта.</szItemDesc>
+	<szBRName>Хаттабка ВОГ-25</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1131</uiIndex>
-    <szItemName>Брюки ПО К-18</szItemName>
-    <szLongItemName>Брюки для полевых операций Кевлар, С-18</szLongItemName>
-    <szItemDesc>Для людей, которые проводят слишком много времени на полевых заданиях. Эти улучшенные брюки наверняка лучший друг для таких людей. Для повышения класса брони обработаны составом-18.</szItemDesc>
-    <szBRName>Брюки ПО К-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1131</uiIndex>
+	<szItemName>Хаттабка</szItemName>
+	<szLongItemName>Хаттабка ВОГ-25П</szLongItemName>
+	<szItemDesc>Хаттабка — самодельная ручная граната на базе гранатометного выстрела ВОГ-25П. Широко использовалась боевиками во время чеченского конфликта.</szItemDesc>
+	<szBRName>Хаттабка ВОГ-25П</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1132</uiIndex>

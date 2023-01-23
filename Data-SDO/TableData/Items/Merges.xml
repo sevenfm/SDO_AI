@@ -1099,6 +1099,24 @@
 	</MERGE>
 	<MERGE>
 		<firstItemIndex>299</firstItemIndex>
+		<secondItemIndex>980</secondItemIndex>
+		<firstResultingItemIndex>1130</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>6</mergeType>
+		<SkillCheck>3</SkillCheck> 
+		<APCost>32</APCost>
+	</MERGE>
+	<MERGE>
+		<firstItemIndex>299</firstItemIndex>
+		<secondItemIndex>981</secondItemIndex>
+		<firstResultingItemIndex>1131</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>6</mergeType>
+		<SkillCheck>3</SkillCheck> 
+		<APCost>32</APCost>
+	</MERGE>
+	<MERGE>
+		<firstItemIndex>299</firstItemIndex>
 		<secondItemIndex>1016</secondItemIndex>
 		<firstResultingItemIndex>315</firstResultingItemIndex>
 		<secondResultingItemIndex>0</secondResultingItemIndex>
