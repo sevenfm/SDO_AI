@@ -168,7 +168,7 @@
 	<ENEMYITEMCHOICES>
 		<uiIndex>3</uiIndex>
 		<name>Hand Grenades</name>
-		<ubChoices>9</ubChoices>
+		<ubChoices>11</ubChoices>
 		<bItemNo1>131</bItemNo1>
 		<bItemNo2>132</bItemNo2>
 		<bItemNo3>133</bItemNo3>
@@ -178,8 +178,8 @@
 		<bItemNo7>151</bItemNo7>
 		<bItemNo8>809</bItemNo8>
 		<bItemNo9>1113</bItemNo9>
-		<bItemNo10>0</bItemNo10>
-		<bItemNo11>0</bItemNo11>
+		<bItemNo10>1130</bItemNo10>
+		<bItemNo11>1131</bItemNo11>
 		<bItemNo12>0</bItemNo12>
 		<bItemNo13>0</bItemNo13>
 		<bItemNo14>0</bItemNo14>
