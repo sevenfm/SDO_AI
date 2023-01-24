@@ -36285,9 +36285,8 @@
 		<szBRName>Khattabka VOG-25</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>256</usItemClass>
-		<AttachmentClass>1024</AttachmentClass>
-		<nasAttachmentClass>1024</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
+		<nasAttachmentClass>1</nasAttachmentClass>
 		<ubClassIndex>61</ubClassIndex>
 		<ubCursor>6</ubCursor>
 		<ubGraphicType>6</ubGraphicType>
@@ -36303,6 +36302,8 @@
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
+		<HiddenAddon>1</HiddenAddon>
+		<TripWireActivation>1</TripWireActivation>
 		<BR_NewInventory>0</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
 		<NotBuyable>1</NotBuyable>
@@ -36319,9 +36320,8 @@
 		<szBRName>Khattabka VOG-25P</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>256</usItemClass>
-		<AttachmentClass>1024</AttachmentClass>
-		<nasAttachmentClass>1024</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
+		<nasAttachmentClass>1</nasAttachmentClass>
 		<ubClassIndex>62</ubClassIndex>
 		<ubCursor>6</ubCursor>
 		<ItemFlag>262144</ItemFlag>
@@ -36332,12 +36332,14 @@
 		<ItemSize>94</ItemSize>
 		<usPrice>540</usPrice>
 		<ubCoolness>6</ubCoolness>
-		<bRepairEase>-4</bRepairEase>
+		<bRepairEase>-5</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
+		<HiddenAddon>1</HiddenAddon>
+		<TripWireActivation>1</TripWireActivation>
 		<BR_NewInventory>0</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
 		<NotBuyable>1</NotBuyable>
@@ -36348,30 +36350,68 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1132</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Field Ops Twaron Leggings</szLongItemName>
-		<szItemDesc>Index 1132</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Khattabka Tear</szItemName>
+		<szLongItemName>Khattabka VOG-25 Tear Gas</szLongItemName>
+		<szItemDesc>Khattabka is a popular homemade hand grenade widely used by insurgents during Chechen war. It is made by combining hand grenade fuse with VOG-25 Tear Gas 40mm grenade.</szItemDesc>
+		<szBRName>Khattabka VOG-25 Tear Gas</szBRName>
+		<szBRDesc>Not for sale through BR.</szBRDesc>
+		<usItemClass>256</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
+		<nasAttachmentClass>1</nasAttachmentClass>
+		<ubClassIndex>103</ubClassIndex>
+		<ubCursor>6</ubCursor>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>291</ubGraphicNum>
+		<ubWeight>4</ubWeight>
+		<ubPerPocket>4</ubPerPocket>
+		<ItemSize>94</ItemSize>
+		<usPrice>250</usPrice>
+		<ubCoolness>3</ubCoolness>
+		<bRepairEase>-5</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<Attachment>1</Attachment>
+		<HiddenAddon>1</HiddenAddon>
+		<TripWireActivation>1</TripWireActivation>
+		<BR_NewInventory>0</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
-	</ITEM>
+	</ITEM>		
 	<ITEM>
 		<uiIndex>1133</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Field Ops Spectra Leggings</szLongItemName>
-		<szItemDesc>Index 1133</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Khattabka Smoke</szItemName>
+		<szLongItemName>Khattabka VOG-25 Smoke</szLongItemName>
+		<szItemDesc>Khattabka is a popular homemade hand grenade widely used by insurgents during Chechen war. It is made by combining hand grenade fuse with VOG-25 Smoke 40mm grenade.</szItemDesc>
+		<szBRName>Khattabka VOG-25 Smoke</szBRName>
+		<szBRDesc>Not for sale through BR.</szBRDesc>
+		<usItemClass>256</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
+		<nasAttachmentClass>1</nasAttachmentClass>
+		<ubClassIndex>104</ubClassIndex>
+		<ubCursor>6</ubCursor>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>292</ubGraphicNum>
+		<ubWeight>4</ubWeight>
+		<ubPerPocket>4</ubPerPocket>
+		<ItemSize>94</ItemSize>
+		<usPrice>100</usPrice>
+		<ubCoolness>4</ubCoolness>
+		<bRepairEase>-5</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<Attachment>1</Attachment>
+		<HiddenAddon>1</HiddenAddon>
+		<TripWireActivation>1</TripWireActivation>
+		<BR_NewInventory>0</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />

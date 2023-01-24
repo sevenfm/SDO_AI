@@ -9055,20 +9055,20 @@
 	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1132</uiIndex>
-    <szItemName>Брюки ПО Т-18</szItemName>
-    <szLongItemName>Брюки для полевых операций Тварон, С-18</szLongItemName>
-    <szItemDesc>Для людей, которые проводят слишком много времени на полевых заданиях. Эти улучшенные брюки наверняка лучший друг для таких людей. Для повышения класса брони обработаны составом-18.</szItemDesc>
-    <szBRName>Брюки ПО Т-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1132</uiIndex>
+	<szItemName>Хаттабка ГСГ</szItemName>
+	<szLongItemName>Хаттабка ВОГ-25 слезоточивый газ</szLongItemName>
+	<szItemDesc>Хаттабка — самодельная ручная граната на базе гранатометного выстрела ВОГ-25 слезоточивый газ. Вместо удаленной головной части установлен стандартный запал УЗРГМ.</szItemDesc>
+	<szBRName>Хаттабка ВОГ-25 слезоточивый газ</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1133</uiIndex>
-    <szItemName>Брюки ПО С-18</szItemName>
-    <szLongItemName>Брюки для полевых операций Спектра, С-18</szLongItemName>
-    <szItemDesc>Для людей, которые проводят слишком много времени на полевых заданиях. Эти улучшенные брюки наверняка лучший друг для таких людей. Для повышения класса брони обработаны составом-18.</szItemDesc>
-    <szBRName>Брюки ПО С-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1133</uiIndex>
+	<szItemName>Хаттабка ДГ</szItemName>
+	<szLongItemName>Хаттабка ВОГ-25 дымовая</szLongItemName>
+	<szItemDesc>Хаттабка — самодельная ручная граната на базе гранатометного выстрела ВОГ-25 дымовая. Вместо удаленной головной части установлен стандартный запал УЗРГМ.</szItemDesc>
+	<szBRName>Хаттабка ВОГ-25 дымовая</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1134</uiIndex>
@@ -17688,7 +17688,7 @@
   </ITEM>
   <ITEM>
     <uiIndex>2211</uiIndex>
-    <szItemName>VOG-25 ДГ</szItemName>
+    <szItemName>ВОГ-25 ДГ</szItemName>
     <szLongItemName>ВОГ-25 40мм дымовая</szLongItemName>
     <szItemDesc>Дымовой выстрел для российских 40 мм гранатомётов. Он поможет, если у вас возникла нужда в осуществлении скрытного манёвра или срочной эвакуации с поля боя.</szItemDesc>
     <szBRName>ВОГ-25 дымовая</szBRName>

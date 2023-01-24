@@ -9053,20 +9053,20 @@
 	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1132</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Field Ops Twaron Leggings</szLongItemName>
-    <szItemDesc>Index 1132</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1132</uiIndex>
+	<szItemName>Khattabka Tear</szItemName>
+	<szLongItemName>Khattabka VOG-25 Tear Gas</szLongItemName>
+	<szItemDesc>Khattabka is a popular homemade hand grenade widely used by insurgents during Chechen war. It is made by combining hand grenade fuse with VOG-25 Tear Gas 40mm grenade.</szItemDesc>
+	<szBRName>Khattabka VOG-25 Tear Gas</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1133</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Field Ops Spectra Leggings</szLongItemName>
-    <szItemDesc>Index 1133</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1133</uiIndex>
+	<szItemName>Khattabka Smoke</szItemName>
+	<szLongItemName>Khattabka VOG-25 Smoke</szLongItemName>
+	<szItemDesc>Khattabka is a popular homemade hand grenade widely used by insurgents during Chechen war. It is made by combining hand grenade fuse with VOG-25 Smoke 40mm grenade.</szItemDesc>
+	<szBRName>Khattabka VOG-25 Smoke</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1134</uiIndex>

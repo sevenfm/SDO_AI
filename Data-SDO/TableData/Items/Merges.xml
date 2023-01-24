@@ -1267,7 +1267,25 @@
 		<mergeType>13</mergeType>
 		<APCost>25</APCost>
 	</MERGE>	
-    <MERGE>
+	<MERGE>
+		<firstItemIndex>299</firstItemIndex>
+		<secondItemIndex>2210</secondItemIndex>
+		<firstResultingItemIndex>1132</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>6</mergeType>
+		<SkillCheck>3</SkillCheck> 
+		<APCost>32</APCost>
+	</MERGE>
+	<MERGE>
+		<firstItemIndex>299</firstItemIndex>
+		<secondItemIndex>2211</secondItemIndex>
+		<firstResultingItemIndex>1133</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>6</mergeType>
+		<SkillCheck>3</SkillCheck> 
+		<APCost>32</APCost>
+	</MERGE>
+	<MERGE>
 		<firstItemIndex>300</firstItemIndex>
 		<secondItemIndex>194</secondItemIndex>
 		<firstResultingItemIndex>1022</firstResultingItemIndex>
