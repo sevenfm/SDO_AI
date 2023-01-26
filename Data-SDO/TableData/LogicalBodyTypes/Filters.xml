@@ -10,7 +10,7 @@
 		<!-- <AND> -->
 		<OR>
 			<WEAPON_TYPE>GUN_PISTOL</WEAPON_TYPE>
-			<HANDPOS op="in">711</HANDPOS><!-- Sawn-off shotgun -->
+			<HANDPOS op="in">711</HANDPOS> 		<!-- Sawn-off shotgun -->
 		</OR>
 			<!--<LEFT_WEAPON_TYPE>NOT_GUN</LEFT_WEAPON_TYPE>-->
 		<!-- </AND> -->
@@ -36,7 +36,10 @@
 		</AND>
 	</Filter>
 	<Filter name="HasPistolInLeftHand">
+		<OR>
 			<LEFT_WEAPON_TYPE>GUN_PISTOL</LEFT_WEAPON_TYPE>
+			<SECONDHANDPOS op="in">711</SECONDHANDPOS>
+		</OR>
 	</Filter>
 	<Filter name="HasMPistolInLeftHand">
 			<LEFT_WEAPON_TYPE>GUN_M_PISTOL</LEFT_WEAPON_TYPE>
@@ -293,7 +296,7 @@
 	</Filter>
 	<Filter name="HasBlackSemiAutoRifleInHand">
 		<AND>
-			<HANDPOS op="in">348, 896, 897, 1074</HANDPOS>
+			<HANDPOS op="in">348, 896, 897, 1074, 1078</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMGInHand">
@@ -473,7 +476,7 @@
 	</Filter>
 	<Filter name="IsWearingBallcap">
 		<AND>
-			<HELMETPOS op="in">287, 289, 290, 292</HELMETPOS>
+			<HELMETPOS op="in">943, 944</HELMETPOS>
 		</AND>
 	</Filter>
 	<Filter name="IsWearingBallcapAndHasPistol">

@@ -288,7 +288,7 @@
 	</ATTACHMENTSLOT>
 	<ATTACHMENTSLOT>
 		<uiSlotIndex>26</uiSlotIndex>
-		<szSlotName>Iron Sights - You shouldn't be able to read this. Use an itemtransformation of this item to recreate the attachment. If that's not feasible, then please report this bug.</szSlotName>
+		<szSlotName>Use an itemtransformation of this item to recreate the attachment.</szSlotName>
 		<nasAttachmentClass>4096</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<usDescPanelPosX>147</usDescPanelPosX>
@@ -299,7 +299,7 @@
 	</ATTACHMENTSLOT>
 	<ATTACHMENTSLOT>
 		<uiSlotIndex>27</uiSlotIndex>
-		<szSlotName>Emergency Sights - You shouldn't be able to read this. Use an itemtransformation of this item to recreate the attachment. If that's not feasible, then please report this bug.</szSlotName>
+		<szSlotName>Use an itemtransformation of this item to recreate the attachment.</szSlotName>
 		<nasAttachmentClass>8192</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<usDescPanelPosX>147</usDescPanelPosX>
@@ -321,7 +321,7 @@
 	</ATTACHMENTSLOT>	
 	<ATTACHMENTSLOT>
 		<uiSlotIndex>29</uiSlotIndex>
-		<szSlotName>Scope Magnification Factor Slot 1 - If you can read this, use the item transformation on the scope! If the problem persists, then please report this bug.</szSlotName>
+		<szSlotName>Use an itemtransformation of this item to recreate the attachment.</szSlotName>
 		<nasAttachmentClass>32768</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<usDescPanelPosX>225</usDescPanelPosX>
@@ -332,7 +332,7 @@
 	</ATTACHMENTSLOT>
 	<ATTACHMENTSLOT>
 		<uiSlotIndex>30</uiSlotIndex>
-		<szSlotName>Scope Magnification Factor Slot 2 - If you can read this, use the item transformation on the scope! If the problem persists, then please report this bug.</szSlotName>
+		<szSlotName>Use an itemtransformation of this item to recreate the attachment.</szSlotName>
 		<nasAttachmentClass>65536</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<usDescPanelPosX>225</usDescPanelPosX>
@@ -343,7 +343,7 @@
 	</ATTACHMENTSLOT>
 	<ATTACHMENTSLOT>
 		<uiSlotIndex>31</uiSlotIndex>
-		<szSlotName>Scope Magnification Factor Slot 3 - If you can read this, use the item transformation on the scope! If the problem persists, then please report this bug.</szSlotName>
+		<szSlotName>Use an itemtransformation of this item to recreate the attachment.</szSlotName>
 		<nasAttachmentClass>131072</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<usDescPanelPosX>225</usDescPanelPosX>
