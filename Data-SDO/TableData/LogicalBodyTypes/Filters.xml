@@ -210,9 +210,10 @@
 		</OR>
 	</Filter>
 	<Filter name="HasShotgunInHand">
-		<AND>
+		<OR>
 			<WEAPON_TYPE>GUN_SHOTGUN</WEAPON_TYPE>
-		</AND>
+			<HANDPOS op="in">747</HANDPOS>
+		</OR>
 	</Filter>
 	<Filter name="HasSaiga12kInHand">
 		<AND>
