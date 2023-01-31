@@ -684,17 +684,8 @@
 		<usAttachment2>1028</usAttachment2>
 		<usResult>885</usResult>
 	</ATTACHMENTCOMBOMERGE>
-	<!-- Discarded Law + Duct Tape + Bipod + Platter = Ampulomet -->
-<!--	<ATTACHMENTCOMBOMERGE>
-		<uiIndex>110</uiIndex>
-		<usItem>247</usItem>
-		<usAttachment1>303</usAttachment1>
-		<usAttachment2>304</usAttachment2>
-		<usAttachment3>209</usAttachment3>
-		<usResult>1068</usResult>
-	</ATTACHMENTCOMBOMERGE>	-->
 	<ATTACHMENTCOMBOMERGE>	<!-- Discarded Law + Duct Tape + Rod + Steel tube + Platter = Ampulomet -->
-		<uiIndex>111</uiIndex>
+		<uiIndex>110</uiIndex>
 		<usItem>247</usItem>
 		<usAttachment1>303</usAttachment1>
 		<usAttachment2>304</usAttachment2>
@@ -702,23 +693,28 @@
 		<usAttachment4>308</usAttachment4>
 		<usResult>1068</usResult>
 	</ATTACHMENTCOMBOMERGE>
-	<!-- Discarded RPG + Duct Tape + Bipod + Platter = Ampulomet -->
-<!--	<ATTACHMENTCOMBOMERGE>
-		<uiIndex>112</uiIndex>
-		<usItem>919</usItem>
-		<usAttachment1>303</usAttachment1>
-		<usAttachment2>304</usAttachment2>
-		<usAttachment3>209</usAttachment3>
-		<usResult>1068</usResult>
-	</ATTACHMENTCOMBOMERGE>	-->
 	<ATTACHMENTCOMBOMERGE>	<!-- Discarded RPG + Duct Tape + Rod + Steel tube + Platter = Ampulomet -->
-		<uiIndex>113</uiIndex>
+		<uiIndex>111</uiIndex>
 		<usItem>919</usItem>
 		<usAttachment1>303</usAttachment1>
 		<usAttachment2>304</usAttachment2>
 		<usAttachment3>305</usAttachment3>
 		<usAttachment4>308</usAttachment4>
 		<usResult>1068</usResult>
+	</ATTACHMENTCOMBOMERGE>
+	<ATTACHMENTCOMBOMERGE>	<!-- Jar + C1 Small + Copper Wire = Jar C1 Bomb -->
+		<uiIndex>112</uiIndex>
+		<usItem>220</usItem>
+		<usAttachment1>1114</usAttachment1>
+		<usAttachment2>316</usAttachment2>
+		<usResult>1117</usResult>
+	</ATTACHMENTCOMBOMERGE>
+	<ATTACHMENTCOMBOMERGE>	<!-- Jar + C4 Small + Copper Wire = Jar C4 Bomb -->
+		<uiIndex>113</uiIndex>
+		<usItem>220</usItem>
+		<usAttachment1>1115</usAttachment1>
+		<usAttachment2>316</usAttachment2>
+		<usResult>1118</usResult>
 	</ATTACHMENTCOMBOMERGE>
 	<!-- C4 Small + Detonator + Copper Wire = Shaped Charge -->
 <!--	<ATTACHMENTCOMBOMERGE>	
@@ -728,18 +724,22 @@
 		<usAttachment2>316</usAttachment2>
 		<usResult>145</usResult>
 	</ATTACHMENTCOMBOMERGE>	-->
-	<ATTACHMENTCOMBOMERGE>	<!-- Jar + C1 Small + Copper Wire = Jar C1 Bomb -->
-		<uiIndex>115</uiIndex>
-		<usItem>220</usItem>
-		<usAttachment1>1114</usAttachment1>
-		<usAttachment2>316</usAttachment2>
-		<usResult>1117</usResult>
-	</ATTACHMENTCOMBOMERGE>
-	<ATTACHMENTCOMBOMERGE>	<!-- Jar + C4 Small + Copper Wire = Jar C4 Bomb -->
-		<uiIndex>116</uiIndex>
-		<usItem>220</usItem>
-		<usAttachment1>1115</usAttachment1>
-		<usAttachment2>316</usAttachment2>
-		<usResult>1118</usResult>
-	</ATTACHMENTCOMBOMERGE>
+	<!-- Discarded RPG + Duct Tape + Bipod + Platter = Ampulomet -->
+<!--	<ATTACHMENTCOMBOMERGE>
+		<uiIndex>112</uiIndex>
+		<usItem>919</usItem>
+		<usAttachment1>303</usAttachment1>
+		<usAttachment2>304</usAttachment2>
+		<usAttachment3>209</usAttachment3>
+		<usResult>1068</usResult>
+	</ATTACHMENTCOMBOMERGE>	-->
+	<!-- Discarded Law + Duct Tape + Bipod + Platter = Ampulomet -->
+<!--	<ATTACHMENTCOMBOMERGE>
+		<uiIndex>110</uiIndex>
+		<usItem>247</usItem>
+		<usAttachment1>303</usAttachment1>
+		<usAttachment2>304</usAttachment2>
+		<usAttachment3>209</usAttachment3>
+		<usResult>1068</usResult>
+	</ATTACHMENTCOMBOMERGE>	-->
 </ATTACHMENTCOMBOMERGELIST>
