@@ -10575,12 +10575,12 @@
     <szBRDesc>В настоящее время мы предлагаем несколько типов боеприпасов оптом. Обратите внимание на цены и вес ящиков с боеприпасами перед покупкой.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1322</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 923</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1322</uiIndex>
+	<szItemName>Marlin 9</szItemName>
+	<szLongItemName>Marlin Camp Carbine 9</szLongItemName>
+	<szItemDesc>Легкий и компактный самозарядный карабин калибра 9x19мм, предназначенный в основном для охоты или самозащиты.</szItemDesc>
+	<szBRName>Marlin Camp Carbine 9</szBRName>
+	<szBRDesc>Легкий и компактный самозарядный карабин калибра 9x19мм, предназначенный в основном для охоты или самозащиты.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1323</uiIndex>

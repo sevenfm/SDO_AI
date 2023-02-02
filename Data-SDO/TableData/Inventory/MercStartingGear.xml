@@ -29129,11 +29129,11 @@
 			<mVestStatus>97</mVestStatus>
 			<mLeg>2276</mLeg>
 			<mLegStatus>97</mLegStatus>
-			<mWeapon>68</mWeapon>
+			<mWeapon>1322</mWeapon>
 			<mWeaponStatus>94</mWeaponStatus>
-			<mBig0>382</mBig0>
+			<mBig0>75</mBig0>
 			<mBig0Status>100</mBig0Status>
-			<mBig0Quantity>1</mBig0Quantity>
+			<mBig0Quantity>2</mBig0Quantity>
 			<lVest>1090</lVest>
 			<lVestStatus>92</lVestStatus>
 		</GEARKIT>
@@ -30033,7 +30033,7 @@
 			<mVestStatus>97</mVestStatus>
 			<mLeg>2276</mLeg>
 			<mLegStatus>89</mLegStatus>
-			<mWeapon>68</mWeapon>
+			<mWeapon>1322</mWeapon>
 			<mWeaponStatus>94</mWeaponStatus>
 			<lVest>1090</lVest>
 			<lVestStatus>97</lVestStatus>

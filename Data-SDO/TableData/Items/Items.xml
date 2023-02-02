@@ -41299,18 +41299,42 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1322</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Nothing</szLongItemName>
-		<szItemDesc>Index 923</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Marlin 9</szItemName>
+		<szLongItemName>Marlin Camp Carbine 9</szLongItemName>
+		<szItemDesc>As the name implies, the Camp Carbine was designed as a utility firearm to be used around hunting camps for foraging or defense.</szItemDesc>
+		<szBRName>Marlin Camp Carbine 9</szBRName>
+		<szBRDesc>As the name implies, the Camp Carbine was designed as a utility firearm to be used around hunting camps for foraging or defense.</szBRDesc>
+		<usItemClass>2</usItemClass>
+		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>728</ubGraphicNum>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<AvailableAttachmentPoint>59</AvailableAttachmentPoint>	
+		<AvailableAttachmentPoint>524288</AvailableAttachmentPoint>			
+		<AvailableAttachmentPoint>4194304</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>211106232532992</AvailableAttachmentPoint>		
+		<ubClassIndex>68</ubClassIndex>
+		<ubCursor>3</ubCursor>
+		<ubGraphicType>4</ubGraphicType>
+		<ubGraphicNum>243</ubGraphicNum>
+		<ubWeight>30</ubWeight>
+		<ItemSize>18</ItemSize>
+		<usPrice>650</usPrice>
+		<ubCoolness>1</ubCoolness>
+		<bRepairEase>-1</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<WaterDamages>0</WaterDamages>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<ShowStatus>1</ShowStatus>
+		<TwoHanded>1</TwoHanded>
+		<BR_NewInventory>1</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_ROF>24</BR_ROF>
+		<DefaultAttachment>2101</DefaultAttachment>	<!-- Open sights -->
+<!--		<DefaultAttachment>2103</DefaultAttachment>	Aperture sights -->
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<DamageChance>10</DamageChance>
+		<DirtIncreaseFactor>45.0</DirtIncreaseFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
