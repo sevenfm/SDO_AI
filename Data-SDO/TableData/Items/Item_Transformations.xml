@@ -3572,7 +3572,23 @@
 		<szMenuRowText>Extend Stock</szMenuRowText>
 		<szTooltipText>Extend the stock to make the gun ready for combat again.</szTooltipText>
 	</TRANSFORM>	
-<!-- Folding/Retracting Stocks: Carbine Assault Rifles -->		
+	<TRANSFORM>
+		<usItem>1323</usItem>
+		<usResult>1324</usResult>
+		<usAPCost>30</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Fold Stock</szMenuRowText>
+		<szTooltipText>Fold the stock to reduce the length of the gun. In this stage it isn't suited really well for combat, though.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>1324</usItem>
+		<usResult>1323</usResult>
+		<usAPCost>30</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Unfold Stock</szMenuRowText>
+		<szTooltipText>Unfold the stock to make the gun ready for combat again.</szTooltipText>
+	</TRANSFORM>	
+<!-- Folding/Retracting Stocks: Carbine Assault Rifles -->
 	<TRANSFORM>
 		<usItem>763</usItem>
 		<usResult>2470</usResult>

@@ -2778,7 +2778,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2414</usItem>
@@ -2803,7 +2803,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2416</usItem>
@@ -2853,7 +2853,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2420</usItem>
@@ -2878,7 +2878,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2422</usItem>
@@ -2928,7 +2928,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2426</usItem>
@@ -2978,7 +2978,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2366</usItem>
@@ -2994,7 +2994,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2432</usItem>
@@ -3010,7 +3010,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2432</usItem>
@@ -3035,7 +3035,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2367</usItem>
@@ -3051,7 +3051,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2436</usItem>
@@ -3067,7 +3067,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2436</usItem>
@@ -3133,7 +3133,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>731</usItem>
@@ -3149,7 +3149,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 <!-- Folding/Retracting Stocks: Submachine Guns -->	
 	<TRANSFORM>
@@ -3182,7 +3182,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>725</usItem>
@@ -3198,7 +3198,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1067</usItem>
@@ -3214,7 +3214,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>1177</usItem>
@@ -3230,7 +3230,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>345</usItem>
@@ -3246,7 +3246,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>761</usItem>
@@ -3262,7 +3262,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>343</usItem>
@@ -3310,7 +3310,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2452</usItem>
@@ -3335,7 +3335,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2454</usItem>
@@ -3360,7 +3360,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>642</usItem>
@@ -3376,7 +3376,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>346</usItem>
@@ -3424,7 +3424,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>672</usItem>
@@ -3440,7 +3440,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>626</usItem>
@@ -3456,7 +3456,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>677</usItem>
@@ -3472,7 +3472,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>794</usItem>
@@ -3504,7 +3504,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>1190</usItem>
@@ -3520,7 +3520,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>1332</usItem>
@@ -3569,6 +3569,22 @@
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Выдвинуть приклад</szMenuRowText>
 		<szTooltipText>Выдвинте приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1323</usItem>
+		<usResult>1324</usResult>
+		<usAPCost>30</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Сложить приклад</szMenuRowText>
+		<szTooltipText>Сложите приклад, чтобы уменьшить длину оружия. Тем не менее, на этом этапе он не очень подходит для боя.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>1324</usItem>
+		<usResult>1323</usResult>
+		<usAPCost>30</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Разложить приклад</szMenuRowText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 <!-- Folding/Retracting Stocks: Carbine Assault Rifles -->		
 	<TRANSFORM>
@@ -3649,7 +3665,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>664</usItem>
@@ -3665,7 +3681,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>13</usItem>
@@ -3697,7 +3713,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>756</usItem>
@@ -3713,7 +3729,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>606</usItem>
@@ -3729,7 +3745,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2480</usItem>
@@ -3795,7 +3811,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>714</usItem>
@@ -3811,7 +3827,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>652</usItem>
@@ -3827,7 +3843,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>666</usItem>
@@ -3843,7 +3859,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>14</usItem>
@@ -3859,7 +3875,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>609</usItem>
@@ -3875,7 +3891,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2490</usItem>
@@ -3941,7 +3957,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>608</usItem>
@@ -3957,7 +3973,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2496</usItem>
@@ -4023,7 +4039,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>790</usItem>
@@ -4039,7 +4055,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>782</usItem>
@@ -4071,7 +4087,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>1195</usItem>
@@ -4103,7 +4119,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>792</usItem>
@@ -4119,7 +4135,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 <!-- Folding/Retracting Stocks: Mid-Range Assault Rifles -->	
 	<TRANSFORM>
@@ -4136,7 +4152,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2508</usItem>
@@ -4161,7 +4177,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2510</usItem>
@@ -4236,7 +4252,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>350</usItem>
@@ -4252,7 +4268,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>755</usItem>
@@ -4268,7 +4284,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>665</usItem>
@@ -4284,7 +4300,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>752</usItem>
@@ -4300,7 +4316,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>788</usItem>
@@ -4316,7 +4332,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>713</usItem>
@@ -4332,7 +4348,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>611</usItem>
@@ -4348,7 +4364,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2524</usItem>
@@ -4478,7 +4494,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>614</usItem>
@@ -4503,7 +4519,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>616</usItem>
@@ -4519,7 +4535,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>		
 	<TRANSFORM>
 		<usItem>602</usItem>
@@ -4535,7 +4551,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>610</usItem>
@@ -4551,7 +4567,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2537</usItem>
@@ -4617,7 +4633,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>613</usItem>
@@ -4642,7 +4658,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>		
 	<TRANSFORM>
 		<usItem>2543</usItem>
@@ -4658,7 +4674,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2544</usItem>
@@ -4683,7 +4699,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>612</usItem>
@@ -4708,7 +4724,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>791</usItem>
@@ -4724,7 +4740,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>607</usItem>
@@ -4740,7 +4756,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2549</usItem>
@@ -4806,7 +4822,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>		
 	<TRANSFORM>
 		<usItem>617</usItem>
@@ -4822,7 +4838,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 <!-- Folding/Retracting Stocks: Battle Rifles -->		
 	<TRANSFORM>
@@ -4839,7 +4855,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>793</usItem>
@@ -4855,7 +4871,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2557</usItem>
@@ -4928,7 +4944,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2561</usItem>
@@ -4953,7 +4969,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2563</usItem>
@@ -4978,7 +4994,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2565</usItem>
@@ -5003,7 +5019,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2567</usItem>
@@ -5028,7 +5044,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>648</usItem>
@@ -5044,7 +5060,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2364</usItem>
@@ -5060,7 +5076,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2572</usItem>
@@ -5076,7 +5092,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2572</usItem>
@@ -5101,7 +5117,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2574</usItem>
@@ -5151,7 +5167,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>1077</usItem>
@@ -5184,7 +5200,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2580</usItem>
@@ -5209,7 +5225,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>668</usItem>
@@ -5225,7 +5241,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>749</usItem>
@@ -5241,7 +5257,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>1076</usItem>
@@ -5321,7 +5337,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2355</usItem>
@@ -5337,7 +5353,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2591</usItem>
@@ -5353,7 +5369,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2591</usItem>
@@ -5378,7 +5394,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2593</usItem>
@@ -5403,7 +5419,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2595</usItem>
@@ -5428,7 +5444,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2597</usItem>
@@ -5453,7 +5469,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2599</usItem>
@@ -5478,7 +5494,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2601</usItem>
@@ -5503,7 +5519,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2603</usItem>
@@ -5561,7 +5577,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2605</usItem>
@@ -5611,7 +5627,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>1069</usItem>
@@ -5627,7 +5643,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2611</usItem>
@@ -5668,7 +5684,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2072</usItem>
@@ -5684,7 +5700,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2073</usItem>
@@ -5700,7 +5716,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2074</usItem>
@@ -5716,7 +5732,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2075</usItem>
@@ -5732,7 +5748,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2076</usItem>
@@ -5748,7 +5764,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2077</usItem>
@@ -5764,7 +5780,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2078</usItem>
@@ -5780,7 +5796,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2079</usItem>
@@ -5796,7 +5812,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2080</usItem>
@@ -5812,7 +5828,7 @@
 		<usAPCost>30</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Разложить приклад</szMenuRowText>
-		<szTooltipText>Разверните приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2065</usItem>

@@ -10583,20 +10583,20 @@
 	<szBRDesc>Легкий и компактный самозарядный карабин калибра 9x19мм, предназначенный в основном для охоты или самозащиты.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1323</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 923</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1323</uiIndex>
+	<szItemName>Taurus MT-9</szItemName>
+	<szLongItemName>Taurus MT-9</szLongItemName>
+	<szItemDesc>Этот бразильский пистолет-пулемет создан на основе чилийского пистолет-пулемета FAMAE SAF, созданного, в свою очередь, на базе швейцарского автомата SIG 540.</szItemDesc>
+	<szBRName>Taurus MT-9</szBRName>
+	<szBRDesc>Разработка цвейцарская, цена южноамериканская. Если этот пистолет-пулемет достаточно хорош для бразильской полиции, то и вам он тоже подойдет.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1324</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 923</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1324</uiIndex>
+	<szItemName>Taurus MT-9 )-|</szItemName>
+	<szLongItemName>Taurus MT-9 )-|</szLongItemName>
+	<szItemDesc>Этот бразильский пистолет-пулемет создан на основе чилийского пистолет-пулемета FAMAE SAF, созданного, в свою очередь, на базе швейцарского автомата SIG 540.</szItemDesc>
+	<szBRName>Taurus MT-9</szBRName>
+	<szBRDesc>Разработка цвейцарская, цена южноамериканская. Если этот пистолет-пулемет достаточно хорош для бразильской полиции, то и вам он тоже подойдет.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1325</uiIndex>

@@ -10581,20 +10581,20 @@
 	<szBRDesc>As the name implies, the Camp Carbine was designed as a utility firearm to be used around hunting camps for foraging or defense.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1323</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 923</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1323</uiIndex>
+	<szItemName>Taurus MT-9</szItemName>
+	<szLongItemName>Taurus MT-9 SMG</szLongItemName>
+	<szItemDesc>This compact weapon of Brazilian police forces is a classic example of globalisation, taking a tried and tested Swiss design and making it for cheaper bucks in a sweatshop in Chile.</szItemDesc>
+	<szBRName>Taurus MT-9</szBRName>
+	<szBRDesc>Get Swiss design at a South American price. If it's good enough for the Brazilian police it should be good enough for you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1324</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 923</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1324</uiIndex>
+	<szItemName>Taurus MT-9 )-|</szItemName>
+	<szLongItemName>Taurus MT-9 SMG )-|</szLongItemName>
+	<szItemDesc>This compact weapon of Brazilian police forces is a classic example of globalisation, taking a tried and tested Swiss design and making it for cheaper bucks in a sweatshop in Chile.</szItemDesc>
+	<szBRName>Taurus MT-9</szBRName>
+	<szBRDesc>Get Swiss design at a South American price. If it's good enough for the Brazilian police it should be good enough for you.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1325</uiIndex>
