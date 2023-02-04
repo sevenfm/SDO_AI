@@ -10597,20 +10597,20 @@
 	<szBRDesc>Get Swiss design at a South American price. If it's good enough for the Brazilian police it should be good enough for you.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1325</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 923</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1325</uiIndex>
+	<szItemName>CT-30</szItemName>
+	<szLongItemName>Taurus CT-30</szLongItemName>
+	<szItemDesc>This Chilean carbine is made by Brazilian company Taurus but based on the SIG-540 platform and is chambered in the .30 Carbine round. Just check the magazine for defects before letting loose.</szItemDesc>
+	<szBRName>Taurus CT-30</szBRName>
+	<szBRDesc>This Chilean Carbine is manufactured by Brazilian company Taurus. Based on the Swiss SIG-540 platform and chambered in the good ol' classic .30 round.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1326</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 923</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1326</uiIndex>
+	<szItemName>CT-30 )-|</szItemName>
+	<szLongItemName>Taurus CT-30 )-|</szLongItemName>
+	<szItemDesc>This Chilean carbine is made by Brazilian company Taurus but based on the SIG-540 platform and is chambered in the .30 Carbine round. Just check the magazine for defects before letting loose.</szItemDesc>
+	<szBRName>Taurus CT-30</szBRName>
+	<szBRDesc>This Chilean Carbine is manufactured by Brazilian company Taurus. Based on the Swiss SIG-540 platform and chambered in the good ol' classic .30 round.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1327</uiIndex>
@@ -12117,12 +12117,12 @@
     <szBRDesc>If you happen to have a M1 Garand around, here's some ammo for it.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1515</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1515</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1515</uiIndex>
+	<szItemName>.30 Car 15 FMJ</szItemName>
+	<szLongItemName>.30 Car Mag 15, FMJ</szLongItemName>
+	<szItemDesc>A 15-round M1 magazine with FMJ ammo.</szItemDesc>
+	<szBRName>.30 Car Mag 15, FMJ</szBRName>
+	<szBRDesc>Full Metal Jacket ammo for the old M1 Carbine.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1516</uiIndex>
@@ -13125,12 +13125,12 @@
     <szBRDesc>A roll of tripwire. In case you need to boobytrap your house, your car, and your cat.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1641</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1641</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1641</uiIndex>
+	<szItemName>.30 Car 15 HP</szItemName>
+	<szLongItemName>.30 Car Mag 15, HP</szLongItemName>
+	<szItemDesc>A 15-round M1 magazine with hollowpoint ammo.</szItemDesc>
+	<szBRName>.30 Car Mag 15, HP</szBRName>
+	<szBRDesc>Hollowpoint rounds for the old M1 Carbine.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1642</uiIndex>

@@ -13771,10 +13771,10 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>468</uiIndex>
-		<szItemName>.30 Car HP</szItemName>
-		<szLongItemName>.30 Car Mag, HP</szLongItemName>
+		<szItemName>.30 Car 30 HP</szItemName>
+		<szLongItemName>.30 Car Mag 30, HP</szLongItemName>
 		<szItemDesc>A 30-round M1 magazine with hollowpoint ammo.</szItemDesc>
-		<szBRName>.30 Car Mag HP</szBRName>
+		<szBRName>.30 Car Mag 30, HP</szBRName>
 		<szBRDesc>Hollowpoint rounds for the old M1 Carbine.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
@@ -13927,10 +13927,10 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>474</uiIndex>
-		<szItemName>.30 Car FMJ</szItemName>
-		<szLongItemName>.30 Car Mag, FMJ</szLongItemName>
+		<szItemName>.30 Car 30 FMJ</szItemName>
+		<szLongItemName>.30 Car Mag 30, FMJ</szLongItemName>
 		<szItemDesc>A 30-round M1 magazine with FMJ ammo.</szItemDesc>
-		<szBRName>.30 Car Mag FMJ</szBRName>
+		<szBRName>.30 Car Mag 30, FMJ</szBRName>
 		<szBRDesc>Full Metal Jacket ammo for the old M1 Carbine.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
@@ -34549,8 +34549,8 @@
 		<AvailableAttachmentPoint>16</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>51179</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>98041856</AvailableAttachmentPoint>
-		<AvailableAttachmentPoint>10737418240</AvailableAttachmentPoint>	
-		<AvailableAttachmentPoint>211106232532992</AvailableAttachmentPoint>		
+		<AvailableAttachmentPoint>10737418240</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>211106232532992</AvailableAttachmentPoint>
 		<ubClassIndex>1074</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicType>1</ubGraphicType>
@@ -34558,7 +34558,7 @@
 		<ubWeight>29</ubWeight>
 		<ItemSize>12</ItemSize>
 		<usPrice>953</usPrice>
-		<ubCoolness>2</ubCoolness>
+		<ubCoolness>3</ubCoolness>
 		<bReliability>2</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
@@ -41311,7 +41311,7 @@
 		<AvailableAttachmentPoint>524288</AvailableAttachmentPoint>			
 		<AvailableAttachmentPoint>4194304</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>211106232532992</AvailableAttachmentPoint>		
-		<ubClassIndex>68</ubClassIndex>
+		<ubClassIndex>1322</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicType>4</ubGraphicType>
 		<ubGraphicNum>243</ubGraphicNum>
@@ -41353,7 +41353,7 @@
 		<AvailableAttachmentPoint>55050240</AvailableAttachmentPoint>
 <!--		<AvailableAttachmentPoint>2147483648</AvailableAttachmentPoint>		-->
 		<AvailableAttachmentPoint>213305255788544</AvailableAttachmentPoint>			
-		<ubClassIndex>642</ubClassIndex>
+		<ubClassIndex>1323</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicType>4</ubGraphicType>
 		<ubGraphicNum>244</ubGraphicNum>
@@ -41395,7 +41395,7 @@
 		<AvailableAttachmentPoint>55050240</AvailableAttachmentPoint>
 <!--		<AvailableAttachmentPoint>2147483648</AvailableAttachmentPoint>		-->
 		<AvailableAttachmentPoint>213305255788544</AvailableAttachmentPoint>			
-		<ubClassIndex>2457</ubClassIndex>
+		<ubClassIndex>1324</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicType>4</ubGraphicType>
 		<ubGraphicNum>245</ubGraphicNum>
@@ -41426,37 +41426,91 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1325</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Nothing</szLongItemName>
-		<szItemDesc>Index 923</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>CT-30</szItemName>
+		<szLongItemName>Taurus CT-30</szLongItemName>
+		<szItemDesc>This Chilean carbine is made by Brazilian company Taurus but based on the SIG-540 platform and is chambered in the .30 Carbine round. Just check the magazine for defects before letting loose.</szItemDesc>
+		<szBRName>Taurus CT-30</szBRName>
+		<szBRDesc>This Chilean Carbine is manufactured by Brazilian company Taurus. Based on the Swiss SIG-540 platform and chambered in the good ol' classic .30 round.</szBRDesc>
+		<usItemClass>2</usItemClass>
+		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>731</ubGraphicNum>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<AvailableAttachmentPoint>16</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>51179</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>98041856</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>10737418240</AvailableAttachmentPoint>	-->
+		<AvailableAttachmentPoint>211106232532992</AvailableAttachmentPoint>		
+		<ubClassIndex>1325</ubClassIndex>
+		<ubCursor>3</ubCursor>
+		<ubGraphicType>4</ubGraphicType>
+		<ubGraphicNum>246</ubGraphicNum>
+		<ubWeight>36</ubWeight>
+		<ItemSize>12</ItemSize>
+		<usPrice>640</usPrice>
+		<ubCoolness>3</ubCoolness>
+		<bReliability>1</bReliability>
+		<bRepairEase>-2</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<WaterDamages>0</WaterDamages>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<ShowStatus>1</ShowStatus>
+		<TwoHanded>1</TwoHanded>
+		<BR_NewInventory>2</BR_NewInventory>
+		<BR_ROF>60</BR_ROF>
+		<DefaultAttachment>2103</DefaultAttachment>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS />
+		<DamageChance>10</DamageChance>
+		<DirtIncreaseFactor>45.0</DirtIncreaseFactor>
+		<STAND_MODIFIERS>		
+			<PercentCounterForceAccuracy>10</PercentCounterForceAccuracy>			
+		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1326</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Nothing</szLongItemName>
-		<szItemDesc>Index 923</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>CT-30 )-|</szItemName>
+		<szLongItemName>Taurus CT-30 )-|</szLongItemName>
+		<szItemDesc>This Chilean carbine is made by Brazilian company Taurus but based on the SIG-540 platform and is chambered in the .30 Carbine round. Just check the magazine for defects before letting loose.</szItemDesc>
+		<szBRName>Taurus CT-30</szBRName>
+		<szBRDesc>This Chilean Carbine is manufactured by Brazilian company Taurus. Based on the Swiss SIG-540 platform and chambered in the good ol' classic .30 round.</szBRDesc>
+		<usItemClass>2</usItemClass>
+		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>734</ubGraphicNum>
-		<ItemSize>135</ItemSize>
+		<AvailableAttachmentPoint>16</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>51179</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>98041856</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>10737418240</AvailableAttachmentPoint>	-->
+		<AvailableAttachmentPoint>211106232532992</AvailableAttachmentPoint>		
+		<ubClassIndex>1326</ubClassIndex>
+		<ubCursor>3</ubCursor>
+		<ubGraphicType>4</ubGraphicType>
+		<ubGraphicNum>247</ubGraphicNum>
+		<ubWeight>36</ubWeight>
+		<ItemSize>12</ItemSize>
+		<usPrice>640</usPrice>
+		<ubCoolness>3</ubCoolness>
+		<bReliability>1</bReliability>
+		<bRepairEase>-2</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<WaterDamages>0</WaterDamages>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<ShowStatus>1</ShowStatus>
+		<TwoHanded>1</TwoHanded>
 		<NotBuyable>1</NotBuyable>
+		<BR_ROF>60</BR_ROF>
+		<DefaultAttachment>2103</DefaultAttachment>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS />
+		<DamageChance>10</DamageChance>
+		<DirtIncreaseFactor>45.0</DirtIncreaseFactor>
+		<STAND_MODIFIERS>		
+			<PercentHandling>25</PercentHandling>
+			<PercentMaxCounterForce>-35</PercentMaxCounterForce>
+			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
+		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
@@ -46352,15 +46406,23 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1515</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Nothing</szLongItemName>
-		<szItemDesc>Index 1515</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>.30 Car 15 FMJ</szItemName>
+		<szLongItemName>.30 Car Mag 15, FMJ</szLongItemName>
+		<szItemDesc>A 15-round M1 magazine with FMJ ammo.</szItemDesc>
+		<szBRName>.30 Car Mag 15, FMJ</szBRName>
+		<szBRDesc>Full Metal Jacket ammo for the old M1 Carbine.</szBRDesc>
+		<usItemClass>1024</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<ubClassIndex>733</ubClassIndex>
+		<ubGraphicType>1</ubGraphicType>
+		<ubGraphicNum>898</ubGraphicNum>
+		<ubWeight>4</ubWeight>
+		<ubPerPocket>4</ubPerPocket>
+		<ItemSize>77</ItemSize>
+		<usPrice>150</usPrice>
+		<ubCoolness>1</ubCoolness>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -49712,15 +49774,23 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1641</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Nothing</szLongItemName>
-		<szItemDesc>Index 1641</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>		
-		<usItemClass>1</usItemClass>
+		<szItemName>.30 Car 15 HP</szItemName>
+		<szLongItemName>.30 Car Mag 15, HP</szLongItemName>
+		<szItemDesc>A 30-round M1 magazine with hollowpoint ammo.</szItemDesc>
+		<szBRName>.30 Car Mag 15, HP</szBRName>
+		<szBRDesc>Hollowpoint rounds for the old M1 Carbine.</szBRDesc>
+		<usItemClass>1024</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<ubClassIndex>732</ubClassIndex>
+		<ubGraphicType>1</ubGraphicType>
+		<ubGraphicNum>899</ubGraphicNum>
+		<ubWeight>4</ubWeight>
+		<ubPerPocket>4</ubPerPocket>
+		<ItemSize>77</ItemSize>
+		<usPrice>100</usPrice>
+		<ubCoolness>2</ubCoolness>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />

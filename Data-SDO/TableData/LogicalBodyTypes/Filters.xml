@@ -247,7 +247,7 @@
 	</Filter>
 	<Filter name="HasBlackAKInHand">
 		<AND>
-			<HANDPOS op="in">602, 603, 606, 607, 608, 609, 610, 611, 616, 617, 655, 656, 742, 782</HANDPOS>
+			<HANDPOS op="in">602, 603, 606, 607, 608, 609, 610, 611, 616, 617, 655, 656, 742, 782б 1325, 1326</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasARInHand">

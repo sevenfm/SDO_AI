@@ -5124,4 +5124,18 @@
 		<ubAmmoType>67</ubAmmoType>
 		<ubMagType>3</ubMagType>
 	</MAGAZINE>
+	<MAGAZINE>
+		<uiIndex>732</uiIndex>
+		<ubCalibre>45</ubCalibre>
+		<ubMagSize>15</ubMagSize>
+		<ubAmmoType>1</ubAmmoType>
+		<ubMagType>0</ubMagType>
+	</MAGAZINE>
+	<MAGAZINE>
+		<uiIndex>733</uiIndex>
+		<ubCalibre>45</ubCalibre>
+		<ubMagSize>15</ubMagSize>
+		<ubAmmoType>56</ubAmmoType>
+		<ubMagType>0</ubMagType>
+	</MAGAZINE>
 </MAGAZINELIST>

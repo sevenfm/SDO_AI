@@ -3586,6 +3586,22 @@
 		<szMenuRowText>Разложить приклад</szMenuRowText>
 		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>1325</usItem>
+		<usResult>1326</usResult>
+		<usAPCost>30</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Сложить приклад</szMenuRowText>
+		<szTooltipText>Сложите приклад, чтобы уменьшить длину оружия. Тем не менее, на этом этапе он не очень подходит для боя.</szTooltipText>
+	</TRANSFORM>	
+	<TRANSFORM>
+		<usItem>1326</usItem>
+		<usResult>1325</usResult>
+		<usAPCost>30</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Разложить приклад</szMenuRowText>
+		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
+	</TRANSFORM>	
 <!-- Folding/Retracting Stocks: Carbine Assault Rifles -->		
 	<TRANSFORM>
 		<usItem>763</usItem>

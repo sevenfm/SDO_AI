@@ -10599,20 +10599,20 @@
 	<szBRDesc>Разработка цвейцарская, цена южноамериканская. Если этот пистолет-пулемет достаточно хорош для бразильской полиции, то и вам он тоже подойдет.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1325</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 923</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1325</uiIndex>
+	<szItemName>CT-30</szItemName>
+	<szLongItemName>Taurus CT-30</szLongItemName>
+	<szItemDesc>Этот чилийский карабин сделан бразильской компанией Taurus на основе платформы SIG-540 и использует старые добрые патроны .30 Car.</szItemDesc>
+	<szBRName>Taurus CT-30</szBRName>
+	<szBRDesc>Этот чилийский карабин сделан бразильской компанией Taurus на основе платформы SIG-540 и использует старые добрые патроны .30 Car.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1326</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 923</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1326</uiIndex>
+	<szItemName>CT-30 )-|</szItemName>
+	<szLongItemName>Taurus CT-30 )-|</szLongItemName>
+	<szItemDesc>Этот чилийский карабин сделан бразильской компанией Taurus на основе платформы SIG-540 и использует старые добрые патроны .30 Car.</szItemDesc>
+	<szBRName>Taurus CT-30</szBRName>
+	<szBRDesc>Этот чилийский карабин сделан бразильской компанией Taurus на основе платформы SIG-540 и использует старые добрые патроны .30 Car.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1327</uiIndex>
@@ -12120,11 +12120,11 @@
   </ITEM>
   <ITEM>
     <uiIndex>1515</uiIndex>
-    <szItemName>.30 Car Коробка</szItemName>
-    <szLongItemName>.30 Car Коробка</szLongItemName>
-    <szItemDesc>Патроны со стальным сердечником для старого карабина M1.</szItemDesc>
-    <szBRName>.30 Car Коробка</szBRName>
-    <szBRDesc>Патроны со стальным сердечником для старого карабина M1.</szBRDesc>
+    <szItemName>.30 Car 15 FMJ</szItemName>
+    <szLongItemName>.30 Car магазин, 15 FMJ</szLongItemName>
+    <szItemDesc>Магазин на 15 патронов со стандартной бронебойной пулей для старенького карабина M1.</szItemDesc>
+    <szBRName>.30 Car маг, 15 FMJ</szBRName>
+    <szBRDesc>Магазин на 15 патронов со стандартной бронебойной пулей для старенького карабина M1.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1516</uiIndex>
@@ -13127,12 +13127,12 @@
     <szBRDesc>Бухта растяжек. На случай, если вам нужно установить ловушки в вашем доме, на вашу машину и вашего кота.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1641</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1641</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1641</uiIndex>
+	<szItemName>.30 Car 15 HP</szItemName>
+	<szLongItemName>.30 Car магазин, 15 HP</szLongItemName>
+	<szItemDesc>Магазин на 15 патронов с экспансивной пулей для старенького карабина M1.</szItemDesc>
+	<szBRName>.30 Car маг, 15 HP</szBRName>
+	<szBRDesc>Магазин на 15 патронов с экспансивной пулей для старенького карабина M1.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1642</uiIndex>
