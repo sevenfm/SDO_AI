@@ -2203,6 +2203,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
+		<CamoBonus>5</CamoBonus>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
 		<BR_ROF>10</BR_ROF>
@@ -7490,9 +7491,9 @@
 		<uiIndex>241</uiIndex>
 		<szItemName>Laser Sight</szItemName>
 		<szLongItemName>Laser Sight</szLongItemName>
-		<szItemDesc>The Universal Daylight Laser projects a highly visible red spot at a rather significant range. In a stainless steel housing, it fits onto the trigger guard of most sub-machine guns and pistols.</szItemDesc>
+		<szItemDesc>The Universal Laser projects a highly visible red spot at a rather significant range. In a stainless steel housing, it fits onto the trigger guard of most sub-machine guns and pistols.</szItemDesc>
 		<szBRName>Laser Sight</szBRName>
-		<szBRDesc>You won't lose sight of your target when using one of these. The Universal Daylight Laser projects a highly visible red spot upt to 100ft during the day and over 1,000ft at night. In a stainless steel housing, it fits onto the trigger guard of most weapons.</szBRDesc>
+		<szBRDesc>You won't lose sight of your target when using one of these. The Universal Laser projects a highly visible red spot upt to 90m at night. In a stainless steel housing, it fits onto the trigger guard of most weapons.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 <!--		<AttachmentClass>4</AttachmentClass>	-->
 		<AttachmentClass>4194304</AttachmentClass>
@@ -18859,6 +18860,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
+		<CamoBonus>5</CamoBonus>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>22</BR_ROF>
@@ -20777,6 +20779,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
+		<UrbanCamoBonus>10</UrbanCamoBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>26</BR_ROF>
@@ -21317,6 +21320,8 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
+		<UrbanCamoBonus>5</UrbanCamoBonus>
+		<SnowCamoBonus>5</SnowCamoBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>26</BR_ROF>
@@ -21827,6 +21832,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
+		<CamoBonus>5</CamoBonus>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>20</BR_ROF>
@@ -22813,6 +22819,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
+		<CamoBonus>5</CamoBonus>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>22</BR_ROF>
@@ -23875,6 +23882,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
+		<CamoBonus>10</CamoBonus>
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>650</BR_ROF>
@@ -25037,6 +25045,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
+		<CamoBonus>5</CamoBonus>
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>26</BR_ROF>
@@ -29467,6 +29476,7 @@
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
 		<Unaerodynamic>1</Unaerodynamic>
+		<CamoBonus>5</CamoBonus>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
 		<BR_ROF>10</BR_ROF>
@@ -29507,6 +29517,7 @@
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
 		<Unaerodynamic>1</Unaerodynamic>
+		<CamoBonus>5</CamoBonus>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
 		<BR_ROF>10</BR_ROF>
@@ -29548,6 +29559,7 @@
 		<TwoHanded>1</TwoHanded>
 		<BlockIronSight>1</BlockIronSight>		
 		<Unaerodynamic>1</Unaerodynamic>
+		<CamoBonus>5</CamoBonus>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
 		<BR_ROF>10</BR_ROF>

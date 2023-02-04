@@ -1932,9 +1932,9 @@
     <uiIndex>241</uiIndex>
     <szItemName>Laser Sight</szItemName>
     <szLongItemName>Laser Sight</szLongItemName>
-    <szItemDesc>The Universal Daylight Laser projects a highly visible red spot at a rather significant range. In a stainless steel housing, it fits onto the trigger guard of most sub-machine guns and pistols.</szItemDesc>
-    <szBRName>Laser Sight</szBRName>
-    <szBRDesc>You won't lose sight of your target when using one of these. The Universal Daylight Laser projects a highly visible red spot upt to 100ft during the day and over 1,000ft at night. In a stainless steel housing, it fits onto the trigger guard of most weapons.</szBRDesc>
+	<szItemDesc>The Universal Laser projects a highly visible red spot at a rather significant range. In a stainless steel housing, it fits onto the trigger guard of most sub-machine guns and pistols.</szItemDesc>
+	<szBRName>Laser Sight</szBRName>
+	<szBRDesc>You won't lose sight of your target when using one of these. The Universal Laser projects a highly visible red spot upt to 90m at night. In a stainless steel housing, it fits onto the trigger guard of most weapons.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>242</uiIndex>
