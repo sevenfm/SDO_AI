@@ -80,7 +80,7 @@ Note: The regeneration drug has no entries - that is intended, because this effe
 		<ubDrugWearoffRate>5</ubDrugWearoffRate>
 		<ubDrugEffect>20</ubDrugEffect>
 		<ubDrugSideEffect>0</ubDrugSideEffect>
-		<ubDrugSideEffectRate>0</ubDrugSideEffectRate>
+		<ubDrugSideEffectRate>5</ubDrugSideEffectRate>
 		<ubMoralBacklash>1</ubMoralBacklash>
 	</DRUG>
 	<DRUG>
@@ -110,7 +110,7 @@ Note: The regeneration drug has no entries - that is intended, because this effe
 		<ubDrugWearoffRate>2</ubDrugWearoffRate>
 		<ubDrugEffect>20</ubDrugEffect>
 		<ubDrugSideEffect>0</ubDrugSideEffect>
-		<ubDrugSideEffectRate>0</ubDrugSideEffectRate>
+		<ubDrugSideEffectRate>1</ubDrugSideEffectRate>
 		<ubMoralBacklash>0</ubMoralBacklash>
 	</DRUG>
 	<DRUG>
@@ -120,7 +120,7 @@ Note: The regeneration drug has no entries - that is intended, because this effe
 		<ubDrugWearoffRate>2</ubDrugWearoffRate>
 		<ubDrugEffect>20</ubDrugEffect>
 		<ubDrugSideEffect>0</ubDrugSideEffect>
-		<ubDrugSideEffectRate>0</ubDrugSideEffectRate>
+		<ubDrugSideEffectRate>1</ubDrugSideEffectRate>
 		<ubMoralBacklash>1</ubMoralBacklash>
 	</DRUG>
 	<DRUG>
@@ -130,7 +130,7 @@ Note: The regeneration drug has no entries - that is intended, because this effe
 		<ubDrugWearoffRate>2</ubDrugWearoffRate>
 		<ubDrugEffect>20</ubDrugEffect>
 		<ubDrugSideEffect>0</ubDrugSideEffect>
-		<ubDrugSideEffectRate>0</ubDrugSideEffectRate>
+		<ubDrugSideEffectRate>1</ubDrugSideEffectRate>
 		<ubMoralBacklash>1</ubMoralBacklash>
 	</DRUG>
 	<DRUG>
@@ -140,7 +140,7 @@ Note: The regeneration drug has no entries - that is intended, because this effe
 		<ubDrugWearoffRate>2</ubDrugWearoffRate>
 		<ubDrugEffect>20</ubDrugEffect>
 		<ubDrugSideEffect>0</ubDrugSideEffect>
-		<ubDrugSideEffectRate>0</ubDrugSideEffectRate>
+		<ubDrugSideEffectRate>1</ubDrugSideEffectRate>
 		<ubMoralBacklash>1</ubMoralBacklash>
 	</DRUG>
 	<DRUG>
@@ -150,7 +150,7 @@ Note: The regeneration drug has no entries - that is intended, because this effe
 		<ubDrugWearoffRate>2</ubDrugWearoffRate>
 		<ubDrugEffect>20</ubDrugEffect>
 		<ubDrugSideEffect>0</ubDrugSideEffect>
-		<ubDrugSideEffectRate>0</ubDrugSideEffectRate>
+		<ubDrugSideEffectRate>1</ubDrugSideEffectRate>
 		<ubMoralBacklash>1</ubMoralBacklash>
 	</DRUG>
 	<DRUG>
@@ -160,7 +160,7 @@ Note: The regeneration drug has no entries - that is intended, because this effe
 		<ubDrugWearoffRate>1</ubDrugWearoffRate>
 		<ubDrugEffect>10</ubDrugEffect>
 		<ubDrugSideEffect>0</ubDrugSideEffect>
-		<ubDrugSideEffectRate>0</ubDrugSideEffectRate>
+		<ubDrugSideEffectRate>1</ubDrugSideEffectRate>
 		<ubMoralBacklash>0</ubMoralBacklash>
 	</DRUG>
 	<DRUG>
@@ -250,7 +250,7 @@ Note: The regeneration drug has no entries - that is intended, because this effe
 		<ubDrugWearoffRate>1</ubDrugWearoffRate>
 		<ubDrugEffect>10</ubDrugEffect>
 		<ubDrugSideEffect>0</ubDrugSideEffect>
-		<ubDrugSideEffectRate>0</ubDrugSideEffectRate>
+		<ubDrugSideEffectRate>1</ubDrugSideEffectRate>
 		<ubMoralBacklash>0</ubMoralBacklash>
 	</DRUG>
 	<DRUG>
