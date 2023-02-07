@@ -2408,7 +2408,7 @@
 		<usAPCost>10</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Magn. 6x</szMenuRowText>
-		<szTooltipText>Switch Scope Magnification to 6x (30+ Tiles).</szTooltipText>
+		<szTooltipText>Switch Scope Magnification to 6x.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2156</usItem>
@@ -2416,7 +2416,7 @@
 		<usAPCost>10</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Magn. 3x</szMenuRowText>
-		<szTooltipText>Switch Scope Magnification to 3x (15+ Tiles).</szTooltipText>
+		<szTooltipText>Switch Scope Magnification to 3x.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2157</usItem>
@@ -2424,7 +2424,7 @@
 		<usAPCost>10</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Magn. 10x</szMenuRowText>
-		<szTooltipText>Switch Scope Magnification to 10x (49+ Tiles).</szTooltipText>
+		<szTooltipText>Switch Scope Magnification to 10x.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2157</usItem>
@@ -2432,7 +2432,7 @@
 		<usAPCost>10</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Magn. 3x</szMenuRowText>
-		<szTooltipText>Switch Scope Magnification to 3x (15+ Tiles).</szTooltipText>
+		<szTooltipText>Switch Scope Magnification to 3x.</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2158</usItem>
@@ -2440,7 +2440,7 @@
 		<usAPCost>10</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Magn. 10x</szMenuRowText>
-		<szTooltipText>Switch Scope Magnification to 10x (49+ Tiles).</szTooltipText>
+		<szTooltipText>Switch Scope Magnification to 10x.</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>2158</usItem>
@@ -2448,7 +2448,7 @@
 		<usAPCost>10</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Magn. 6x</szMenuRowText>
-		<szTooltipText>Switch Scope Magnification to 6x (30+ Tiles).</szTooltipText>
+		<szTooltipText>Switch Scope Magnification to 6x.</szTooltipText>
 	</TRANSFORM>		
 <!-- 6sh92 Vests Belt Generation -->
  	<TRANSFORM>

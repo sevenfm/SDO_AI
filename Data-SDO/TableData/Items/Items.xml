@@ -1850,7 +1850,7 @@
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>28</BR_ROF>
-		<BloodiedItem>62</BloodiedItem>			
+		<BloodiedItem>62</BloodiedItem>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>	
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -17054,6 +17054,7 @@
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>24</BR_ROF>
+		<BloodiedItem>597</BloodiedItem>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
