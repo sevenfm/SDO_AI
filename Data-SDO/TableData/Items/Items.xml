@@ -1802,7 +1802,7 @@
 		<usPrice>100</usPrice>
 		<ubCoolness>2</ubCoolness>
 		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
+		<Repairable>1</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -2283,7 +2283,7 @@
 		<ubCoolness>3</ubCoolness>
 		<bRepairEase>3</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
+		<Repairable>1</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -9032,7 +9032,7 @@
 		<bReliability>2</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
+		<Repairable>1</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -9068,7 +9068,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
+		<Repairable>1</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -16936,7 +16936,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
+		<Repairable>1</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -16972,7 +16972,7 @@
 		<usPrice>130</usPrice>
 		<ubCoolness>2</ubCoolness>
 		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
+		<Repairable>1</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -17012,7 +17012,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
+		<Repairable>1</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -17115,7 +17115,7 @@
 		<bReliability>-2</bReliability>
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
+		<Repairable>1</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -17146,7 +17146,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
+		<Repairable>1</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -17176,7 +17176,7 @@
 		<ubCoolness>4</ubCoolness>
 		<bReliability>2</bReliability>
 		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
+		<Repairable>1</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -26001,7 +26001,7 @@
 		<usPrice>130</usPrice>
 		<ubCoolness>2</ubCoolness>
 		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
+		<Repairable>1</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -33897,7 +33897,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
+		<Repairable>1</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -42344,7 +42344,7 @@
 		<bReliability>1</bReliability>
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
+		<Repairable>1</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -42534,7 +42534,7 @@
 		<bReliability>-1</bReliability>
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
+		<Repairable>1</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -49717,7 +49717,7 @@
 		<bReliability>-3</bReliability>
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
+		<Repairable>1</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
@@ -49746,7 +49746,7 @@
 		<ubCoolness>3</ubCoolness>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>0</Repairable>
+		<Repairable>1</Repairable>
 		<WaterDamages>1</WaterDamages>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
