@@ -716,6 +716,20 @@
 		<usAttachment2>316</usAttachment2>
 		<usResult>1118</usResult>
 	</ATTACHMENTCOMBOMERGE>
+	<ATTACHMENTCOMBOMERGE>	<!-- Camo Leggings + String + Quick Glue = AR-Mag / Grenade Pouch -->
+		<uiIndex>114</uiIndex>
+		<usItem>2276</usItem>
+		<usAttachment1>311</usAttachment1>
+		<usAttachment2>309</usAttachment2>
+		<usResult>1170</usResult>
+	</ATTACHMENTCOMBOMERGE>
+	<ATTACHMENTCOMBOMERGE>	<!-- Camo Leggings + Rubber Band + Quick Glue = Canteen / Utility Pouch -->
+		<uiIndex>115</uiIndex>
+		<usItem>2276</usItem>
+		<usAttachment1>323</usAttachment1>
+		<usAttachment2>309</usAttachment2>
+		<usResult>1172</usResult>
+	</ATTACHMENTCOMBOMERGE>
 	<!-- C4 Small + Detonator + Copper Wire = Shaped Charge -->
 <!--	<ATTACHMENTCOMBOMERGE>	
 		<uiIndex>114</uiIndex>

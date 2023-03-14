@@ -355,7 +355,7 @@
 		<multipleBulletDamageMultiplier>1</multipleBulletDamageMultiplier>
 		<multipleBulletDamageDivisor>1</multipleBulletDamageDivisor>
 		<highExplosive>1</highExplosive>
-		<explosionSize>2</explosionSize>
+		<explosionSize>1</explosionSize>
 		<antiTank>0</antiTank>
 		<dart>0</dart>
 		<knife>0</knife>
@@ -379,10 +379,10 @@
 		<onNormal>3</onNormal>
 		<structureImpactReductionMultiplier>3</structureImpactReductionMultiplier>
 		<structureImpactReductionDivisor>4</structureImpactReductionDivisor>
-		<armourImpactReductionMultiplier>3</armourImpactReductionMultiplier>
+		<armourImpactReductionMultiplier>2</armourImpactReductionMultiplier>
 		<armourImpactReductionDivisor>4</armourImpactReductionDivisor>
-		<beforeArmourDamageMultiplier>4</beforeArmourDamageMultiplier>
-		<beforeArmourDamageDivisor>3</beforeArmourDamageDivisor>
+		<beforeArmourDamageMultiplier>1</beforeArmourDamageMultiplier>
+		<beforeArmourDamageDivisor>1</beforeArmourDamageDivisor>
 		<afterArmourDamageMultiplier>1</afterArmourDamageMultiplier>
 		<afterArmourDamageDivisor>1</afterArmourDamageDivisor>
 		<zeroMinimumDamage>0</zeroMinimumDamage>

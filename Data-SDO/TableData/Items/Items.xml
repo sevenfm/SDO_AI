@@ -6515,7 +6515,7 @@
 		<Hardware>1</Hardware>
 		<LocksmithKit>1</LocksmithKit>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<LockPickModifier>15</LockPickModifier>
+		<LockPickModifier>0</LockPickModifier>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -9032,16 +9032,17 @@
 		<bReliability>2</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
-		<Repairable>1</Repairable>
+		<Repairable>0</Repairable>	<!-- disable repairing for utility knife -->
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
-		<BR_NewInventory>4</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>30</BR_ROF>
 		<Hardware>1</Hardware>
 		<LocksmithKit>1</LocksmithKit>
+		<LockPickModifier>-10</LockPickModifier>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -10100,6 +10101,8 @@
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
 		<Unaerodynamic>1</Unaerodynamic>
+		<CamoBonus>5</CamoBonus>
+		<DesertCamoBonus>5</DesertCamoBonus>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>12</BR_ROF>
@@ -32893,6 +32896,7 @@
 		<ubCoolness>1</ubCoolness>
 		<Unaerodynamic>1</Unaerodynamic>
 		<FirstAidKit>1</FirstAidKit>
+		<HiddenAddon>1</HiddenAddon>
 		<PoisonPercentage>2</PoisonPercentage>
 		<PercentStatusDrainReduction>-700</PercentStatusDrainReduction>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -34589,6 +34593,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
+		<CamoBonus>5</CamoBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_ROF>60</BR_ROF>
 		<DefaultAttachment>2103</DefaultAttachment>
