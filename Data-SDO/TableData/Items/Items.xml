@@ -6584,7 +6584,7 @@
 		<ubWeight>3</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>95</ItemSize>
-		<ItemSizeBonus>2</ItemSizeBonus>
+<!--		<ItemSizeBonus>2</ItemSizeBonus>	-->
 		<usPrice>1100</usPrice>
 		<ubCoolness>5</ubCoolness>
 		<bReliability>-2</bReliability>
@@ -51425,16 +51425,17 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1708</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Nothing</szLongItemName>
-		<szItemDesc>Index 1708</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>		
-		<usItemClass>1</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<szItemName>AIRBOMB_EXPLOSION</szItemName>
+		<szLongItemName>AIRBOMB_EXPLOSION</szLongItemName>
+		<szItemDesc>AIRBOMB_EXPLOSION</szItemDesc>
+		<szBRName>AIRBOMB_EXPLOSION</szBRName>
+		<szBRDesc>AIRBOMB_EXPLOSION</szBRDesc>
+		<usItemClass>512</usItemClass>
+		<ubClassIndex>139</ubClassIndex>
+		<ubGraphicType>3</ubGraphicType>
+		<ItemSize>135</ItemSize>		
+		<NotBuyable>1</NotBuyable>	
+		<ItemFlag>536870912</ItemFlag>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -61698,17 +61699,17 @@
 		<usItemClass>268435456</usItemClass>
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>
-		<AttachmentPoint>9007199254740992</AttachmentPoint>			
+		<AttachmentPoint>9007199254740992</AttachmentPoint>
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>17</ubGraphicNum>
 		<ItemSize>135</ItemSize>
-		<HiddenAddon>1</HiddenAddon>
+<!--		<HiddenAddon>1</HiddenAddon>	-->
 		<NotBuyable>1</NotBuyable>
 		<Attachment>1</Attachment>
 		<HiddenAttachment>1</HiddenAttachment>
 		<BlockIronSight>1</BlockIronSight>
 		<NotInEditor>1</NotInEditor>		
-		<Inseparable>2</Inseparable>
+		<Inseparable>1</Inseparable>
 		<AimBonus>16</AimBonus>
 		<MinRangeForAimBonus>60</MinRangeForAimBonus>
 		<BurstToHitBonus>-24</BurstToHitBonus>
@@ -61719,8 +61720,6 @@
 		<BrightLightVisionRangeBonus>60</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>60</PercentTunnelVision>
 		<ScopeMagFactor>6.0</ScopeMagFactor>
-<!--		<ToHitBonus>20</ToHitBonus>
-		<BestLaserRange>300</BestLaserRange>	-->
 <!--		<ToHitBonus>-12</ToHitBonus>	-->
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>

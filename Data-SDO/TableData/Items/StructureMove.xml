@@ -520,4 +520,22 @@
 		<allowedtile>10</allowedtile>
 		<allowedtile>19</allowedtile>
 	</STRUCTURE>
+
+	<STRUCTURE><!-- Military Stuff -->
+		<szTileSetDisplayName>Military Stuff</szTileSetDisplayName>
+		<szTileSetName>wp_stuf1.sti</szTileSetName>
+		<allowedtile>0</allowedtile>
+		<allowedtile>1</allowedtile>
+	</STRUCTURE>
+	<STRUCTURE><!-- Explosive stuff -->
+		<szTileSetDisplayName>Explosive stuff</szTileSetDisplayName>
+		<szTileSetName>m-out2.sti</szTileSetName>
+		<allowedtile>2</allowedtile>
+		<allowedtile>3</allowedtile>
+		<allowedtile>6</allowedtile>
+		<allowedtile>7</allowedtile>
+		<allowedtile>8</allowedtile>
+		<allowedtile>9</allowedtile>
+	</STRUCTURE>
+
 </STRUCTURESLIST>

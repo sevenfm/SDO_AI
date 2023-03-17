@@ -90,7 +90,7 @@
 	</ATTACHMENTSLOT>
 	<ATTACHMENTSLOT>
 		<uiSlotIndex>8</uiSlotIndex>
-		<szSlotName>Combat Optics/Sights - If you can read this, use the item transformation on the weapon! If the problem persists, then please report this bug.</szSlotName>
+		<szSlotName>Combat Optics/Sights - If you can read this, use the item transformation on the weapon!</szSlotName>
 		<nasAttachmentClass>16</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<usDescPanelPosX>107</usDescPanelPosX>

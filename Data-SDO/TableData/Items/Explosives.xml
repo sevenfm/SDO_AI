@@ -2944,4 +2944,25 @@
 		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
+	<EXPLOSIVE>	<!-- AIRBOMB_EXPLOSION -->
+		<uiIndex>139</uiIndex>
+		<ubType>0</ubType>
+		<ubDamage>120</ubDamage>
+		<ubStunDamage>80</ubStunDamage>
+		<ubRadius>12</ubRadius>
+		<ubVolume>240</ubVolume>
+		<ubVolatility>1</ubVolatility>
+		<ubAnimationID>2</ubAnimationID>
+		<ubDuration>0</ubDuration>
+		<ubStartRadius>0</ubStartRadius>
+		<ubMagSize>1</ubMagSize>
+		<fExplodeOnImpact>0</fExplodeOnImpact>
+		<usNumFragments>300</usNumFragments>
+		<ubFragType>2</ubFragType>
+		<ubFragDamage>12</ubFragDamage>
+		<ubFragRange>240</ubFragRange>
+		<ubHorizontalDegree>0</ubHorizontalDegree>
+		<ubVerticalDegree>15</ubVerticalDegree>
+		<bIndoorModifier>0.5</bIndoorModifier>
+	</EXPLOSIVE>
 </EXPLOSIVELIST>
