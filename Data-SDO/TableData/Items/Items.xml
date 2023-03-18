@@ -46700,8 +46700,8 @@
 		<ubCoolness>3</ubCoolness>
 		<Damageable>1</Damageable>
 		<Metal>1</Metal>
-		<BR_NewInventory>40</BR_NewInventory>
-		<BR_UsedInventory>25</BR_UsedInventory>
+		<BR_NewInventory>0</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<Mine>1</Mine>
 		<TripWireActivation>1</TripWireActivation>
 		<TripWire>1</TripWire>
@@ -49785,8 +49785,8 @@
 		<Damageable>1</Damageable>
 		<Metal>1</Metal>
 		<BigGunList>1</BigGunList>
-		<BR_NewInventory>40</BR_NewInventory>
-		<BR_UsedInventory>25</BR_UsedInventory>
+		<BR_NewInventory>3</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
 		<Mine>1</Mine>
 		<TripWireActivation>1</TripWireActivation>
 		<TripWire>1</TripWire>
