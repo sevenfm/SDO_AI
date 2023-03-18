@@ -1466,6 +1466,9 @@
 		<ItemCapacityPerSize0>1</ItemCapacityPerSize0>
 		<ItemCapacityPerSize1>1</ItemCapacityPerSize1>
 		<ItemCapacityPerSize2>1</ItemCapacityPerSize2>	
+		<!-- allow pistol with suppressor in regular holster -->
+<!--		<ItemCapacityPerSize3>1</ItemCapacityPerSize3>
+		<ItemCapacityPerSize4>1</ItemCapacityPerSize4>	-->
 	</POCKET>
 	<POCKET>
 		<pIndex>58</pIndex>
