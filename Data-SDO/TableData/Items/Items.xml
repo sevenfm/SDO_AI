@@ -5490,6 +5490,7 @@
 		<CamoBonus>9</CamoBonus>
 		<UrbanCamoBonus>10</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
+		<APBonus>-3</APBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -5519,6 +5520,7 @@
 		<CamoBonus>9</CamoBonus>
 		<UrbanCamoBonus>10</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
+		<APBonus>-3</APBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -5548,6 +5550,7 @@
 		<CamoBonus>9</CamoBonus>
 		<UrbanCamoBonus>10</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
+		<APBonus>-3</APBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -5579,6 +5582,7 @@
 		<CamoBonus>10</CamoBonus>
 		<UrbanCamoBonus>12</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
+		<APBonus>-3</APBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -5608,6 +5612,7 @@
 		<CamoBonus>10</CamoBonus>
 		<UrbanCamoBonus>12</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
+		<APBonus>-3</APBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -5637,6 +5642,7 @@
 		<CamoBonus>10</CamoBonus>
 		<UrbanCamoBonus>12</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
+		<APBonus>-3</APBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -8501,6 +8507,7 @@
 		<CamoBonus>14</CamoBonus>
 		<DesertCamoBonus>10</DesertCamoBonus>		
 		<StealthBonus>-5</StealthBonus>	
+		<APBonus>-2</APBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -8875,6 +8882,7 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<UrbanCamoBonus>45</UrbanCamoBonus>
 		<StealthBonus>0</StealthBonus>
+		<APBonus>-2</APBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -25822,6 +25830,7 @@
 		<CamoBonus>0</CamoBonus>
 		<UrbanCamoBonus>14</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
+		<APBonus>-2</APBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -26139,6 +26148,7 @@
 		<CamoBonus>13</CamoBonus>
 		<DesertCamoBonus>9</DesertCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
+		<APBonus>-2</APBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -26236,6 +26246,7 @@
 		<CamoBonus>0</CamoBonus>
 		<UrbanCamoBonus>14</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
+		<APBonus>-2</APBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -26430,6 +26441,7 @@
 		<DesertCamoBonus>0</DesertCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
+		<APBonus>-2</APBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -26535,6 +26547,7 @@
 		<CamoBonus>13</CamoBonus>
 		<DesertCamoBonus>9</DesertCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
+		<APBonus>-2</APBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -26628,6 +26641,7 @@
 		<CamoBonus>0</CamoBonus>
 		<UrbanCamoBonus>14</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
+		<APBonus>-2</APBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -26821,6 +26835,7 @@
 		<DesertCamoBonus>0</DesertCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
+		<APBonus>-2</APBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -26927,6 +26942,7 @@
 		<CamoBonus>13</CamoBonus>
 		<DesertCamoBonus>9</DesertCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
+		<APBonus>-2</APBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -64662,6 +64678,7 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<UrbanCamoBonus>16</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
+		<APBonus>-3</APBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -64692,6 +64709,7 @@
 		<NotBuyable>1</NotBuyable>
 		<UrbanCamoBonus>16</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
+		<APBonus>-3</APBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -64722,6 +64740,7 @@
 		<NotBuyable>1</NotBuyable>
 		<UrbanCamoBonus>16</UrbanCamoBonus>
 		<StealthBonus>-5</StealthBonus>	
+		<APBonus>-3</APBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
