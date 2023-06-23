@@ -273,7 +273,7 @@
 		<ItemCapacityPerSize62>40</ItemCapacityPerSize62>
 		<ItemCapacityPerSize63>15</ItemCapacityPerSize63>
 		<ItemCapacityPerSize64>15</ItemCapacityPerSize64>
-		<ItemCapacityPerSize65>24</ItemCapacityPerSize65>
+		<ItemCapacityPerSize65>14</ItemCapacityPerSize65>
 		<ItemCapacityPerSize66>10</ItemCapacityPerSize66>
 		<ItemCapacityPerSize67>10</ItemCapacityPerSize67>
 		<ItemCapacityPerSize68>12</ItemCapacityPerSize68>		
@@ -516,7 +516,7 @@
 		<ItemCapacityPerSize43>1</ItemCapacityPerSize43>
 		<ItemCapacityPerSize44>1</ItemCapacityPerSize44>
 		<ItemCapacityPerSize45>1</ItemCapacityPerSize45>		
-        <ItemCapacityPerSize46>1</ItemCapacityPerSize46>
+	        <ItemCapacityPerSize46>1</ItemCapacityPerSize46>
 		<ItemCapacityPerSize47>1</ItemCapacityPerSize47>
 		<ItemCapacityPerSize48>1</ItemCapacityPerSize48>
 		<ItemCapacityPerSize57>2</ItemCapacityPerSize57>		
@@ -525,7 +525,7 @@
 		<ItemCapacityPerSize62>35</ItemCapacityPerSize62>
 		<ItemCapacityPerSize63>12</ItemCapacityPerSize63>
 		<ItemCapacityPerSize64>12</ItemCapacityPerSize64>
-		<ItemCapacityPerSize65>18</ItemCapacityPerSize65>
+		<ItemCapacityPerSize65>12</ItemCapacityPerSize65>
 		<ItemCapacityPerSize66>8</ItemCapacityPerSize66>
 		<ItemCapacityPerSize67>8</ItemCapacityPerSize67>
 		<ItemCapacityPerSize68>10</ItemCapacityPerSize68>		
@@ -616,7 +616,7 @@
 		<ItemCapacityPerSize62>35</ItemCapacityPerSize62>
 		<ItemCapacityPerSize63>12</ItemCapacityPerSize63>
 		<ItemCapacityPerSize64>12</ItemCapacityPerSize64>
-		<ItemCapacityPerSize65>18</ItemCapacityPerSize65>
+		<ItemCapacityPerSize65>12</ItemCapacityPerSize65>
 		<ItemCapacityPerSize66>8</ItemCapacityPerSize66>
 		<ItemCapacityPerSize67>8</ItemCapacityPerSize67>
 		<ItemCapacityPerSize68>10</ItemCapacityPerSize68>		
@@ -707,7 +707,7 @@
 		<ItemCapacityPerSize62>35</ItemCapacityPerSize62>
 		<ItemCapacityPerSize63>12</ItemCapacityPerSize63>
 		<ItemCapacityPerSize64>12</ItemCapacityPerSize64>
-		<ItemCapacityPerSize65>18</ItemCapacityPerSize65>
+		<ItemCapacityPerSize65>12</ItemCapacityPerSize65>
 		<ItemCapacityPerSize66>8</ItemCapacityPerSize66>
 		<ItemCapacityPerSize67>8</ItemCapacityPerSize67>
 		<ItemCapacityPerSize68>10</ItemCapacityPerSize68>		
@@ -799,7 +799,7 @@
 		<ItemCapacityPerSize62>35</ItemCapacityPerSize62>
 		<ItemCapacityPerSize63>12</ItemCapacityPerSize63>
 		<ItemCapacityPerSize64>12</ItemCapacityPerSize64>
-		<ItemCapacityPerSize65>18</ItemCapacityPerSize65>
+		<ItemCapacityPerSize65>12</ItemCapacityPerSize65>
 		<ItemCapacityPerSize66>8</ItemCapacityPerSize66>
 		<ItemCapacityPerSize67>8</ItemCapacityPerSize67>
 		<ItemCapacityPerSize68>10</ItemCapacityPerSize68>		
@@ -1094,7 +1094,7 @@
 		<ItemCapacityPerSize62>6</ItemCapacityPerSize62>
 		<ItemCapacityPerSize63>4</ItemCapacityPerSize63>
 		<ItemCapacityPerSize64>2</ItemCapacityPerSize64>
-		<ItemCapacityPerSize65>4</ItemCapacityPerSize65>
+		<ItemCapacityPerSize65>2</ItemCapacityPerSize65>
 		<ItemCapacityPerSize66>1</ItemCapacityPerSize66>
 		<ItemCapacityPerSize68>4</ItemCapacityPerSize68>		
 		<ItemCapacityPerSize82>2</ItemCapacityPerSize82>	
@@ -1185,7 +1185,7 @@
 		<ItemCapacityPerSize62>3</ItemCapacityPerSize62>
 		<ItemCapacityPerSize63>2</ItemCapacityPerSize63>
 		<ItemCapacityPerSize64>1</ItemCapacityPerSize64>
-		<ItemCapacityPerSize65>2</ItemCapacityPerSize65>
+		<ItemCapacityPerSize65>1</ItemCapacityPerSize65>
 		<ItemCapacityPerSize68>1</ItemCapacityPerSize68>		
 	</POCKET>	
 	<POCKET>
@@ -1362,7 +1362,8 @@
 		<pName>MP Mag</pName>
 		<pSilhouette>47</pSilhouette>
 		<pType>1</pType>
-		<pRestriction>1024</pRestriction>		
+<!--		<pRestriction>1024</pRestriction>		-->
+		<pRestriction>268436480</pRestriction>
 		<ItemCapacityPerSize63>1</ItemCapacityPerSize63>
 		<ItemCapacityPerSize64>1</ItemCapacityPerSize64>
 		<ItemCapacityPerSize66>1</ItemCapacityPerSize66>
@@ -1372,7 +1373,8 @@
 		<pName>MP Mag</pName>
 		<pSilhouette>48</pSilhouette>
 		<pType>1</pType>
-		<pRestriction>1024</pRestriction>		
+<!--		<pRestriction>1024</pRestriction>		-->
+		<pRestriction>268436480</pRestriction>
 		<ItemCapacityPerSize63>1</ItemCapacityPerSize63>
 		<ItemCapacityPerSize64>1</ItemCapacityPerSize64>
 		<ItemCapacityPerSize66>1</ItemCapacityPerSize66>
@@ -1579,7 +1581,7 @@
 		<ItemCapacityPerSize61>36</ItemCapacityPerSize61>
 		<ItemCapacityPerSize63>15</ItemCapacityPerSize63>
 		<ItemCapacityPerSize64>15</ItemCapacityPerSize64>
-		<ItemCapacityPerSize65>18</ItemCapacityPerSize65>
+		<ItemCapacityPerSize65>15</ItemCapacityPerSize65>
 		<ItemCapacityPerSize66>10</ItemCapacityPerSize66>
 		<ItemCapacityPerSize68>10</ItemCapacityPerSize68>		
 		<ItemCapacityPerSize69>10</ItemCapacityPerSize69>
@@ -1618,7 +1620,7 @@
 		<ItemCapacityPerSize61>36</ItemCapacityPerSize61>
 		<ItemCapacityPerSize63>15</ItemCapacityPerSize63>
 		<ItemCapacityPerSize64>15</ItemCapacityPerSize64>
-		<ItemCapacityPerSize65>18</ItemCapacityPerSize65>
+		<ItemCapacityPerSize65>15</ItemCapacityPerSize65>
 		<ItemCapacityPerSize66>10</ItemCapacityPerSize66>
 		<ItemCapacityPerSize68>10</ItemCapacityPerSize68>		
 		<ItemCapacityPerSize69>10</ItemCapacityPerSize69>
@@ -1794,7 +1796,7 @@
 		<ItemCapacityPerSize62>6</ItemCapacityPerSize62>
 		<ItemCapacityPerSize63>4</ItemCapacityPerSize63>
 		<ItemCapacityPerSize64>4</ItemCapacityPerSize64>
-		<ItemCapacityPerSize65>5</ItemCapacityPerSize65>
+		<ItemCapacityPerSize65>4</ItemCapacityPerSize65>
 		<ItemCapacityPerSize66>2</ItemCapacityPerSize66>
 		<ItemCapacityPerSize68>4</ItemCapacityPerSize68>		
 		<ItemCapacityPerSize69>1</ItemCapacityPerSize69>
@@ -1828,7 +1830,7 @@
 		<ItemCapacityPerSize61>10</ItemCapacityPerSize61>
 		<ItemCapacityPerSize63>4</ItemCapacityPerSize63>
 		<ItemCapacityPerSize64>4</ItemCapacityPerSize64>
-		<ItemCapacityPerSize65>5</ItemCapacityPerSize65>
+		<ItemCapacityPerSize65>4</ItemCapacityPerSize65>
 		<ItemCapacityPerSize66>2</ItemCapacityPerSize66>
 		<ItemCapacityPerSize68>4</ItemCapacityPerSize68>		
 		<ItemCapacityPerSize73>3</ItemCapacityPerSize73>
@@ -1968,7 +1970,7 @@
 		<ItemCapacityPerSize62>6</ItemCapacityPerSize62>
 		<ItemCapacityPerSize63>4</ItemCapacityPerSize63>
 		<ItemCapacityPerSize64>4</ItemCapacityPerSize64>
-		<ItemCapacityPerSize65>5</ItemCapacityPerSize65>
+		<ItemCapacityPerSize65>4</ItemCapacityPerSize65>
 		<ItemCapacityPerSize66>2</ItemCapacityPerSize66>
 		<ItemCapacityPerSize68>4</ItemCapacityPerSize68>		
 		<ItemCapacityPerSize69>1</ItemCapacityPerSize69>
@@ -2001,7 +2003,7 @@
 		<ItemCapacityPerSize61>10</ItemCapacityPerSize61>
 		<ItemCapacityPerSize63>4</ItemCapacityPerSize63>
 		<ItemCapacityPerSize64>4</ItemCapacityPerSize64>
-		<ItemCapacityPerSize65>5</ItemCapacityPerSize65>
+		<ItemCapacityPerSize65>4</ItemCapacityPerSize65>
 		<ItemCapacityPerSize66>2</ItemCapacityPerSize66>
 		<ItemCapacityPerSize68>4</ItemCapacityPerSize68>		
 		<ItemCapacityPerSize73>4</ItemCapacityPerSize73>
@@ -2121,7 +2123,8 @@
 		<pName>3x Pistol Mag</pName>
 		<pSilhouette>88</pSilhouette>
 		<pType>1</pType>
-		<pRestriction>1024</pRestriction>
+<!--		<pRestriction>1024</pRestriction>	-->
+		<pRestriction>268436480</pRestriction>
 		<pVolume>2</pVolume>
 		<ItemCapacityPerSize60>3</ItemCapacityPerSize60>
 		<ItemCapacityPerSize61>3</ItemCapacityPerSize61>
@@ -2133,7 +2136,8 @@
 		<pName>2x Pistol Mag</pName>
 		<pSilhouette>89</pSilhouette>
 		<pType>1</pType>
-		<pRestriction>1024</pRestriction>
+<!--		<pRestriction>1024</pRestriction>	-->
+		<pRestriction>268436480</pRestriction>
 		<ItemCapacityPerSize60>2</ItemCapacityPerSize60>
 		<ItemCapacityPerSize61>2</ItemCapacityPerSize61>
 		<ItemCapacityPerSize63>2</ItemCapacityPerSize63>
@@ -2144,7 +2148,8 @@
 		<pName>Pistol Mag</pName>
 		<pSilhouette>90</pSilhouette>
 		<pType>1</pType>
-		<pRestriction>1024</pRestriction>
+<!--		<pRestriction>1024</pRestriction>	-->
+		<pRestriction>268436480</pRestriction>
 		<ItemCapacityPerSize60>1</ItemCapacityPerSize60>
 		<ItemCapacityPerSize61>1</ItemCapacityPerSize61>
 		<ItemCapacityPerSize63>1</ItemCapacityPerSize63>

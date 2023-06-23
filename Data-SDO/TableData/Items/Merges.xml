@@ -1791,7 +1791,7 @@
 		<mergeType>9</mergeType>
 		<APCost>32</APCost>
 	</MERGE>
-	<MERGE>
+<!--	<MERGE>
 		<firstItemIndex>311</firstItemIndex>
 		<secondItemIndex>2275</secondItemIndex>
 		<firstResultingItemIndex>886</firstResultingItemIndex>
@@ -1806,7 +1806,7 @@
 		<secondResultingItemIndex>0</secondResultingItemIndex>
 		<mergeType>4</mergeType>
 		<APCost>64</APCost>
-	</MERGE>
+	</MERGE>	-->
 	<MERGE>
 		<firstItemIndex>312</firstItemIndex>
 		<secondItemIndex>311</secondItemIndex>

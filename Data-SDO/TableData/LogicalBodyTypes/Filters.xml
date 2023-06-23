@@ -212,7 +212,7 @@
 	<Filter name="HasShotgunInHand">
 		<OR>
 			<WEAPON_TYPE>GUN_SHOTGUN</WEAPON_TYPE>
-			<HANDPOS op="in">747, 1322</HANDPOS>
+			<HANDPOS op="in">747, 1322, 63</HANDPOS>	<!-- shotgun animation for 94 Trapper, Marlin Camp Carbine, Flamethrower -->
 		</OR>
 	</Filter>
 	<Filter name="HasSaiga12kInHand">
@@ -247,7 +247,7 @@
 	</Filter>
 	<Filter name="HasBlackAKInHand">
 		<AND>
-			<HANDPOS op="in">602, 603, 606, 607, 608, 609, 610, 611, 616, 617, 655, 656, 742, 782б 1325, 1326</HANDPOS>
+			<HANDPOS op="in">602, 603, 606, 607, 608, 609, 610, 611, 616, 617, 655, 656, 742, 782, 1325, 1326</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasARInHand">
@@ -263,7 +263,7 @@
 	</Filter>
 	<Filter name="HasP90InHand">
 		<AND>
-			<HANDPOS op="in">15</HANDPOS>
+			<HANDPOS op="in">15, 908</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasUziSMGInHand">
@@ -347,12 +347,12 @@
 	</Filter>
 	<Filter name="HasBlackPatriotInHand">
 		<AND>
-			<HANDPOS op="in">19, 634, 685, 728, 729</HANDPOS>
+			<HANDPOS op="in">19, 634, 685, 728, 729, 769</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMilkorInHand">
 		<AND>
-			<HANDPOS op="in">40, 50, 903, 906, 907, 908, 920, 922</HANDPOS>
+			<HANDPOS op="in">40, 50, 903, 906, 907, 920, 922</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasRocketRifleInHand">
@@ -495,10 +495,10 @@
 		<Filter name="Balaclava">
 		<OR>
 			<HELMETPOS op="in">1128, 1129</HELMETPOS>
-			<HELMETPOSATTACHMENT0 op="in">1128, 1129</HELMETPOSATTACHMENT0>
-			<HELMETPOSATTACHMENT1 op="in">1128, 1129</HELMETPOSATTACHMENT1>
-			<HELMETPOSATTACHMENT2 op="in">1128, 1129</HELMETPOSATTACHMENT2>
-			<HELMETPOSATTACHMENT3 op="in">1128, 1129</HELMETPOSATTACHMENT3>
+			<HELMETPOSATTACHMENT0 op="in">1128, 1129, 2268</HELMETPOSATTACHMENT0>
+			<HELMETPOSATTACHMENT1 op="in">1128, 1129, 2268</HELMETPOSATTACHMENT1>
+			<HELMETPOSATTACHMENT2 op="in">1128, 1129, 2268</HELMETPOSATTACHMENT2>
+			<HELMETPOSATTACHMENT3 op="in">1128, 1129, 2268</HELMETPOSATTACHMENT3>
 		</OR>
 	</Filter>
 	<Filter name="IsWearingBalaclavaAndHasPistol">
