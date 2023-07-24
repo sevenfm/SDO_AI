@@ -4669,7 +4669,7 @@
 		<szMenuRowText>Unfold Stock</szMenuRowText>
 		<szTooltipText>Unfold the stock to make the gun ready for combat again.</szTooltipText>
 	</TRANSFORM>	
-	<TRANSFORM>
+<!--	<TRANSFORM>
 		<usItem>2544</usItem>
 		<usResult1>615</usResult1>
 		<usResult2>1008</usResult2>
@@ -4677,7 +4677,7 @@
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Separate Stock</szMenuRowText>
 		<szTooltipText>Separate the attached stock from the gun again.</szTooltipText>
-	</TRANSFORM>	
+	</TRANSFORM>	-->
 	<TRANSFORM>
 		<usItem>612</usItem>
 		<usResult>2545</usResult>

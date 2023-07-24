@@ -4922,10 +4922,10 @@
   </ITEM>
   <ITEM>
     <uiIndex>615</uiIndex>
-    <szItemName>AMD-65M</szItemName>
-    <szLongItemName>AMD-65M</szLongItemName>
+    <szItemName>АКМ-63</szItemName>
+    <szLongItemName>АКМ-63</szLongItemName>
     <szItemDesc>Эта венгерская копия АК не отличается особой управляемостью, но передняя рукоятка помогает лучше удерживать оружие во время стрельбы.</szItemDesc>
-    <szBRName>AMD-65M</szBRName>
+    <szBRName>АКМ-63</szBRName>
     <szBRDesc>Несмотря на отсутствие фирменной деревянной отделки, это оружие заставляет задаться вопросом: "А нужна ли миру еще одна подделка автомата Калашникова?" И наш ответ однозначен - "ДА".</szBRDesc>
   </ITEM>
   <ITEM>
