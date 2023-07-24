@@ -5897,6 +5897,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<uiExtraType>3</uiExtraType>	<!-- front + back protection -->
 		<BR_NewInventory>3</BR_NewInventory>
 		<AimBonus>-2</AimBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -27009,6 +27010,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<uiExtraType>3</uiExtraType>	<!-- front + back protection -->
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>-1</AimBonus>
@@ -27052,6 +27054,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<uiExtraType>1</uiExtraType>	<!-- front protection only -->
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -64398,7 +64401,7 @@
 		<szBRName>Ballistic Face Mask</szBRName>
 		<szBRDesc>Always wanted to look like the killer from the last teen slasher flick? Now is your chance!</szBRDesc>
 		<usItemClass>2048</usItemClass>
-		<AttachmentClass>8192</AttachmentClass>		
+		<AttachmentClass>8192</AttachmentClass>
 		<nasAttachmentClass>67108864</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<AttachmentPoint>36028797018963968</AttachmentPoint>
@@ -64417,6 +64420,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<uiExtraType>1</uiExtraType>	<!-- front protection only -->
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>-10</ToHitBonus>

@@ -13646,6 +13646,8 @@
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>7</MaxDistForMessyDeath>
 		<AutoPenalty>8</AutoPenalty>
+		<bRecoilX>4.5</bRecoilX>
+		<bRecoilY>7</bRecoilY>
 		<ManualReloadSound>476</ManualReloadSound>
 		<nAccuracy>42</nAccuracy>
 		<ubAimLevels>4</ubAimLevels>
@@ -13685,6 +13687,8 @@
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>7</MaxDistForMessyDeath>
 		<AutoPenalty>8</AutoPenalty>
+		<bRecoilX>4.5</bRecoilX>
+		<bRecoilY>7</bRecoilY>
 		<ManualReloadSound>476</ManualReloadSound>
 		<nAccuracy>42</nAccuracy>
 		<ubAimLevels>4</ubAimLevels>
