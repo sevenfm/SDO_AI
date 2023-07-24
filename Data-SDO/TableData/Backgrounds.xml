@@ -68,8 +68,8 @@
 		<stealth>0</stealth>                              <!-- +- effectiveness, -20 to 20 -->
 		<increased_maxcth>0</increased_maxcth>            <!-- +- max possible cth, -5 to 5 -->
 		<hearing_night>0</hearing_night>                  <!-- +- hearing range, -5 to 2 -->
-        <hearing_day>0</hearing_day>                      <!-- +- hearing range, -5 to 2 -->
-        <disarm_trap>0</disarm_trap>                      <!-- +- trap disarm ability (10 equals 1 LVL/5 DEX/10 MEC/1.6 EXP), -50 to 50 -->
+	        <hearing_day>0</hearing_day>                      <!-- +- hearing range, -5 to 2 -->
+	        <disarm_trap>0</disarm_trap>                      <!-- +- trap disarm ability (10 equals 1 LVL/5 DEX/10 MEC/1.6 EXP), -50 to 50 -->
 
 		<!-- +- % approach effectiveness, -50 to 20 -->
 		<approach_friendly>0</approach_friendly>
@@ -78,9 +78,9 @@
 		<approach_recruit>0</approach_recruit>
 
 		<breachingcharge>0</breachingcharge>              <!-- +- success chance with door braching charges, -100 to 100 -->
-        <cth_vs_creatures>0</cth_vs_creatures>            <!-- +- cth with firearms when aiming at creatures, -10 to 10 -->
-        <insurance>0</insurance>                          <!-- +- % insurance cost, -50 to 200 -->
-        <spotter>0</spotter>                              <!-- +- % spotter skill effectiveness, -30 to 30 -->
+	        <cth_vs_creatures>0</cth_vs_creatures>            <!-- +- cth with firearms when aiming at creatures, -10 to 10 -->
+	        <insurance>0</insurance>                          <!-- +- % insurance cost, -50 to 200 -->
+	        <spotter>0</spotter>                              <!-- +- % spotter skill effectiveness, -30 to 30 -->
 	
 		<!-- on/off properties: 1 for on, 0 for off -->      
 		<druguse>0</druguse>                              <!-- might use drugs from inventory (the 'Larry'-behaviour) -->
@@ -91,6 +91,7 @@
 		<corruptionspread>0</corruptionspread>            <!-- unused in the trunk -->
 		<no_male>0</no_male>                              <!-- IMP creation: cannot be selected by males -->
 		<no_female>0</no_female>                          <!-- IMP creation: cannot be selected by females -->
+		<double_toss>0</double_toss>			  <!-- can toss two grenades at once -->
 	</BACKGROUND>
 	<!-- Note that Barry's background had to be moved to slot 255 due to index number 0 already being taken -->
 	<!-- Blood -->
@@ -267,13 +268,14 @@
 		<uiIndex>13</uiIndex>
 		<szName>Bomber</szName>
 		<szShortName>Bomber</szShortName>
-		<szDescription>Wether you call them terrorists or freedom fighters often &#10;depends on your relation to those killed.</szDescription>
+		<szDescription>Whether you call them terrorists or freedom fighters often &#10;depends on your relation to those killed.</szDescription>
 		<explosives>6</explosives>
 		<breachingcharge>30</breachingcharge>		
 		<traplevel>1</traplevel>
 		<insurance>40</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<double_toss>1</double_toss>
 	</BACKGROUND>	
 	<!-- Fox -->
 	<BACKGROUND>
