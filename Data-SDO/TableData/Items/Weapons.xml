@@ -5923,7 +5923,7 @@
 	<WEAPON>
 		<uiIndex>664</uiIndex>
 		<szWeaponName>HK G36C</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>10</ubReadyTime>
@@ -6007,7 +6007,7 @@
 	<WEAPON>
 		<uiIndex>666</uiIndex>
 		<szWeaponName>HK G36K RAS</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -9503,7 +9503,7 @@
 	<WEAPON>
 		<uiIndex>756</uiIndex>
 		<szWeaponName>HK G36K</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -19289,7 +19289,7 @@
 	<WEAPON>
 		<uiIndex>2475</uiIndex>
 		<szWeaponName>HK G36C )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>10</ubReadyTime>
@@ -19418,7 +19418,7 @@
 	<WEAPON>
 		<uiIndex>2478</uiIndex>
 		<szWeaponName>HK G36K )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -19795,7 +19795,7 @@
 	<WEAPON>
 		<uiIndex>2487</uiIndex>
 		<szWeaponName>HK G36K RAS )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
