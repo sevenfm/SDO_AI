@@ -8834,7 +8834,7 @@
 		<uiIndex>739</uiIndex>
 		<szWeaponName>U-94S UDAR</szWeaponName>
 		<ubWeaponClass>1</ubWeaponClass>
-		<ubWeaponType>8</ubWeaponType>
+		<ubWeaponType>1</ubWeaponType>
 		<ubCalibre>28</ubCalibre>
 		<ubReadyTime>3</ubReadyTime>
 		<ubShotsPer4Turns>22.94</ubShotsPer4Turns>
