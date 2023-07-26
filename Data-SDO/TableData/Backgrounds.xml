@@ -92,6 +92,8 @@
 		<no_male>0</no_male>                              <!-- IMP creation: cannot be selected by males -->
 		<no_female>0</no_female>                          <!-- IMP creation: cannot be selected by females -->
 		<double_toss>0</double_toss>			  <!-- can toss two grenades at once -->
+		<wood_camo>0</wood_camo>			  <!-- always has wood camo -->
+		<permanent_camo>0</permanent_camo>		  <!-- always has wood camo -->
 	</BACKGROUND>
 	<!-- Note that Barry's background had to be moved to slot 255 due to index number 0 already being taken -->
 	<!-- Blood -->
@@ -236,6 +238,7 @@
 		<water>-10</water>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<wood_camo>1</wood_camo>
 	</BACKGROUND>
 	<!-- Red -->
 	<BACKGROUND>
@@ -2135,6 +2138,7 @@
 		<capitulation>5</capitulation>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<wood_camo>1</wood_camo>
 	</BACKGROUND>
 	<!-- Biggins -->
 	<BACKGROUND>
@@ -2175,6 +2179,7 @@
 		<traplevel>1</traplevel> 
 		<no_male>1</no_male>
 		<no_female>1</no_female>		
+	<wood_camo>1</wood_camo>
     </BACKGROUND>
 	<!-- Brain -->
 	<BACKGROUND>
@@ -2278,10 +2283,12 @@
 		<ap_tropical>4</ap_tropical>
 		<cth_blades>3</cth_blades>   
 		<camo>5</camo>
-        <spotter>10</spotter>	
+        	<spotter>10</spotter>	
 		<traplevel>1</traplevel>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<wood_camo>1</wood_camo>
+		<permanent_camo>1</permanent_camo>
 	</BACKGROUND>	
 	<!-- Skitz -->
 	<BACKGROUND>
