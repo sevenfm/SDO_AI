@@ -6393,7 +6393,7 @@
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>		
-		<TwoHanded>1</TwoHanded>
+<!--		<TwoHanded>1</TwoHanded>	-->
 		<Attachment>1</Attachment>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
@@ -10612,7 +10612,8 @@
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
 <!--		<AvailableAttachmentPoint>302892515329</AvailableAttachmentPoint>	-->
-		<AvailableAttachmentPoint>285712646145</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>285712646145</AvailableAttachmentPoint>	-->
+		<AvailableAttachmentPoint>285712580609</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>504675837149184</AvailableAttachmentPoint>			
 		<ubClassIndex>347</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -10695,7 +10696,8 @@
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>		
 		<AvailableAttachmentPoint>327681</AvailableAttachmentPoint>			
-		<AvailableAttachmentPoint>524288</AvailableAttachmentPoint>		
+		<AvailableAttachmentPoint>524288</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>33554432</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>4294967296</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>		
 		<ubClassIndex>349</ubClassIndex>
@@ -10718,10 +10720,11 @@
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>900</BR_ROF>
-		<PercentNoiseReduction>75</PercentNoiseReduction>
-		<HideMuzzleFlash>1</HideMuzzleFlash>		
+<!--		<PercentNoiseReduction>75</PercentNoiseReduction>	-->
+<!--		<HideMuzzleFlash>1</HideMuzzleFlash>			-->
+		<DefaultAttachment>207</DefaultAttachment>
 		<DefaultAttachment>2102</DefaultAttachment>
-		<DefaultAttachment>2137</DefaultAttachment>		
+		<DefaultAttachment>2137</DefaultAttachment>
 		<usOverheatingCooldownFactor>75.0</usOverheatingCooldownFactor>
 		<overheatCooldownModificator>-0.2</overheatCooldownModificator>			
 		<DamageChance>10</DamageChance>
@@ -17723,7 +17726,8 @@
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
 <!--		<AvailableAttachmentPoint>302892515329</AvailableAttachmentPoint>	-->
-		<AvailableAttachmentPoint>285712646145</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>285712646145</AvailableAttachmentPoint>	-->
+		<AvailableAttachmentPoint>285712580609</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>223200860438528</AvailableAttachmentPoint>			
 		<ubClassIndex>613</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -72588,7 +72592,9 @@
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>		
 		<AvailableAttachmentPoint>262145</AvailableAttachmentPoint>			
-		<AvailableAttachmentPoint>524288</AvailableAttachmentPoint>		
+		<AvailableAttachmentPoint>524288</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>33554432</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>4294967296</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>214404767416320</AvailableAttachmentPoint>		
 		<ubClassIndex>2503</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -72608,9 +72614,11 @@
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
 		<NotBuyable>1</NotBuyable>
-		<PercentNoiseReduction>75</PercentNoiseReduction>
-		<HideMuzzleFlash>1</HideMuzzleFlash>		
+<!--		<PercentNoiseReduction>75</PercentNoiseReduction>	-->
+<!--		<HideMuzzleFlash>1</HideMuzzleFlash>			-->
 		<DefaultAttachment>2102</DefaultAttachment>	
+		<DefaultAttachment>2137</DefaultAttachment>		
+		<DefaultAttachment>207</DefaultAttachment>	
 		<usOverheatingCooldownFactor>75.0</usOverheatingCooldownFactor>
 		<overheatCooldownModificator>-0.2</overheatCooldownModificator>			
 		<DamageChance>10</DamageChance>

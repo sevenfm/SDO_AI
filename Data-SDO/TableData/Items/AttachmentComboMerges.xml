@@ -716,20 +716,20 @@
 		<usAttachment2>316</usAttachment2>
 		<usResult>1118</usResult>
 	</ATTACHMENTCOMBOMERGE>
-	<ATTACHMENTCOMBOMERGE>	<!-- Rag + Rag + String + Quick Glue = AR-Mag / Grenade Pouch -->
+	<ATTACHMENTCOMBOMERGE>	<!-- Rag + String + Quick Glue = AR-Mag / Grenade Pouch -->
 		<uiIndex>113</uiIndex>
 		<usItem>1022</usItem>
 		<usAttachment1>311</usAttachment1>
 		<usAttachment2>309</usAttachment2>
-		<usAttachment3>1022</usAttachment3>
+<!--		<usAttachment3>1022</usAttachment3>	-->
 		<usResult>1170</usResult>
 	</ATTACHMENTCOMBOMERGE>
-	<ATTACHMENTCOMBOMERGE>	<!-- Rag + Rag + Rubber Band + Quick Glue = Canteen / Utility Pouch -->
+	<ATTACHMENTCOMBOMERGE>	<!-- Rag + Rubber Band + Quick Glue = Canteen / Utility Pouch -->
 		<uiIndex>114</uiIndex>
 		<usItem>1022</usItem>
 		<usAttachment1>323</usAttachment1>
 		<usAttachment2>309</usAttachment2>
-		<usAttachment3>1022</usAttachment3>
+<!--		<usAttachment3>1022</usAttachment3>	-->
 		<usResult>1172</usResult>
 	</ATTACHMENTCOMBOMERGE>
 	<!-- C4 Small + Detonator + Copper Wire = Shaped Charge -->
