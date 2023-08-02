@@ -94,6 +94,7 @@
 		<double_toss>0</double_toss>			  <!-- can toss two grenades at once -->
 		<wood_camo>0</wood_camo>			  <!-- always has wood camo -->
 		<permanent_camo>0</permanent_camo>		  <!-- always has wood camo -->
+		<russian_vodka>0</russian_vodka>		  <!-- stats are increased under alcohol -->
 	</BACKGROUND>
 	<!-- Note that Barry's background had to be moved to slot 255 due to index number 0 already being taken -->
 	<!-- Blood -->
@@ -223,6 +224,7 @@
 		<water>-5</water>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<russian_vodka>1</russian_vodka>
 	</BACKGROUND>
 	<!-- Shadow -->
 	<BACKGROUND>

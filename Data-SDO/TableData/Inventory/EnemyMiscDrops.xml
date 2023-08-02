@@ -39,7 +39,7 @@
 	<DROPITEM>	<!-- first aid/med kits -->
 		<uiIndex>6</uiIndex>
 		<usItemClass>4096</usItemClass>
-		<ubEnemyDropRate>20</ubEnemyDropRate>
+		<ubEnemyDropRate>25</ubEnemyDropRate>
 		<ubMilitiaDropRate>0</ubMilitiaDropRate>
 	</DROPITEM>
 	<DROPITEM>	<!-- kits -->

@@ -7545,18 +7545,18 @@
   </ITEM>
   <ITEM>
 	<uiIndex>943</uiIndex>
-	<szItemName>Army Cap</szItemName>
-	<szLongItemName>Army Cap</szLongItemName>
-	<szItemDesc>Standard issue headwear used by paramilitary troops, regular grunts, contractors and everyone else who likes a stylish cap.</szItemDesc>
-	<szBRName>Army Cap</szBRName>
-	<szBRDesc>Standard issue headwear used by paramilitary troops, regular grunts, contractors and everyone else who likes a stylish cap.</szBRDesc>  </ITEM>
+	<szItemName>Армейская кепка</szItemName>
+	<szLongItemName>Армейская кепка</szLongItemName>
+	<szItemDesc>Стандартный головной убор военизированных формирований, рядовых пехотинцев, контрактников и вообщу всех, кто любит стильную кепку.</szItemDesc>
+	<szBRName>Армейская кепка</szBRName>
+	<szBRDesc>Стандартный головной убор военизированных формирований, рядовых пехотинцев, контрактников и вообщу всех, кто любит стильную кепку.</szBRDesc>  </ITEM>
   <ITEM>
 	<uiIndex>944</uiIndex>
-	<szItemName>Baseball Cap</szItemName>
-	<szLongItemName>Baseball Cap</szLongItemName>
-	<szItemDesc>This baseball cap is the perfect headwear if your helmet gets too hot. Provides limited camouflage and protects the eyes from bright sun light.</szItemDesc>
-	<szBRName>Baseball Cap</szBRName>
-	<szBRDesc>This baseball cap is the perfect headwear if your helmet gets too hot. Provides limited camouflage and protects the eyes from bright sun light.</szBRDesc>
+	<szItemName>Бейсболка</szItemName>
+	<szLongItemName>Бейсболка</szLongItemName>
+	<szItemDesc>Эта бейсболка - идеальный головной убор для жаркой погоды. Обеспечивает некоторую маскировку и защищает глаза от яркого солнечного света.</szItemDesc>
+	<szBRName>Бейсболка</szBRName>
+	<szBRDesc>Эта бейсболка - идеальный головной убор для жаркой погоды. Обеспечивает некоторую маскировку и защищает глаза от яркого солнечного света.</szBRDesc>
   </ITEM>
   <ITEM>
 	<uiIndex>945</uiIndex>

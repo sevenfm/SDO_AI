@@ -294,7 +294,7 @@
 		<ubCoverage>80</ubCoverage>
 		<ubDegradePercent>25</ubDegradePercent>
 	</ARMOUR>
-	<ARMOUR>
+	<ARMOUR>	<!-- Woodland Hat -->
 		<uiIndex>42</uiIndex>
 		<ubArmourClass>0</ubArmourClass>
 		<ubProtection>1</ubProtection>
@@ -308,42 +308,42 @@
 		<ubCoverage>99</ubCoverage>
 		<ubDegradePercent>25</ubDegradePercent>
 	</ARMOUR>
-	<ARMOUR>
+	<ARMOUR> 	<!-- Officer's Hat -->
 		<uiIndex>44</uiIndex>
 		<ubArmourClass>0</ubArmourClass>
 		<ubProtection>1</ubProtection>
 		<ubCoverage>99</ubCoverage>
 		<ubDegradePercent>25</ubDegradePercent>
 	</ARMOUR>
-	<ARMOUR>
+	<ARMOUR>	<!-- Red Beret -->
 		<uiIndex>45</uiIndex>
 		<ubArmourClass>0</ubArmourClass>
 		<ubProtection>1</ubProtection>
 		<ubCoverage>99</ubCoverage>
 		<ubDegradePercent>25</ubDegradePercent>
 	</ARMOUR>
-	<ARMOUR>
+	<ARMOUR>	<!-- Russian Cap -->
 		<uiIndex>46</uiIndex>
 		<ubArmourClass>0</ubArmourClass>
 		<ubProtection>1</ubProtection>
 		<ubCoverage>99</ubCoverage>
 		<ubDegradePercent>25</ubDegradePercent>
 	</ARMOUR>
-	<ARMOUR>
+	<ARMOUR>	<!-- Fur Hat -->
 		<uiIndex>47</uiIndex>
 		<ubArmourClass>0</ubArmourClass>
 		<ubProtection>1</ubProtection>
 		<ubCoverage>99</ubCoverage>
 		<ubDegradePercent>25</ubDegradePercent>
 	</ARMOUR>
-	<ARMOUR>
+	<ARMOUR>	<!-- Officer's Coat -->
 		<uiIndex>48</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
 		<ubProtection>5</ubProtection>
 		<ubCoverage>99</ubCoverage>
 		<ubDegradePercent>25</ubDegradePercent>
 	</ARMOUR>
-	<ARMOUR>
+	<ARMOUR>	<!-- Officer's Hat -->
 		<uiIndex>49</uiIndex>
 		<ubArmourClass>0</ubArmourClass>
 		<ubProtection>1</ubProtection>
@@ -1468,6 +1468,20 @@
 		<ubArmourClass>0</ubArmourClass>
 		<ubProtection>1</ubProtection>
 		<ubCoverage>98</ubCoverage>
+		<ubDegradePercent>25</ubDegradePercent>
+	</ARMOUR>
+	<ARMOUR>	<!-- Army Cap -->
+		<uiIndex>210</uiIndex>
+		<ubArmourClass>0</ubArmourClass>
+		<ubProtection>1</ubProtection>
+		<ubCoverage>45</ubCoverage>
+		<ubDegradePercent>25</ubDegradePercent>
+	</ARMOUR>
+	<ARMOUR>	<!-- Baseball Cap -->
+		<uiIndex>211</uiIndex>
+		<ubArmourClass>0</ubArmourClass>
+		<ubProtection>1</ubProtection>
+		<ubCoverage>45</ubCoverage>
 		<ubDegradePercent>25</ubDegradePercent>
 	</ARMOUR>
 </ARMOURLIST>

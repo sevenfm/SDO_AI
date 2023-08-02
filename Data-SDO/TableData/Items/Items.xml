@@ -6710,7 +6710,7 @@
 		<AimBonus>5</AimBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
-			<PercentHandling>25</PercentHandling>			
+			<PercentHandling>25</PercentHandling>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS>
@@ -30285,7 +30285,7 @@
 		<szBRName>Army Cap</szBRName>
 		<szBRDesc>Standard issue headwear used by paramilitary troops, regular grunts, contractors and everyone else who likes a stylish cap.</szBRDesc>
 		<usItemClass>2048</usItemClass>
-		<ubClassIndex>15</ubClassIndex>
+		<ubClassIndex>210</ubClassIndex>
 		<ubGraphicType>7</ubGraphicType>
 		<ubGraphicNum>45</ubGraphicNum>
 		<ubWeight>3</ubWeight>
@@ -30315,7 +30315,7 @@
 		<szBRName>Baseball Cap</szBRName>
 		<szBRDesc>This baseball cap is the perfect headwear if your helmet gets too hot. Provides limited camouflage and protects the eyes from bright sun light.</szBRDesc>
 		<usItemClass>2048</usItemClass>
-		<ubClassIndex>16</ubClassIndex>
+		<ubClassIndex>211</ubClassIndex>
 		<ItemFlag>16384</ItemFlag>
 		<ubGraphicType>7</ubGraphicType>
 		<ubGraphicNum>46</ubGraphicNum>
