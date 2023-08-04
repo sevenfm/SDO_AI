@@ -31,7 +31,7 @@
 		<ubType>1</ubType>
 		<ubDamage>1</ubDamage>
 		<ubStunDamage>140</ubStunDamage>
-		<ubRadius>2</ubRadius>
+		<ubRadius>3</ubRadius>
 		<ubVolume>70</ubVolume>
 		<ubVolatility>0</ubVolatility>
 		<ubAnimationID>4</ubAnimationID>
@@ -2907,7 +2907,7 @@
 		<ubType>1</ubType>
 		<ubDamage>1</ubDamage>
 		<ubStunDamage>140</ubStunDamage>
-		<ubRadius>2</ubRadius>
+		<ubRadius>3</ubRadius>
 		<ubVolume>70</ubVolume>
 		<ubVolatility>0</ubVolatility>
 		<ubAnimationID>32</ubAnimationID>

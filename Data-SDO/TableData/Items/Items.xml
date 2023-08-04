@@ -7933,6 +7933,7 @@
 		<usPrice>20</usPrice>
 		<ubCoolness>3</ubCoolness>
 		<Damageable>1</Damageable>
+		<itemflag>4096</itemflag>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -8095,6 +8096,7 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Metal>1</Metal>
+		<itemflag>4096</itemflag>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -8210,6 +8212,7 @@
 		<usPrice>30</usPrice>
 		<ubCoolness>1</ubCoolness>
 		<Damageable>1</Damageable>
+		<itemflag>4096</itemflag>	<!-- ATTENTION_ITEM -->
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -32872,6 +32875,7 @@
 		<usPrice>150</usPrice>
 		<ubCoolness>3</ubCoolness>
 		<Metal>1</Metal>
+		<itemflag>4096</itemflag>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -32948,6 +32952,7 @@
 		<ItemSize>84</ItemSize>
 		<usPrice>100</usPrice>
 		<ubCoolness>2</ubCoolness>
+		<itemflag>4096</itemflag>	<!-- ATTENTION_ITEM -->
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />

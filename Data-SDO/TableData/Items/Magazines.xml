@@ -2569,7 +2569,7 @@
 		<ubAmmoType>1</ubAmmoType>
 		<ubMagType>0</ubMagType>
 	</MAGAZINE>
-	<MAGAZINE>
+	<MAGAZINE>	<!-- 7.62x25mm SMG Mag, FMJ -->
 		<uiIndex>367</uiIndex>
 		<ubCalibre>20</ubCalibre>
 		<ubMagSize>30</ubMagSize>
