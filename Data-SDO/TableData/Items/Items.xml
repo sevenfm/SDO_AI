@@ -30421,7 +30421,7 @@
 		<ToHitBonus>25</ToHitBonus>
 		<BestLaserRange>220</BestLaserRange>
 		<ubLaserType>2</ubLaserType>
-		<PercentReadyTimeAPReduction>15</PercentReadyTimeAPReduction>
+<!--		<PercentReadyTimeAPReduction>15</PercentReadyTimeAPReduction>		-->
 		<PercentAPReduction>20</PercentAPReduction>
 		<DayVisionRangeBonus>0</DayVisionRangeBonus>		
 		<BrightLightVisionRangeBonus>0</BrightLightVisionRangeBonus>			
@@ -30431,7 +30431,7 @@
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>
 		<STAND_MODIFIERS>
 			<PercentBase>10</PercentBase>
-			<PercentCap>2</PercentCap>			
+			<PercentCap>2</PercentCap>
 			<PercentTargetTrackingSpeed>25</PercentTargetTrackingSpeed>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -30510,7 +30510,7 @@
 		<ToHitBonus>25</ToHitBonus>
 		<BestLaserRange>180</BestLaserRange>
 		<ubLaserType>3</ubLaserType>
-		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>		
+<!--		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>		-->
 		<PercentAPReduction>10</PercentAPReduction>
 <!--		<ScopeMagFactor>1.0</ScopeMagFactor>	-->
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -32022,14 +32022,14 @@
 		<Electronic>1</Electronic>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>
+<!--		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>	-->
 		<PercentAPReduction>15</PercentAPReduction>
 		<AimBonus>4</AimBonus>
 		<ScopeMagFactor>1.0</ScopeMagFactor>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>10</PercentBase>
-			<PercentCap>2</PercentCap>			
+			<PercentCap>2</PercentCap>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -32427,13 +32427,14 @@
 		<Electronic>1</Electronic>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>
+<!--		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>	-->
 		<PercentAPReduction>20</PercentAPReduction>
 		<AimBonus>5</AimBonus>
 		<ScopeMagFactor>1.0</ScopeMagFactor>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>10</PercentBase>
+			<PercentCap>2</PercentCap>
 			<PercentTargetTrackingSpeed>10</PercentTargetTrackingSpeed>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -36243,8 +36244,8 @@
 		<ToHitBonus>20</ToHitBonus>
 		<BestLaserRange>120</BestLaserRange>
 		<ubLaserType>3</ubLaserType>
-		<PercentReadyTimeAPReduction>10</PercentReadyTimeAPReduction>		
-		<PercentAPReduction>20</PercentAPReduction>
+<!--		<PercentReadyTimeAPReduction>10</PercentReadyTimeAPReduction>
+		<PercentAPReduction>20</PercentAPReduction>	-->
 		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
@@ -37649,7 +37650,7 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>3</AimBonus>
-		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>
+<!--		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>		-->
 		<PercentAPReduction>5</PercentAPReduction>
 		<ScopeMagFactor>1.0</ScopeMagFactor>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -59092,7 +59093,7 @@
 		<Electronic>1</Electronic>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<PercentReadyTimeAPReduction>15</PercentReadyTimeAPReduction>
+<!--		<PercentReadyTimeAPReduction>15</PercentReadyTimeAPReduction>		-->
 		<PercentAPReduction>15</PercentAPReduction>
 		<PercentTunnelVision>25</PercentTunnelVision>
 		<AimBonus>5</AimBonus>
@@ -59385,7 +59386,7 @@
 		<Electronic>1</Electronic>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<PercentReadyTimeAPReduction>15</PercentReadyTimeAPReduction>
+<!--		<PercentReadyTimeAPReduction>15</PercentReadyTimeAPReduction>	-->
 		<PercentAPReduction>20</PercentAPReduction>
 		<PercentTunnelVision>25</PercentTunnelVision>
 		<AimBonus>5</AimBonus>
@@ -59393,6 +59394,7 @@
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>10</PercentBase>
+			<PercentCap>2</PercentCap>
 			<PercentTargetTrackingSpeed>10</PercentTargetTrackingSpeed>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -59486,6 +59488,7 @@
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>10</PercentBase>
+			<PercentCap>2</PercentCap>
 			<PercentTargetTrackingSpeed>10</PercentTargetTrackingSpeed>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -59709,7 +59712,7 @@
 		<ToHitBonus>25</ToHitBonus>
 		<AimBonus>5</AimBonus>
 		<BestLaserRange>220</BestLaserRange>
-		<PercentReadyTimeAPReduction>15</PercentReadyTimeAPReduction>
+<!--		<PercentReadyTimeAPReduction>15</PercentReadyTimeAPReduction>		-->
 		<PercentAPReduction>20</PercentAPReduction>
 		<PercentTunnelVision>10</PercentTunnelVision>
 		<ScopeMagFactor>1.0</ScopeMagFactor>
@@ -59717,7 +59720,7 @@
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>
 		<STAND_MODIFIERS>
 			<PercentBase>10</PercentBase>
-			<PercentCap>2</PercentCap>			
+			<PercentCap>2</PercentCap>
 			<PercentTargetTrackingSpeed>25</PercentTargetTrackingSpeed>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -59753,7 +59756,7 @@
 		<Electronic>1</Electronic>
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>		
-		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>
+<!--		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>		-->
 		<PercentAPReduction>20</PercentAPReduction>
 		<AimBonus>5</AimBonus>
 		<ScopeMagFactor>1.0</ScopeMagFactor>
@@ -61056,11 +61059,12 @@
 		<BlockIronSight>1</BlockIronSight>
 		<NotInEditor>1</NotInEditor>		
 		<Electronic>1</Electronic>	
-		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>
+<!--		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>		-->
 		<PercentAPReduction>20</PercentAPReduction>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>10</PercentBase>		
+			<PercentCap>2</PercentCap>
 			<PercentTargetTrackingSpeed>15</PercentTargetTrackingSpeed>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -61821,13 +61825,14 @@
 		<BlockIronSight>1</BlockIronSight>
 		<NotInEditor>1</NotInEditor>		
 		<Electronic>1</Electronic>
-		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>
+<!--		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>	-->
 		<PercentAPReduction>20</PercentAPReduction>
 		<ScopeMagFactor>1.0</ScopeMagFactor>
 		<AimBonus>5</AimBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>10</PercentBase>
+			<PercentCap>2</PercentCap>
 			<PercentTargetTrackingSpeed>10</PercentTargetTrackingSpeed>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -61860,7 +61865,7 @@
 		<BlockIronSight>1</BlockIronSight>
 		<NotInEditor>1</NotInEditor>		
 		<Electronic>1</Electronic>
-		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>
+<!--		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>	-->
 		<PercentAPReduction>20</PercentAPReduction>
 		<ScopeMagFactor>1.0</ScopeMagFactor>		
 		<AimBonus>5</AimBonus>
@@ -61903,13 +61908,14 @@
 		<Electronic>1</Electronic>
 		<Inseparable>1</Inseparable>
 		<HiddenAttachment>1</HiddenAttachment>
-		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>
+<!--		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>	-->
 		<PercentAPReduction>20</PercentAPReduction>
 		<AimBonus>5</AimBonus>
 		<ScopeMagFactor>1.0</ScopeMagFactor>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>10</PercentBase>
+			<PercentCap>2</PercentCap>
 			<PercentTargetTrackingSpeed>10</PercentTargetTrackingSpeed>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -72207,7 +72213,6 @@
 		<BR_ROF>650</BR_ROF>
 		<BurstToHitBonus>2</BurstToHitBonus>
 		<AutoFireToHitBonus>2</AutoFireToHitBonus>
-		<PercentReadyTimeAPReduction>5</PercentReadyTimeAPReduction>
 		<DefaultAttachment>2102</DefaultAttachment>			
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>5</DamageChance>
