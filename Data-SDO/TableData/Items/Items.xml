@@ -20244,8 +20244,9 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>		
-		<AvailableAttachmentPoint>4194304</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>2097152</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>4194304</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>33554432</AvailableAttachmentPoint>	
 		<AvailableAttachmentPoint>2147483648</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>213305255788544</AvailableAttachmentPoint>			
@@ -20268,7 +20269,8 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>620</BR_ROF>
-		<DefaultAttachment>2103</DefaultAttachment>		
+		<DefaultAttachment>2103</DefaultAttachment>
+		<DefaultAttachment>945</DefaultAttachment>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>45.0</DirtIncreaseFactor>
@@ -30373,7 +30375,8 @@
 		<BR_NewInventory>0</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>		
 		<ToHitBonus>20</ToHitBonus>
-		<BestLaserRange>300</BestLaserRange>
+		<BestLaserRange>120</BestLaserRange>
+		<ubLaserType>0</ubLaserType>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentTargetTrackingSpeed>-50</PercentTargetTrackingSpeed>
@@ -70656,7 +70659,8 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>		
+		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>2097152</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>4194304</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>33554432</AvailableAttachmentPoint>	
 		<AvailableAttachmentPoint>2147483648</AvailableAttachmentPoint>		
@@ -70679,7 +70683,8 @@
 		<TwoHanded>1</TwoHanded>
 		<NotBuyable>1</NotBuyable>
 		<BR_ROF>620</BR_ROF>
-		<DefaultAttachment>2103</DefaultAttachment>		
+		<DefaultAttachment>2103</DefaultAttachment>
+		<DefaultAttachment>945</DefaultAttachment>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>45.0</DirtIncreaseFactor>
