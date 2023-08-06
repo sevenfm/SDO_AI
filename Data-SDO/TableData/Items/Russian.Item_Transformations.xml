@@ -7023,6 +7023,14 @@
 		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
+		<usItem>672</usItem>
+		<usResult1>672</usResult1>			
+		<usAPCost>64</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
 		<usItem>674</usItem>
 		<usResult1>674</usResult1>			
 		<usAPCost>64</usAPCost>
@@ -8176,6 +8184,14 @@
 	<TRANSFORM>
 		<usItem>2089</usItem>
 		<usResult1>2089</usResult1>			
+		<usAPCost>64</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>2461</usItem>
+		<usResult1>2461</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
