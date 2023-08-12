@@ -1210,11 +1210,11 @@
 		<itemIndex>776</itemIndex>
 		<APCost>64</APCost>
 	</ATTACHMENT>	
-	<ATTACHMENT>
+<!--	<ATTACHMENT>
 		<attachmentIndex>1181</attachmentIndex>
 		<itemIndex>18</itemIndex>
 		<APCost>15</APCost>
-	</ATTACHMENT>	
+	</ATTACHMENT>	-->
 	<ATTACHMENT>
 		<attachmentIndex>1181</attachmentIndex>
 		<itemIndex>683</itemIndex>
