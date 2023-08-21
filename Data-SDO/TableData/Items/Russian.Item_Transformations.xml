@@ -496,17 +496,17 @@
 		<szMenuRowText>Разорвать</szMenuRowText>
 		<szTooltipText>Разорвать штаны на два куска ткани.</szTooltipText>
 	</TRANSFORM>		
-	<TRANSFORM>
+	<TRANSFORM>	<!-- Camo Leggins -->
 		<usItem>2276</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
+		<usResult3>323</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
 		<szTooltipText>Разорвите на два куска ткани.</szTooltipText>
 	</TRANSFORM>
-	<TRANSFORM>
+	<TRANSFORM>	<!-- Camo Uniform -->
 		<usItem>2275</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
@@ -551,7 +551,6 @@
 		<usItem>843</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -561,7 +560,6 @@
 		<usItem>845</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -581,7 +579,6 @@
 		<usItem>847</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -591,7 +588,6 @@
 		<usItem>848</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -601,7 +597,6 @@
 		<usItem>849</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -611,7 +606,6 @@
 		<usItem>850</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -621,7 +615,6 @@
 		<usItem>851</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -631,7 +624,6 @@
 		<usItem>852</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -641,7 +633,6 @@
 		<usItem>853</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -651,7 +642,6 @@
 		<usItem>854</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -661,7 +651,6 @@
 		<usItem>855</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -671,7 +660,6 @@
 		<usItem>856</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -681,7 +669,6 @@
 		<usItem>857</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -691,7 +678,6 @@
 		<usItem>858</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -701,7 +687,6 @@
 		<usItem>859</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -711,7 +696,6 @@
 		<usItem>860</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -721,7 +705,6 @@
 		<usItem>861</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -731,7 +714,6 @@
 		<usItem>862</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -741,7 +723,6 @@
 		<usItem>863</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -751,7 +732,6 @@
 		<usItem>864</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -761,7 +741,6 @@
 		<usItem>865</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -771,7 +750,6 @@
 		<usItem>866</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -791,7 +769,6 @@
 		<usItem>868</usItem>
 		<usResult1>1022</usResult1>
 		<usResult2>1022</usResult2>
-		<usResult3>311</usResult3>
 		<usAPCost>40</usAPCost>
 		<iBPCost>20</iBPCost>
 		<szMenuRowText>Разорвать</szMenuRowText>
@@ -879,7 +856,7 @@
 		<szMenuRowText>Выключить</szMenuRowText>
 		<szTooltipText>Выключить фонарик.</szTooltipText>
 	</TRANSFORM>		
-	<TRANSFORM>
+<!--	<TRANSFORM>
 		<usItem>950</usItem>
 		<usResult1>1635</usResult1>
 		<usAPCost>20</usAPCost>
@@ -894,7 +871,7 @@
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Выключить</szMenuRowText>
 		<szTooltipText>Выключить фонарик.</szTooltipText>
-	</TRANSFORM>
+	</TRANSFORM>	-->
 	<TRANSFORM>
 		<usItem>1636</usItem>
 		<usResult1>1637</usResult1>
@@ -4694,7 +4671,7 @@
 		<szMenuRowText>Разложить приклад</szMenuRowText>
 		<szTooltipText>Развернуть приклад, чтобы снова подготовить оружие к бою.</szTooltipText>
 	</TRANSFORM>	
-	<TRANSFORM>
+<!--	<TRANSFORM>
 		<usItem>2544</usItem>
 		<usResult1>615</usResult1>
 		<usResult2>1008</usResult2>
@@ -4702,7 +4679,7 @@
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Прикрепленный приклад</szMenuRowText>
 		<szTooltipText>Отделите прикрепленный приклад от оружия.</szTooltipText>
-	</TRANSFORM>	
+	</TRANSFORM>	-->
 	<TRANSFORM>
 		<usItem>612</usItem>
 		<usResult>2545</usResult>
@@ -6382,440 +6359,440 @@
 		<usResult1>1</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2</usItem>
 		<usResult1>2</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>3</usItem>
 		<usResult1>3</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>4</usItem>
 		<usResult1>4</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>5</usItem>
 		<usResult1>5</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>6</usItem>
 		<usResult1>6</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>7</usItem>
 		<usResult1>7</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>8</usItem>
 		<usResult1>8</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>11</usItem>
 		<usResult1>11</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>15</usItem>
 		<usResult1>15</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>17</usItem>
 		<usResult1>17</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>18</usItem>
 		<usResult1>18</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>19</usItem>
 		<usResult1>19</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>20</usItem>
 		<usResult1>20</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>21</usItem>
 		<usResult1>21</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>22</usItem>
 		<usResult1>22</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>24</usItem>
 		<usResult1>24</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>25</usItem>
 		<usResult1>25</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>26</usItem>
 		<usResult1>26</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>27</usItem>
 		<usResult1>27</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>28</usItem>
 		<usResult1>28</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>29</usItem>
 		<usResult1>29</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>30</usItem>
 		<usResult1>30</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>31</usItem>
 		<usResult1>31</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>33</usItem>
 		<usResult1>33</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>35</usItem>
 		<usResult1>35</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>55</usItem>
 		<usResult1>55</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>56</usItem>
 		<usResult1>56</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>61</usItem>
 		<usResult1>61</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>65</usItem>
 		<usResult1>65</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>67</usItem>
 		<usResult1>67</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>68</usItem>
 		<usResult1>68</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>331</usItem>
 		<usResult1>331</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>332</usItem>
 		<usResult1>332</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>333</usItem>
 		<usResult1>333</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>334</usItem>
 		<usResult1>334</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>335</usItem>
 		<usResult1>335</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>336</usItem>
 		<usResult1>336</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>337</usItem>
 		<usResult1>337</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>338</usItem>
 		<usResult1>338</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>339</usItem>
 		<usResult1>339</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>342</usItem>
 		<usResult1>342</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>344</usItem>
 		<usResult1>344</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>347</usItem>
 		<usResult1>347</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>348</usItem>
 		<usResult1>348</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>397</usItem>
 		<usResult1>397</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>605</usItem>
 		<usResult1>605</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>615</usItem>
 		<usResult1>615</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>618</usItem>
 		<usResult1>618</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>620</usItem>
 		<usResult1>620</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>622</usItem>
 		<usResult1>622</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>623</usItem>
 		<usResult1>623</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>624</usItem>
 		<usResult1>624</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>625</usItem>
 		<usResult1>625</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>629</usItem>
 		<usResult1>629</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>630</usItem>
@@ -6823,112 +6800,112 @@
 		<usResult2>0</usResult2>		
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>631</usItem>
 		<usResult1>631</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>632</usItem>
 		<usResult1>632</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>634</usItem>
 		<usResult1>634</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>635</usItem>
 		<usResult1>635</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>636</usItem>
 		<usResult1>636</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>637</usItem>
 		<usResult1>637</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>638</usItem>
 		<usResult1>638</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>639</usItem>
 		<usResult1>639</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>640</usItem>
 		<usResult1>640</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>644</usItem>
 		<usResult1>644</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>645</usItem>
 		<usResult1>645</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>646</usItem>
 		<usResult1>646</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>647</usItem>
 		<usResult1>647</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>648</usItem>
@@ -6936,8 +6913,8 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>651</usItem>
@@ -6945,8 +6922,8 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>652</usItem>
@@ -6954,48 +6931,48 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>654</usItem>
 		<usResult1>654</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>657</usItem>
 		<usResult1>657</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>658</usItem>
 		<usResult1>658</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>659</usItem>
 		<usResult1>659</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>660</usItem>
 		<usResult1>660</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>662</usItem>
@@ -7003,48 +6980,48 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>663</usItem>
 		<usResult1>663</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>670</usItem>
 		<usResult1>670</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>672</usItem>
 		<usResult1>672</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>674</usItem>
 		<usResult1>674</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>675</usItem>
 		<usResult1>675</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>676</usItem>
@@ -7052,472 +7029,472 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>678</usItem>
 		<usResult1>678</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>679</usItem>
 		<usResult1>679</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>680</usItem>
 		<usResult1>680</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>681</usItem>
 		<usResult1>681</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>682</usItem>
 		<usResult1>682</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>683</usItem>
 		<usResult1>683</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>684</usItem>
 		<usResult1>684</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>685</usItem>
 		<usResult1>685</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>686</usItem>
 		<usResult1>686</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>689</usItem>
 		<usResult1>689</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>690</usItem>
 		<usResult1>690</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>693</usItem>
 		<usResult1>693</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>694</usItem>
 		<usResult1>694</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>695</usItem>
 		<usResult1>695</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>696</usItem>
 		<usResult1>696</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>697</usItem>
 		<usResult1>697</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>698</usItem>
 		<usResult1>698</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>702</usItem>
 		<usResult1>702</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>703</usItem>
 		<usResult1>703</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>704</usItem>
 		<usResult1>704</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>705</usItem>
 		<usResult1>705</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>706</usItem>
 		<usResult1>706</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>707</usItem>
 		<usResult1>707</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>709</usItem>
 		<usResult1>709</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>710</usItem>
 		<usResult1>710</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>711</usItem>
 		<usResult1>711</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>712</usItem>
 		<usResult1>712</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>716</usItem>
 		<usResult1>716</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>717</usItem>
 		<usResult1>717</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>718</usItem>
 		<usResult1>718</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>719</usItem>
 		<usResult1>719</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>721</usItem>
 		<usResult1>721</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>722</usItem>
 		<usResult1>722</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>723</usItem>
 		<usResult1>723</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>724</usItem>
 		<usResult1>724</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>728</usItem>
 		<usResult1>728</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>729</usItem>
 		<usResult1>729</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>732</usItem>
 		<usResult1>732</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>733</usItem>
 		<usResult1>733</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>735</usItem>
 		<usResult1>735</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>736</usItem>
 		<usResult1>736</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>737</usItem>
 		<usResult1>737</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>738</usItem>
 		<usResult1>738</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>739</usItem>
 		<usResult1>739</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>740</usItem>
 		<usResult1>740</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>741</usItem>
 		<usResult1>741</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>743</usItem>
 		<usResult1>743</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>744</usItem>
 		<usResult1>744</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>745</usItem>
 		<usResult1>745</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>746</usItem>
 		<usResult1>746</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>747</usItem>
 		<usResult1>747</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>748</usItem>
 		<usResult1>748</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>751</usItem>
 		<usResult1>751</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>753</usItem>
 		<usResult1>753</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>754</usItem>
 		<usResult1>754</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>757</usItem>
 		<usResult1>757</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>758</usItem>
 		<usResult1>758</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>759</usItem>
 		<usResult1>759</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>760</usItem>
@@ -7525,144 +7502,144 @@
 		<usResult2>2105</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>762</usItem>
 		<usResult1>762</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>764</usItem>
 		<usResult1>764</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>765</usItem>
 		<usResult1>765</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>766</usItem>
 		<usResult1>766</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>767</usItem>
 		<usResult1>767</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>768</usItem>
 		<usResult1>768</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>769</usItem>
 		<usResult1>769</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>770</usItem>
 		<usResult1>770</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>771</usItem>
 		<usResult1>771</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>772</usItem>
 		<usResult1>772</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>773</usItem>
 		<usResult1>773</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>774</usItem>
 		<usResult1>774</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>776</usItem>
 		<usResult1>776</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>777</usItem>
 		<usResult1>777</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>778</usItem>
 		<usResult1>778</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>779</usItem>
 		<usResult1>779</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>780</usItem>
 		<usResult1>780</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>781</usItem>
@@ -7670,8 +7647,8 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>782</usItem>
@@ -7679,32 +7656,32 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>783</usItem>
 		<usResult1>783</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>784</usItem>
 		<usResult1>784</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>786</usItem>
 		<usResult1>786</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>787</usItem>
@@ -7712,8 +7689,8 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>788</usItem>
@@ -7721,16 +7698,16 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>789</usItem>
 		<usResult1>789</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>790</usItem>
@@ -7738,8 +7715,8 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>791</usItem>
@@ -7747,8 +7724,8 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>792</usItem>
@@ -7756,8 +7733,8 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>793</usItem>
@@ -7765,8 +7742,8 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>795</usItem>
@@ -7774,8 +7751,8 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>797</usItem>
@@ -7783,96 +7760,96 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>798</usItem>
 		<usResult1>798</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>799</usItem>
 		<usResult1>799</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>800</usItem>
 		<usResult1>800</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>887</usItem>
 		<usResult1>887</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>888</usItem>
 		<usResult1>888</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>889</usItem>
 		<usResult1>889</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>890</usItem>
 		<usResult1>890</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>891</usItem>
 		<usResult1>891</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>892</usItem>
 		<usResult1>892</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>893</usItem>
 		<usResult1>893</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>894</usItem>
 		<usResult1>894</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>896</usItem>
@@ -7880,8 +7857,8 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>897</usItem>
@@ -7889,48 +7866,48 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>898</usItem>
 		<usResult1>898</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>899</usItem>
 		<usResult1>899</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>900</usItem>
 		<usResult1>900</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>908</usItem>
 		<usResult1>908</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1064</usItem>
 		<usResult1>1064</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1065</usItem>
@@ -7938,8 +7915,8 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1066</usItem>
@@ -7947,8 +7924,8 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1070</usItem>
@@ -7956,16 +7933,16 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1071</usItem>
 		<usResult1>1071</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>	
 	<TRANSFORM>
 		<usItem>1072</usItem>
@@ -7973,24 +7950,24 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1073</usItem>
 		<usResult1>1073</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1074</usItem>
 		<usResult1>1074</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1077</usItem>
@@ -7998,24 +7975,24 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1078</usItem>
 		<usResult1>1078</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1179</usItem>
 		<usResult1>1179</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1190</usItem>
@@ -8023,8 +8000,8 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1191</usItem>
@@ -8032,32 +8009,32 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1192</usItem>
 		<usResult1>1192</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1193</usItem>
 		<usResult1>1193</usResult1>			
 		<usAPCost>15</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1194</usItem>
 		<usResult1>1194</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>1201</usItem>
@@ -8065,8 +8042,8 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2061</usItem>
@@ -8074,8 +8051,8 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2062</usItem>
@@ -8083,8 +8060,8 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2063</usItem>
@@ -8092,8 +8069,8 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2064</usItem>
@@ -8101,8 +8078,8 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2065</usItem>
@@ -8110,8 +8087,8 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2066</usItem>
@@ -8119,8 +8096,8 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2067</usItem>
@@ -8128,8 +8105,8 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2068</usItem>
@@ -8137,32 +8114,32 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2079</usItem>
 		<usResult1>2079</usResult1>				
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2080</usItem>
 		<usResult1>2080</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2083</usItem>
 		<usResult1>2083</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2085</usItem>
@@ -8170,32 +8147,32 @@
 		<usResult2>0</usResult2>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2087</usItem>
 		<usResult1>2087</usResult1>				
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2089</usItem>
 		<usResult1>2089</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<TRANSFORM>
 		<usItem>2461</usItem>
 		<usResult1>2461</usResult1>			
 		<usAPCost>64</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Вернуть потеряную навеску</szMenuRowText>
-		<szTooltipText>Используйте, чтобы восстановить отсутствует стандартный обвес</szTooltipText>
+		<szMenuRowText>Исправить обвес</szMenuRowText>
+		<szTooltipText>Используйте, чтобы восстановить стандартный обвес</szTooltipText>
 	</TRANSFORM>
 	<!-- Transform T-shirt into improvised sandbag -->
 	<TRANSFORM>
