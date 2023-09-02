@@ -13141,12 +13141,12 @@
     <szBRDesc>This is the perfect holster to store a small handheld shotgun in.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1643</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1643</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1643</uiIndex>
+	<szItemName>Half-sheath</szItemName>
+	<szLongItemName>Leather Half-sheath</szLongItemName>
+	<szItemDesc>Swords and sabers and broadswords holds comfortably In these half-sheath.</szItemDesc>
+	<szBRName>Half-sheath</szBRName>
+	<szBRDesc>Swords and sabers and broadswords holds comfortably In these half-sheath.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1644</uiIndex>

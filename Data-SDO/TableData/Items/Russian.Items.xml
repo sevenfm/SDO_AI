@@ -13143,12 +13143,12 @@
     <szBRDesc>Это отличная кобура для хранения маленького дробовика.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1643</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1643</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1643</uiIndex>
+	<szItemName>Полуножны</szItemName>
+	<szLongItemName>Кожаные полуножны</szLongItemName>
+	<szItemDesc>В этих полуножнах удобно сидят и мечи и сабли и палаши и шпаги.</szItemDesc>
+	<szBRName>Полуножны</szBRName>
+	<szBRDesc>В этих полуножнах удобно сидят и мечи и сабли и палаши и шпаги.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1644</uiIndex>

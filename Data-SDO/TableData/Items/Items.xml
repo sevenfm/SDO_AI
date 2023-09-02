@@ -49905,15 +49905,31 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1643</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Nothing</szLongItemName>
-		<szItemDesc>Index 1643</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>		
-		<usItemClass>1</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<szItemName>Half-sheath</szItemName>
+		<szLongItemName>Leather Half-sheath</szLongItemName>
+		<szItemDesc>Swords and sabers and broadswords holds comfortably In these half-sheath.</szItemDesc>
+		<szBRName>Half-sheath</szBRName>
+		<szBRDesc>Swords and sabers and broadswords holds comfortably In these half-sheath.</szBRDesc>
+		<usItemClass>131072</usItemClass>
+		<nasLayoutClass>4</nasLayoutClass>
+		<ubClassIndex>100</ubClassIndex>
+		<ubGraphicType>7</ubGraphicType>
+		<ubGraphicNum>55</ubGraphicNum>
+		<ubWeight>2</ubWeight>
+		<ItemSize>71</ItemSize>
+		<usPrice>54</usPrice>
+		<ubCoolness>1</ubCoolness>
+		<bRepairEase>2</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>		
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<UrbanCamoBonus>5</UrbanCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
+		<BR_NewInventory>2</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -59656,7 +59672,7 @@
 		<AutoFireToHitBonus>-8</AutoFireToHitBonus>
 		<DayVisionRangeBonus>15</DayVisionRangeBonus>
 		<BrightLightVisionRangeBonus>15</BrightLightVisionRangeBonus>	
-		<PercentReadyTimeAPReduction>15</PercentReadyTimeAPReduction>
+<!--		<PercentReadyTimeAPReduction>15</PercentReadyTimeAPReduction>		-->
 		<PercentAPReduction>20</PercentAPReduction>		
 		<PercentTunnelVision>10</PercentTunnelVision>
 		<ScopeMagFactor>1.5</ScopeMagFactor>
@@ -59988,7 +60004,7 @@
 		<MinRangeForAimBonus>90</MinRangeForAimBonus>
 		<BurstToHitBonus>-36</BurstToHitBonus>
 		<AutoFireToHitBonus>-45</AutoFireToHitBonus>
-		<PercentReadyTimeAPReduction>-35</PercentReadyTimeAPReduction>
+		<PercentReadyTimeAPReduction>-35</PercentReadyTimeAPReduction>	
 		<PercentAPReduction>-40</PercentAPReduction>
 		<DayVisionRangeBonus>90</DayVisionRangeBonus>
 		<BrightLightVisionRangeBonus>90</BrightLightVisionRangeBonus>

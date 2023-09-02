@@ -2186,4 +2186,13 @@
 		<ItemCapacityPerSize108>1</ItemCapacityPerSize108>	
 		<ItemCapacityPerSize109>1</ItemCapacityPerSize109>		
 	</POCKET>
+	<POCKET>
+		<pIndex>93</pIndex>
+		<pName>Half-sheath</pName>
+		<pSilhouette>58</pSilhouette>
+		<pRestriction>12</pRestriction>
+		<pVolume>3</pVolume>		
+		<ItemCapacityPerSize14>1</ItemCapacityPerSize14>
+		<ItemCapacityPerSize20>1</ItemCapacityPerSize20>
+	</POCKET>
 </POCKETLIST>
