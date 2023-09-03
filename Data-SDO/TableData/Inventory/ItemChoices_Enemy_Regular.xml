@@ -979,7 +979,7 @@
 		<bItemNo38>905</bItemNo38>
 		<bItemNo39>913</bItemNo39>
 		<bItemNo40>921</bItemNo40>
-		<bItemNo41>1011</bItemNo41>
+		<bItemNo41>1645</bItemNo41>
 		<bItemNo42>209</bItemNo42>
 		<bItemNo43>947</bItemNo43>
 		<bItemNo44>997</bItemNo44>
@@ -1103,7 +1103,7 @@
 	<ENEMYITEMCHOICES>
 		<uiIndex>20</uiIndex>
 		<name>LBE</name>
-		<ubChoices>45</ubChoices>
+		<ubChoices>46</ubChoices>
 		<bItemNo1>1080</bItemNo1>
 		<bItemNo2>1081</bItemNo2>
 		<bItemNo3>1082</bItemNo3>
@@ -1149,7 +1149,7 @@
 		<bItemNo43>2312</bItemNo43>
 		<bItemNo44>2315</bItemNo44>
 		<bItemNo45>1643</bItemNo45>
-		<bItemNo46>0</bItemNo46>
+		<bItemNo46>1644</bItemNo46>
 		<bItemNo47>0</bItemNo47>
 		<bItemNo48>0</bItemNo48>
 		<bItemNo49>0</bItemNo49>

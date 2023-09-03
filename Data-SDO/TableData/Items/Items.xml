@@ -46764,7 +46764,7 @@
 	<ITEM>
 		<uiIndex>1525</uiIndex>
 		<szItemName>Rifle Sling</szItemName>
-		<szLongItemName>Rifle Sling - Gun Mount</szLongItemName>
+		<szLongItemName>Rifle Sling</szLongItemName>
 		<szItemDesc>This simple sling prevents you from losing your gun in the heat of combat.</szItemDesc>
 		<szBRName>Rifle Sling</szBRName>
 		<szBRDesc>Don't waste time putting your rifle back into your inventory. With this you can just drop your rifle and grab your trusted sidearm.</szBRDesc>
@@ -46784,6 +46784,7 @@
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
 		<HiddenAttachment>1</HiddenAttachment>			
+		<PercentReadyTimeAPReduction>10</PercentReadyTimeAPReduction>
 		<BR_NewInventory>5</BR_NewInventory>
 		<BR_UsedInventory>2</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -49965,19 +49966,52 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1645</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Nothing</szLongItemName>
-		<szItemDesc>Index 1645</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>		
-		<usItemClass>1</usItemClass>
+		<szItemName>Tactical Sling</szItemName>
+		<szLongItemName>Tactical Sling</szLongItemName>
+		<szItemDesc>This tactical sling will allow to stabilize the rifle when shooting, as it aids stability by tensioning the rifle against the support arm.</szItemDesc>
+		<szBRName>Tactical Sling</szBRName>
+		<szBRDesc>This tactical sling will allow to stabilize the rifle when shooting, as it aids stability by tensioning the rifle against the support arm.</szBRDesc>
+		<usItemClass>268435456</usItemClass>
+		<AttachmentClass>524288</AttachmentClass>
+		<nasAttachmentClass>524288</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<AttachmentPoint>140737488355328</AttachmentPoint>
+		<AttachToPointAPCost>30</AttachToPointAPCost>		
+		<ubGraphicType>7</ubGraphicType>
+		<ubGraphicNum>57</ubGraphicNum>
+		<ubWeight>2</ubWeight>
+		<ubPerPocket>4</ubPerPocket>
+		<ItemSize>64</ItemSize>
+		<usPrice>80</usPrice>
+		<ubCoolness>3</ubCoolness>
+		<Sinks>1</Sinks>
+		<Attachment>1</Attachment>
+		<HiddenAttachment>1</HiddenAttachment>			
+		<BR_NewInventory>2</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
+        	<ToHitBonus>10</ToHitBonus>
+		<Bipod>-10</Bipod>
+		<BurstToHitBonus>7</BurstToHitBonus>
+		<AutoFireToHitBonus>7</AutoFireToHitBonus>
+		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS />
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<STAND_MODIFIERS>
+			<PercentBase>10</PercentBase>
+			<PercentHandling>0</PercentHandling>
+			<PercentMaxCounterForce>60</PercentMaxCounterForce>
+			<PercentCounterForceAccuracy>40</PercentCounterForceAccuracy>
+		</STAND_MODIFIERS>
+		<CROUCH_MODIFIERS>
+			<PercentBase>5</PercentBase>
+			<PercentHandling>0</PercentHandling>
+			<PercentMaxCounterForce>40</PercentMaxCounterForce>
+			<PercentCounterForceAccuracy>30</PercentCounterForceAccuracy>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<PercentHandling>0</PercentHandling>
+			<PercentMaxCounterForce>0</PercentMaxCounterForce>
+			<PercentCounterForceAccuracy>0</PercentCounterForceAccuracy>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>1646</uiIndex>

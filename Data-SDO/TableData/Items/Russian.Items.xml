@@ -12201,9 +12201,9 @@
   <ITEM>
     <uiIndex>1525</uiIndex>
     <szItemName>Ремень для винтовки</szItemName>
-    <szLongItemName>Ремень для винтовки, крепление на оружие</szLongItemName>
+    <szLongItemName>Ремень для винтовки</szLongItemName>
     <szItemDesc>Этот простой ремень не даст потерять ваше оружие в ожесточенной перестрелке.</szItemDesc>
-    <szBRName>Ремень для винтовки, крепление на оружие</szBRName>
+    <szBRName>Ремень для винтовки</szBRName>
     <szBRDesc>Теперь вам не нужно тратить время, чтобы положить винтовку обратно в рюкзак. Вы можете просто убрать винтовку и вытащить ваш надежный пистолет.</szBRDesc>
   </ITEM>
   <ITEM>
@@ -13159,12 +13159,12 @@
 	<szBRDesc>С этим ремнем вы сможете переносить дополнительное оружие.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1645</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1645</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1645</uiIndex>
+	<szItemName>Тактический ремень</szItemName>
+	<szLongItemName>Тактический ремень</szLongItemName>
+	<szItemDesc>Этот тактический ремень позволяет стабилизировать оружие при стрельбе за счет фиксации его к поддерживающей руке.</szItemDesc>
+	<szBRName>Тактический ремень</szBRName>
+	<szBRDesc>Этот тактический ремень позволяет стабилизировать оружие при стрельбе за счет фиксации его к поддерживающей руке.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1646</uiIndex>

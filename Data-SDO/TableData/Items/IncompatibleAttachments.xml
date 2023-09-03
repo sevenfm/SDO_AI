@@ -1291,6 +1291,10 @@
 		<incompatibleattachmentIndex>1011</incompatibleattachmentIndex>
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1010</itemIndex>
+		<incompatibleattachmentIndex>1645</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>1011</itemIndex>
 		<incompatibleattachmentIndex>50</incompatibleattachmentIndex>
 	</INCOMPATIBLEATTACHMENT>
@@ -1337,6 +1341,10 @@
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>1011</itemIndex>
 		<incompatibleattachmentIndex>1010</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1011</itemIndex>
+		<incompatibleattachmentIndex>1645</incompatibleattachmentIndex>
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>1012</itemIndex>
@@ -1719,6 +1727,22 @@
 		<incompatibleattachmentIndex>807</incompatibleattachmentIndex>
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1645</itemIndex>
+		<incompatibleattachmentIndex>1010</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1645</itemIndex>
+		<incompatibleattachmentIndex>1011</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1645</itemIndex>
+		<incompatibleattachmentIndex>2136</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>1645</itemIndex>
+		<incompatibleattachmentIndex>2137</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>2106</itemIndex>
 		<incompatibleattachmentIndex>208</incompatibleattachmentIndex>
 	</INCOMPATIBLEATTACHMENT>
@@ -1957,6 +1981,14 @@
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>2130</itemIndex>
 		<incompatibleattachmentIndex>904</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>2136</itemIndex>
+		<incompatibleattachmentIndex>1645</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>2137</itemIndex>
+		<incompatibleattachmentIndex>1645</incompatibleattachmentIndex>
 	</INCOMPATIBLEATTACHMENT>
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>2139</itemIndex>

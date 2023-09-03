@@ -11482,7 +11482,7 @@
 	<TRANSFORM>
 		<usItem>1525</usItem>
 		<usResult1>1644</usResult1>
-		<usAPCost>20</usAPCost>
+		<usAPCost>12</usAPCost>
 		<iBPCost>0</iBPCost>
 		<szMenuRowText>Belt Mount</szMenuRowText>
 		<szTooltipText>Transform into Belt Mount.</szTooltipText>
@@ -11490,9 +11490,41 @@
 	<TRANSFORM>
 		<usItem>1644</usItem>
 		<usResult1>1525</usResult1>
-		<usAPCost>20</usAPCost>
+		<usAPCost>12</usAPCost>
 		<iBPCost>0</iBPCost>
-		<szMenuRowText>Gun Mount</szMenuRowText>
-		<szTooltipText>Transform into Gun Mount.</szTooltipText>
+		<szMenuRowText>Rifle Sling</szMenuRowText>
+		<szTooltipText>Transform into Rifle Sling.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1525</usItem>
+		<usResult1>1645</usResult1>
+		<usAPCost>12</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Tactical Sling</szMenuRowText>
+		<szTooltipText>Transform into Tactical Sling.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1644</usItem>
+		<usResult1>1645</usResult1>
+		<usAPCost>12</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Tactical Sling</szMenuRowText>
+		<szTooltipText>Transform into Tactical Sling.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1645</usItem>
+		<usResult1>1644</usResult1>
+		<usAPCost>12</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Belt Mount</szMenuRowText>
+		<szTooltipText>Transform into Belt Mount.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1645</usItem>
+		<usResult1>1525</usResult1>
+		<usAPCost>12</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Rifle Sling</szMenuRowText>
+		<szTooltipText>Transform into Rifle Sling.</szTooltipText>
 	</TRANSFORM>
 </TRANSFORMATIONS_LIST>
