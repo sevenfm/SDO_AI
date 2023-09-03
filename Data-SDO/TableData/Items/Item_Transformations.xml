@@ -11478,4 +11478,21 @@
 		<szMenuRowText>Take apart</szMenuRowText>
 		<szTooltipText>Take apart into pieces.</szTooltipText>
 	</TRANSFORM>
+<!-- Misc transformations -->
+	<TRANSFORM>
+		<usItem>1525</usItem>
+		<usResult1>1644</usResult1>
+		<usAPCost>20</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Belt Mount</szMenuRowText>
+		<szTooltipText>Transform into Belt Mount.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1644</usItem>
+		<usResult1>1525</usResult1>
+		<usAPCost>20</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Gun Mount</szMenuRowText>
+		<szTooltipText>Transform into Gun Mount.</szTooltipText>
+	</TRANSFORM>
 </TRANSFORMATIONS_LIST>

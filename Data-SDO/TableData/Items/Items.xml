@@ -46764,7 +46764,7 @@
 	<ITEM>
 		<uiIndex>1525</uiIndex>
 		<szItemName>Rifle Sling</szItemName>
-		<szLongItemName>Rifle Sling</szLongItemName>
+		<szLongItemName>Rifle Sling - Gun Mount</szLongItemName>
 		<szItemDesc>This simple sling prevents you from losing your gun in the heat of combat.</szItemDesc>
 		<szBRName>Rifle Sling</szBRName>
 		<szBRDesc>Don't waste time putting your rifle back into your inventory. With this you can just drop your rifle and grab your trusted sidearm.</szBRDesc>
@@ -49937,15 +49937,27 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1644</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Nothing</szLongItemName>
-		<szItemDesc>Index 1644</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>		
-		<usItemClass>1</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<szItemName>Rifle Sling</szItemName>
+		<szLongItemName>Rifle Sling - Belt Mount</szLongItemName>
+		<szItemDesc>With this sling, you can carry additional gun.</szItemDesc>
+		<szBRName>Rifle Sling</szBRName>
+		<szBRDesc>With sthis sling, you can carry additional gun.</szBRDesc>
+		<usItemClass>131072</usItemClass>
+		<nasLayoutClass>16</nasLayoutClass>
+		<ubClassIndex>101</ubClassIndex>
+		<ubGraphicType>7</ubGraphicType>
+		<ubGraphicNum>56</ubGraphicNum>
+		<ubWeight>2</ubWeight>
+		<ubPerPocket>4</ubPerPocket>
+		<ItemSize>64</ItemSize>
+		<usPrice>80</usPrice>
+		<ubCoolness>1</ubCoolness>
+		<Sinks>1</Sinks>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<ShowStatus>1</ShowStatus>
+		<BR_NewInventory>2</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />

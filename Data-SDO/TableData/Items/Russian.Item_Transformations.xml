@@ -11480,4 +11480,21 @@
 		<szMenuRowText>Разобрать</szMenuRowText>
 		<szTooltipText>Разобрать на части.</szTooltipText>
 	</TRANSFORM>
+<!-- Misc transformations -->
+	<TRANSFORM>
+		<usItem>1525</usItem>
+		<usResult1>1644</usResult1>
+		<usAPCost>20</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Крепление на пояс</szMenuRowText>
+		<szTooltipText>Преобразовать для крепления на пояс.</szTooltipText>
+	</TRANSFORM>
+	<TRANSFORM>
+		<usItem>1644</usItem>
+		<usResult1>1525</usResult1>
+		<usAPCost>20</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Крепление на оружие</szMenuRowText>
+		<szTooltipText>Преобразовать для крепления на оружие.</szTooltipText>
+	</TRANSFORM>
 </TRANSFORMATIONS_LIST>

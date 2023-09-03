@@ -1942,11 +1942,31 @@
 		<lbeClass>1</lbeClass>
 		<lbeCombo>0</lbeCombo>
 		<lbeFilledSize>114</lbeFilledSize>
-		<lbePocketIndex1>35</lbePocketIndex1>
+<!--		<lbePocketIndex1>35</lbePocketIndex1>	-->
+		<lbePocketIndex1>0</lbePocketIndex1>
 		<lbePocketIndex2>0</lbePocketIndex2>
 		<lbePocketIndex3>0</lbePocketIndex3>
 		<lbePocketIndex4>0</lbePocketIndex4>
 		<lbePocketIndex5>93</lbePocketIndex5>
+		<lbePocketIndex6>0</lbePocketIndex6>
+		<lbePocketIndex7>0</lbePocketIndex7>
+		<lbePocketIndex8>0</lbePocketIndex8>
+		<lbePocketIndex9>0</lbePocketIndex9>
+		<lbePocketIndex10>0</lbePocketIndex10>
+		<lbePocketIndex11>0</lbePocketIndex11>
+		<lbePocketIndex12>0</lbePocketIndex12>
+	</LOADBEARINGEQUIPMENT>
+<!-- Rifle Sling -->
+	<LOADBEARINGEQUIPMENT>
+		<lbeIndex>101</lbeIndex>
+		<lbeClass>3</lbeClass>
+		<lbeCombo>1</lbeCombo>
+		<lbeFilledSize>116</lbeFilledSize>
+		<lbePocketIndex1>0</lbePocketIndex1>
+		<lbePocketIndex2>0</lbePocketIndex2>
+		<lbePocketIndex3>35</lbePocketIndex3>
+		<lbePocketIndex4>35</lbePocketIndex4>
+		<lbePocketIndex5>43</lbePocketIndex5>
 		<lbePocketIndex6>0</lbePocketIndex6>
 		<lbePocketIndex7>0</lbePocketIndex7>
 		<lbePocketIndex8>0</lbePocketIndex8>
