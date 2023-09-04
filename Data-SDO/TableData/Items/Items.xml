@@ -6708,6 +6708,7 @@
 		<ToHitBonus>-5</ToHitBonus>
 		<Bipod>10</Bipod>
 		<AimBonus>5</AimBonus>
+		<PercentReadyTimeAPReduction>-10</PercentReadyTimeAPReduction>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentHandling>25</PercentHandling>
@@ -30445,7 +30446,7 @@
 		<szBRName>Grippod</szBRName>
 		<szBRDesc>Your bipod is getting in the way so you can't mount a foregrip? Here's the solution! The Grippod drops two legs out of its bottom at the push of a button.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
-		<AttachmentClass>4097</AttachmentClass>
+		<AttachmentClass>4096</AttachmentClass>		
 		<nasAttachmentClass>512</nasAttachmentClass>
 		<AttachmentPoint>34359738368</AttachmentPoint>
 		<AttachToPointAPCost>64</AttachToPointAPCost>
@@ -30463,6 +30464,7 @@
 		<Attachment>1</Attachment>
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
+<!--		<Bipod>5</Bipod>	-->
 		<BurstToHitBonus>4</BurstToHitBonus>
 		<AutoFireToHitBonus>4</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>5</PercentReadyTimeAPReduction>
@@ -49990,7 +49992,6 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
         	<ToHitBonus>10</ToHitBonus>
-		<Bipod>-10</Bipod>
 		<BurstToHitBonus>7</BurstToHitBonus>
 		<AutoFireToHitBonus>7</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
@@ -60245,6 +60246,7 @@
 		<Inseparable>1</Inseparable>
 		<ToHitBonus>-5</ToHitBonus>
 		<Bipod>10</Bipod>
+		<PercentReadyTimeAPReduction>-10</PercentReadyTimeAPReduction>
 		<AimBonus>5</AimBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
@@ -60289,6 +60291,7 @@
 		<Bipod>20</Bipod>
 		<AimBonus>10</AimBonus>
 		<PercentRecoilModifier>-25</PercentRecoilModifier>
+		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentCap>-35</PercentCap>
@@ -60333,7 +60336,7 @@
 		<NotInEditor>1</NotInEditor>		
 		<Inseparable>1</Inseparable>
 		<ToHitBonus>-5</ToHitBonus>
-		<ToHitBonus>-5</ToHitBonus>
+		<PercentReadyTimeAPReduction>-10</PercentReadyTimeAPReduction>
 		<Bipod>10</Bipod>
 		<AimBonus>5</AimBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -61080,6 +61083,7 @@
 		<Bipod>8</Bipod>
 		<BurstToHitBonus>4</BurstToHitBonus>
 		<AutoFireToHitBonus>4</AutoFireToHitBonus>
+		<PercentReadyTimeAPReduction>-8</PercentReadyTimeAPReduction>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentHandling>25</PercentHandling>
