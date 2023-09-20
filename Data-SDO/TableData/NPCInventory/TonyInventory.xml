@@ -6680,24 +6680,40 @@
 		<sItemIndex>949</sItemIndex>
 	</INVENTORY>	
 	<INVENTORY>
-		<uiIndex>1541</uiIndex>
+		<uiIndex>1551</uiIndex>
 		<sItemIndex>950</sItemIndex>
 	</INVENTORY>	
 	<INVENTORY>
-		<uiIndex>1542</uiIndex>
+		<uiIndex>1552</uiIndex>
 		<sItemIndex>1635</sItemIndex>
 	</INVENTORY>
 	<INVENTORY>
-		<uiIndex>1543</uiIndex>
+		<uiIndex>1553</uiIndex>
 		<sItemIndex>1125</sItemIndex>
 		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
-		<uiIndex>1544</uiIndex>
+		<uiIndex>1554</uiIndex>
 		<sItemIndex>948</sItemIndex>
 	</INVENTORY>
 	<INVENTORY>
-		<uiIndex>1545</uiIndex>
+		<uiIndex>1555</uiIndex>
 		<sItemIndex>1322</sItemIndex>
+	</INVENTORY>
+	<INVENTORY>
+		<uiIndex>1556</uiIndex>
+		<sItemIndex>1323</sItemIndex>
+	</INVENTORY>
+	<INVENTORY>
+		<uiIndex>1557</uiIndex>
+		<sItemIndex>1324</sItemIndex>
+	</INVENTORY>
+	<INVENTORY>
+		<uiIndex>1558</uiIndex>
+		<sItemIndex>1325</sItemIndex>
+	</INVENTORY>
+	<INVENTORY>
+		<uiIndex>1559</uiIndex>
+		<sItemIndex>1326</sItemIndex>
 	</INVENTORY>
 </INVENTORYLIST>

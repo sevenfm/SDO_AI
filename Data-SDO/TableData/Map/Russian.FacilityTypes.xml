@@ -90,6 +90,25 @@
 				<ubRange>0</ubRange>
 			</DRUNK>
 		</ASSIGNMENT>
+		<ASSIGNMENT>
+			<ubAssignmentType>FACILITY_EAT</ubAssignmentType>
+			<szTooltipText>Еда на вынос из местного бара</szTooltipText>
+			<ubStaffLimit>10</ubStaffLimit>
+			<sCostPerHour>10</sCostPerHour>
+			<sCantinaFoodModifier>500</sCantinaFoodModifier>
+			<CONDITIONS>
+			</CONDITIONS>
+			<MORALE>
+				<usChance>500</usChance>
+				<bBaseEffect>1</bBaseEffect>
+				<ubRange>0</ubRange>
+			</MORALE>
+			<DRUNK>
+				<ubChance>400</ubChance>
+				<bBaseEffect>1</bBaseEffect>
+				<ubRange>0</ubRange>
+			</DRUNK>
+		</ASSIGNMENT>
 	</FACILITYTYPE>
 
 	<FACILITYTYPE>
@@ -763,5 +782,53 @@
 			</STRENGTH>
 		</ASSIGNMENT>
 	</FACILITYTYPE>	
+
+	<FACILITYTYPE>
+		<ubIndex>30</ubIndex>
+		<szFacilityName>Фермер</szFacilityName>
+		<szFacilityShortName>Ферма</szFacilityShortName>
+		<ubTotalStaffLimit>32</ubTotalStaffLimit>
+		<ASSIGNMENT>
+			<ubAssignmentType>REST</ubAssignmentType>
+			<szTooltipText>Многие сельские жители поддерживают вашу борьбу, и этот фермер готов позволить вам переночевать в сарае, когда бы вы ни зашли. Увеличивает восстановление и повышает моральный дух.</szTooltipText>
+			<ubStaffLimit>32</ubStaffLimit>
+			<usPerformance>166</usPerformance>
+			<usSleep>133</usSleep>
+			<usFatigue>66</usFatigue>
+			<MORALE>
+				<usChance>333</usChance>
+				<bBaseEffect>1</bBaseEffect>
+				<ubRange>3</ubRange>
+			</MORALE>
+		</ASSIGNMENT>
+		<ASSIGNMENT>
+			<ubAssignmentType>PRACTICE_HEALTH</ubAssignmentType>
+			<szTooltipText>Тяжелая физическая работа на ферме полезна для здоровья, а помощь простым фермерам расположит людей к вам. Повышает моральный дух и глобальную лояльность!</szTooltipText>
+			<ubStaffLimit>12</ubStaffLimit>
+			<usPerformance>200</usPerformance>
+			<usFatigue>85</usFatigue>
+			<MORALE>
+				<ubChance>111</ubChance>
+				<bBaseEffect>1</bBaseEffect>
+				<ubRange>3</ubRange>
+			</MORALE>
+			<LOYALTY_GLOBAL>
+				<usChance>99</usChance>
+				<bBaseEffect>1</bBaseEffect>
+				<ubRange>0</ubRange>
+			</LOYALTY_GLOBAL>
+		</ASSIGNMENT>
+		<ASSIGNMENT>
+			<ubAssignmentType>FACILITY_EAT</ubAssignmentType>
+			<szTooltipText>Свежая фермерская еда полезна для тела и души. Повышает моральный дух.</szTooltipText>
+			<ubStaffLimit>10</ubStaffLimit>
+			<sCantinaFoodModifier>750</sCantinaFoodModifier>
+			<MORALE>
+				<usChance>500</usChance>
+				<bBaseEffect>1</bBaseEffect>
+				<ubRange>3</ubRange>
+			</MORALE>
+		</ASSIGNMENT>
+	</FACILITYTYPE>
 			
 </FACILITYTYPES>

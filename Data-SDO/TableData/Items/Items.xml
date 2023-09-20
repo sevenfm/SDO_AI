@@ -49377,6 +49377,7 @@
 		<usPrice>20</usPrice>
 		<ubCoolness>2</ubCoolness>
 		<Sinks>1</Sinks>
+		<Metal>1</Metal>
 		<BR_NewInventory>5</BR_NewInventory>
 		<BR_UsedInventory>10</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -60255,7 +60256,7 @@
 		<CROUCH_MODIFIERS>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
-		    	<PercentHandling>0</PercentHandling>
+		    	<PercentHandling>-25</PercentHandling>
 			<PercentTargetTrackingSpeed>-45</PercentTargetTrackingSpeed>			
 			<PercentMaxCounterForce>50</PercentMaxCounterForce>			
 			<PercentCounterForceAccuracy>25</PercentCounterForceAccuracy>	

@@ -89,6 +89,20 @@
 				<ubRange>0</ubRange>
 			</DRUNK>
 		</ASSIGNMENT>
+		<ASSIGNMENT>
+			<ubAssignmentType>FACILITY_EAT</ubAssignmentType>
+			<szTooltipText>Arrange some takeout from the local bar.</szTooltipText>
+			<ubStaffLimit>10</ubStaffLimit>
+			<sCostPerHour>10</sCostPerHour>
+			<sCantinaFoodModifier>500</sCantinaFoodModifier>
+			<CONDITIONS>
+			</CONDITIONS>
+			<MORALE>
+				<usChance>500</usChance>
+				<bBaseEffect>1</bBaseEffect>
+				<ubRange>0</ubRange>
+			</MORALE>
+		</ASSIGNMENT>
 	</FACILITYTYPE>
 
 	<FACILITYTYPE>
@@ -562,11 +576,6 @@
 				<bBaseEffect>1</bBaseEffect>
 				<ubRange>0</ubRange>
 			</MORALE>
-			<DRUNK>
-				<ubChance>400</ubChance>
-				<bBaseEffect>1</bBaseEffect>
-				<ubRange>0</ubRange>
-			</DRUNK>
 		</ASSIGNMENT>
 	</FACILITYTYPE>
 	
@@ -762,4 +771,54 @@
 			</STRENGTH>
 		</ASSIGNMENT>
 	</FACILITYTYPE>	
+
+	<FACILITYTYPE>
+		<ubIndex>30</ubIndex>
+		<szFacilityName>Friendly Farmer</szFacilityName>
+		<szFacilityShortName>Farm</szFacilityShortName>
+		<ubTotalStaffLimit>32</ubTotalStaffLimit>
+		<ASSIGNMENT>
+			<ubAssignmentType>REST</ubAssignmentType>
+			<szTooltipText>Many of the rural people are in solidarity with your efforts, and this farmer is willing to let you sleep in the barn whenever you stop by. Increases recuperation, and Increases Morale.</szTooltipText>
+			<ubStaffLimit>32</ubStaffLimit>
+			<usPerformance>166</usPerformance>
+			<usSleep>133</usSleep>
+			<usFatigue>66</usFatigue>
+			<MORALE>
+				<usChance>333</usChance>
+				<bBaseEffect>1</bBaseEffect>
+				<ubRange>3</ubRange>
+			</MORALE>
+		</ASSIGNMENT>
+		<ASSIGNMENT>
+			<ubAssignmentType>PRACTICE_HEALTH</ubAssignmentType>
+			<szTooltipText>Good, hard farm work is great for your general health, and helping out common farm folk is sure to get people talking about you. Increases Morale and Global Loyalty!</szTooltipText>
+			<ubStaffLimit>12</ubStaffLimit>
+			<usPerformance>200</usPerformance>
+			<usFatigue>85</usFatigue>
+			<MORALE>
+				<ubChance>111</ubChance>
+				<bBaseEffect>1</bBaseEffect>
+				<ubRange>3</ubRange>
+			</MORALE>
+			<LOYALTY_GLOBAL>
+				<usChance>99</usChance>
+				<bBaseEffect>1</bBaseEffect>
+				<ubRange>0</ubRange>
+			</LOYALTY_GLOBAL>
+		</ASSIGNMENT>
+		<ASSIGNMENT>
+			<ubAssignmentType>FACILITY_EAT</ubAssignmentType>
+			<szTooltipText>Good, fresh farm food is good for the body and soul. Increases Morale.</szTooltipText>
+			<ubStaffLimit>10</ubStaffLimit>
+			<sCostPerHour>5</sCostPerHour>
+			<sCantinaFoodModifier>750</sCantinaFoodModifier>
+			<MORALE>
+				<usChance>500</usChance>
+				<bBaseEffect>1</bBaseEffect>
+				<ubRange>3</ubRange>
+			</MORALE>
+		</ASSIGNMENT>
+	</FACILITYTYPE>
+
 </FACILITYTYPES>

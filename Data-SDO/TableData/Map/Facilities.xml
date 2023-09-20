@@ -416,4 +416,56 @@
 		<ubHidden>2</ubHidden>
 	</FACILITY>
 
+	<!-- Farms -->
+	<FACILITY>
+		<SectorGrid>A11</SectorGrid>
+		<FacilityType>30</FacilityType>
+		<ubHidden>0</ubHidden>
+	</FACILITY>
+	<FACILITY>
+		<SectorGrid>B5</SectorGrid>
+		<FacilityType>30</FacilityType>
+		<ubHidden>0</ubHidden>
+	</FACILITY>
+	<FACILITY>
+		<SectorGrid>B6</SectorGrid>
+		<FacilityType>30</FacilityType>
+		<ubHidden>0</ubHidden>
+	</FACILITY>
+	<FACILITY>
+		<SectorGrid>B8</SectorGrid>
+		<FacilityType>30</FacilityType>
+		<ubHidden>0</ubHidden>
+	</FACILITY>
+	<FACILITY>
+		<SectorGrid>B12</SectorGrid>
+		<FacilityType>30</FacilityType>
+		<ubHidden>0</ubHidden>
+	</FACILITY>
+	<FACILITY>
+		<SectorGrid>D6</SectorGrid>
+		<FacilityType>30</FacilityType>
+		<ubHidden>0</ubHidden>
+	</FACILITY>
+	<FACILITY>
+		<SectorGrid>E7</SectorGrid>
+		<FacilityType>30</FacilityType>
+		<ubHidden>0</ubHidden>
+	</FACILITY>
+	<FACILITY>
+		<SectorGrid>G7</SectorGrid>
+		<FacilityType>30</FacilityType>
+		<ubHidden>0</ubHidden>
+	</FACILITY>
+	<FACILITY>
+		<SectorGrid>J14</SectorGrid>
+		<FacilityType>30</FacilityType>
+		<ubHidden>0</ubHidden>
+	</FACILITY>
+	<FACILITY>
+		<SectorGrid>M4</SectorGrid>
+		<FacilityType>30</FacilityType>
+		<ubHidden>0</ubHidden>
+	</FACILITY>
+
 </SECTORFACILITIES>
