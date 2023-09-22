@@ -22516,9 +22516,10 @@
 		<nasLayoutClass>1</nasLayoutClass>
 		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>	
 		<AvailableAttachmentPoint>16</AvailableAttachmentPoint>		
-		<AvailableAttachmentPoint>80216064</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>80216064</AvailableAttachmentPoint>	-->
+		<AvailableAttachmentPoint>13107200</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>4294967296</AvailableAttachmentPoint>			
-		<AvailableAttachmentPoint>17179869184</AvailableAttachmentPoint>		
+<!--		<AvailableAttachmentPoint>17179869184</AvailableAttachmentPoint>	-->
 		<AvailableAttachmentPoint>213305255788544</AvailableAttachmentPoint>	
 		<ubClassIndex>726</ubClassIndex>
 		<ubCursor>3</ubCursor>
