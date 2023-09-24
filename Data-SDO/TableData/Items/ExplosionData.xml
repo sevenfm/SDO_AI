@@ -330,4 +330,14 @@
 		<BlastFilename>TILECACHE\shckwave.STI</BlastFilename>
 		<BlastSpeed>20</BlastSpeed>
 	</EXPDATA>
+	<EXPDATA>
+		<uiIndex>33</uiIndex>
+		<name>Beartrap</name>
+		<TransKeyFrame>1</TransKeyFrame>
+		<DamageKeyFrame>5</DamageKeyFrame>
+		<ExplosionSoundID>516</ExplosionSoundID>
+		<AltExplosionSoundID>-1</AltExplosionSoundID>
+		<BlastFilename>TILECACHE\shckwave.STI</BlastFilename>
+		<BlastSpeed>15</BlastSpeed>
+	</EXPDATA>
 </EXPDATALIST>

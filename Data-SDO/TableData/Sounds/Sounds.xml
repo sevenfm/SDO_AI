@@ -515,4 +515,6 @@
 	<SOUND>Sounds\Explosion\Mortar.ogg</SOUND>
 	<SOUND>Sounds\Explosion\Signal Mine.ogg</SOUND>
 	<SOUND>Sounds\Explosion\GrenadeGlass.ogg</SOUND>
+	<SOUND>SOUNDS\beartrap_activated.wav</SOUND>
+	<SOUND>SOUNDS\beartrap_fleshhit.wav</SOUND>
 </SOUNDLIST>

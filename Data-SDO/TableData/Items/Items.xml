@@ -36506,15 +36506,29 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1134</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Treated Field Ops Dyneema Leggings</szLongItemName>
-		<szItemDesc>Index 1134</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Bear trap</szItemName>
+		<szLongItemName>Bear trap</szLongItemName>
+		<szItemDesc>Anyone careless enough to step into this will have to stay put for a while.</szItemDesc>
+		<szBRName>Beartrap</szBRName>
+		<szBRDesc>Recommended by ACME.</szBRDesc>
+		<usItemClass>512</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<ubClassIndex>140</ubClassIndex>
+		<ubCursor>18</ubCursor>
+		<ubGraphicType>7</ubGraphicType>
+		<ubGraphicNum>58</ubGraphicNum>
+		<ubWeight>55</ubWeight>
+		<ubPerPocket>1</ubPerPocket>
+		<ItemSize>110</ItemSize>
+		<usPrice>200</usPrice>
+		<ubCoolness>2</ubCoolness>
+		<bRepairEase>1</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Metal>1</Metal>
+		<BR_NewInventory>4</BR_NewInventory>
+		<BR_UsedInventory>4</BR_UsedInventory>
+		<Mine>1</Mine>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />

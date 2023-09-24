@@ -9069,12 +9069,12 @@
 	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1134</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Treated Field Ops Dyneema Leggings</szLongItemName>
-    <szItemDesc>Index 1134</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1134</uiIndex>
+	<szItemName>Bear trap</szItemName>
+	<szLongItemName>Bear trap</szLongItemName>
+	<szItemDesc>Anyone careless enough to step into this will have to stay put for a while.</szItemDesc>
+	<szBRName>Beartrap</szBRName>
+	<szBRDesc>Recommended by ACME.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1135</uiIndex>

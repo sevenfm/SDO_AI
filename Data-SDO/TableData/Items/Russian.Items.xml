@@ -9071,12 +9071,12 @@
 	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1134</uiIndex>
-    <szItemName>Брюки ПО Д-18</szItemName>
-    <szLongItemName>Брюки для полевых операций Дайнима, С-18</szLongItemName>
-    <szItemDesc>Для людей, которые проводят слишком много времени на полевых заданиях. Эти улучшенные брюки наверняка лучший друг для таких людей. Для повышения класса брони обработаны составом-18.</szItemDesc>
-    <szBRName>Брюки ПО Д-18</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1134</uiIndex>
+	<szItemName>Капкан</szItemName>
+	<szLongItemName>Капкан</szLongItemName>
+	<szItemDesc>Любой, кто в него неосторожно наступит, на некотрое время застрянет.</szItemDesc>
+	<szBRName>Капкан</szBRName>
+	<szBRDesc>Рекомендован и одобрен ассоциацией охотников на медведей.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1135</uiIndex>

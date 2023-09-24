@@ -12,6 +12,9 @@
 8 - Fire
 9 - Flashbang
 10 - Signal Smoke
+11 - Smoke Debris (not used)
+12 - Smoke Fire Retardant (not used)
+13 - Bear Trap
 
 <ubAnimationID>
 0 - None
@@ -2964,5 +2967,25 @@
 		<ubHorizontalDegree>0</ubHorizontalDegree>
 		<ubVerticalDegree>15</ubVerticalDegree>
 		<bIndoorModifier>0.5</bIndoorModifier>
+	</EXPLOSIVE>
+	<EXPLOSIVE>	<!-- Bear trap -->
+		<uiIndex>140</uiIndex>
+		<ubType>13</ubType>
+		<ubDamage>10</ubDamage>
+		<ubStunDamage>20</ubStunDamage>
+		<ubRadius>1</ubRadius>
+		<ubVolume>5</ubVolume>
+		<ubVolatility>0</ubVolatility>
+		<ubAnimationID>33</ubAnimationID>
+		<ubDuration>1</ubDuration>
+		<ubStartRadius>1</ubStartRadius>
+		<ubMagSize>1</ubMagSize>
+		<fExplodeOnImpact>0</fExplodeOnImpact>
+		<usNumFragments>0</usNumFragments>
+		<ubFragType>0</ubFragType>
+		<ubFragDamage>0</ubFragDamage>
+		<ubFragRange>0</ubFragRange>
+		<ubHorizontalDegree>0</ubHorizontalDegree>
+		<ubVerticalDegree>0</ubVerticalDegree>
 	</EXPLOSIVE>
 </EXPLOSIVELIST>
