@@ -13679,116 +13679,116 @@
     <szBRDesc>Можете забыть про грязный и холодный пол! Сладких снов, милый.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1710</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1710</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1710</uiIndex>
+	<szItemName>Медицинский крафт</szItemName>
+	<szLongItemName>Рецепты медицинского крафта</szLongItemName>
+	<szItemDesc>Используйте тряпку для перевязки с риском отравления.±Стерилизуйте тряпку с помощью алкоголя.±Из стерильной тряпки и резинового жгута можно сделать перевязочный пакет.±Перевязочный пакет и аптечку можно разобрать.</szItemDesc>
+	<szBRName>Медицинский крафт</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1711</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1711</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1711</uiIndex>
+	<szItemName>Разный крафт 1</szItemName>
+	<szLongItemName>Рецепт разного крафта 1</szLongItemName>
+	<szItemDesc>You can empty any filled jar.±Use Rag on Bloody Knife to clean it.±Cut off small pieces from Duct Tape using Utility Knife.±Make Garotte from Platinum Watch and String.±Tear up any shirt or pants to make Rags.</szItemDesc>
+	<szBRName>Разный крафт 1</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1712</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1712</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1712</uiIndex>
+	<szItemName>Разный крафт 2</szItemName>
+	<szLongItemName>Рецепт разного крафта 2</szLongItemName>
+	<szItemDesc>Tear up Sandbag into Rags and String.±Make improvised Sandbag from any Shirt.±Combine Rag, String and Wood Camo to make Wood Helmet Cover.±Combine Rag, String and Desert Camo to make Desert Helmet Cover.</szItemDesc>
+	<szBRName>Разный крафт 2</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1713</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1713</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1713</uiIndex>
+	<szItemName>Разный крафт 3</szItemName>
+	<szLongItemName>Рецепт разного крафта 3</szLongItemName>
+	<szItemDesc>Combine Rag, String and Quick Glue to make AR-Mag/Grenade Pouch.±Combine Rag, Rubber Band and Quick Glue to make Canteen/Utility Pouch.±Use Utility Knife on Walkman to get Copper Wire.±Cut off Tripwire from Tripwire Roll using Utility Knife.</szItemDesc>
+	<szBRName>Разный крафт 3</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1714</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1714</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1714</uiIndex>
+	<szItemName>Разный крафт 4</szItemName>
+	<szLongItemName>Рецепт разного крафта 4</szLongItemName>
+	<szItemDesc>Add Tripwire to Tripwire Roll to store it.±Use Utility Knife on Camo uniform to make basic LBE Gear.</szItemDesc>
+	<szBRName>Разный крафт 4</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1715</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1715</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1715</uiIndex>
+	<szItemName>Крафт взрывчатки 1</szItemName>
+	<szLongItemName>Рецепт крафта взрывчатки 1</szLongItemName>
+	<szItemDesc>Add Rag to Alcohol to make Molotov Cocktail.±Make improvised Ampulomet from Discarded Law, Duct Tape, Rod, Steel tube and Platter.±You can separate TNT/HMX into 4 TNT/HMX Sticks that can be thrown as grenades.</szItemDesc>
+	<szBRName>Крафт взрывчатки 1</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1716</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1716</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1716</uiIndex>
+	<szItemName>Крафт взрывчатки 2</szItemName>
+	<szLongItemName>Рецепт крафта взрывчатки 2</szLongItemName>
+	<szItemDesc>Combine Jar and Mini Grenade to make Jar Mini Bomb.±Combine Jar and Mk2 grenade to make Jar Mk2 bomb.±Combine Jar and Stun grenade to make Jar Stun Bomb.±Combine Jar and RGO to make Jar RGO Bomb.</szItemDesc>
+	<szBRName>Крафт взрывчатки 2</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1717</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1717</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1717</uiIndex>
+	<szItemName>Крафт взрывчатки 3</szItemName>
+	<szLongItemName>Рецепт крафта взрывчатки 3</szLongItemName>
+	<szItemDesc>Combine Jar with C1/C4 small and Copper Wire to make Jar C1/C4 bomb.±Combine Napalm Bomb with Mortar Shell to make 60mm Napalm Shell.±Combine Napalm Cocktail with Mortar Shell to make 60mm Napalm Shell.±Apply RDX to C1 to make C4.±Apply RDX to TNT to make HMX.</szItemDesc>
+	<szBRName>Крафт взрывчатки 3</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1718</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1718</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1718</uiIndex>
+	<szItemName>Крафт взрывчатки 4</szItemName>
+	<szLongItemName>Рецепт крафта взрывчатки 4</szLongItemName>
+	<szItemDesc>Combine RDX with Marbles to make RDX Bomb.±Add Oil to Gas Tank to make Gasoline-Oil mix.±Apply Gas Tank to Oil to make Napalm Fuel.±Combine Gasoline-Oil Mix with Alcohol/Wine/Beer to make Napalm Bomb.</szItemDesc>
+	<szBRName>Крафт взрывчатки 4</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1719</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1719</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1719</uiIndex>
+	<szItemName>Крафт взрывчатки 5</szItemName>
+	<szLongItemName>Рецепт крафта взрывчатки 5</szLongItemName>
+	<szItemDesc>You can separate C1/C4 into two small C1/C2 pieces.±Apply RDX to Rag to make Improvised Fuse.±Combine String with Grenade to create Makeshift Mine.±Disassemble Makeshift Mine into String and Grenade.</szItemDesc>
+	<szBRName>Крафт взрывчатки 5</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1720</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1720</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1720</uiIndex>
+	<szItemName>Крафт взрывчатки 6</szItemName>
+	<szLongItemName>Рецепт крафта взрывчатки 6</szLongItemName>
+	<szItemDesc>Combine Detonator with Copper Wire to make Remote Detonator.±Combine Remote Detonator with Copper Wire to make Remote Defuse.±Combine Remote Defuse with Copper Wire to make Remote Combo.±Use Utility Knife on VOG-25/VOG-25P to make Khattabka VOG-25/VOG-25P.</szItemDesc>
+	<szBRName>Крафт взрывчатки 6</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1721</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1721</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1721</uiIndex>
+	<szItemName>Крафт взрывчатки 7</szItemName>
+	<szLongItemName>Рецепт крафта взрывчатки 7</szLongItemName>
+	<szItemDesc>Combine explosives using Duct Tape.±Alcohol, Oil, Gas Tank, Gasoline-Oil Mix and Marbles add explosive effects to bombs and grenades when attached.±Attach any gun to tripwire to make directional gun trap.±Attach any grenade to Tripwire and plant it as bomb.</szItemDesc>
+	<szBRName>Крафт взрывчатки 7</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1722</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1722</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1722</uiIndex>
+	<szItemName>Рецепт крафтинга</szItemName>
+	<szLongItemName>Рецепт крафтинга</szLongItemName>
+	<szItemDesc>Откройте, чтобы прочитать рецепт.</szItemDesc>
+	<szBRName>Рецепт крафтинга</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1723</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1723</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1723</uiIndex>
+	<szItemName>Случайный рецепт</szItemName>
+	<szLongItemName>Случайный рецепт</szLongItemName>
+	<szItemDesc>Не должен появляться в игре.</szItemDesc>
+	<szBRName>Случайный рецепт</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1724</uiIndex>

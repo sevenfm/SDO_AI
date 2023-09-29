@@ -11527,4 +11527,13 @@
 		<szMenuRowText>Rifle Sling</szMenuRowText>
 		<szTooltipText>Transform into Rifle Sling.</szTooltipText>
 	</TRANSFORM>
+<!-- Open Crafting Recipe -->
+	<TRANSFORM>
+		<usItem>1722</usItem>
+		<usResult1>1723</usResult1>
+		<usAPCost>12</usAPCost>
+		<iBPCost>0</iBPCost>
+		<szMenuRowText>Open recipe</szMenuRowText>
+		<szTooltipText>Open crafting recipe.</szTooltipText>
+	</TRANSFORM>
 </TRANSFORMATIONS_LIST>

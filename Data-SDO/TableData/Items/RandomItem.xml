@@ -23999,6 +23999,32 @@
 		<item8>1664</item8>
 		<item9>1664</item9>
 		<item10>1664</item10>
-	</RANDOMITEM>	
+	</RANDOMITEM>
 <!-- Upper limit, items with higher indexes don't spawn properly... -->	
+	<RANDOMITEM>
+		<uiIndex>1000</uiIndex>
+		<szName>Random Crafting Item</szName>
+		<randomitem1>0</randomitem1>
+		<randomitem2>0</randomitem2>
+		<randomitem3>0</randomitem3>
+		<randomitem4>0</randomitem4>
+		<randomitem5>0</randomitem5>
+		<randomitem6>0</randomitem6>
+		<randomitem7>0</randomitem7>
+		<randomitem8>0</randomitem8>
+		<randomitem9>0</randomitem9>
+		<randomitem10>0</randomitem10>
+		<item1>1710</item1>
+		<item2>1711</item2>
+		<item3>1712</item3>
+		<item4>1713</item4>
+		<item5>1714</item5>
+		<item6>1715</item6>
+		<item7>1716</item7>
+		<item8>1717</item8>
+		<item9>1718</item9>
+		<item10>1719</item10>
+		<item11>1720</item11>
+		<item12>1721</item12>
+	</RANDOMITEM>	
 </RANDOMITEMLIST>

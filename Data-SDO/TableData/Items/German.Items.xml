@@ -13677,116 +13677,116 @@
     <szBRDesc>No more sleeping on the dirty floor! Sweet dreams, sugar.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1710</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1710</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1710</uiIndex>
+	<szItemName>Medical Recipe</szItemName>
+	<szLongItemName>Medical Crafting Recipe</szLongItemName>
+	<szItemDesc>Use Rag as First Aid Kit with risk of poisoning.±Use Alcohol on Rag to sterilize it.±Combine Rubber Band with Sterile Rag to make Trauma Pack.±Take apart Trauma Pack and First Aid Kit for some useful items.</szItemDesc>
+	<szBRName>Medical Recipe</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1711</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1711</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1711</uiIndex>
+	<szItemName>Misc Recipe 1</szItemName>
+	<szLongItemName>Misc Crafting Recipe 1</szLongItemName>
+	<szItemDesc>You can empty any filled jar.±Use Rag on Bloody Knife to clean it.±Cut off small pieces from Duct Tape using Utility Knife.±Make Garotte from Platinum Watch and String.±Tear up any shirt or pants to make Rags.</szItemDesc>
+	<szBRName>Misc Recipe 1</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1712</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1712</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1712</uiIndex>
+	<szItemName>Misc Recipe 2</szItemName>
+	<szLongItemName>Misc Crafting Recipe 2</szLongItemName>
+	<szItemDesc>Tear up Sandbag into Rags and String.±Make improvised Sandbag from any Shirt.±Combine Rag, String and Wood Camo to make Wood Helmet Cover.±Combine Rag, String and Desert Camo to make Desert Helmet Cover.</szItemDesc>
+	<szBRName>Misc Recipe 2</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1713</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1713</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1713</uiIndex>
+	<szItemName>Misc Recipe 3</szItemName>
+	<szLongItemName>Misc Crafting Recipe 3</szLongItemName>
+	<szItemDesc>Combine Rag, String and Quick Glue to make AR-Mag/Grenade Pouch.±Combine Rag, Rubber Band and Quick Glue to make Canteen/Utility Pouch.±Use Utility Knife on Walkman to get Copper Wire.±Cut off Tripwire from Tripwire Roll using Utility Knife.</szItemDesc>
+	<szBRName>Misc Recipe 3</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1714</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1714</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1714</uiIndex>
+	<szItemName>Misc Recipe 4</szItemName>
+	<szLongItemName>Misc Crafting Recipe 4</szLongItemName>
+	<szItemDesc>Add Tripwire to Tripwire Roll to store it.±Use Utility Knife on Camo uniform to make basic LBE Gear.</szItemDesc>
+	<szBRName>Misc Recipe 4</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1715</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1715</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1715</uiIndex>
+	<szItemName>Explosives Recipe 1</szItemName>
+	<szLongItemName>Explosives Crafting Recipe 1</szLongItemName>
+	<szItemDesc>Add Rag to Alcohol to make Molotov Cocktail.±Make improvised Ampulomet from Discarded Law, Duct Tape, Rod, Steel tube and Platter.±You can separate TNT/HMX into 4 TNT/HMX Sticks that can be thrown as grenades.</szItemDesc>
+	<szBRName>Explosives Recipe 1</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1716</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1716</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1716</uiIndex>
+	<szItemName>Explosives Recipe 2</szItemName>
+	<szLongItemName>Explosives Crafting Recipe 2</szLongItemName>
+	<szItemDesc>Combine Jar and Mini Grenade to make Jar Mini Bomb.±Combine Jar and Mk2 grenade to make Jar Mk2 bomb.±Combine Jar and Stun grenade to make Jar Stun Bomb.±Combine Jar and RGO to make Jar RGO Bomb.</szItemDesc>
+	<szBRName>Explosives Recipe 2</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1717</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1717</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1717</uiIndex>
+	<szItemName>Explosives Recipe 3</szItemName>
+	<szLongItemName>Explosives Crafting Recipe 3</szLongItemName>
+	<szItemDesc>Combine Jar with C1/C4 small and Copper Wire to make Jar C1/C4 bomb.±Combine Napalm Bomb with Mortar Shell to make 60mm Napalm Shell.±Combine Napalm Cocktail with Mortar Shell to make 60mm Napalm Shell.±Apply RDX to C1 to make C4.±Apply RDX to TNT to make HMX.</szItemDesc>
+	<szBRName>Explosives Recipe 3</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1718</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1718</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1718</uiIndex>
+	<szItemName>Explosives Recipe 4</szItemName>
+	<szLongItemName>Explosives Crafting Recipe 4</szLongItemName>
+	<szItemDesc>Combine RDX with Marbles to make RDX Bomb.±Add Oil to Gas Tank to make Gasoline-Oil mix.±Apply Gas Tank to Oil to make Napalm Fuel.±Combine Gasoline-Oil Mix with Alcohol/Wine/Beer to make Napalm Bomb.</szItemDesc>
+	<szBRName>Explosives Recipe 4</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1719</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1719</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1719</uiIndex>
+	<szItemName>Explosives Recipe 5</szItemName>
+	<szLongItemName>Explosives Crafting Recipe 5</szLongItemName>
+	<szItemDesc>You can separate C1/C4 into two small C1/C2 pieces.±Apply RDX to Rag to make Improvised Fuse.±Combine String with Grenade to create Makeshift Mine.±Disassemble Makeshift Mine into String and Grenade.</szItemDesc>
+	<szBRName>Explosives Recipe 5</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1720</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1720</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1720</uiIndex>
+	<szItemName>Explosives Recipe 6</szItemName>
+	<szLongItemName>Explosives Crafting Recipe 6</szLongItemName>
+	<szItemDesc>Combine Detonator with Copper Wire to make Remote Detonator.±Combine Remote Detonator with Copper Wire to make Remote Defuse.±Combine Remote Defuse with Copper Wire to make Remote Combo.±Use Utility Knife on VOG-25/VOG-25P to make Khattabka VOG-25/VOG-25P.</szItemDesc>
+	<szBRName>Explosives Recipe 6</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1721</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1721</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1721</uiIndex>
+	<szItemName>Explosives Recipe 7</szItemName>
+	<szLongItemName>Explosives Crafting Recipe 7</szLongItemName>
+	<szItemDesc>Combine explosives using Duct Tape.±Alcohol, Oil, Gas Tank, Gasoline-Oil Mix and Marbles add explosive effects to bombs and grenades when attached.±Attach any gun to tripwire to make directional gun trap.±Attach any grenade to Tripwire and plant it as bomb.</szItemDesc>
+	<szBRName>Explosives Recipe 7</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1722</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1722</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1722</uiIndex>
+	<szItemName>Crafting Recipe</szItemName>
+	<szLongItemName>Crafting Recipe</szLongItemName>
+	<szItemDesc>Open to read the recipe.</szItemDesc>
+	<szBRName>Crafting Recipe</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1723</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 1723</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1723</uiIndex>
+	<szItemName>Random Recipe</szItemName>
+	<szLongItemName>Random Recipe</szLongItemName>
+	<szItemDesc>Should not be seen in the game.</szItemDesc>
+	<szBRName>Random Recipe</szBRName>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1724</uiIndex>
