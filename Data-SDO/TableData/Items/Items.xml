@@ -46799,6 +46799,9 @@
 		<usPrice>80</usPrice>
 		<ubCoolness>3</ubCoolness>
 		<Sinks>1</Sinks>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>		
+		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
 		<HiddenAttachment>1</HiddenAttachment>			
 		<PercentReadyTimeAPReduction>10</PercentReadyTimeAPReduction>
@@ -50003,6 +50006,9 @@
 		<usPrice>80</usPrice>
 		<ubCoolness>3</ubCoolness>
 		<Sinks>1</Sinks>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>		
+		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
 		<HiddenAttachment>1</HiddenAttachment>			
 		<BR_NewInventory>2</BR_NewInventory>
