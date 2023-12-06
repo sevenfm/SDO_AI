@@ -1,4 +1,30 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<!--
+// ubWeaponClass
+	NOGUNCLASS,
+	HANDGUNCLASS,
+	SMGCLASS,
+	RIFLECLASS,
+	MGCLASS,
+	SHOTGUNCLASS,
+	KNIFECLASS,
+	MONSTERCLASS,
+	NUM_WEAPON_CLASSES
+
+// ubWeaponType
+	NOT_GUN = 0,
+	GUN_PISTOL,
+	GUN_M_PISTOL,
+	GUN_SMG,
+	GUN_RIFLE,
+	GUN_SN_RIFLE,
+	GUN_AS_RIFLE,
+	GUN_LMG,
+	GUN_SHOTGUN,
+	GUN_TYPES_MAX
+-->
+
 <WEAPONLIST xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 	<WEAPON>
 		<uiIndex>0</uiIndex>
@@ -467,7 +493,7 @@
 	<WEAPON>
 		<uiIndex>12</uiIndex>
 		<szWeaponName>Colt M4 Commando</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -508,7 +534,7 @@
 	<WEAPON>
 		<uiIndex>13</uiIndex>
 		<szWeaponName>HK 53A3</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>10</ubReadyTime>
@@ -551,7 +577,7 @@
 	<WEAPON>
 		<uiIndex>14</uiIndex>
 		<szWeaponName>AKS-74U</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>7</ubCalibre>
 		<ubReadyTime>10</ubReadyTime>
@@ -3175,7 +3201,7 @@
 	<WEAPON>
 		<uiIndex>349</uiIndex>
 		<szWeaponName>Vikhr SR-3M Compact</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>18</ubCalibre>
 		<ubReadyTime>13</ubReadyTime>
@@ -3637,7 +3663,7 @@
 	<WEAPON>
 		<uiIndex>606</uiIndex>
 		<szWeaponName>AK-102</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -3719,7 +3745,7 @@
 	<WEAPON>
 		<uiIndex>608</uiIndex>
 		<szWeaponName>AK-104</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>10</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -3760,7 +3786,7 @@
 	<WEAPON>
 		<uiIndex>609</uiIndex>
 		<szWeaponName>AK-105</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>7</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -5448,7 +5474,7 @@
 	<WEAPON>
 		<uiIndex>652</uiIndex>
 		<szWeaponName>FN SCAR-L CQC</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -5845,7 +5871,7 @@
 	<WEAPON>
 		<uiIndex>662</uiIndex>
 		<szWeaponName>HK 416 14"</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>13</ubReadyTime>
@@ -6974,7 +7000,7 @@
 	<WEAPON>
 		<uiIndex>691</uiIndex>
 		<szWeaponName>Micro Galil</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>10</ubReadyTime>
@@ -7875,7 +7901,7 @@
 	<WEAPON>
 		<uiIndex>714</uiIndex>
 		<szWeaponName>SIG SG551 SWAT</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>13</ubReadyTime>
@@ -7917,7 +7943,7 @@
 	<WEAPON>
 		<uiIndex>715</uiIndex>
 		<szWeaponName>SIG SG552 Commando</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>11</ubReadyTime>
@@ -9264,7 +9290,7 @@
 	<WEAPON>
 		<uiIndex>750</uiIndex>
 		<szWeaponName>XM-8 Baseline Carbine</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -9305,7 +9331,7 @@
 	<WEAPON>
 		<uiIndex>751</uiIndex>
 		<szWeaponName>XM-8 Compact Carbine</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>10</ubReadyTime>
@@ -9776,7 +9802,7 @@
 	<WEAPON>
 		<uiIndex>763</uiIndex>
 		<szWeaponName>Colt XM177-E1</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -10604,7 +10630,7 @@
 	<WEAPON>
 		<uiIndex>785</uiIndex>
 		<szWeaponName>AKMSU</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>10</ubCalibre>
 		<ubReadyTime>11</ubReadyTime>
@@ -10801,7 +10827,7 @@
 	<WEAPON>
 		<uiIndex>790</uiIndex>
 		<szWeaponName>FN SCAR-WP CQC</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>10</ubCalibre>
 		<ubReadyTime>13</ubReadyTime>
@@ -12503,7 +12529,7 @@
 	<WEAPON>
 		<uiIndex>1066</uiIndex>
 		<szWeaponName>HK 416 10"</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>11</ubReadyTime>
@@ -14081,7 +14107,7 @@
 	<WEAPON>
 		<uiIndex>2061</uiIndex>
 		<szWeaponName>HK 416 BLK 10"</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>53</ubCalibre>
 		<ubReadyTime>11</ubReadyTime>
@@ -14122,7 +14148,7 @@
 	<WEAPON>
 		<uiIndex>2062</uiIndex>
 		<szWeaponName>HK 416 BLK 14"</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>53</ubCalibre>
 		<ubReadyTime>13</ubReadyTime>
@@ -14245,7 +14271,7 @@
 	<WEAPON>
 		<uiIndex>2065</uiIndex>
 		<szWeaponName>AAC MPW "Honey Badger"</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>53</ubCalibre>
 		<ubReadyTime>10</ubReadyTime>
@@ -14525,7 +14551,7 @@
 	<WEAPON>
 		<uiIndex>2072</uiIndex>
 		<szWeaponName>AK-12U 5.45</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>7</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -14567,7 +14593,7 @@
 	<WEAPON>
 		<uiIndex>2073</uiIndex>
 		<szWeaponName>AK-12U 7.62</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>10</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -14609,7 +14635,7 @@
 	<WEAPON>
 		<uiIndex>2074</uiIndex>
 		<szWeaponName>AK-12U SPC</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>18</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -16011,7 +16037,7 @@
 	<WEAPON>
 		<uiIndex>2368</uiIndex>
 		<szWeaponName>AK-102</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -16093,7 +16119,7 @@
 	<WEAPON>
 		<uiIndex>2370</uiIndex>
 		<szWeaponName>AK-104*</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>10</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -16134,7 +16160,7 @@
 	<WEAPON>
 		<uiIndex>2371</uiIndex>
 		<szWeaponName>AK-105*</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>7</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -19083,7 +19109,7 @@
 	<WEAPON>
 		<uiIndex>2470</uiIndex>
 		<szWeaponName>Colt XM177-E1 )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -19124,7 +19150,7 @@
 	<WEAPON>
 		<uiIndex>2471</uiIndex>
 		<szWeaponName>Colt M4 Commando )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -19165,7 +19191,7 @@
 	<WEAPON>
 		<uiIndex>2472</uiIndex>
 		<szWeaponName>HK 416 14" )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>13</ubReadyTime>
@@ -19206,7 +19232,7 @@
 	<WEAPON>
 		<uiIndex>2473</uiIndex>
 		<szWeaponName>HK 416 10" )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>11</ubReadyTime>
@@ -19247,7 +19273,7 @@
 	<WEAPON>
 		<uiIndex>2474</uiIndex>
 		<szWeaponName>Micro Galil )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>10</ubReadyTime>
@@ -19332,7 +19358,7 @@
 	<WEAPON>
 		<uiIndex>2476</uiIndex>
 		<szWeaponName>HK 53A3 )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>10</ubReadyTime>
@@ -19376,7 +19402,7 @@
 	<WEAPON>
 		<uiIndex>2477</uiIndex>
 		<szWeaponName>XM-8 Baseline Carbine )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -19461,7 +19487,7 @@
 	<WEAPON>
 		<uiIndex>2479</uiIndex>
 		<szWeaponName>AK-102 )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -19503,7 +19529,7 @@
 	<WEAPON>
 		<uiIndex>2480</uiIndex>
 		<szWeaponName>AK-102</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -19544,7 +19570,7 @@
 	<WEAPON>
 		<uiIndex>2481</uiIndex>
 		<szWeaponName>AK-102 )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -19585,7 +19611,7 @@
 	<WEAPON>
 		<uiIndex>2482</uiIndex>
 		<szWeaponName>AK-102</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -19626,7 +19652,7 @@
 	<WEAPON>
 		<uiIndex>2483</uiIndex>
 		<szWeaponName>AK-102 )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -19667,7 +19693,7 @@
 	<WEAPON>
 		<uiIndex>2484</uiIndex>
 		<szWeaponName>SIG SG552 Commando )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>11</ubReadyTime>
@@ -19710,7 +19736,7 @@
 	<WEAPON>
 		<uiIndex>2485</uiIndex>
 		<szWeaponName>SIG SG551 SWAT )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>13</ubReadyTime>
@@ -19753,7 +19779,7 @@
 	<WEAPON>
 		<uiIndex>2486</uiIndex>
 		<szWeaponName>FN SCAR-L CQC )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>8</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -19838,7 +19864,7 @@
 	<WEAPON>
 		<uiIndex>2488</uiIndex>
 		<szWeaponName>AKS-74U )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>7</ubCalibre>
 		<ubReadyTime>10</ubReadyTime>
@@ -19880,7 +19906,7 @@
 	<WEAPON>
 		<uiIndex>2489</uiIndex>
 		<szWeaponName>AK-105 )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>7</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -19922,7 +19948,7 @@
 	<WEAPON>
 		<uiIndex>2490</uiIndex>
 		<szWeaponName>AK-105</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>7</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -19963,7 +19989,7 @@
 	<WEAPON>
 		<uiIndex>2491</uiIndex>
 		<szWeaponName>AK-105 )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>7</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -20004,7 +20030,7 @@
 	<WEAPON>
 		<uiIndex>2492</uiIndex>
 		<szWeaponName>AK-105</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>7</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -20045,7 +20071,7 @@
 	<WEAPON>
 		<uiIndex>2493</uiIndex>
 		<szWeaponName>AK-105 )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>7</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -20086,7 +20112,7 @@
 	<WEAPON>
 		<uiIndex>2494</uiIndex>
 		<szWeaponName>AKMSU )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>10</ubCalibre>
 		<ubReadyTime>11</ubReadyTime>
@@ -20128,7 +20154,7 @@
 	<WEAPON>
 		<uiIndex>2495</uiIndex>
 		<szWeaponName>AK-104 )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>10</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -20170,7 +20196,7 @@
 	<WEAPON>
 		<uiIndex>2496</uiIndex>
 		<szWeaponName>AK-104</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>10</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -20211,7 +20237,7 @@
 	<WEAPON>
 		<uiIndex>2497</uiIndex>
 		<szWeaponName>AK-104 )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>10</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -20252,7 +20278,7 @@
 	<WEAPON>
 		<uiIndex>2498</uiIndex>
 		<szWeaponName>AK-104</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>10</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -20293,7 +20319,7 @@
 	<WEAPON>
 		<uiIndex>2499</uiIndex>
 		<szWeaponName>AK-104 )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>10</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -20376,7 +20402,7 @@
 	<WEAPON>
 		<uiIndex>2501</uiIndex>
 		<szWeaponName>FN SCAR-WP CQC )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>10</ubCalibre>
 		<ubReadyTime>13</ubReadyTime>
@@ -20459,7 +20485,7 @@
 	<WEAPON>
 		<uiIndex>2503</uiIndex>
 		<szWeaponName>Vikhr SR-3M Compact )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>18</ubCalibre>
 		<ubReadyTime>13</ubReadyTime>
@@ -25100,7 +25126,7 @@
 	<WEAPON>
 		<uiIndex>2616</uiIndex>
 		<szWeaponName>AK-12U 5.45 )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>7</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -25143,7 +25169,7 @@
 	<WEAPON>
 		<uiIndex>2617</uiIndex>
 		<szWeaponName>AK-12U 7.62 )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>10</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -25186,7 +25212,7 @@
 	<WEAPON>
 		<uiIndex>2618</uiIndex>
 		<szWeaponName>AK-12U SPC )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>18</ubCalibre>
 		<ubReadyTime>12</ubReadyTime>
@@ -25564,7 +25590,7 @@
 	<WEAPON>
 		<uiIndex>2627</uiIndex>
 		<szWeaponName>AAC MPW "Honey Badger" )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>53</ubCalibre>
 		<ubReadyTime>10</ubReadyTime>
@@ -25606,7 +25632,7 @@
 	<WEAPON>
 		<uiIndex>2628</uiIndex>
 		<szWeaponName>HK 416 BLK 10" )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>53</ubCalibre>
 		<ubReadyTime>11</ubReadyTime>
@@ -25647,7 +25673,7 @@
 	<WEAPON>
 		<uiIndex>2629</uiIndex>
 		<szWeaponName>HK 416 BLK 14" )-|</szWeaponName>
-		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>53</ubCalibre>
 		<ubReadyTime>13</ubReadyTime>

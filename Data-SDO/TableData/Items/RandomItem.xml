@@ -7971,16 +7971,16 @@
 	<RANDOMITEM>
 		<uiIndex>332</uiIndex>
 		<szName>Random Common Rifle Caliber, HP/Glaser, complete</szName>
-		<randomitem1>327</randomitem1>
+		<randomitem1>328</randomitem1>
 		<randomitem2>328</randomitem2>
 		<randomitem3>329</randomitem3>
 		<randomitem4>329</randomitem4>
-		<randomitem5>330</randomitem5>
-		<randomitem6>330</randomitem6>
-		<randomitem7>330</randomitem7>
-		<randomitem8>331</randomitem8>
-		<randomitem9>331</randomitem9>
-		<randomitem10>331</randomitem10>
+		<randomitem5>329</randomitem5>
+		<randomitem6>329</randomitem6>
+		<randomitem7>329</randomitem7>
+		<randomitem8>423</randomitem8>
+		<randomitem9>423</randomitem9>
+		<randomitem10>423</randomitem10>
 		<item1>0</item1>
 		<item2>0</item2>
 		<item3>0</item3>
