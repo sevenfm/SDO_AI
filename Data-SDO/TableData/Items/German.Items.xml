@@ -8978,7 +8978,7 @@
 	<szLongItemName>Improvised Mini mortar bomb</szLongItemName>
 	<szItemDesc>Improvised mortar bomb made from Mini grenade and glass jar. Jar breaks when bomb hits the ground, releasing grenade fuse which activates explosion</szItemDesc>
 	<szBRName>Jar Mini Bomb</szBRName>
-	<szBRDesc>Not for sale through BR.</szBRDesc>  </ITEM>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1123</uiIndex>
@@ -8986,7 +8986,7 @@
 	<szLongItemName>Improvised Stun mortar bomb</szLongItemName>
 	<szItemDesc>Improvised mortar bomb made from Stun grenade and glass jar. Jar breaks when bomb hits the ground, releasing grenade fuse which activates explosion</szItemDesc>
 	<szBRName>Jar Stun Bomb</szBRName>
-	<szBRDesc>Not for sale through BR.</szBRDesc>  </ITEM>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
 	<uiIndex>1124</uiIndex>
@@ -8994,7 +8994,7 @@
 	<szLongItemName>Improvised RGO mortar bomb</szLongItemName>
 	<szItemDesc>Improvised mortar bomb made from RGO grenade and glass jar. Jar breaks when bomb hits the ground, releasing grenade fuse which activates explosion</szItemDesc>
 	<szBRName>Jar RGO Bomb</szBRName>
-	<szBRDesc>Not for sale through BR.</szBRDesc>  </ITEM>
+	<szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
 	<uiIndex>1125</uiIndex>
