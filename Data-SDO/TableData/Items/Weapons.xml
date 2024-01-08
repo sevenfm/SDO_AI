@@ -13024,6 +13024,43 @@
 		<usOverheatingSingleShotTemperature>75</usOverheatingSingleShotTemperature>
 	</WEAPON>
 	<WEAPON>
+		<uiIndex>1135</uiIndex>
+		<szWeaponName>PTRD</szWeaponName>
+		<ubWeaponClass>3</ubWeaponClass>
+		<ubWeaponType>5</ubWeaponType>
+		<ubCalibre>54</ubCalibre>
+		<ubReadyTime>26</ubReadyTime>
+		<ubShotsPer4Turns>9.00</ubShotsPer4Turns>
+		<ubBulletSpeed>22</ubBulletSpeed>
+		<ubImpact>85</ubImpact>
+		<ubDeadliness>150</ubDeadliness>
+		<bAccuracy>8</bAccuracy>
+		<ubMagSize>1</ubMagSize>
+		<usRange>2000</usRange>
+		<usReloadDelay>200</usReloadDelay>
+		<BurstAniDelay>100</BurstAniDelay>
+		<ubAttackVolume>100</ubAttackVolume>
+		<ubHitVolume>10</ubHitVolume>
+		<sSound>518</sSound>
+		<sReloadSound>102</sReloadSound>
+		<sLocknLoadSound>108</sLocknLoadSound>
+		<SilencedSound>157</SilencedSound>
+		<bBurstAP>20</bBurstAP>
+		<APsToReload>26</APsToReload>
+		<SwapClips>1</SwapClips>
+		<MaxDistForMessyDeath>500</MaxDistForMessyDeath>
+		<EasyUnjam>1</EasyUnjam>
+		<ManualReloadSound>476</ManualReloadSound>
+		<nAccuracy>75</nAccuracy>
+		<bRecoilY>15</bRecoilY>
+		<ubAimLevels>8</ubAimLevels>
+		<Handling>30</Handling>
+		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
+		<usOverheatingDamageThreshold>5000</usOverheatingDamageThreshold>
+		<usOverheatingSingleShotTemperature>80</usOverheatingSingleShotTemperature>
+		<HeavyWeapon>1</HeavyWeapon>
+	</WEAPON>
+	<WEAPON>
 		<uiIndex>1177</uiIndex>
 		<szWeaponName>Spectre M4</szWeaponName>
 		<ubWeaponClass>2</ubWeaponClass>

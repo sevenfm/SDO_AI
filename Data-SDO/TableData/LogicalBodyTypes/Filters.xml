@@ -317,7 +317,7 @@
 	</Filter>
 	<Filter name="HasBigSniperInHand">
 		<AND>
-			<HANDPOS op="in">116, 335, 620, 639, 657, 682, 697, 774</HANDPOS>
+			<HANDPOS op="in">116, 335, 620, 639, 657, 682, 697, 774, 1135</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSniperInHand">

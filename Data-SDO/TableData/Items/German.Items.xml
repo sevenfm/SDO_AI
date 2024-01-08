@@ -9077,36 +9077,36 @@
 	<szBRDesc>Recommended by ACME.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1135</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Coated Stealth Ops Helmet</szLongItemName>
-    <szItemDesc>Index 1135</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1135</uiIndex>
+	<szItemName>PTRD</szItemName>
+	<szLongItemName>PTRD</szLongItemName>
+	<szItemDesc>A heavy soviet WW2 era anti tank rifle. After poor results against enemy tanks the PTRD was finally relegated to anti-materiel duty in 1943 as it still was quite effective against lesser armored vehicles such as armored half-tracks, armored cars and unarmored vehicles.</szItemDesc>
+	<szBRName>PTRD</szBRName>
+	<szBRDesc>A heavy soviet WW2 era anti tank rifle. After poor results against enemy tanks the PTRD was finally relegated to anti-materiel duty in 1943 as it still was quite effective against lesser armored vehicles such as armored half-tracks, armored cars and unarmored vehicles.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1136</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Coated Stealth Ops Vest</szLongItemName>
-    <szItemDesc>Index 1136</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1136</uiIndex>
+	<szItemName>14.5x114mm Ammo, 1</szItemName>
+	<szLongItemName>14.5x114mm Ammo, 1</szLongItemName>
+	<szItemDesc>A heavy 14.5x114mm round, used by some heavy WW2 anti-tank rifles.</szItemDesc>
+	<szBRName>14.5x114mm Ammo, 1</szBRName>
+	<szBRDesc>Not for sale.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1137</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Coated Stealth Ops Leggings</szLongItemName>
-    <szItemDesc>Index 1137</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1137</uiIndex>
+	<szItemName>14.5mm Box</szItemName>
+	<szLongItemName>Box 14.5x114mm</szLongItemName>
+	<szItemDesc>This spam can contains 14.5x114mm rounds used by some heavy soviet anti-tank rifles.</szItemDesc>
+	<szBRName>Box 14.5x114mm</szBRName>
+	<szBRDesc>This spam can contains 14.5x114mm rounds used by some heavy soviet anti-tank rifles.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1138</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Coated Recon Kevlar Vest</szLongItemName>
-    <szItemDesc>Index 1138</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1138</uiIndex>
+	<szItemName>14.5mm Crate</szItemName>
+	<szLongItemName>14.5mm Ammo Crate</szLongItemName>
+	<szItemDesc>ammo crate</szItemDesc>
+	<szBRName>14.5mm Ammo Crate</szBRName>
+	<szBRDesc>Not for sale.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1139</uiIndex>

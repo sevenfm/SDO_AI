@@ -270,4 +270,9 @@
 		<AmmoCaliber>7.62x35mm</AmmoCaliber>
 		<BRCaliber>7.62x35mm</BRCaliber>
 	</AMMO>		
+	<AMMO>
+		<uiIndex>54</uiIndex>
+		<AmmoCaliber>14.5x114mm</AmmoCaliber>
+		<BRCaliber>14.5x114mm</BRCaliber>
+	</AMMO>
 </AMMOLIST>

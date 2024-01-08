@@ -6716,4 +6716,20 @@
 		<uiIndex>1559</uiIndex>
 		<sItemIndex>1326</sItemIndex>
 	</INVENTORY>
+	<INVENTORY>
+		<uiIndex>1560</uiIndex>
+		<sItemIndex>1135</sItemIndex>
+	</INVENTORY>
+	<INVENTORY>
+		<uiIndex>1561</uiIndex>
+		<sItemIndex>1136</sItemIndex>
+	</INVENTORY>
+	<INVENTORY>
+		<uiIndex>1562</uiIndex>
+		<sItemIndex>1137</sItemIndex>
+	</INVENTORY>
+	<INVENTORY>
+		<uiIndex>1563</uiIndex>
+		<sItemIndex>1138</sItemIndex>
+	</INVENTORY>
 </INVENTORYLIST>

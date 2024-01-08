@@ -9079,36 +9079,36 @@
 	<szBRDesc>Рекомендован и одобрен ассоциацией охотников на медведей.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1135</uiIndex>
-    <szItemName>Шлем СО-желе</szItemName>
-    <szLongItemName>Шлем для стэлс отряда, покрыт желе</szLongItemName>
-    <szItemDesc>Этот шлем прекрасно защитит голову агента от мелкокалиберных пуль, при этом обеспечивая максимальную незаметность. Только для по настоящему бесшумных спецагентов. Покрыт желе королевы рептионов для повышения класса брони.</szItemDesc>
-    <szBRName>Шлем СО-желе</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1135</uiIndex>
+	<szItemName>ПТРД</szItemName>
+	<szLongItemName>ПТРД</szLongItemName>
+	<szItemDesc>Тяжелое советское противотанковое ружье времен Второй мировой войны. Основными целями для этого ружья были бронированные полугусеничные машины, броневики и небронированные машины, а также укрепленные огневые точки.</szItemDesc>
+	<szBRName>ПТРД</szBRName>
+	<szBRDesc>Тяжелое советское противотанковое ружье времен Второй мировой войны. Основными целями для этого ружья были бронированные полугусеничные машины, броневики и небронированные машины, а также укрепленные огневые точки.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1136</uiIndex>
-    <szItemName>Куртка СО,желе</szItemName>
-    <szLongItemName>Куртка для стэлс отряда, пакрыта желе</szLongItemName>
-    <szItemDesc>В этой куртке агент будет малозаметен большую часть времени, но уязвим для крупнокалиберного оружия. Покрыта желе королевы рептионов для повышения класса брони.</szItemDesc>
-    <szBRName>Куртка СО, желе</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1136</uiIndex>
+	<szItemName>14.5x114мм Патрон, 1</szItemName>
+	<szLongItemName>14.5x114мм Патрон, 1</szLongItemName>
+	<szItemDesc>Тяжелый патрон 14.5x114мм , используемый в тяжелых советских противотанковых ружьях времен второй мировой.</szItemDesc>
+	<szBRName>14.5x114мм Патрон, 1</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1137</uiIndex>
-    <szItemName>Штаны СО,желе</szItemName>
-    <szLongItemName>Штаны для стэлс отряда, покрыты желе</szLongItemName>
-    <szItemDesc>Не нужно тратить годы на изучение ниндзюцу! Любой агент одевший эти штаны мгновенно станет ниндзя. Покрыты желе королевы рептионов для повышения класса брони.</szItemDesc>
-    <szBRName>Штаны СО, желе</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1137</uiIndex>
+	<szItemName>14.5ммx114мм Коробка</szItemName>
+	<szLongItemName>Коробка 14.5x114мм</szLongItemName>
+	<szItemDesc>В этом контейнере лежат патроны 14,5x114 мм, используемые в тяжелых советских противотанковых ружьях.</szItemDesc>
+	<szBRName>Ящик 14.5x114мм</szBRName>
+	<szBRDesc>В этом контейнере лежат патроны 14,5x114 мм, используемые в тяжелых советских противотанковых ружьях.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1138</uiIndex>
-    <szItemName>Жилет Р К-Ж</szItemName>
-    <szLongItemName>Жилет разведчика Кевлар, покрытый желе</szLongItemName>
-    <szItemDesc>Этот камуфлированный кевларовый жилет лучший выбор для любых разведывательных операций. Покрыта желе королевы рептионов для повышения класса брони.</szItemDesc>
-    <szBRName>Жилет Р К-Ж</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1138</uiIndex>
+	<szItemName>14.5ммx114мм Ящик</szItemName>
+	<szLongItemName>14.5ммx114мм Ящик</szLongItemName>
+	<szItemDesc>Ящик патронов 14.5x114мм</szItemDesc>
+	<szBRName>Ящик с патронами 14.5x114мм</szBRName>
+	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1139</uiIndex>

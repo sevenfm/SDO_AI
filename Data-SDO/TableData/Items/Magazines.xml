@@ -5138,4 +5138,26 @@
 		<ubAmmoType>56</ubAmmoType>
 		<ubMagType>0</ubMagType>
 	</MAGAZINE>
+
+	<MAGAZINE>
+		<uiIndex>734</uiIndex>
+		<ubCalibre>54</ubCalibre>
+		<ubMagSize>1</ubMagSize>
+		<ubAmmoType>73</ubAmmoType>
+		<ubMagType>0</ubMagType>
+	</MAGAZINE>
+	<MAGAZINE>
+		<uiIndex>735</uiIndex>
+		<ubCalibre>54</ubCalibre>
+		<ubMagSize>10</ubMagSize>
+		<ubAmmoType>73</ubAmmoType>
+		<ubMagType>2</ubMagType>
+	</MAGAZINE>
+	<MAGAZINE>
+		<uiIndex>736</uiIndex>
+		<ubCalibre>54</ubCalibre>
+		<ubMagSize>200</ubMagSize>
+		<ubAmmoType>73</ubAmmoType>
+		<ubMagType>3</ubMagType>
+	</MAGAZINE>
 </MAGAZINELIST>

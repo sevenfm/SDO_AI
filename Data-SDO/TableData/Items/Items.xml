@@ -36536,63 +36536,149 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1135</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Coated Stealth Ops Helmet</szLongItemName>
-		<szItemDesc>Index 1135</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS />
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<szItemName>PTRD</szItemName>
+		<szLongItemName>PTRD</szLongItemName>
+		<szItemDesc>A heavy soviet WW2 era anti tank rifle. After poor results against enemy tanks the PTRD was finally relegated to anti-materiel duty in 1943 as it still was quite effective against lesser armored vehicles such as armored half-tracks, armored cars and unarmored vehicles.</szItemDesc>
+		<szBRName>PTRD</szBRName>
+		<szBRDesc>A heavy soviet WW2 era anti tank rifle. After poor results against enemy tanks the PTRD was finally relegated to anti-materiel duty in 1943 as it still was quite effective against lesser armored vehicles such as armored half-tracks, armored cars and unarmored vehicles.</szBRDesc>
+		<usItemClass>2</usItemClass>
+		<ubClassIndex>4986</ubClassIndex>
+		<ubCursor>3</ubCursor>
+		<ubGraphicType>4</ubGraphicType>
+		<ubGraphicNum>248</ubGraphicNum>
+		<ubWeight>175</ubWeight>
+		<ItemSize>50</ItemSize>
+		<usPrice>4500</usPrice>
+		<ubCoolness>2</ubCoolness>
+		<bReliability>5</bReliability>
+		<bRepairEase>3</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<WaterDamages>1</WaterDamages>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<ShowStatus>1</ShowStatus>
+		<TwoHanded>1</TwoHanded>
+		<BigGunList>1</BigGunList>
+		<Unaerodynamic>1</Unaerodynamic>
+		<BR_NewInventory>0</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
+		<BR_ROF>10</BR_ROF>
+		<DefaultAttachment>2134</DefaultAttachment>
+		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
+		<DamageChance>10</DamageChance>
+		<DirtIncreaseFactor>75</DirtIncreaseFactor>
+		<STAND_MODIFIERS>
+			<FlatBase>0</FlatBase>
+			<PercentBase>0</PercentBase>
+			<FlatAim>0</FlatAim>
+			<PercentCap>-25</PercentCap>
+			<PercentHandling>0</PercentHandling>
+			<PercentTargetTrackingSpeed>0</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>0</PercentDropCompensation>
+			<PercentMaxCounterForce>0</PercentMaxCounterForce>
+			<PercentCounterForceAccuracy>0</PercentCounterForceAccuracy>
+			<PercentCounterForceFrequency>25</PercentCounterForceFrequency>
+			<AimLevels>0</AimLevels>
+		</STAND_MODIFIERS>
+		<CROUCH_MODIFIERS>
+			<FlatBase>0</FlatBase>
+			<PercentBase>0</PercentBase>
+			<FlatAim>0</FlatAim>
+			<PercentCap>-25</PercentCap>
+			<PercentHandling>0</PercentHandling>
+			<PercentTargetTrackingSpeed>0</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>0</PercentDropCompensation>
+			<PercentMaxCounterForce>0</PercentMaxCounterForce>
+			<PercentCounterForceAccuracy>0</PercentCounterForceAccuracy>
+			<PercentCounterForceFrequency>25</PercentCounterForceFrequency>
+			<AimLevels>0</AimLevels>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+			<FlatBase>0</FlatBase>
+			<PercentBase>0</PercentBase>
+			<FlatAim>0</FlatAim>
+			<PercentCap>10</PercentCap>
+			<PercentHandling>0</PercentHandling>
+			<PercentTargetTrackingSpeed>0</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>0</PercentDropCompensation>
+			<PercentMaxCounterForce>0</PercentMaxCounterForce>
+			<PercentCounterForceAccuracy>0</PercentCounterForceAccuracy>
+			<PercentCounterForceFrequency>25</PercentCounterForceFrequency>
+			<AimLevels>0</AimLevels>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>1136</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Coated Stealth Ops Vest</szLongItemName>
-		<szItemDesc>Index 1136</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<szItemName>14.5x114mm Ammo, 1</szItemName>
+		<szLongItemName>14.5x114mm Ammo, 1</szLongItemName>
+		<szItemDesc>A heavy 14.5x114mm round, used by some heavy WW2 anti-tank rifles.</szItemDesc>
+		<szBRName>14.5x114mm Ammo, 1</szBRName>
+		<szBRDesc>Not for sale.</szBRDesc>
+		<usItemClass>1024</usItemClass>
+		<ubClassIndex>734</ubClassIndex>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>294</ubGraphicNum>
+		<ubWeight>2</ubWeight>
+		<ItemSize>63</ItemSize>
+		<usPrice>100</usPrice>
+		<ubCoolness>2</ubCoolness>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<BigGunList>1</BigGunList>
+		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1137</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Coated Stealth Ops Leggings</szLongItemName>
-		<szItemDesc>Index 1137</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<szItemName>14.5mm Box</szItemName>
+		<szLongItemName>Box 14.5x114mm</szLongItemName>
+		<szItemDesc>This spam can contains 14.5x114mm rounds used by some heavy soviet anti-tank rifles.</szItemDesc>
+		<szBRName>Box 14.5x114mm</szBRName>
+		<szBRDesc>This spam can contains 14.5x114mm rounds used by some heavy soviet anti-tank rifles.</szBRDesc>
+		<usItemClass>1024</usItemClass>
+		<ubClassIndex>735</ubClassIndex>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>295</ubGraphicNum>
+		<ubWeight>14</ubWeight>
+		<ubPerPocket>1</ubPerPocket>
+		<ItemSize>117</ItemSize>
+		<usPrice>1000</usPrice>
+		<ubCoolness>4</ubCoolness>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<BigGunList>1</BigGunList>
+		<NotInEditor>1</NotInEditor>
+		<BR_NewInventory>0</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
+		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />	</ITEM>
+		<PRONE_MODIFIERS />
+	</ITEM>
 	<ITEM>
 		<uiIndex>1138</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Coated Recon Kevlar Vest</szLongItemName>
-		<szItemDesc>Index 1138</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<szItemName>14.5mm Crate</szItemName>
+		<szLongItemName>14.5mm Ammo Crate</szLongItemName>
+		<szItemDesc>ammo crate</szItemDesc>
+		<szBRName>14.5mm Ammo Crate</szBRName>
+		<szBRDesc>Not for sale.</szBRDesc>
+		<usItemClass>1024</usItemClass>
+		<ubClassIndex>736</ubClassIndex>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>296</ubGraphicNum>
+		<ubWeight>400</ubWeight>
+		<ItemSize>127</ItemSize>
+		<usPrice>10000</usPrice>
+		<ubCoolness>4</ubCoolness>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<TwoHanded>1</TwoHanded>
+		<BigGunList>1</BigGunList>
+		<NotInEditor>1</NotInEditor>
+		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />

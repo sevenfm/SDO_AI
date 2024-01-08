@@ -2727,7 +2727,7 @@
 		<multipleBulletDamageDivisor>1</multipleBulletDamageDivisor>
 		<highExplosive>0</highExplosive>
 		<explosionSize>0</explosionSize>
-		<antiTank>0</antiTank>
+		<antiTank>1</antiTank>
 		<dart>0</dart>
 		<knife>0</knife>
 		<monsterSpit>0</monsterSpit>
