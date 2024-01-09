@@ -36547,6 +36547,7 @@
 		<ubGraphicType>4</ubGraphicType>
 		<ubGraphicNum>248</ubGraphicNum>
 		<ubWeight>175</ubWeight>
+		<ItemFlag>128</ItemFlag>
 		<ItemSize>50</ItemSize>
 		<usPrice>4500</usPrice>
 		<ubCoolness>2</ubCoolness>
@@ -36619,6 +36620,7 @@
 		<ubClassIndex>734</ubClassIndex>
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>294</ubGraphicNum>
+		<ItemFlag>256</ItemFlag>
 		<ubWeight>2</ubWeight>
 		<ItemSize>63</ItemSize>
 		<usPrice>100</usPrice>
@@ -36642,6 +36644,7 @@
 		<ubClassIndex>735</ubClassIndex>
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>295</ubGraphicNum>
+		<ItemFlag>256</ItemFlag>
 		<ubWeight>14</ubWeight>
 		<ubPerPocket>1</ubPerPocket>
 		<ItemSize>117</ItemSize>
@@ -66844,7 +66847,7 @@
 		<AvailableAttachmentPoint>268435456</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>72572071313408</AvailableAttachmentPoint>				
 		<ubClassIndex>2350</ubClassIndex>
-		<ItemFlag>128</ItemFlag>		
+		<ItemFlag>128</ItemFlag>
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>270</ubGraphicNum>
 		<ubWeight>87</ubWeight>

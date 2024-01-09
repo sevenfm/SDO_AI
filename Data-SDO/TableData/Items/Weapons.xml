@@ -13027,14 +13027,14 @@
 		<uiIndex>1135</uiIndex>
 		<szWeaponName>PTRD</szWeaponName>
 		<ubWeaponClass>3</ubWeaponClass>
-		<ubWeaponType>5</ubWeaponType>
+		<ubWeaponType>4</ubWeaponType>
 		<ubCalibre>54</ubCalibre>
-		<ubReadyTime>26</ubReadyTime>
-		<ubShotsPer4Turns>9.00</ubShotsPer4Turns>
+		<ubReadyTime>42</ubReadyTime>
+		<ubShotsPer4Turns>4.0</ubShotsPer4Turns>
 		<ubBulletSpeed>22</ubBulletSpeed>
 		<ubImpact>85</ubImpact>
 		<ubDeadliness>150</ubDeadliness>
-		<bAccuracy>8</bAccuracy>
+		<bAccuracy>6</bAccuracy>
 		<ubMagSize>1</ubMagSize>
 		<usRange>2000</usRange>
 		<usReloadDelay>200</usReloadDelay>
@@ -13047,9 +13047,10 @@
 		<SilencedSound>157</SilencedSound>
 		<bBurstAP>20</bBurstAP>
 		<APsToReload>26</APsToReload>
-		<SwapClips>1</SwapClips>
-		<MaxDistForMessyDeath>500</MaxDistForMessyDeath>
+		<SwapClips>0</SwapClips>
+		<MaxDistForMessyDeath>2000</MaxDistForMessyDeath>
 		<EasyUnjam>1</EasyUnjam>
+<!--		<APsToReloadManually>12</APsToReloadManually>	-->
 		<ManualReloadSound>476</ManualReloadSound>
 		<nAccuracy>75</nAccuracy>
 		<bRecoilY>15</bRecoilY>
