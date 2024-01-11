@@ -36542,10 +36542,12 @@
 		<szBRName>PTRD</szBRName>
 		<szBRDesc>A heavy soviet WW2 era anti tank rifle. After poor results against enemy tanks the PTRD was finally relegated to anti-materiel duty in 1943 as it still was quite effective against lesser armored vehicles such as armored half-tracks, armored cars and unarmored vehicles.</szBRDesc>
 		<usItemClass>2</usItemClass>
-		<ubClassIndex>4986</ubClassIndex>
+		<ubClassIndex>1135</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicType>4</ubGraphicType>
 		<ubGraphicNum>248</ubGraphicNum>
+		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>		<!-- open sights -->
+		<AvailableAttachmentPoint>4294967296</AvailableAttachmentPoint>	<!-- bipod -->
 		<ubWeight>175</ubWeight>
 		<ItemFlag>128</ItemFlag>
 		<ItemSize>50</ItemSize>
@@ -36566,6 +36568,7 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>10</BR_ROF>
 		<DefaultAttachment>2134</DefaultAttachment>
+		<DefaultAttachment>2101</DefaultAttachment>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>75</DirtIncreaseFactor>
@@ -36665,7 +36668,7 @@
 		<uiIndex>1138</uiIndex>
 		<szItemName>14.5mm Crate</szItemName>
 		<szLongItemName>14.5mm Ammo Crate</szLongItemName>
-		<szItemDesc>ammo crate</szItemDesc>
+		<szItemDesc>This crate contains 14.5x114mm rounds used by some heavy soviet anti-tank rifles.</szItemDesc>
 		<szBRName>14.5mm Ammo Crate</szBRName>
 		<szBRDesc>Not for sale.</szBRDesc>
 		<usItemClass>1024</usItemClass>
@@ -36688,16 +36691,40 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1139</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Coated Recon Guardian Vest</szLongItemName>
-		<szItemDesc>Index 1139</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<szItemName>KRISS</szItemName>
+		<szLongItemName>KRISS Super V</szLongItemName>
+		<szItemDesc>The KRISS Super V is a new generation PDW with a very high rate of fire. Due to its new recoil system it's very easy to control during burst fire.</szItemDesc>
+		<szBRName>KRISS Super V</szBRName>
+		<szBRDesc>The KRISS Super V is a new generation PDW with a very high rate of fire but is very easy to control due to its new recoil system. The Super V is made from aircraft-grade aluminium and fires the good old .45 ACP round.</szBRDesc>
+		<usItemClass>2</usItemClass>
+		<ubClassIndex>1139</ubClassIndex>
+		<AvailableAttachmentPoint>33499</AvailableAttachmentPoint>					
+		<AvailableAttachmentPoint>56098816</AvailableAttachmentPoint>		
+		<AvailableAttachmentPoint>2147483648</AvailableAttachmentPoint>		
+		<AvailableAttachmentPoint>4294967296</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>213305255788544</AvailableAttachmentPoint>		
+		<ubCursor>3</ubCursor>
+		<ubGraphicType>4</ubGraphicType>
+		<ubGraphicNum>249</ubGraphicNum>
+		<ubWeight>18</ubWeight>
+		<ItemSize>12</ItemSize>
+		<usPrice>3950</usPrice>
+		<ubCoolness>7</ubCoolness>
+		<bReliability>4</bReliability>
+		<bRepairEase>-4</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<WaterDamages>0</WaterDamages>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<ShowStatus>1</ShowStatus>
+		<TwoHanded>1</TwoHanded>
+		<BR_NewInventory>1</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
+		<BR_ROF>1100</BR_ROF>
+		<DefaultAttachment>2103</DefaultAttachment>
+		<DefaultAttachment>2137</DefaultAttachment>
+		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />

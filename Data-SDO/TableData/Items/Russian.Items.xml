@@ -9111,12 +9111,12 @@
 	<szBRDesc>Не продается у Бобби Рэя.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1139</uiIndex>
-    <szItemName>Жилет Р О-Ж</szItemName>
-    <szLongItemName>Жилет разведчика Гардиан, желе</szLongItemName>
-    <szItemDesc>Этот камуфлированный бронежилет Гардиан лучший выбор для любых разведывательных операций. Покрыта желе королевы рептионов для повышения класса брони.</szItemDesc>
-    <szBRName>Жилет Р О-Ж</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1139</uiIndex>
+	<szItemName>KRISS</szItemName>
+	<szLongItemName>KRISS Super V</szLongItemName>
+	<szItemDesc>KRISS Super V это PDW нового поколения с очень высокой скорострельностью. Благодаря новой системе отдачи им очень легко управлять при стрельбе очередями.</szItemDesc>
+	<szBRName>KRISS Super V</szBRName>
+	<szBRDesc>KRISS Super V это PDW нового поколения с очень высокой скорострельностью, им очень легко управлять благодаря новой системе отдачи. Super V изготовлен из авиационного алюминия и стреляет старыми добрыми патронами .45 ACP.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1140</uiIndex>

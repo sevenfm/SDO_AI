@@ -9109,12 +9109,12 @@
 	<szBRDesc>Not for sale.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1139</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Coated Recon Guardian Vest</szLongItemName>
-    <szItemDesc>Index 1139</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+	<uiIndex>1139</uiIndex>
+	<szItemName>KRISS</szItemName>
+	<szLongItemName>KRISS Super V</szLongItemName>
+	<szItemDesc>The KRISS Super V is a new generation PDW with a very high rate of fire. Due to its new recoil system it's very easy to control during burst fire.</szItemDesc>
+	<szBRName>KRISS Super V</szBRName>
+	<szBRDesc>The KRISS Super V is a new generation PDW with a very high rate of fire but is very easy to control due to its new recoil system. The Super V is made from aircraft-grade aluminium and fires the good old .45 ACP round.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1140</uiIndex>

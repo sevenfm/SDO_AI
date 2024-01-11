@@ -2,7 +2,7 @@
 
 <!--
 // ubWeaponClass
-	NOGUNCLASS,
+	NOGUNCLASS = 0,
 	HANDGUNCLASS,
 	SMGCLASS,
 	RIFLECLASS,
@@ -13064,6 +13064,48 @@
 		<usOverheatingDamageThreshold>5000</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>80</usOverheatingSingleShotTemperature>
 		<HeavyWeapon>1</HeavyWeapon>
+	</WEAPON>
+	<WEAPON>
+		<uiIndex>1139</uiIndex>
+		<szWeaponName>KRISS Super V</szWeaponName>
+		<ubWeaponClass>2</ubWeaponClass>
+		<ubWeaponType>3</ubWeaponType>
+		<ubCalibre>3</ubCalibre>
+		<ubReadyTime>4</ubReadyTime>
+		<ubShotsPer4Turns>18</ubShotsPer4Turns>
+		<ubShotsPerBurst>3</ubShotsPerBurst>
+		<ubBurstPenalty>6</ubBurstPenalty>
+		<ubBulletSpeed>22</ubBulletSpeed>
+		<ubImpact>22</ubImpact>
+		<ubDeadliness>24</ubDeadliness>
+		<bAccuracy>3</bAccuracy>
+		<ubMagSize>30</ubMagSize>
+		<usRange>150</usRange>
+		<usReloadDelay>200</usReloadDelay>
+		<BurstAniDelay>27</BurstAniDelay>
+		<ubAttackVolume>42</ubAttackVolume>
+		<ubHitVolume>3</ubHitVolume>
+		<sSound>416</sSound>
+		<sBurstSound>77</sBurstSound>
+		<sSilencedBurstSound>111</sSilencedBurstSound>
+		<sReloadSound>101</sReloadSound>
+		<sLocknLoadSound>107</sLocknLoadSound>
+		<SilencedSound>157</SilencedSound>
+		<bBurstAP>3</bBurstAP>
+		<bAutofireShotsPerFiveAP>6</bAutofireShotsPerFiveAP>
+		<APsToReload>25</APsToReload>
+		<SwapClips>1</SwapClips>
+		<MaxDistForMessyDeath>7</MaxDistForMessyDeath>
+		<AutoPenalty>6</AutoPenalty>
+		<ManualReloadSound>476</ManualReloadSound>
+		<nAccuracy>16</nAccuracy>
+		<bRecoilX>3.5</bRecoilX>
+		<bRecoilY>5.5</bRecoilY>
+		<ubAimLevels>4</ubAimLevels>
+		<Handling>6</Handling>
+		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
+		<usOverheatingDamageThreshold>5000</usOverheatingDamageThreshold>
+		<usOverheatingSingleShotTemperature>80</usOverheatingSingleShotTemperature>
 	</WEAPON>
 	<WEAPON>
 		<uiIndex>1177</uiIndex>
