@@ -527,6 +527,32 @@
 		<APCost>32</APCost>
 	</MERGE>
 	<MERGE>
+		<firstItemIndex>214</firstItemIndex>
+		<secondItemIndex>214</secondItemIndex>
+		<firstResultingItemIndex>214</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>1</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
+	<MERGE>
+		<firstItemIndex>214</firstItemIndex>
+		<secondItemIndex>1570</secondItemIndex>
+		<firstResultingItemIndex>214</firstResultingItemIndex>
+		<secondResultingItemIndex>1570</secondResultingItemIndex>
+		<mergeType>1</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
+	<MERGE>
+		<firstItemIndex>214</firstItemIndex>
+		<secondItemIndex>2307</secondItemIndex>
+		<firstResultingItemIndex>214</firstResultingItemIndex>
+		<secondResultingItemIndex>2307</secondResultingItemIndex>
+		<mergeType>1</mergeType>
+		<PointsUsed>100</PointsUsed>
+		<PointsAdded>33</PointsAdded>
+		<APCost>32</APCost>
+	</MERGE>
+	<MERGE>
 		<firstItemIndex>216</firstItemIndex>
 		<secondItemIndex>161</secondItemIndex>
 		<firstResultingItemIndex>162</firstResultingItemIndex>
@@ -4536,10 +4562,28 @@
 	</MERGE>
 	<MERGE>
 		<firstItemIndex>1570</firstItemIndex>
+		<secondItemIndex>214</secondItemIndex>
+		<firstResultingItemIndex>1570</firstResultingItemIndex>
+		<secondResultingItemIndex>214</secondResultingItemIndex>
+		<mergeType>1</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
+	<MERGE>
+		<firstItemIndex>1570</firstItemIndex>
 		<secondItemIndex>1570</secondItemIndex>
 		<firstResultingItemIndex>1570</firstResultingItemIndex>
 		<secondResultingItemIndex>0</secondResultingItemIndex>
 		<mergeType>1</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
+	<MERGE>
+		<firstItemIndex>1570</firstItemIndex>
+		<secondItemIndex>2307</secondItemIndex>
+		<firstResultingItemIndex>1570</firstResultingItemIndex>
+		<secondResultingItemIndex>2307</secondResultingItemIndex>
+		<mergeType>1</mergeType>
+		<PointsUsed>100</PointsUsed>
+		<PointsAdded>33</PointsAdded>
 		<APCost>32</APCost>
 	</MERGE>
 	<MERGE>
@@ -4748,6 +4792,34 @@
 		<firstResultingItemIndex>1640</firstResultingItemIndex>
 		<secondResultingItemIndex>0</secondResultingItemIndex>
 		<mergeType>1</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
+	<MERGE>
+		<firstItemIndex>2307</firstItemIndex>
+		<secondItemIndex>2307</secondItemIndex>
+		<firstResultingItemIndex>2307</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>1</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
+	<MERGE>
+		<firstItemIndex>2307</firstItemIndex>
+		<secondItemIndex>214</secondItemIndex>
+		<firstResultingItemIndex>214</firstResultingItemIndex>
+		<secondResultingItemIndex>1570</secondResultingItemIndex>
+		<mergeType>1</mergeType>
+		<PointsUsed>33</PointsUsed>
+		<PointsAdded>100</PointsAdded>
+		<APCost>32</APCost>
+	</MERGE>
+	<MERGE>
+		<firstItemIndex>2307</firstItemIndex>
+		<secondItemIndex>1570</secondItemIndex>
+		<firstResultingItemIndex>2307</firstResultingItemIndex>
+		<secondResultingItemIndex>1570</secondResultingItemIndex>
+		<mergeType>1</mergeType>
+		<PointsUsed>33</PointsUsed>
+		<PointsAdded>100</PointsAdded>
 		<APCost>32</APCost>
 	</MERGE>
 	<MERGE>

@@ -167,7 +167,7 @@
 	</Filter>
 	<Filter name="Holster">
 		<AND>
-			<RTHIGHPOCKPOS op="in">1091, 1092, 1093</RTHIGHPOCKPOS>
+			<RTHIGHPOCKPOS op="in">1091, 1092, 1093, 1642, 1643</RTHIGHPOCKPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasHolsterAndPistol">
@@ -184,7 +184,7 @@
 	</Filter>
 	<Filter name="HolsterLeft">
 		<AND>
-			<LTHIGHPOCKPOS op="in">1091, 1092, 1093</LTHIGHPOCKPOS>
+			<LTHIGHPOCKPOS op="in">1091, 1092, 1093, 1642, 1643</LTHIGHPOCKPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasLeftHolsterAndPistol">

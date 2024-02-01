@@ -13033,8 +13033,8 @@
 		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>4</ubWeaponType>
 		<ubCalibre>54</ubCalibre>
-		<ubReadyTime>40</ubReadyTime>
-		<ubShotsPer4Turns>5.0</ubShotsPer4Turns>
+		<ubReadyTime>36</ubReadyTime>
+		<ubShotsPer4Turns>6.0</ubShotsPer4Turns>
 		<ubBulletSpeed>22</ubBulletSpeed>
 		<ubImpact>140</ubImpact>
 		<ubDeadliness>150</ubDeadliness>

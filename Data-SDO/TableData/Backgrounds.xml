@@ -95,6 +95,7 @@
 		<wood_camo>0</wood_camo>			  <!-- always has wood camo -->
 		<permanent_camo>0</permanent_camo>		  <!-- always has wood camo -->
 		<russian_vodka>0</russian_vodka>		  <!-- stats are increased under alcohol -->
+		<shadow_hiding>0</shadow_hiding>		  <!-- bonus to stealth when hiding in shadow -->
 	</BACKGROUND>
 	<!-- Note that Barry's background had to be moved to slot 255 due to index number 0 already being taken -->
 	<!-- Blood -->
@@ -241,6 +242,7 @@
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 		<wood_camo>1</wood_camo>
+		<shadow_hiding>1</shadow_hiding>
 	</BACKGROUND>
 	<!-- Red -->
 	<BACKGROUND>
@@ -2181,7 +2183,7 @@
 		<traplevel>1</traplevel> 
 		<no_male>1</no_male>
 		<no_female>1</no_female>		
-	<wood_camo>1</wood_camo>
+		<wood_camo>1</wood_camo>
     </BACKGROUND>
 	<!-- Brain -->
 	<BACKGROUND>
