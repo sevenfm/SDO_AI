@@ -8675,7 +8675,7 @@
 		<uiIndex>734</uiIndex>
 		<szWeaponName>Dragunov SVDS</szWeaponName>
 		<ubWeaponClass>3</ubWeaponClass>
-		<ubWeaponType>4</ubWeaponType>
+		<ubWeaponType>5</ubWeaponType>
 		<ubCalibre>24</ubCalibre>
 		<ubReadyTime>18</ubReadyTime>
 		<ubShotsPer4Turns>12.07</ubShotsPer4Turns>
@@ -12893,7 +12893,7 @@
 		<sReloadSound>104</sReloadSound>
 		<sLocknLoadSound>110</sLocknLoadSound>
 		<SilencedSound>157</SilencedSound>
-		<bAutofireShotsPerFiveAP>5</bAutofireShotsPerFiveAP>
+		<bAutofireShotsPerFiveAP>4</bAutofireShotsPerFiveAP>
 		<APsToReload>70</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>13</MaxDistForMessyDeath>
@@ -15701,7 +15701,7 @@
 		<sReloadSound>104</sReloadSound>
 		<sLocknLoadSound>110</sLocknLoadSound>
 		<SilencedSound>157</SilencedSound>
-		<bAutofireShotsPerFiveAP>5</bAutofireShotsPerFiveAP>
+		<bAutofireShotsPerFiveAP>4</bAutofireShotsPerFiveAP>
 		<APsToReload>70</APsToReload>
 		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>13</MaxDistForMessyDeath>
@@ -24928,7 +24928,7 @@
 		<uiIndex>2609</uiIndex>
 		<szWeaponName>Dragunov SVDS )-|</szWeaponName>
 		<ubWeaponClass>3</ubWeaponClass>
-		<ubWeaponType>4</ubWeaponType>
+		<ubWeaponType>5</ubWeaponType>
 		<ubCalibre>24</ubCalibre>
 		<ubReadyTime>18</ubReadyTime>
 		<ubShotsPer4Turns>12.07</ubShotsPer4Turns>

@@ -65114,8 +65114,8 @@
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<CamoBonus>11</CamoBonus>
-		<DesertCamoBonus>11</DesertCamoBonus>		
+		<CamoBonus>20</CamoBonus>
+		<DesertCamoBonus>20</DesertCamoBonus>		
 		<HearingRangeBonus>-1</HearingRangeBonus>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -65147,8 +65147,8 @@
 		<BR_NewInventory>3</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<APBonus>-4</APBonus>
-		<CamoBonus>23</CamoBonus>
-		<DesertCamoBonus>23</DesertCamoBonus>
+		<CamoBonus>30</CamoBonus>
+		<DesertCamoBonus>30</DesertCamoBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentCounterForceAccuracy>-25</PercentCounterForceAccuracy>
