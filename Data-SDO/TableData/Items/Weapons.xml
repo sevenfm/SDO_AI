@@ -11963,7 +11963,7 @@
 		<uiIndex>908</uiIndex>
 		<szWeaponName>XM-25 Grenade Launcher</szWeaponName>
 		<ubWeaponClass>3</ubWeaponClass>
-		<ubWeaponType>4</ubWeaponType>
+		<ubWeaponType>6</ubWeaponType>
 		<ubCalibre>50</ubCalibre>
 		<ubReadyTime>21</ubReadyTime>
 		<ubShotsPerBurst>0</ubShotsPerBurst>

@@ -5895,11 +5895,11 @@
 	</INVENTORY>	
 	<INVENTORY>
 		<uiIndex>1373</uiIndex>
-		<sItemIndex>0</sItemIndex>		
-	</INVENTORY>	
+		<sItemIndex>1138</sItemIndex>
+	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>1374</uiIndex>
-		<sItemIndex>0</sItemIndex>		
+		<sItemIndex>1139</sItemIndex>
 	</INVENTORY>
 	<INVENTORY>
 		<uiIndex>1375</uiIndex>
@@ -6727,13 +6727,5 @@
 	<INVENTORY>
 		<uiIndex>1562</uiIndex>
 		<sItemIndex>1137</sItemIndex>
-	</INVENTORY>
-	<INVENTORY>
-		<uiIndex>1563</uiIndex>
-		<sItemIndex>1138</sItemIndex>
-	</INVENTORY>
-	<INVENTORY>
-		<uiIndex>1564</uiIndex>
-		<sItemIndex>1139</sItemIndex>
 	</INVENTORY>
 </INVENTORYLIST>
