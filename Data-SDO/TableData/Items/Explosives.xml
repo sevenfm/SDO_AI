@@ -221,7 +221,7 @@
 		<uiIndex>9</uiIndex>
 		<ubType>0</ubType>
 		<ubDamage>40</ubDamage>
-		<ubStunDamage>25</ubStunDamage>
+		<ubStunDamage>50</ubStunDamage>
 		<ubRadius>6</ubRadius>
 		<ubVolume>100</ubVolume>
 		<ubVolatility>2</ubVolatility>
@@ -263,7 +263,7 @@
 		<uiIndex>11</uiIndex>
 		<ubType>0</ubType>
 		<ubDamage>80</ubDamage>
-		<ubStunDamage>20</ubStunDamage>
+		<ubStunDamage>40</ubStunDamage>
 		<ubRadius>6</ubRadius>
 		<ubVolume>120</ubVolume>
 		<ubVolatility>1</ubVolatility>
@@ -367,8 +367,8 @@
 	<EXPLOSIVE>	<!-- 40mm HE Grenade -->
 		<uiIndex>16</uiIndex>
 		<ubType>0</ubType>
-		<ubDamage>4</ubDamage>
-		<ubStunDamage>15</ubStunDamage>
+		<ubDamage>15</ubDamage>
+		<ubStunDamage>30</ubStunDamage>
 		<ubRadius>4</ubRadius>
 		<ubVolume>75</ubVolume>
 		<ubVolatility>1</ubVolatility>
@@ -473,7 +473,7 @@
 		<uiIndex>21</uiIndex>
 		<ubType>0</ubType>
 		<ubDamage>60</ubDamage>
-		<ubStunDamage>20</ubStunDamage>
+		<ubStunDamage>40</ubStunDamage>
 		<ubRadius>6</ubRadius>
 		<ubVolume>120</ubVolume>
 		<ubVolatility>2</ubVolatility>
@@ -536,7 +536,7 @@
 		<uiIndex>24</uiIndex>
 		<ubType>0</ubType>
 		<ubDamage>50</ubDamage>
-		<ubStunDamage>10</ubStunDamage>
+		<ubStunDamage>20</ubStunDamage>
 		<ubRadius>5</ubRadius>
 		<ubVolume>100</ubVolume>
 		<ubVolatility>2</ubVolatility>
@@ -557,7 +557,7 @@
 		<uiIndex>25</uiIndex>
 		<ubType>0</ubType>
 		<ubDamage>50</ubDamage>
-		<ubStunDamage>10</ubStunDamage>
+		<ubStunDamage>20</ubStunDamage>
 		<ubRadius>5</ubRadius>
 		<ubVolume>120</ubVolume>
 		<ubVolatility>2</ubVolatility>
@@ -978,8 +978,8 @@
 	<EXPLOSIVE> 	<!-- 40mm HE Cylinder -->
 		<uiIndex>45</uiIndex>
 		<ubType>0</ubType>
-		<ubDamage>1</ubDamage>
-		<ubStunDamage>5</ubStunDamage>
+		<ubDamage>15</ubDamage>
+		<ubStunDamage>30</ubStunDamage>
 		<ubRadius>4</ubRadius>
 		<ubVolume>75</ubVolume>
 		<ubVolatility>1</ubVolatility>
@@ -1125,8 +1125,8 @@
 	<EXPLOSIVE>	<!-- 43mm HE Grenades, 4 -->
 		<uiIndex>52</uiIndex>
 		<ubType>0</ubType>
-		<ubDamage>5</ubDamage>
-		<ubStunDamage>20</ubStunDamage>
+		<ubDamage>20</ubDamage>
+		<ubStunDamage>40</ubStunDamage>
 		<ubRadius>5</ubRadius>
 		<ubVolume>80</ubVolume>
 		<ubVolatility>2</ubVolatility>
@@ -1231,7 +1231,7 @@
 		<uiIndex>57</uiIndex>
 		<ubType>0</ubType>
 		<ubDamage>30</ubDamage>
-		<ubStunDamage>0</ubStunDamage>
+		<ubStunDamage>30</ubStunDamage>
 		<ubRadius>4</ubRadius>
 		<ubVolume>110</ubVolume>
 		<ubVolatility>1</ubVolatility>
@@ -1252,7 +1252,7 @@
 		<uiIndex>58</uiIndex>
 		<ubType>0</ubType>
 		<ubDamage>65</ubDamage>
-		<ubStunDamage>10</ubStunDamage>
+		<ubStunDamage>20</ubStunDamage>
 		<ubRadius>2</ubRadius>
 		<ubVolume>150</ubVolume>
 		<ubVolatility>1</ubVolatility>
@@ -1314,8 +1314,8 @@
 	<EXPLOSIVE> 	<!-- VOG-25 40mm HE Grenade -->	
 		<uiIndex>61</uiIndex>
 		<ubType>0</ubType>
-		<ubDamage>1</ubDamage>
-		<ubStunDamage>5</ubStunDamage>
+		<ubDamage>15</ubDamage>
+		<ubStunDamage>30</ubStunDamage>
 		<ubRadius>4</ubRadius>
 		<ubVolume>50</ubVolume>
 		<ubVolatility>1</ubVolatility>
@@ -1335,8 +1335,8 @@
 	<EXPLOSIVE>	<!-- VOG-25P 40mm Jumping Grenade -->
 		<uiIndex>62</uiIndex>
 		<ubType>0</ubType>
-		<ubDamage>1</ubDamage>
-		<ubStunDamage>5</ubStunDamage>
+		<ubDamage>15</ubDamage>
+		<ubStunDamage>30</ubStunDamage>
 		<ubRadius>6</ubRadius>
 		<ubVolume>50</ubVolume>
 		<ubVolatility>1</ubVolatility>
@@ -1377,8 +1377,8 @@
 	<EXPLOSIVE>	<!-- 40mm Metal Storm HE -->
 		<uiIndex>64</uiIndex>
 		<ubType>0</ubType>
-		<ubDamage>4</ubDamage>
-		<ubStunDamage>15</ubStunDamage>
+		<ubDamage>15</ubDamage>
+		<ubStunDamage>30</ubStunDamage>
 		<ubRadius>4</ubRadius>
 		<ubVolume>75</ubVolume>
 		<ubVolatility>1</ubVolatility>
@@ -1692,8 +1692,8 @@
 	<EXPLOSIVE>	<!-- 43mm HE Grenade -->
 		<uiIndex>79</uiIndex>
 		<ubType>0</ubType>
-		<ubDamage>5</ubDamage>
-		<ubStunDamage>20</ubStunDamage>
+		<ubDamage>20</ubDamage>
+		<ubStunDamage>40</ubStunDamage>
 		<ubRadius>5</ubRadius>
 		<ubVolume>80</ubVolume>
 		<ubVolatility>2</ubVolatility>
@@ -1819,7 +1819,7 @@
 		<uiIndex>85</uiIndex>
 		<ubType>0</ubType>
 		<ubDamage>10</ubDamage>
-		<ubStunDamage>10</ubStunDamage>
+		<ubStunDamage>20</ubStunDamage>
 		<ubRadius>1</ubRadius>
 		<ubVolume>60</ubVolume>
 		<ubVolatility>2</ubVolatility>
@@ -1924,7 +1924,7 @@
 		<uiIndex>90</uiIndex>
 		<ubType>0</ubType>
 		<ubDamage>15</ubDamage>
-		<ubStunDamage>7</ubStunDamage>
+		<ubStunDamage>15</ubStunDamage>
 		<ubRadius>3</ubRadius>
 		<ubVolume>60</ubVolume>
 		<ubVolatility>1</ubVolatility>
@@ -1945,7 +1945,7 @@
 		<uiIndex>91</uiIndex>
 		<ubType>0</ubType>
 		<ubDamage>25</ubDamage>
-		<ubStunDamage>10</ubStunDamage>
+		<ubStunDamage>25</ubStunDamage>
 		<ubRadius>4</ubRadius>
 		<ubVolume>80</ubVolume>
 		<ubVolatility>1</ubVolatility>
@@ -2281,7 +2281,7 @@
 		<uiIndex>107</uiIndex>
 		<ubType>0</ubType>
 		<ubDamage>50</ubDamage>
-		<ubStunDamage>0</ubStunDamage>
+		<ubStunDamage>15</ubStunDamage>
 		<ubRadius>2</ubRadius>
 		<ubVolume>100</ubVolume>
 		<ubVolatility>1</ubVolatility>
@@ -2302,7 +2302,7 @@
 		<uiIndex>108</uiIndex>
 		<ubType>0</ubType>
 		<ubDamage>125</ubDamage>
-		<ubStunDamage>0</ubStunDamage>
+		<ubStunDamage>35</ubStunDamage>
 		<ubRadius>2</ubRadius>
 		<ubVolume>100</ubVolume>
 		<ubVolatility>1</ubVolatility>
@@ -2323,7 +2323,7 @@
 		<uiIndex>109</uiIndex>
 		<ubType>0</ubType>
 		<ubDamage>65</ubDamage>
-		<ubStunDamage>0</ubStunDamage>
+		<ubStunDamage>20</ubStunDamage>
 		<ubRadius>2</ubRadius>
 		<ubVolume>100</ubVolume>
 		<ubVolatility>1</ubVolatility>
@@ -2407,7 +2407,7 @@
 		<uiIndex>113</uiIndex>
 		<ubType>0</ubType>
 		<ubDamage>90</ubDamage>
-		<ubStunDamage>0</ubStunDamage>
+		<ubStunDamage>30</ubStunDamage>
 		<ubRadius>2</ubRadius>
 		<ubVolume>100</ubVolume>
 		<ubVolatility>1</ubVolatility>
@@ -2428,7 +2428,7 @@
 		<uiIndex>114</uiIndex>
 		<ubType>0</ubType>
 		<ubDamage>110</ubDamage>
-		<ubStunDamage>0</ubStunDamage>
+		<ubStunDamage>35</ubStunDamage>
 		<ubRadius>2</ubRadius>
 		<ubVolume>100</ubVolume>
 		<ubVolatility>1</ubVolatility>
@@ -2449,7 +2449,7 @@
 		<uiIndex>115</uiIndex>
 		<ubType>0</ubType>
 		<ubDamage>150</ubDamage>
-		<ubStunDamage>0</ubStunDamage>
+		<ubStunDamage>50</ubStunDamage>
 		<ubRadius>2</ubRadius>
 		<ubVolume>100</ubVolume>
 		<ubVolatility>1</ubVolatility>
