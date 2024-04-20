@@ -3899,7 +3899,8 @@
 		<ubGraphicNum>119</ubGraphicNum>
 		<ubWeight>1</ubWeight>
 		<ubPerPocket>8</ubPerPocket>
-		<ItemSize>60</ItemSize>
+<!--		<ItemSize>60</ItemSize>	-->
+		<ItemSize>62</ItemSize>		<!-- allow dart to be stored in medical pouch -->
 		<usPrice>10</usPrice>
 		<ubCoolness>2</ubCoolness>
 		<HideMuzzleFlash>1</HideMuzzleFlash>
@@ -6825,9 +6826,9 @@
 		<BR_NewInventory>5</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<NightVisionRangeBonus>-10</NightVisionRangeBonus>
-		<DayVisionRangeBonus>5</DayVisionRangeBonus>
+		<DayVisionRangeBonus>7</DayVisionRangeBonus>
 		<CaveVisionRangeBonus>-20</CaveVisionRangeBonus>
-		<BrightLightVisionRangeBonus>10</BrightLightVisionRangeBonus>
+		<BrightLightVisionRangeBonus>7</BrightLightVisionRangeBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>1</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS />
@@ -21802,7 +21803,7 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>211114827198465</AvailableAttachmentPoint>		
+		<AvailableAttachmentPoint>211114827198465</AvailableAttachmentPoint>
 		<ubClassIndex>709</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>244</ubGraphicNum>
@@ -21841,11 +21842,12 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>211114827198465</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>8192</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>524288</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>8589934592</AvailableAttachmentPoint>
-		<AvailableAttachmentPoint>70368744177664</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>70368744177664</AvailableAttachmentPoint>	-->
 		<ubClassIndex>710</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>230</ubGraphicNum>
@@ -30308,7 +30310,7 @@
 		<CamoBonus>7</CamoBonus>
 		<DesertCamoBonus>4</DesertCamoBonus>
 		<StealthBonus>2</StealthBonus>
-		<BrightLightVisionRangeBonus>5</BrightLightVisionRangeBonus>
+		<BrightLightVisionRangeBonus>7</BrightLightVisionRangeBonus>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -30338,7 +30340,7 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<DesertCamoBonus>0</DesertCamoBonus>
 		<StealthBonus>2</StealthBonus>
-		<BrightLightVisionRangeBonus>5</BrightLightVisionRangeBonus>
+		<BrightLightVisionRangeBonus>7</BrightLightVisionRangeBonus>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -48240,7 +48242,8 @@
 		<ubGraphicNum>119</ubGraphicNum>
 		<ubWeight>1</ubWeight>
 		<ubPerPocket>8</ubPerPocket>
-		<ItemSize>60</ItemSize>
+<!--		<ItemSize>60</ItemSize>	-->
+		<ItemSize>62</ItemSize>		<!-- allow dart to be stored in medical pouch -->
 		<usPrice>200</usPrice>
 		<ubCoolness>8</ubCoolness>
 		<HideMuzzleFlash>1</HideMuzzleFlash>
@@ -49569,6 +49572,7 @@
 		<ubCursor>3</ubCursor>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>155</ubGraphicNum>
+		<ItemFlag>16384</ItemFlag>
 		<ubWeight>1</ubWeight>
 		<ubPerPocket>2</ubPerPocket>
 		<ItemSize>83</ItemSize>		
@@ -49595,6 +49599,7 @@
 		<ubClassIndex>614</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>156</ubGraphicNum>
+		<ItemFlag>16384</ItemFlag>
 		<ubWeight>1</ubWeight>
 		<ubPerPocket>8</ubPerPocket>
 		<ItemSize>63</ItemSize>
@@ -57865,11 +57870,12 @@
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>8192</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>211114827198465</AvailableAttachmentPoint>	
+<!--		<AvailableAttachmentPoint>8192</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>16384</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>524289</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>8589934592</AvailableAttachmentPoint>		
-		<AvailableAttachmentPoint>211106232532992</AvailableAttachmentPoint>	
+		<AvailableAttachmentPoint>211106232532992</AvailableAttachmentPoint>	-->
 		<ubClassIndex>2070</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>288</ubGraphicNum>
@@ -60078,9 +60084,15 @@
 		<szBRName>EOTech STS Magnifier 3.2x</szBRName>
 		<szBRDesc>3x magnifying optic for short distances, that can be used in combination with the holo sight. Can be switched to the side for cqc-situations.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
-		<AttachmentClass>16</AttachmentClass>
-		<nasAttachmentClass>16</nasAttachmentClass>		
-		<AttachmentPoint>512</AttachmentPoint>
+<!--		<AttachmentClass>16</AttachmentClass>
+		<nasAttachmentClass>16</nasAttachmentClass>
+		<AttachmentPoint>512</AttachmentPoint>	-->
+
+<!--		<AttachmentClass>4</AttachmentClass>	-->
+		<AttachmentClass>256</AttachmentClass>
+		<nasAttachmentClass>8</nasAttachmentClass>
+<!--		<AttachmentPoint>16384</AttachmentPoint>	-->
+
 		<AttachToPointAPCost>64</AttachToPointAPCost>		
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>21</ubGraphicNum>
@@ -60088,14 +60100,14 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>83</ItemSize>
 		<usPrice>1000</usPrice>
-		<ubCoolness>0</ubCoolness>
+		<ubCoolness>8</ubCoolness>
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
-		<BlockIronSight>1</BlockIronSight>		
+		<BlockIronSight>1</BlockIronSight>
 		<Electronic>1</Electronic>		
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
@@ -60138,22 +60150,28 @@
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
-		<AttachmentClass>8</AttachmentClass>		
+<!--		<AttachmentClass>8</AttachmentClass>		
 		<nasAttachmentClass>16</nasAttachmentClass>		
-		<AttachmentPoint>512</AttachmentPoint>
+		<AttachmentPoint>512</AttachmentPoint>          -->
+
+<!--		<AttachmentClass>4</AttachmentClass>	-->
+		<AttachmentClass>256</AttachmentClass>
+		<nasAttachmentClass>8</nasAttachmentClass>
+<!--		<AttachmentPoint>16384</AttachmentPoint>	-->
+
 		<AttachToPointAPCost>64</AttachToPointAPCost>		
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>2</ubGraphicNum>	
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>83</ItemSize>
 		<usPrice>1000</usPrice>
-		<ubCoolness>0</ubCoolness>		
+		<ubCoolness>8</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<NotBuyable>1</NotBuyable>
 		<Attachment>1</Attachment>
 		<HiddenAttachment>1</HiddenAttachment>		
-		<BlockIronSight>1</BlockIronSight>	
+		<BlockIronSight>1</BlockIronSight>
 		<NotInEditor>1</NotInEditor>		
 		<Electronic>1</Electronic>
 		<ScopeMagFactor>1.0</ScopeMagFactor>		
@@ -60170,9 +60188,15 @@
 		<szBRName>EOTech STS Magnifier 6x</szBRName>
 		<szBRDesc>6x magnifying optic for medium distances, that can be used in combination with the holo sight. Can be switched to the side for cqc-situations.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
-		<AttachmentClass>16</AttachmentClass>
+<!--		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>16</nasAttachmentClass>		
-		<AttachmentPoint>2048</AttachmentPoint>
+		<AttachmentPoint>2048</AttachmentPoint>		-->
+
+<!--		<AttachmentClass>4</AttachmentClass>	-->
+		<AttachmentClass>256</AttachmentClass>
+		<nasAttachmentClass>8</nasAttachmentClass>
+<!--		<AttachmentPoint>16384</AttachmentPoint>	-->
+
 		<AttachToPointAPCost>64</AttachToPointAPCost>		
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>22</ubGraphicNum>
@@ -60180,14 +60204,14 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>83</ItemSize>
 		<usPrice>1500</usPrice>
-		<ubCoolness>0</ubCoolness>
+		<ubCoolness>9</ubCoolness>
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
-		<BlockIronSight>1</BlockIronSight>		
+		<BlockIronSight>1</BlockIronSight>
 		<Electronic>1</Electronic>	
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
@@ -60234,22 +60258,28 @@
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>268435456</usItemClass>	
-		<AttachmentClass>8</AttachmentClass>		
+<!--		<AttachmentClass>8</AttachmentClass>		
 		<nasAttachmentClass>16</nasAttachmentClass>		
-		<AttachmentPoint>2048</AttachmentPoint>
+		<AttachmentPoint>2048</AttachmentPoint>         -->
+
+<!--		<AttachmentClass>4</AttachmentClass>	-->
+		<AttachmentClass>256</AttachmentClass>
+		<nasAttachmentClass>8</nasAttachmentClass>
+<!--		<AttachmentPoint>16384</AttachmentPoint>	-->
+
 		<AttachToPointAPCost>64</AttachToPointAPCost>		
 		<ubGraphicType>6</ubGraphicType>
 		<ubGraphicNum>2</ubGraphicNum>	
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>83</ItemSize>
 		<usPrice>1500</usPrice>
-		<ubCoolness>0</ubCoolness>	
+		<ubCoolness>9</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<NotBuyable>1</NotBuyable>
 		<Attachment>1</Attachment>
 		<HiddenAttachment>1</HiddenAttachment>	
-		<BlockIronSight>1</BlockIronSight>	
+		<BlockIronSight>1</BlockIronSight>
 		<NotInEditor>1</NotInEditor>		
 		<Electronic>1</Electronic>				
 		<ScopeMagFactor>1.0</ScopeMagFactor>		
@@ -60914,7 +60944,7 @@
 		<NightVisionRangeBonus>75</NightVisionRangeBonus>
 		<DayVisionRangeBonus>-10</DayVisionRangeBonus>
 		<CaveVisionRangeBonus>15</CaveVisionRangeBonus>		
-		<BrightLightVisionRangeBonus>-5</BrightLightVisionRangeBonus>
+		<BrightLightVisionRangeBonus>-7</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>75</PercentTunnelVision>
 		<ScopeMagFactor>3.0</ScopeMagFactor>
 		<ToHitBonus>-6</ToHitBonus>
@@ -61060,7 +61090,7 @@
 		<NightVisionRangeBonus>75</NightVisionRangeBonus>
 		<DayVisionRangeBonus>-10</DayVisionRangeBonus>
 		<CaveVisionRangeBonus>15</CaveVisionRangeBonus>		
-		<BrightLightVisionRangeBonus>-5</BrightLightVisionRangeBonus>
+		<BrightLightVisionRangeBonus>-7</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>80</PercentTunnelVision>
 		<ScopeMagFactor>3.8</ScopeMagFactor>
 		<ToHitBonus>-8</ToHitBonus>
@@ -61102,9 +61132,10 @@
 		<szBRName>AN/PVS-24 NV Sight</szBRName>
 		<szBRDesc>This third generation device allows any scope to get full night combat capability while being lightweight and easily detached.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
-		<AttachmentClass>4</AttachmentClass>
+<!--		<AttachmentClass>4</AttachmentClass>	-->
+		<AttachmentClass>256</AttachmentClass>
 		<nasAttachmentClass>8</nasAttachmentClass>	
-		<AttachmentPoint>16384</AttachmentPoint>
+<!--		<AttachmentPoint>16384</AttachmentPoint>	-->
 		<AttachToPointAPCost>64</AttachToPointAPCost>		
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>46</ubGraphicNum>
@@ -61112,7 +61143,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>83</ItemSize>
 		<usPrice>9500</usPrice>
-		<ubCoolness>0</ubCoolness>
+		<ubCoolness>9</ubCoolness>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -61123,16 +61154,16 @@
 		<Electronic>1</Electronic>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<AimBonus>5</AimBonus>
-		<MinRangeForAimBonus>10</MinRangeForAimBonus>
+<!--		<AimBonus>5</AimBonus>
+		<MinRangeForAimBonus>10</MinRangeForAimBonus>	-->
 		<BurstToHitBonus>-5</BurstToHitBonus>
 		<AutoFireToHitBonus>-5</AutoFireToHitBonus>		
 		<PercentReadyTimeAPReduction>-10</PercentReadyTimeAPReduction>
 		<PercentAPReduction>-20</PercentAPReduction>
 		<NightVisionRangeBonus>90</NightVisionRangeBonus>
-		<DayVisionRangeBonus>-5</DayVisionRangeBonus>		
+		<DayVisionRangeBonus>-7</DayVisionRangeBonus>		
 		<CaveVisionRangeBonus>20</CaveVisionRangeBonus>
-		<BrightLightVisionRangeBonus>-5</BrightLightVisionRangeBonus>
+		<BrightLightVisionRangeBonus>-7</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>40</PercentTunnelVision>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		

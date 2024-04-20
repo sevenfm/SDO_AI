@@ -4298,7 +4298,7 @@
 		<ubAmmoType>1</ubAmmoType>
 		<ubMagType>1</ubMagType>
 	</MAGAZINE>	
-	<MAGAZINE>
+	<MAGAZINE>	<!-- Spray Canister -->
 		<uiIndex>614</uiIndex>
 		<ubCalibre>49</ubCalibre>
 		<ubMagSize>8</ubMagSize>

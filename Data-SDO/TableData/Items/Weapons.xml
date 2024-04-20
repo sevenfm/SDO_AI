@@ -14116,6 +14116,7 @@
 		<ubAttackVolume>3</ubAttackVolume>
 		<ubHitVolume>1</ubHitVolume>
 		<sSound>498</sSound>
+		<SilencedSound>498</SilencedSound>
 		<sReloadSound>497</sReloadSound>
 		<APsToReload>12</APsToReload>
 		<SwapClips>1</SwapClips>

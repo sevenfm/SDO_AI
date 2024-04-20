@@ -1214,7 +1214,8 @@
 		<pName>10x Syringe</pName>
 		<pSilhouette>41</pSilhouette>
 		<pType>1</pType>
-		<pRestriction>268435456</pRestriction>
+<!--		<pRestriction>268435456</pRestriction>	misc -->
+		<pRestriction>268436480</pRestriction> 	<!-- misc + ammo -->
 		<pVolume>2</pVolume>	
 		<ItemCapacityPerSize62>10</ItemCapacityPerSize62>			
 	</POCKET>	

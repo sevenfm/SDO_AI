@@ -2177,5 +2177,37 @@
 	<INCOMPATIBLEATTACHMENT>
 		<itemIndex>2167</itemIndex>
 		<incompatibleattachmentIndex>2144</incompatibleattachmentIndex>
-	</INCOMPATIBLEATTACHMENT>					
+	</INCOMPATIBLEATTACHMENT>
+<!--	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>2124</itemIndex>
+		<incompatibleattachmentIndex>1007</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>2125</itemIndex>
+		<incompatibleattachmentIndex>1007</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>2126</itemIndex>
+		<incompatibleattachmentIndex>1007</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>2127</itemIndex>
+		<incompatibleattachmentIndex>1007</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>2124</itemIndex>
+		<incompatibleattachmentIndex>208</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>2125</itemIndex>
+		<incompatibleattachmentIndex>208</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>2126</itemIndex>
+		<incompatibleattachmentIndex>208</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>
+	<INCOMPATIBLEATTACHMENT>
+		<itemIndex>2127</itemIndex>
+		<incompatibleattachmentIndex>208</incompatibleattachmentIndex>
+	</INCOMPATIBLEATTACHMENT>	-->
 </INCOMPATIBLEATTACHMENTLIST>
