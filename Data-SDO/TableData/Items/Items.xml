@@ -60076,7 +60076,7 @@
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
-	<ITEM>	<!-- not working concept -->
+	<ITEM>
 		<uiIndex>2124</uiIndex>
 		<szItemName>Magnifier 3x</szItemName>
 		<szLongItemName>STS Magnifier 3x</szLongItemName>
@@ -60142,7 +60142,7 @@
 			<AimLevels>1</AimLevels>
 		</PRONE_MODIFIERS>
 	</ITEM>	
-	<ITEM>	<!-- not working concept -->
+	<ITEM>
 		<uiIndex>2125</uiIndex>
 		<szItemName>Magnifier 3x^</szItemName>
 		<szLongItemName>STS Magnifier 3x^</szLongItemName>
@@ -60180,7 +60180,7 @@
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
-	<ITEM>	<!-- not working concept -->
+	<ITEM>
 		<uiIndex>2126</uiIndex>
 		<szItemName>Magnifier 6x</szItemName>
 		<szLongItemName>STS Magnifier 6x</szLongItemName>
@@ -60250,7 +60250,7 @@
 			<AimLevels>2</AimLevels>
 		</PRONE_MODIFIERS>
 	</ITEM>
-	<ITEM>	<!-- not working concept -->
+	<ITEM>
 		<uiIndex>2127</uiIndex>
 		<szItemName>Magnifier 6x^</szItemName>
 		<szLongItemName>STS Magnifier 6x^</szLongItemName>
@@ -61124,7 +61124,7 @@
 			<AimLevels>2</AimLevels>
 		</PRONE_MODIFIERS>
 	</ITEM>
-	<ITEM>	<!-- not working concept -->
+	<ITEM>
 		<uiIndex>2145</uiIndex>
 		<szItemName>AN/PVS-24</szItemName>
 		<szLongItemName>AN/PVS-24</szLongItemName>
