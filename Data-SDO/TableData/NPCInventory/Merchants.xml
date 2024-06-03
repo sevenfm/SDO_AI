@@ -205,7 +205,7 @@ uiFlags must be of
     <uiFlags>268435456</uiFlags>		<!-- gives change -->
     <dailyIncrement>5000</dailyIncrement>
     <dailyMaximum>15000</dailyMaximum>
-    <dailyRetained>0</dailyRetained>
+    <dailyRetained>75</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
     <addToCoolness>1</addToCoolness>
