@@ -26086,8 +26086,10 @@
 		<szBRName>Napalm Cocktail</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>256</usItemClass>
+		<AttachmentClass>1024</AttachmentClass>
+		<nasAttachmentClass>1024</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<nasAttachmentClass>1</nasAttachmentClass>
+<!--		<nasAttachmentClass>1</nasAttachmentClass>	-->
 		<ubClassIndex>120</ubClassIndex>
 		<ubCursor>6</ubCursor>
 		<ubGraphicType>6</ubGraphicType>
@@ -26097,7 +26099,8 @@
 		<ItemSize>91</ItemSize>
 		<usPrice>50</usPrice>
 		<Damageable>1</Damageable>
-		<HiddenAddon>1</HiddenAddon>
+		<Attachment>1</Attachment>
+<!--		<HiddenAddon>1</HiddenAddon>	-->
 		<NotBuyable>1</NotBuyable>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -31425,7 +31428,9 @@
 		<szBRDesc>Arguably one of Russia's most deadly exports, next to the Vodka itself, a bottle of alcohol with a cloth fuse is, like a good Vodka, simple and powerful.</szBRDesc>
 		<usItemClass>256</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<nasAttachmentClass>1</nasAttachmentClass>
+		<AttachmentClass>1024</AttachmentClass>
+		<nasAttachmentClass>1024</nasAttachmentClass>
+<!--		<nasAttachmentClass>1</nasAttachmentClass>	-->
 		<ubClassIndex>60</ubClassIndex>
 		<ubCursor>6</ubCursor>
 		<ubGraphicType>1</ubGraphicType>
@@ -31435,7 +31440,8 @@
 		<ItemSize>91</ItemSize>
 		<usPrice>50</usPrice>
 		<Damageable>1</Damageable>
-		<HiddenAddon>1</HiddenAddon>
+<!--		<HiddenAddon>1</HiddenAddon>	-->
+		<Attachment>1</Attachment>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -50135,21 +50141,21 @@
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
         	<ToHitBonus>10</ToHitBonus>
-		<BurstToHitBonus>7</BurstToHitBonus>
-		<AutoFireToHitBonus>7</AutoFireToHitBonus>
+		<BurstToHitBonus>3</BurstToHitBonus>
+		<AutoFireToHitBonus>3</AutoFireToHitBonus>
 		<PercentReadyTimeAPReduction>-20</PercentReadyTimeAPReduction>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>10</PercentBase>
 			<PercentHandling>0</PercentHandling>
-			<PercentMaxCounterForce>60</PercentMaxCounterForce>
-			<PercentCounterForceAccuracy>40</PercentCounterForceAccuracy>
+			<PercentMaxCounterForce>30</PercentMaxCounterForce>
+			<PercentCounterForceAccuracy>20</PercentCounterForceAccuracy>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS>
 			<PercentBase>5</PercentBase>
 			<PercentHandling>0</PercentHandling>
-			<PercentMaxCounterForce>40</PercentMaxCounterForce>
-			<PercentCounterForceAccuracy>30</PercentCounterForceAccuracy>
+			<PercentMaxCounterForce>20</PercentMaxCounterForce>
+			<PercentCounterForceAccuracy>10</PercentCounterForceAccuracy>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
 			<PercentHandling>0</PercentHandling>

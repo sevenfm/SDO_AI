@@ -842,7 +842,7 @@
 		<bRecoilX>2</bRecoilX>
 		<bRecoilY>8.5</bRecoilY>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>9</Handling>
+		<Handling>11</Handling>
 		<usOverheatingJamThreshold>4200</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>5300</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>70</usOverheatingSingleShotTemperature>
@@ -1005,7 +1005,7 @@
 		<bRecoilX>2</bRecoilX>
 		<bRecoilY>8.5</bRecoilY>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>9</Handling>
+		<Handling>11</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>4500</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>70</usOverheatingSingleShotTemperature>
@@ -2538,7 +2538,7 @@
 		<bRecoilX>2</bRecoilX>
 		<bRecoilY>8.5</bRecoilY>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>9</Handling>
+		<Handling>11</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>5000</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>70</usOverheatingSingleShotTemperature>
@@ -2578,7 +2578,7 @@
 		<bRecoilX>2</bRecoilX>
 		<bRecoilY>9</bRecoilY>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>9</Handling>
+		<Handling>11</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>5000</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>70</usOverheatingSingleShotTemperature>
@@ -4986,7 +4986,7 @@
 		<ManualReloadSound>477</ManualReloadSound>
 		<nAccuracy>97</nAccuracy>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>14</Handling>
+		<Handling>16</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>5000</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>165</usOverheatingSingleShotTemperature>
@@ -5262,7 +5262,7 @@
 		<bRecoilX>2</bRecoilX>
 		<bRecoilY>8.5</bRecoilY>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>10</Handling>
+		<Handling>11</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>5000</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>70</usOverheatingSingleShotTemperature>
@@ -5783,7 +5783,7 @@
 		<bRecoilX>3</bRecoilX>
 		<bRecoilY>13</bRecoilY>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>8</Handling>
+		<Handling>10</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>5000</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>70</usOverheatingSingleShotTemperature>
@@ -5823,7 +5823,7 @@
 		<bRecoilX>3</bRecoilX>
 		<bRecoilY>10</bRecoilY>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>8</Handling>
+		<Handling>10</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>5000</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>70</usOverheatingSingleShotTemperature>
@@ -6693,7 +6693,7 @@
 		<ManualReloadSound>476</ManualReloadSound>
 		<nAccuracy>92</nAccuracy>
 		<ubAimLevels>5</ubAimLevels>
-		<Handling>16</Handling>
+		<Handling>18</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>5000</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>280</usOverheatingSingleShotTemperature>
@@ -7540,7 +7540,7 @@
 		<bRecoilX>2</bRecoilX>
 		<bRecoilY>9.5</bRecoilY>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>9</Handling>
+		<Handling>11</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>4800</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>70</usOverheatingSingleShotTemperature>
@@ -8397,7 +8397,7 @@
 		<bRecoilX>2</bRecoilX>
 		<bRecoilY>8</bRecoilY>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>11</Handling>
+		<Handling>12</Handling>
 		<usOverheatingJamThreshold>4200</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>5300</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>70</usOverheatingSingleShotTemperature>
@@ -8437,7 +8437,7 @@
 		<bRecoilX>4</bRecoilX>
 		<bRecoilY>5.5</bRecoilY>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>7</Handling>
+		<Handling>9</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>5000</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>70</usOverheatingSingleShotTemperature>
@@ -8740,7 +8740,7 @@
 		<ManualReloadSound>476</ManualReloadSound>
 		<nAccuracy>77</nAccuracy>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>11</Handling>
+		<Handling>12</Handling>
 		<usOverheatingJamThreshold>5000</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>5000</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>140</usOverheatingSingleShotTemperature>
@@ -9167,7 +9167,7 @@
 		<ManualReloadSound>476</ManualReloadSound>
 		<nAccuracy>88</nAccuracy>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>11</Handling>
+		<Handling>12</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>5000</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>165</usOverheatingSingleShotTemperature>
@@ -10250,7 +10250,7 @@
 		<ManualReloadSound>476</ManualReloadSound>
 		<nAccuracy>76</nAccuracy>
 		<ubAimLevels>5</ubAimLevels>
-		<Handling>12</Handling>
+		<Handling>14</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>5000</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>280</usOverheatingSingleShotTemperature>
@@ -10433,7 +10433,7 @@
 		<ManualReloadSound>476</ManualReloadSound>
 		<nAccuracy>92</nAccuracy>
 		<ubAimLevels>5</ubAimLevels>
-		<Handling>11</Handling>
+		<Handling>12</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>5000</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>165</usOverheatingSingleShotTemperature>
@@ -10513,7 +10513,7 @@
 		<bRecoilX>2</bRecoilX>
 		<bRecoilY>8.5</bRecoilY>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>9</Handling>
+		<Handling>11</Handling>
 		<usOverheatingJamThreshold>4500</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>5000</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>70</usOverheatingSingleShotTemperature>
@@ -12525,7 +12525,7 @@
 		<bRecoilX>3</bRecoilX>
 		<bRecoilY>14</bRecoilY>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>9</Handling>
+		<Handling>11</Handling>
 		<usOverheatingJamThreshold>4200</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>5300</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>70</usOverheatingSingleShotTemperature>
@@ -12864,7 +12864,7 @@
 		<ManualReloadSound>476</ManualReloadSound>
 		<nAccuracy>45</nAccuracy>
 		<ubAimLevels>4</ubAimLevels>
-		<Handling>8</Handling>
+		<Handling>10</Handling>
 		<usOverheatingJamThreshold>4000</usOverheatingJamThreshold>
 		<usOverheatingDamageThreshold>5000</usOverheatingDamageThreshold>
 		<usOverheatingSingleShotTemperature>70</usOverheatingSingleShotTemperature>
