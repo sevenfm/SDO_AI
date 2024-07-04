@@ -1704,7 +1704,7 @@
 		<fExplodeOnImpact>1</fExplodeOnImpact>
 		<usNumFragments>200</usNumFragments>
 		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
+		<ubFragDamage>5</ubFragDamage>
 		<ubFragRange>50</ubFragRange>
 		<ubHorizontalDegree>0</ubHorizontalDegree>
 		<ubVerticalDegree>5</ubVerticalDegree>

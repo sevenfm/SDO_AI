@@ -92,10 +92,10 @@
 		<compatiblefaceitemIndex>213</compatiblefaceitemIndex>
 		<itemIndex>1025</itemIndex>
 	</COMPATIBLEFACEITEM>
-	<COMPATIBLEFACEITEM>
+<!--	<COMPATIBLEFACEITEM>
 		<compatiblefaceitemIndex>213</compatiblefaceitemIndex>
 		<itemIndex>2306</itemIndex>
-	</COMPATIBLEFACEITEM>
+	</COMPATIBLEFACEITEM>	-->
 	<COMPATIBLEFACEITEM>
 		<compatiblefaceitemIndex>246</compatiblefaceitemIndex>
 		<itemIndex>210</itemIndex>
@@ -204,10 +204,10 @@
 		<compatiblefaceitemIndex>2306</compatiblefaceitemIndex>
 		<itemIndex>210</itemIndex>
 	</COMPATIBLEFACEITEM>
-	<COMPATIBLEFACEITEM>
+<!--	<COMPATIBLEFACEITEM>
 		<compatiblefaceitemIndex>2306</compatiblefaceitemIndex>
 		<itemIndex>213</itemIndex>
-	</COMPATIBLEFACEITEM>
+	</COMPATIBLEFACEITEM>	-->
 	<COMPATIBLEFACEITEM>
 		<compatiblefaceitemIndex>2306</compatiblefaceitemIndex>
 		<itemIndex>259</itemIndex>

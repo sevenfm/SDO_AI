@@ -411,7 +411,7 @@
 	</Filter>
 	<Filter name="HasBlackSemiAutoRifleInHand">
 		<AND>
-			<HANDPOS op="in">348, 896, 897, 1074, 1078</HANDPOS>
+			<HANDPOS op="in">348, 896, 897, 1074, 1078, 630</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMGInHand">
