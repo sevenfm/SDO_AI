@@ -14593,7 +14593,7 @@
 	</WEAPON>
 	<WEAPON>
 		<uiIndex>2071</uiIndex>
-		<szWeaponName>PPK-12</szWeaponName>
+		<szWeaponName>PPK-20</szWeaponName>
 		<ubWeaponClass>2</ubWeaponClass>
 		<ubWeaponType>3</ubWeaponType>
 		<ubCalibre>2</ubCalibre>
@@ -25167,7 +25167,7 @@
 	</WEAPON>
 	<WEAPON>
 		<uiIndex>2615</uiIndex>
-		<szWeaponName>PPK-12 )-|</szWeaponName>
+		<szWeaponName>PPK-20 )-|</szWeaponName>
 		<ubWeaponClass>2</ubWeaponClass>
 		<ubWeaponType>3</ubWeaponType>
 		<ubCalibre>2</ubCalibre>

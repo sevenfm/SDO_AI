@@ -16566,10 +16566,10 @@
   </ITEM>
   <ITEM>
     <uiIndex>2071</uiIndex>
-    <szItemName>PPK-12</szItemName>
-    <szLongItemName>PPK-12</szLongItemName>
-    <szItemDesc>The PPK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock and improved ergonomics. This version can fire overpressured armor-piercing 7N31 9x19mm ammunition. Can be field repaired.</szItemDesc>
-    <szBRName>PPK-12</szBRName>
+    <szItemName>PPK-20</szItemName>
+    <szLongItemName>PPK-20</szLongItemName>
+    <szItemDesc>The PPK-20 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock and improved ergonomics. This version can fire overpressured armor-piercing 7N31 9x19mm ammunition. Can be field repaired.</szItemDesc>
+    <szBRName>PPK-20</szBRName>
     <szBRDesc>Fresh from prototype state, the submachine gun version of the AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock and improved ergonomics.</szBRDesc>
   </ITEM>
   <ITEM>
@@ -20918,9 +20918,9 @@
   </ITEM>
   <ITEM>
     <uiIndex>2615</uiIndex>
-    <szItemName>PPK-12 )-|</szItemName>
-    <szLongItemName>PPK-12 )-|</szLongItemName>
-    <szItemDesc>The PPK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock and improved ergonomics. This version can fire overpressured armor-piercing 7N31 9x19mm ammunition.</szItemDesc>
+    <szItemName>PPK-20 )-|</szItemName>
+    <szLongItemName>PPK-20 )-|</szLongItemName>
+    <szItemDesc>The PPK-20 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock and improved ergonomics. This version can fire overpressured armor-piercing 7N31 9x19mm ammunition.</szItemDesc>
     <szBRName>Not for sale through BR.</szBRName>
     <szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>

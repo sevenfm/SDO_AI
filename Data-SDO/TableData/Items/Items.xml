@@ -57909,10 +57909,10 @@
 	</ITEM>	
 	<ITEM>
 		<uiIndex>2071</uiIndex>
-		<szItemName>PPK-12</szItemName>
-		<szLongItemName>PPK-12</szLongItemName>
-		<szItemDesc>The PPK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock and improved ergonomics. This version can fire overpressured armor-piercing 7N31 9x19mm ammunition. Can be field repaired.</szItemDesc>
-		<szBRName>PPK-12</szBRName>
+		<szItemName>PPK-20</szItemName>
+		<szLongItemName>PPK-20</szLongItemName>
+		<szItemDesc>The PPK-20 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock and improved ergonomics. This version can fire overpressured armor-piercing 7N31 9x19mm ammunition. Can be field repaired.</szItemDesc>
+		<szBRName>PPK-20</szBRName>
 		<szBRDesc>Fresh from prototype state, the submachine gun version of the AK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock and improved ergonomics.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>
@@ -57920,10 +57920,11 @@
 		<AvailableAttachmentPoint>33499</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>3670016</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>16777216</AvailableAttachmentPoint>		
-		<AvailableAttachmentPoint>67108864</AvailableAttachmentPoint>			
-		<AvailableAttachmentPoint>19327352832</AvailableAttachmentPoint>
-		<AvailableAttachmentPoint>68719476736</AvailableAttachmentPoint>
-		<AvailableAttachmentPoint>274877906944</AvailableAttachmentPoint>				
+		<AvailableAttachmentPoint>67108864</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>19327352832</AvailableAttachmentPoint>	KCB Knife	-->
+		<AvailableAttachmentPoint>2147483648</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>68719476736</AvailableAttachmentPoint>	M203PI	-->
+<!--		<AvailableAttachmentPoint>274877906944</AvailableAttachmentPoint>	GP-30	-->
 		<AvailableAttachmentPoint>213305255788544</AvailableAttachmentPoint>		
 		<ubClassIndex>2071</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -77986,9 +77987,9 @@
 	</ITEM>	
 	<ITEM>
 		<uiIndex>2615</uiIndex>
-		<szItemName>PPK-12 )-|</szItemName>
-		<szLongItemName>PPK-12 )-|</szLongItemName>
-		<szItemDesc>The PPK-12 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock and improved ergonomics. This version can fire overpressured armor-piercing 7N31 9x19mm ammunition.</szItemDesc>
+		<szItemName>PPK-20 )-|</szItemName>
+		<szLongItemName>PPK-20 )-|</szLongItemName>
+		<szItemDesc>The PPK-20 combines the reliable and combat proven kalashnikov piston system with picatinny rails, adjustable stock and improved ergonomics. This version can fire overpressured armor-piercing 7N31 9x19mm ammunition.</szItemDesc>
 		<szBRName>Not for sale through BR.</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -77998,9 +77999,10 @@
 		<AvailableAttachmentPoint>3670016</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>16777216</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>67108864</AvailableAttachmentPoint>			
-		<AvailableAttachmentPoint>19327352832</AvailableAttachmentPoint>
-		<AvailableAttachmentPoint>68719476736</AvailableAttachmentPoint>
-		<AvailableAttachmentPoint>274877906944</AvailableAttachmentPoint>				
+<!--		<AvailableAttachmentPoint>19327352832</AvailableAttachmentPoint>	KCB Knife	-->
+		<AvailableAttachmentPoint>2147483648</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>68719476736</AvailableAttachmentPoint>	M203PI		-->
+<!--		<AvailableAttachmentPoint>274877906944</AvailableAttachmentPoint>	GP-30	-->
 		<AvailableAttachmentPoint>213305255788544</AvailableAttachmentPoint>		
 		<ubClassIndex>2615</ubClassIndex>
 		<ubCursor>3</ubCursor>
