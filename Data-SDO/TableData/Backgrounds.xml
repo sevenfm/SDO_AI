@@ -96,6 +96,7 @@
 		<permanent_camo>0</permanent_camo>		  <!-- always has wood camo -->
 		<russian_vodka>0</russian_vodka>		  <!-- stats are increased under alcohol -->
 		<shadow_hiding>0</shadow_hiding>		  <!-- bonus to stealth when hiding in shadow -->
+		<stunning_looks>0</stunning_looks>		  <!-- male enemy has penalty to interrupt level -->
 	</BACKGROUND>
 	<!-- Note that Barry's background had to be moved to slot 255 due to index number 0 already being taken -->
 	<!-- Blood -->
@@ -294,6 +295,7 @@
 		<medical>7</medical>
 		<approach_friendly>25</approach_friendly>
 		<approach_threaten>-25</approach_threaten>
+		<stunning_looks>1</stunning_looks>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
