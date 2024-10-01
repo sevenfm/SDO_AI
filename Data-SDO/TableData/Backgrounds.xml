@@ -97,6 +97,7 @@
 		<russian_vodka>0</russian_vodka>		  <!-- stats are increased under alcohol -->
 		<shadow_hiding>0</shadow_hiding>		  <!-- bonus to stealth when hiding in shadow -->
 		<stunning_looks>0</stunning_looks>		  <!-- male enemy has penalty to interrupt level -->
+		<bloodlust>0</bloodlust>			  <!-- prefers to attack one target until it's killed -->
 	</BACKGROUND>
 	<!-- Note that Barry's background had to be moved to slot 255 due to index number 0 already being taken -->
 	<!-- Blood -->
@@ -342,10 +343,11 @@
 	<BACKGROUND>
 		<uiIndex>18</uiIndex>
 		<szName>Paramilitary Instructor</szName>
-        <szShortName>Instructor</szShortName>
-        <szDescription>Just like boyscouts. But with violence. So not like boyscouts &#10;at all.</szDescription>
-        <leadership>8</leadership>
-        <approach_recruit>10</approach_recruit>
+        	<szShortName>Instructor</szShortName>
+        	<szDescription>Just like boyscouts. But with violence. So not like boyscouts &#10;at all.</szDescription>
+        	<leadership>8</leadership>
+        	<approach_recruit>10</approach_recruit>
+		<xenophobic>1</xenophobic>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -616,7 +618,7 @@
 		<szDescription>Just like boyscouts. But with violence. So not like boyscouts &#10;at all.</szDescription>
 		<leadership>8</leadership>
 		<approach_recruit>10</approach_recruit>
-		<xenophobic>1</xenophobic> 
+		<xenophobic>0</xenophobic> 
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -1180,9 +1182,9 @@
 		<marksmanship>5</marksmanship>
 		<ap_assault>6</ap_assault>
 		<resistance_suppression>15</resistance_suppression>
-        <resistance_physical>5</resistance_physical>
-        <approach_threaten>10</approach_threaten>
-        <xenophobic>1</xenophobic>
+        	<resistance_physical>5</resistance_physical>
+	        <approach_threaten>10</approach_threaten>
+        	<xenophobic>1</xenophobic>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -2198,6 +2200,7 @@
 		<resistance_fear>10</resistance_fear>
 		<resistance_alcohol>20</resistance_alcohol>
 		<drink_energyregen>15</drink_energyregen>
+		<xenophobic>1</xenophobic>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -2249,6 +2252,7 @@
 		<dexterity>5</dexterity>
 		<cth_blades>5</cth_blades> 
 		<speed_bandaging>5</speed_bandaging> 
+		<xenophobic>1</xenophobic>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -2950,6 +2954,7 @@
 		<szShortName>Competitive Shooter</szShortName>
 		<szDescription>Some people display a knack for shooting, and a disturbing &#10;aggression against innocent paper bull's eyes.</szDescription>
 		<marksmanship>3</marksmanship>
+		<bloodlust>1</bloodlust>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -2962,7 +2967,7 @@
 		<mechanical>3</mechanical>
 		<travel_air>10</travel_air>
 		<resistance_fear>10</resistance_fear>
-		<xenophobic>1</xenophobic>
+		<xenophobic>0</xenophobic>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -3457,7 +3462,7 @@
     <szDescription>Just like boyscouts. But with violence. So not like boyscouts &#10;at all.</szDescription>
     <leadership>8</leadership>
     <approach_recruit>10</approach_recruit>
-    <xenophobic>1</xenophobic> 
+    <xenophobic>0</xenophobic> 
   </BACKGROUND>
   <BACKGROUND>
     <uiIndex>284</uiIndex>

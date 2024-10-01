@@ -494,6 +494,39 @@
 		<mergeType>1</mergeType>
 		<APCost>32</APCost>
 	</MERGE>
+	<!-- refill medical bag	-->
+	<MERGE>		<!-- first aid kit -->
+		<firstItemIndex>201</firstItemIndex>
+		<secondItemIndex>202</secondItemIndex>
+		<firstResultingItemIndex>202</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<PointsUsed>100</PointsUsed>
+		<PointsAdded>20</PointsAdded>
+		<mergeType>1</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
+	<MERGE>		<!-- trauma pack -->
+		<firstItemIndex>808</firstItemIndex>
+		<secondItemIndex>202</secondItemIndex>
+		<firstResultingItemIndex>202</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<PointsUsed>100</PointsUsed>
+		<PointsAdded>5</PointsAdded>
+		<mergeType>1</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
+	<MERGE>		<!-- sterile rag -->
+		<firstItemIndex>1127</firstItemIndex>
+		<secondItemIndex>202</secondItemIndex>
+		<firstResultingItemIndex>202</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<PointsUsed>100</PointsUsed>
+		<PointsAdded>1</PointsAdded>
+		<mergeType>1</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
+
+
 	<MERGE>
 		<firstItemIndex>202</firstItemIndex>
 		<secondItemIndex>202</secondItemIndex>

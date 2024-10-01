@@ -6038,7 +6038,7 @@
 		<BR_NewInventory>5</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<APBonus>2</APBonus>
-		<StealthBonus>30</StealthBonus>	
+		<StealthBonus>10</StealthBonus>	
 		<LeatherJacket>1</LeatherJacket>		
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>		
 		<STAND_MODIFIERS />
@@ -6069,7 +6069,7 @@
 		<BR_NewInventory>5</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<AimBonus>-1</AimBonus>
-		<StealthBonus>25</StealthBonus>	
+		<StealthBonus>8</StealthBonus>	
 		<LeatherJacket>1</LeatherJacket>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
@@ -6102,7 +6102,7 @@
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
 		<AimBonus>-1</AimBonus>
-		<StealthBonus>25</StealthBonus>
+		<StealthBonus>6</StealthBonus>
 		<LeatherJacket>1</LeatherJacket>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>	
 		<STAND_MODIFIERS>
@@ -6134,7 +6134,7 @@
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
 		<AimBonus>-1</AimBonus>		
-		<StealthBonus>25</StealthBonus>
+		<StealthBonus>6</StealthBonus>
 		<LeatherJacket>1</LeatherJacket>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
@@ -6366,7 +6366,7 @@
 		<BrightLightVisionRangeBonus>150</BrightLightVisionRangeBonus>
 		<PercentTunnelVision>70</PercentTunnelVision>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<usSpotting>50</usSpotting>
+		<usSpotting>20</usSpotting>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -21350,7 +21350,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<TwoHanded>1</TwoHanded>
-		<UrbanCamoBonus>5</UrbanCamoBonus>
+		<UrbanCamoBonus>4</UrbanCamoBonus>
 		<SnowCamoBonus>5</SnowCamoBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
@@ -32647,7 +32647,7 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BurstToHitBonus>5</BurstToHitBonus>
 		<AutoFireToHitBonus>5</AutoFireToHitBonus>
-		<PercentReadyTimeAPReduction>5</PercentReadyTimeAPReduction>
+<!--		<PercentReadyTimeAPReduction>5</PercentReadyTimeAPReduction>	-->
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentHandling>-10</PercentHandling>
@@ -34858,7 +34858,7 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
-		<CamoBonus>8</CamoBonus>
+		<CamoBonus>16</CamoBonus>
 		<UrbanCamoBonus>0</UrbanCamoBonus>
 		<DesertCamoBonus>8</DesertCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
@@ -34987,8 +34987,8 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
-		<CamoBonus>12</CamoBonus>		
-		<DesertCamoBonus>8</DesertCamoBonus>
+		<CamoBonus>18</CamoBonus>		
+		<DesertCamoBonus>12</DesertCamoBonus>
 		<UrbanCamoBonus>0</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
@@ -35019,8 +35019,8 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
-		<CamoBonus>8</CamoBonus>		
-		<DesertCamoBonus>12</DesertCamoBonus>
+		<CamoBonus>12</CamoBonus>		
+		<DesertCamoBonus>18</DesertCamoBonus>
 		<UrbanCamoBonus>0</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
@@ -35051,8 +35051,8 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
-		<CamoBonus>13</CamoBonus>		
-		<DesertCamoBonus>8</DesertCamoBonus>
+		<CamoBonus>26</CamoBonus>		
+		<DesertCamoBonus>16</DesertCamoBonus>
 		<UrbanCamoBonus>0</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
@@ -35083,8 +35083,8 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
-		<CamoBonus>13</CamoBonus>		
-		<DesertCamoBonus>13</DesertCamoBonus>
+		<CamoBonus>26</CamoBonus>		
+		<DesertCamoBonus>16</DesertCamoBonus>
 		<UrbanCamoBonus>0</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
@@ -35115,7 +35115,7 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
-		<CamoBonus>10</CamoBonus>		
+		<CamoBonus>20</CamoBonus>		
 		<DesertCamoBonus>0</DesertCamoBonus>
 		<UrbanCamoBonus>0</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
@@ -35147,8 +35147,8 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
-		<CamoBonus>13</CamoBonus>		
-		<DesertCamoBonus>13</DesertCamoBonus>
+		<CamoBonus>26</CamoBonus>		
+		<DesertCamoBonus>26</DesertCamoBonus>
 		<UrbanCamoBonus>0</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
@@ -35179,8 +35179,8 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
-		<CamoBonus>5</CamoBonus>		
-		<DesertCamoBonus>5</DesertCamoBonus>
+		<CamoBonus>10</CamoBonus>		
+		<DesertCamoBonus>10</DesertCamoBonus>
 		<UrbanCamoBonus>0</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
@@ -35211,8 +35211,8 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>	
-		<CamoBonus>8</CamoBonus>		
-		<DesertCamoBonus>5</DesertCamoBonus>
+		<CamoBonus>16</CamoBonus>		
+		<DesertCamoBonus>10</DesertCamoBonus>
 		<UrbanCamoBonus>0</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
@@ -35341,6 +35341,11 @@
 		<ShowStatus>1</ShowStatus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
+		<CamoBonus>10</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>8</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -35366,6 +35371,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>12</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>8</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -35393,6 +35403,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>10</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>8</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -35420,6 +35435,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>10</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>8</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -35447,6 +35467,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>10</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>6</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -35474,6 +35499,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>8</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -38283,8 +38313,8 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
-		<CamoBonus>8</CamoBonus>		
-		<DesertCamoBonus>8</DesertCamoBonus>
+		<CamoBonus>16</CamoBonus>		
+		<DesertCamoBonus>16</DesertCamoBonus>
 		<UrbanCamoBonus>0</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
@@ -38525,8 +38555,8 @@
 		<bRepairEase>2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-		<CamoBonus>7</CamoBonus>		
-		<DesertCamoBonus>7</DesertCamoBonus>
+		<CamoBonus>14</CamoBonus>		
+		<DesertCamoBonus>14</DesertCamoBonus>
 		<UrbanCamoBonus>0</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
@@ -50105,6 +50135,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>5</CamoBonus>
+		<UrbanCamoBonus>1</UrbanCamoBonus>
+		<DesertCamoBonus>4</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -50233,7 +50268,7 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<CamoBonus>0</CamoBonus>		
-		<DesertCamoBonus>0</DesertCamoBonus>
+		<DesertCamoBonus>3</DesertCamoBonus>
 		<UrbanCamoBonus>0</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
@@ -50302,7 +50337,7 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
-		<CamoBonus>0</CamoBonus>		
+		<CamoBonus>10</CamoBonus>		
 		<DesertCamoBonus>0</DesertCamoBonus>
 		<UrbanCamoBonus>0</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
@@ -50724,7 +50759,7 @@
 		<ShowStatus>1</ShowStatus>
 		<CamoBonus>0</CamoBonus>		
 		<DesertCamoBonus>0</DesertCamoBonus>
-		<UrbanCamoBonus>8</UrbanCamoBonus>
+		<UrbanCamoBonus>16</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
@@ -51311,6 +51346,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>8</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -51389,10 +51429,15 @@
 		<bRepairEase>1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
-        <Metal>1</Metal>
+	        <Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>-5</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -51407,7 +51452,7 @@
 		<szItemDesc>This 2 modular pouches fit onto MOLLE compatible webbing. They hold up to two Mini- or Mk2 Defensive Grenades.</szItemDesc>
 		<szBRName>Modular LBE - Grenade Pouches</szBRName>
 		<szBRDesc>This 2 modular pouches fit onto MOLLE compatible webbing. They hold up to two Mini- or Mk2 Defensive Grenades. Occupied Space: 3</szBRDesc>
-        <usItemClass>131072</usItemClass>
+        	<usItemClass>131072</usItemClass>
 		<AttachmentClass>16777216</AttachmentClass>
 		<nasAttachmentClass>4194304</nasAttachmentClass>
 		<nasLayoutClass>4</nasLayoutClass>
@@ -51425,6 +51470,11 @@
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>3</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -64840,6 +64890,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>0</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>12</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -64872,7 +64927,7 @@
 		<DesertCamoBonus>0</DesertCamoBonus>
 		<UrbanCamoBonus>8</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
-		<StealthBonus>0</StealthBonus>
+		<StealthBonus>12</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -64890,9 +64945,9 @@
 		<usItemClass>131072</usItemClass>
 		<nasLayoutClass>16</nasLayoutClass>
 		<ubClassIndex>57</ubClassIndex>
-        	<ItemFlag>16384</ItemFlag>			
-		<ubGraphicType>2</ubGraphicType>
-		<ubGraphicNum>221</ubGraphicNum>
+        	<ItemFlag>16384</ItemFlag>
+		<ubGraphicType>7</ubGraphicType>
+		<ubGraphicNum>59</ubGraphicNum>
 		<ubWeight>25</ubWeight>
 		<ItemSize>124</ItemSize>
 		<usPrice>850</usPrice>
@@ -64901,6 +64956,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>-20</CamoBonus>
+		<UrbanCamoBonus>-20</UrbanCamoBonus>
+		<DesertCamoBonus>-20</DesertCamoBonus>
+		<SnowCamoBonus>-20</SnowCamoBonus>
+		<StealthBonus>-20</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -64928,9 +64988,9 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>	
-		<CamoBonus>6</CamoBonus>		
+		<CamoBonus>12</CamoBonus>		
 		<DesertCamoBonus>0</DesertCamoBonus>
-		<UrbanCamoBonus>8</UrbanCamoBonus>
+		<UrbanCamoBonus>16</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
@@ -64960,8 +65020,8 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>	
-		<CamoBonus>8</CamoBonus>		
-		<DesertCamoBonus>8</DesertCamoBonus>
+		<CamoBonus>16</CamoBonus>		
+		<DesertCamoBonus>16</DesertCamoBonus>
 		<UrbanCamoBonus>0</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
@@ -65291,6 +65351,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>10</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65318,9 +65383,9 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>	
-		<CamoBonus>13</CamoBonus>		
+		<CamoBonus>18</CamoBonus>		
 		<DesertCamoBonus>0</DesertCamoBonus>
-		<UrbanCamoBonus>8</UrbanCamoBonus>
+		<UrbanCamoBonus>16</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
@@ -65350,9 +65415,9 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>	
-		<CamoBonus>13</CamoBonus>		
+		<CamoBonus>18</CamoBonus>		
 		<DesertCamoBonus>0</DesertCamoBonus>
-		<UrbanCamoBonus>8</UrbanCamoBonus>
+		<UrbanCamoBonus>16</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
@@ -65382,9 +65447,9 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>	
-		<CamoBonus>13</CamoBonus>		
+		<CamoBonus>18</CamoBonus>		
 		<DesertCamoBonus>0</DesertCamoBonus>
-		<UrbanCamoBonus>8</UrbanCamoBonus>
+		<UrbanCamoBonus>16</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
@@ -65416,9 +65481,9 @@
 		<ShowStatus>1</ShowStatus>	
 		<NotBuyable>1</NotBuyable>
 		<NotInEditor>1</NotInEditor>
-		<CamoBonus>13</CamoBonus>		
+		<CamoBonus>18</CamoBonus>		
 		<DesertCamoBonus>0</DesertCamoBonus>
-		<UrbanCamoBonus>8</UrbanCamoBonus>
+		<UrbanCamoBonus>16</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65448,9 +65513,9 @@
 		<ShowStatus>1</ShowStatus>	
 		<NotBuyable>1</NotBuyable>
 		<NotInEditor>1</NotInEditor>
-		<CamoBonus>13</CamoBonus>		
+		<CamoBonus>18</CamoBonus>		
 		<DesertCamoBonus>0</DesertCamoBonus>
-		<UrbanCamoBonus>8</UrbanCamoBonus>
+		<UrbanCamoBonus>16</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65480,9 +65545,9 @@
 		<ShowStatus>1</ShowStatus>	
 		<NotBuyable>1</NotBuyable>
 		<NotInEditor>1</NotInEditor>
-		<CamoBonus>13</CamoBonus>
+		<CamoBonus>18</CamoBonus>
 		<DesertCamoBonus>0</DesertCamoBonus>
-		<UrbanCamoBonus>8</UrbanCamoBonus>
+		<UrbanCamoBonus>16</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65510,6 +65575,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>8</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65537,6 +65607,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>8</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65564,6 +65639,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>8</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65591,6 +65671,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>8</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65618,6 +65703,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>8</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65645,6 +65735,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>8</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65672,6 +65767,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>8</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65699,6 +65799,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>8</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65757,6 +65862,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>8</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65784,8 +65894,8 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>	
-		<CamoBonus>8</CamoBonus>		
-		<DesertCamoBonus>8</DesertCamoBonus>
+		<CamoBonus>16</CamoBonus>		
+		<DesertCamoBonus>16</DesertCamoBonus>
 		<UrbanCamoBonus>0</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
@@ -65817,6 +65927,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>8</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65845,6 +65960,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>12</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65906,6 +66026,11 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
+		<CamoBonus>0</CamoBonus>
+		<UrbanCamoBonus>0</UrbanCamoBonus>
+		<DesertCamoBonus>12</DesertCamoBonus>
+		<SnowCamoBonus>0</SnowCamoBonus>
+		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -65925,7 +66050,6 @@
 		<nasLayoutClass>1</nasLayoutClass>
 		<AttachmentPoint>36028797018963968</AttachmentPoint>
 		<AttachToPointAPCost>20</AttachToPointAPCost>
-		<ItemFlag>536870912</ItemFlag>		<!-- protects eyes from fragments -->
 		<ubGraphicType>7</ubGraphicType>
 		<ubGraphicNum>43</ubGraphicNum>
 		<ubWeight>2</ubWeight>
@@ -66144,8 +66268,8 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>	
-		<CamoBonus>8</CamoBonus>		
-		<DesertCamoBonus>8</DesertCamoBonus>
+		<CamoBonus>16</CamoBonus>		
+		<DesertCamoBonus>16</DesertCamoBonus>
 		<UrbanCamoBonus>0</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
@@ -66178,7 +66302,7 @@
 		<ShowStatus>1</ShowStatus>
 		<CamoBonus>0</CamoBonus>		
 		<DesertCamoBonus>0</DesertCamoBonus>
-		<UrbanCamoBonus>13</UrbanCamoBonus>
+		<UrbanCamoBonus>26</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>
@@ -66238,9 +66362,9 @@
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<ShowStatus>1</ShowStatus>
-		<CamoBonus>8</CamoBonus>		
+		<CamoBonus>16</CamoBonus>		
 		<DesertCamoBonus>0</DesertCamoBonus>
-		<UrbanCamoBonus>8</UrbanCamoBonus>
+		<UrbanCamoBonus>16</UrbanCamoBonus>
 		<SnowCamoBonus>0</SnowCamoBonus>
 		<StealthBonus>0</StealthBonus>
 		<BR_NewInventory>2</BR_NewInventory>

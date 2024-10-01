@@ -226,7 +226,7 @@ uiFlags must be of
     <uiFlags>1342177280</uiFlags>
     <dailyIncrement>1000</dailyIncrement>
     <dailyMaximum>5000</dailyMaximum>
-    <dailyRetained>0</dailyRetained>
+    <dailyRetained>75</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
     <addToCoolness>2</addToCoolness>
@@ -247,7 +247,7 @@ uiFlags must be of
     <uiFlags>402653184</uiFlags>
     <dailyIncrement>300</dailyIncrement>
     <dailyMaximum>1500</dailyMaximum>
-    <dailyRetained>0</dailyRetained>
+    <dailyRetained>75</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
@@ -268,7 +268,7 @@ uiFlags must be of
     <uiFlags>402653184</uiFlags>
     <dailyIncrement>500</dailyIncrement>
     <dailyMaximum>2500</dailyMaximum>
-    <dailyRetained>0</dailyRetained>
+    <dailyRetained>75</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
@@ -289,7 +289,7 @@ uiFlags must be of
     <uiFlags>268435456</uiFlags>
     <dailyIncrement>600</dailyIncrement>
     <dailyMaximum>3000</dailyMaximum>
-    <dailyRetained>0</dailyRetained>
+    <dailyRetained>75</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
@@ -310,7 +310,7 @@ uiFlags must be of
     <uiFlags>268435456</uiFlags>
     <dailyIncrement>1000</dailyIncrement>
     <dailyMaximum>5000</dailyMaximum>
-    <dailyRetained>0</dailyRetained>
+    <dailyRetained>75</dailyRetained>
     <minCoolness>3</minCoolness>
     <maxCoolness>10</maxCoolness>
     <addToCoolness>1</addToCoolness>
@@ -331,7 +331,7 @@ uiFlags must be of
     <uiFlags>268435456</uiFlags>
     <dailyIncrement>600</dailyIncrement>
     <dailyMaximum>3000</dailyMaximum>
-    <dailyRetained>0</dailyRetained>
+    <dailyRetained>75</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
     <addToCoolness>1</addToCoolness>
@@ -352,7 +352,7 @@ uiFlags must be of
     <uiFlags>268435456</uiFlags>
     <dailyIncrement>600</dailyIncrement>
     <dailyMaximum>3000</dailyMaximum>
-    <dailyRetained>0</dailyRetained>
+    <dailyRetained>75</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
     <addToCoolness>1</addToCoolness>
@@ -373,7 +373,7 @@ uiFlags must be of
     <uiFlags>536870912</uiFlags>
     <dailyIncrement>100</dailyIncrement>
     <dailyMaximum>500</dailyMaximum>
-    <dailyRetained>0</dailyRetained>
+    <dailyRetained>75</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
@@ -394,7 +394,7 @@ uiFlags must be of
     <uiFlags>536870912</uiFlags>
     <dailyIncrement>50</dailyIncrement>
     <dailyMaximum>250</dailyMaximum>
-    <dailyRetained>0</dailyRetained>
+    <dailyRetained>75</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
@@ -415,7 +415,7 @@ uiFlags must be of
     <uiFlags>536870912</uiFlags>
     <dailyIncrement>50</dailyIncrement>
     <dailyMaximum>250</dailyMaximum>
-    <dailyRetained>0</dailyRetained>
+    <dailyRetained>75</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
@@ -436,7 +436,7 @@ uiFlags must be of
     <uiFlags>536870912</uiFlags>
     <dailyIncrement>50</dailyIncrement>
     <dailyMaximum>250</dailyMaximum>
-    <dailyRetained>0</dailyRetained>
+    <dailyRetained>75</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
@@ -457,7 +457,7 @@ uiFlags must be of
     <uiFlags>536870912</uiFlags>
     <dailyIncrement>50</dailyIncrement>
     <dailyMaximum>250</dailyMaximum>
-    <dailyRetained>0</dailyRetained>
+    <dailyRetained>75</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
@@ -478,7 +478,7 @@ uiFlags must be of
     <uiFlags>2415919104</uiFlags>
     <dailyIncrement>2000</dailyIncrement>
     <dailyMaximum>10000</dailyMaximum>
-    <dailyRetained>0</dailyRetained>
+    <dailyRetained>75</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
@@ -499,7 +499,7 @@ uiFlags must be of
     <uiFlags>2415919104</uiFlags>
     <dailyIncrement>300</dailyIncrement>
     <dailyMaximum>1500</dailyMaximum>
-    <dailyRetained>0</dailyRetained>
+    <dailyRetained>75</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
@@ -520,7 +520,7 @@ uiFlags must be of
     <uiFlags>2415919104</uiFlags>
     <dailyIncrement>200</dailyIncrement>
     <dailyMaximum>1000</dailyMaximum>
-    <dailyRetained>0</dailyRetained>
+    <dailyRetained>75</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
@@ -541,7 +541,7 @@ uiFlags must be of
     <uiFlags>2415919104</uiFlags>
     <dailyIncrement>200</dailyIncrement>
     <dailyMaximum>1000</dailyMaximum>
-    <dailyRetained>0</dailyRetained>
+    <dailyRetained>75</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
@@ -562,7 +562,7 @@ uiFlags must be of
     <uiFlags>536870912</uiFlags>
     <dailyIncrement>100</dailyIncrement>
     <dailyMaximum>500</dailyMaximum>
-    <dailyRetained>0</dailyRetained>
+    <dailyRetained>75</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
@@ -583,7 +583,7 @@ uiFlags must be of
     <uiFlags>536870912</uiFlags>
     <dailyIncrement>100</dailyIncrement>
     <dailyMaximum>500</dailyMaximum>
-    <dailyRetained>0</dailyRetained>
+    <dailyRetained>75</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
@@ -604,7 +604,7 @@ uiFlags must be of
     <uiFlags>268435456</uiFlags>
     <dailyIncrement>160</dailyIncrement>
     <dailyMaximum>800</dailyMaximum>
-    <dailyRetained>0</dailyRetained>
+    <dailyRetained>75</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>
@@ -625,7 +625,7 @@ uiFlags must be of
     <uiFlags>536870912</uiFlags>
     <dailyIncrement>20</dailyIncrement>
     <dailyMaximum>100</dailyMaximum>
-    <dailyRetained>0</dailyRetained>
+    <dailyRetained>75</dailyRetained>
     <minCoolness>1</minCoolness>
     <maxCoolness>10</maxCoolness>
     <addToCoolness>0</addToCoolness>

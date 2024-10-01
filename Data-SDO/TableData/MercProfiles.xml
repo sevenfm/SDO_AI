@@ -389,9 +389,9 @@
 		<bAppearanceCareLevel>0</bAppearanceCareLevel>
 		<bRefinement>0</bRefinement>
 		<bRefinementCareLevel>0</bRefinementCareLevel>
-		<bHatedNationality>15</bHatedNationality>
-		<bHatedNationalityCareLevel>0</bHatedNationalityCareLevel>
-		<bRacist>0</bRacist><bSexist>0</bSexist><bRacist>0</bRacist>
+		<bHatedNationality>20</bHatedNationality>
+		<bHatedNationalityCareLevel>2</bHatedNationalityCareLevel>
+		<bRacist>0</bRacist>
 		<bSexist>0</bSexist>
 		<sSalary>850</sSalary>
 		<uiWeeklySalary>5500</uiWeeklySalary>

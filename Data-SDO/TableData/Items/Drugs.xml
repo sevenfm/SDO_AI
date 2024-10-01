@@ -76,11 +76,11 @@ Note: The regeneration drug has no entries - that is intended, because this effe
 	<DRUG>
 		<ubType>1</ubType>
 		<name>Adrenaline</name>
-		<ubDrugTravelRate>10</ubDrugTravelRate>
+		<ubDrugTravelRate>20</ubDrugTravelRate>
 		<ubDrugWearoffRate>5</ubDrugWearoffRate>
 		<ubDrugEffect>20</ubDrugEffect>
 		<ubDrugSideEffect>0</ubDrugSideEffect>
-		<ubDrugSideEffectRate>5</ubDrugSideEffectRate>
+		<ubDrugSideEffectRate>0</ubDrugSideEffectRate>
 		<ubMoralBacklash>1</ubMoralBacklash>
 	</DRUG>
 	<DRUG>
@@ -106,27 +106,27 @@ Note: The regeneration drug has no entries - that is intended, because this effe
 	<DRUG>
 		<ubType>4</ubType>
 		<name>Resistance</name>
-		<ubDrugTravelRate>10</ubDrugTravelRate>
+		<ubDrugTravelRate>20</ubDrugTravelRate>
 		<ubDrugWearoffRate>2</ubDrugWearoffRate>
 		<ubDrugEffect>20</ubDrugEffect>
 		<ubDrugSideEffect>0</ubDrugSideEffect>
-		<ubDrugSideEffectRate>1</ubDrugSideEffectRate>
+		<ubDrugSideEffectRate>0</ubDrugSideEffectRate>
 		<ubMoralBacklash>0</ubMoralBacklash>
 	</DRUG>
 	<DRUG>
 		<ubType>5</ubType>
 		<name>Strength</name>
-		<ubDrugTravelRate>10</ubDrugTravelRate>
+		<ubDrugTravelRate>20</ubDrugTravelRate>
 		<ubDrugWearoffRate>2</ubDrugWearoffRate>
 		<ubDrugEffect>20</ubDrugEffect>
 		<ubDrugSideEffect>0</ubDrugSideEffect>
-		<ubDrugSideEffectRate>1</ubDrugSideEffectRate>
+		<ubDrugSideEffectRate>0</ubDrugSideEffectRate>
 		<ubMoralBacklash>1</ubMoralBacklash>
 	</DRUG>
 	<DRUG>
 		<ubType>6</ubType>
 		<name>Agility</name>
-		<ubDrugTravelRate>10</ubDrugTravelRate>
+		<ubDrugTravelRate>20</ubDrugTravelRate>
 		<ubDrugWearoffRate>2</ubDrugWearoffRate>
 		<ubDrugEffect>20</ubDrugEffect>
 		<ubDrugSideEffect>0</ubDrugSideEffect>
@@ -136,7 +136,7 @@ Note: The regeneration drug has no entries - that is intended, because this effe
 	<DRUG>
 		<ubType>7</ubType>
 		<name>Dexterity</name>
-		<ubDrugTravelRate>10</ubDrugTravelRate>
+		<ubDrugTravelRate>20</ubDrugTravelRate>
 		<ubDrugWearoffRate>2</ubDrugWearoffRate>
 		<ubDrugEffect>20</ubDrugEffect>
 		<ubDrugSideEffect>0</ubDrugSideEffect>
@@ -146,7 +146,7 @@ Note: The regeneration drug has no entries - that is intended, because this effe
 	<DRUG>
 		<ubType>8</ubType>
 		<name>Wisdom</name>
-		<ubDrugTravelRate>10</ubDrugTravelRate>
+		<ubDrugTravelRate>20</ubDrugTravelRate>
 		<ubDrugWearoffRate>2</ubDrugWearoffRate>
 		<ubDrugEffect>20</ubDrugEffect>
 		<ubDrugSideEffect>0</ubDrugSideEffect>
@@ -166,7 +166,7 @@ Note: The regeneration drug has no entries - that is intended, because this effe
 	<DRUG>
 		<ubType>10</ubType>
 		<name>Psychosis</name>
-		<ubDrugTravelRate>5</ubDrugTravelRate>
+		<ubDrugTravelRate>20</ubDrugTravelRate>
 		<ubDrugWearoffRate>2</ubDrugWearoffRate>
 		<ubDrugEffect>20</ubDrugEffect>
 		<ubDrugSideEffect>20</ubDrugSideEffect>
@@ -176,7 +176,7 @@ Note: The regeneration drug has no entries - that is intended, because this effe
 	<DRUG>
 		<ubType>11</ubType>
 		<name>Nervousness</name>
-		<ubDrugTravelRate>5</ubDrugTravelRate>
+		<ubDrugTravelRate>20</ubDrugTravelRate>
 		<ubDrugWearoffRate>2</ubDrugWearoffRate>
 		<ubDrugEffect>20</ubDrugEffect>
 		<ubDrugSideEffect>20</ubDrugSideEffect>
@@ -186,7 +186,7 @@ Note: The regeneration drug has no entries - that is intended, because this effe
 	<DRUG>
 		<ubType>12</ubType>
 		<name>Claustrophobia</name>
-		<ubDrugTravelRate>5</ubDrugTravelRate>
+		<ubDrugTravelRate>20</ubDrugTravelRate>
 		<ubDrugWearoffRate>2</ubDrugWearoffRate>
 		<ubDrugEffect>20</ubDrugEffect>
 		<ubDrugSideEffect>20</ubDrugSideEffect>
@@ -196,7 +196,7 @@ Note: The regeneration drug has no entries - that is intended, because this effe
 	<DRUG>
 		<ubType>13</ubType>
 		<name>Heat Intolerant</name>
-		<ubDrugTravelRate>5</ubDrugTravelRate>
+		<ubDrugTravelRate>20</ubDrugTravelRate>
 		<ubDrugWearoffRate>2</ubDrugWearoffRate>
 		<ubDrugEffect>20</ubDrugEffect>
 		<ubDrugSideEffect>20</ubDrugSideEffect>
@@ -206,7 +206,7 @@ Note: The regeneration drug has no entries - that is intended, because this effe
 	<DRUG>
 		<ubType>14</ubType>
 		<name>Fear of Insects</name>
-		<ubDrugTravelRate>5</ubDrugTravelRate>
+		<ubDrugTravelRate>20</ubDrugTravelRate>
 		<ubDrugWearoffRate>2</ubDrugWearoffRate>
 		<ubDrugEffect>20</ubDrugEffect>
 		<ubDrugSideEffect>20</ubDrugSideEffect>
@@ -216,7 +216,7 @@ Note: The regeneration drug has no entries - that is intended, because this effe
 	<DRUG>
 		<ubType>15</ubType>
 		<name>Forgetfulness</name>
-		<ubDrugTravelRate>5</ubDrugTravelRate>
+		<ubDrugTravelRate>20</ubDrugTravelRate>
 		<ubDrugWearoffRate>2</ubDrugWearoffRate>
 		<ubDrugEffect>20</ubDrugEffect>
 		<ubDrugSideEffect>20</ubDrugSideEffect>
@@ -236,7 +236,7 @@ Note: The regeneration drug has no entries - that is intended, because this effe
 	<DRUG>
 		<ubType>17</ubType>
 		<name>Unconsciousness</name>
-		<ubDrugTravelRate>25</ubDrugTravelRate>
+		<ubDrugTravelRate>50</ubDrugTravelRate>
 		<ubDrugWearoffRate>5</ubDrugWearoffRate>
 		<ubDrugEffect>50</ubDrugEffect>
 		<ubDrugSideEffect>11</ubDrugSideEffect>
@@ -246,17 +246,17 @@ Note: The regeneration drug has no entries - that is intended, because this effe
 	<DRUG>
 		<ubType>18</ubType>
 		<name>Vision</name>
-		<ubDrugTravelRate>5</ubDrugTravelRate>
+		<ubDrugTravelRate>10</ubDrugTravelRate>
 		<ubDrugWearoffRate>1</ubDrugWearoffRate>
 		<ubDrugEffect>10</ubDrugEffect>
 		<ubDrugSideEffect>0</ubDrugSideEffect>
-		<ubDrugSideEffectRate>1</ubDrugSideEffectRate>
+		<ubDrugSideEffectRate>0</ubDrugSideEffectRate>
 		<ubMoralBacklash>0</ubMoralBacklash>
 	</DRUG>
 	<DRUG>
 		<ubType>19</ubType>
 		<name>Tunnel Vision</name>
-		<ubDrugTravelRate>5</ubDrugTravelRate>
+		<ubDrugTravelRate>10</ubDrugTravelRate>
 		<ubDrugWearoffRate>1</ubDrugWearoffRate>
 		<ubDrugEffect>10</ubDrugEffect>
 		<ubDrugSideEffect>7</ubDrugSideEffect>

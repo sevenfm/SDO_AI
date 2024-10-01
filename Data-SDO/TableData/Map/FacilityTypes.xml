@@ -94,7 +94,7 @@
 			<szTooltipText>Arrange some takeout from the local bar.</szTooltipText>
 			<ubStaffLimit>10</ubStaffLimit>
 			<sCostPerHour>10</sCostPerHour>
-			<sCantinaFoodModifier>500</sCantinaFoodModifier>
+			<sCantinaFoodModifier>1000</sCantinaFoodModifier>
 			<CONDITIONS>
 			</CONDITIONS>
 			<MORALE>
@@ -568,7 +568,7 @@
 			<szTooltipText>By taking over the armies barracks, you've also taken over the cantina inside. Your mercs can eat here.  Staff#: 10, Cost d/h: 480/20$, Food Modifier 1000, Chance of Morale increase and drunk effect</szTooltipText>
 			<ubStaffLimit>10</ubStaffLimit>
 			<sCostPerHour>20</sCostPerHour>
-			<sCantinaFoodModifier>1000</sCantinaFoodModifier>
+			<sCantinaFoodModifier>2000</sCantinaFoodModifier>
 			<CONDITIONS>
 			</CONDITIONS>
 			<MORALE>
@@ -812,7 +812,7 @@
 			<szTooltipText>Good, fresh farm food is good for the body and soul. Increases Morale.</szTooltipText>
 			<ubStaffLimit>10</ubStaffLimit>
 			<sCostPerHour>5</sCostPerHour>
-			<sCantinaFoodModifier>750</sCantinaFoodModifier>
+			<sCantinaFoodModifier>1500</sCantinaFoodModifier>
 			<MORALE>
 				<usChance>500</usChance>
 				<bBaseEffect>1</bBaseEffect>
