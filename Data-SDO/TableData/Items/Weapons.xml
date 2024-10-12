@@ -112,7 +112,8 @@
 		<uiIndex>2</uiIndex>
 		<szWeaponName>Glock 18</szWeaponName>
 		<ubWeaponClass>1</ubWeaponClass>
-		<ubWeaponType>2</ubWeaponType>
+<!--		<ubWeaponType>2</ubWeaponType>		-->
+		<ubWeaponType>1</ubWeaponType>
 		<ubCalibre>2</ubCalibre>
 		<ubReadyTime>4</ubReadyTime>
 		<ubShotsPer4Turns>24.53</ubShotsPer4Turns>
@@ -187,7 +188,8 @@
 		<uiIndex>4</uiIndex>
 		<szWeaponName>Beretta 93R</szWeaponName>
 		<ubWeaponClass>1</ubWeaponClass>
-		<ubWeaponType>2</ubWeaponType>
+<!--		<ubWeaponType>2</ubWeaponType>		-->
+		<ubWeaponType>1</ubWeaponType>
 		<ubCalibre>2</ubCalibre>
 		<ubReadyTime>4</ubReadyTime>
 		<ubShotsPer4Turns>24.53</ubShotsPer4Turns>
@@ -7392,7 +7394,8 @@
 		<uiIndex>701</uiIndex>
 		<szWeaponName>PP-93 )-|</szWeaponName>
 		<ubWeaponClass>2</ubWeaponClass>
-		<ubWeaponType>2</ubWeaponType>
+<!--		<ubWeaponType>2</ubWeaponType>		-->
+		<ubWeaponType>1</ubWeaponType>
 		<ubCalibre>22</ubCalibre>
 		<ubReadyTime>5</ubReadyTime>
 		<ubShotsPer4Turns>16.55</ubShotsPer4Turns>
@@ -8286,7 +8289,8 @@
 		<uiIndex>724</uiIndex>
 		<szWeaponName>Stechkin APS</szWeaponName>
 		<ubWeaponClass>1</ubWeaponClass>
-		<ubWeaponType>2</ubWeaponType>
+<!--		<ubWeaponType>2</ubWeaponType>		-->
+		<ubWeaponType>1</ubWeaponType>
 		<ubCalibre>22</ubCalibre>
 		<ubReadyTime>4</ubReadyTime>
 		<ubShotsPer4Turns>24.53</ubShotsPer4Turns>

@@ -381,7 +381,7 @@ uiFlags must be of
     <daysDelayMin>1</daysDelayMin>
     <daysDelayMax>2</daysDelayMax>
     <useBRSetting>0</useBRSetting>
-    <allInventoryAlwaysAvailable>1</allInventoryAlwaysAvailable>
+    <allInventoryAlwaysAvailable>0</allInventoryAlwaysAvailable>
 	</MERCHANT>
 	<MERCHANT>
     <uiIndex>9</uiIndex>
@@ -402,7 +402,7 @@ uiFlags must be of
     <daysDelayMin>1</daysDelayMin>
     <daysDelayMax>2</daysDelayMax>
     <useBRSetting>0</useBRSetting>
-    <allInventoryAlwaysAvailable>1</allInventoryAlwaysAvailable>
+    <allInventoryAlwaysAvailable>0</allInventoryAlwaysAvailable>
 	</MERCHANT>
 	<MERCHANT>
     <uiIndex>10</uiIndex>
@@ -423,7 +423,7 @@ uiFlags must be of
     <daysDelayMin>1</daysDelayMin>
     <daysDelayMax>2</daysDelayMax>
     <useBRSetting>0</useBRSetting>
-    <allInventoryAlwaysAvailable>1</allInventoryAlwaysAvailable>
+    <allInventoryAlwaysAvailable>0</allInventoryAlwaysAvailable>
 	</MERCHANT>
 	<MERCHANT>
     <uiIndex>11</uiIndex>
@@ -444,7 +444,7 @@ uiFlags must be of
     <daysDelayMin>1</daysDelayMin>
     <daysDelayMax>2</daysDelayMax>
     <useBRSetting>0</useBRSetting>
-    <allInventoryAlwaysAvailable>1</allInventoryAlwaysAvailable>
+    <allInventoryAlwaysAvailable>0</allInventoryAlwaysAvailable>
 	</MERCHANT>
 	<MERCHANT>
     <uiIndex>12</uiIndex>
@@ -465,7 +465,7 @@ uiFlags must be of
     <daysDelayMin>1</daysDelayMin>
     <daysDelayMax>2</daysDelayMax>
     <useBRSetting>0</useBRSetting>
-    <allInventoryAlwaysAvailable>1</allInventoryAlwaysAvailable>
+    <allInventoryAlwaysAvailable>0</allInventoryAlwaysAvailable>
 	</MERCHANT>
 	<MERCHANT>
     <uiIndex>13</uiIndex>
@@ -570,7 +570,7 @@ uiFlags must be of
     <daysDelayMin>1</daysDelayMin>
     <daysDelayMax>2</daysDelayMax>
     <useBRSetting>0</useBRSetting>
-    <allInventoryAlwaysAvailable>1</allInventoryAlwaysAvailable>
+    <allInventoryAlwaysAvailable>0</allInventoryAlwaysAvailable>
 	</MERCHANT>
 	<MERCHANT>
     <uiIndex>18</uiIndex>
@@ -591,7 +591,7 @@ uiFlags must be of
     <daysDelayMin>1</daysDelayMin>
     <daysDelayMax>2</daysDelayMax>
     <useBRSetting>0</useBRSetting>
-    <allInventoryAlwaysAvailable>1</allInventoryAlwaysAvailable>
+    <allInventoryAlwaysAvailable>0</allInventoryAlwaysAvailable>
 	</MERCHANT>
 	<MERCHANT>
     <uiIndex>19</uiIndex>

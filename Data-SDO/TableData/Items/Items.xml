@@ -9695,6 +9695,8 @@
 		<Damageable>1</Damageable>
 		<Attachment>1</Attachment>
 		<Batteries>1</Batteries>
+		<BR_NewInventory>2</BR_NewInventory>
+		<BR_UsedInventory>0</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -83746,8 +83748,8 @@
 	<ITEM>
 		<uiIndex>2851</uiIndex>
 		<szItemName>Lower Receiver (Single only/Fixed Stock)</szItemName>
-		<szLongItemName>AR-15 Lower Receiver</szLongItemName>
-		<szItemDesc>One of the strengths of the AR-15 weapon system is the ability to be easily converted into different calibers and different types of weapons in very short time and without complicated tools. This version has a fixed stock and only the mode single fire.</szItemDesc>
+		<szLongItemName>.50 Beowulf Rifle Lower Receiver</szLongItemName>
+		<szItemDesc>This version has a fixed stock and only the mode single fire. For .50 Beowulf Rifle Upper Receiver only.</szItemDesc>
 		<szBRName>AR-15 Lower Receiver</szBRName>
 		<szBRDesc>Lower Receiver for AR-15/HK 416 type guns and their variants. Drop on a fitting upper receiver to assemble a new gun. This version has a fixed stock and only the mode single fire.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
@@ -83775,8 +83777,8 @@
 	<ITEM>
 		<uiIndex>2852</uiIndex>
 		<szItemName>Lower Receiver (Single only/Retract. Stock)</szItemName>
-		<szLongItemName>AR-15 Lower Receiver</szLongItemName>
-		<szItemDesc>One of the strengths of the AR-15 weapon system is the ability to be easily converted into different calibers and different types of weapons in very short time and without complicated tools. This version has a retracting stock and only the mode single fire.</szItemDesc>
+		<szLongItemName>.50 Beowulf Rifle Lower Receiver</szLongItemName>
+		<szItemDesc>This version has a retracting stock and only the mode single fire. For .50 Beowulf Rifle Upper Receiver only.</szItemDesc>
 		<szBRName>AR-15 Lower Receiver</szBRName>
 		<szBRDesc>Lower Receiver for AR-15/HK 416 type guns and their variants. Drop on a fitting upper receiver to assemble a new gun. This version has a retracting stock and only the mode single fire.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
@@ -83804,8 +83806,8 @@
 	<ITEM>
 		<uiIndex>2853</uiIndex>
 		<szItemName>Lower Receiver (Burst only/Fixed Stock)</szItemName>
-		<szLongItemName>AR-15 Lower Receiver</szLongItemName>
-		<szItemDesc>One of the strengths of the AR-15 weapon system is the ability to be easily converted into different calibers and different types of weapons in very short time and without complicated tools. This version has a fixed stock and the fire modes single and burst.</szItemDesc>
+		<szLongItemName>Colt M16A4 Lower Receiver</szLongItemName>
+		<szItemDesc>This version has a fixed stock and the fire modes single and burst. For Colt M16A4 Upper Receiver only.</szItemDesc>
 		<szBRName>AR-15 Lower Receiver</szBRName>
 		<szBRDesc>Lower Receiver for AR-15/HK 416 type guns and their variants. Drop on a fitting upper receiver to assemble a new gun. This version has a fixed stock and the fire modes single and burst.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
@@ -83833,8 +83835,8 @@
 	<ITEM>
 		<uiIndex>2854</uiIndex>
 		<szItemName>Lower Receiver (Burst only/Retract. Stock)</szItemName>
-		<szLongItemName>AR-15 Lower Receiver</szLongItemName>
-		<szItemDesc>One of the strengths of the AR-15 weapon system is the ability to be easily converted into different calibers and different types of weapons in very short time and without complicated tools. This version has a retracting stock and the fire modes single and burst.</szItemDesc>
+		<szLongItemName>Colt M16A4 Lower Receiver</szLongItemName>
+		<szItemDesc>This version has a retracting stock and the fire modes single and burst. For Colt M16A4 Upper Receiver only.</szItemDesc>
 		<szBRName>AR-15 Lower Receiver</szBRName>
 		<szBRDesc>Lower Receiver for AR-15/HK 416 type guns and their variants. Drop on a fitting upper receiver to assemble a new gun. This version has a retracting stock and the fire modes single and burst.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
@@ -83862,8 +83864,8 @@
 	<ITEM>
 		<uiIndex>2855</uiIndex>
 		<szItemName>Lower Receiver (All/Fixed Stock)</szItemName>
-		<szLongItemName>AR-15 Lower Receiver</szLongItemName>
-		<szItemDesc>One of the strengths of the AR-15 weapon system is the ability to be easily converted into different calibers and different types of weapons in very short time and without complicated tools. This version has a fixed stock and the fire modes single, burst and auto.</szItemDesc>
+		<szLongItemName>Colt M16A1 Lower Receiver</szLongItemName>
+		<szItemDesc>This version has a fixed stock and the fire modes single, burst and auto. For Colt M16A1, Barrett M468 and SSK 300 Whisper Upper Receivers only.</szItemDesc>
 		<szBRName>AR-15 Lower Receiver</szBRName>
 		<szBRDesc>Lower Receiver for AR-15/HK 416 type guns and their variants. Drop on a fitting upper receiver to assemble a new gun. This version has a fixed stock and the fire modes single, burst and auto.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
@@ -83891,8 +83893,8 @@
 	<ITEM>
 		<uiIndex>2856</uiIndex>
 		<szItemName>Lower Receiver (All/Retract. Stock)</szItemName>
-		<szLongItemName>AR-15 Lower Receiver</szLongItemName>
-		<szItemDesc>One of the strengths of the AR-15 weapon system is the ability to be easily converted into different calibers and different types of weapons in very short time and without complicated tools. This version has a retracting stock and the fire modes single, burst and auto.</szItemDesc>
+		<szLongItemName>Universal AR-15 Lower Receiver</szLongItemName>
+		<szItemDesc>This version has a retracting stock and the fire modes single, burst and auto. For most AR-15 and HK 416 Upper Receivers. Incompatible with .50 Beowulf and M16A4 Upper Receivers.</szItemDesc>
 		<szBRName>AR-15 Lower Receiver</szBRName>
 		<szBRDesc>Lower Receiver for AR-15/HK 416 type guns and their variants. Drop on a fitting upper receiver to assemble a new gun. This version has a retracting stock and the fire modes single, burst and auto.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
