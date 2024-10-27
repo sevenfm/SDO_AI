@@ -4251,7 +4251,7 @@
 		<ubClassIndex>367</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>450</ubGraphicNum>
-		<ubWeight>3</ubWeight>
+		<ubWeight>4</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>66</ItemSize>
 		<usPrice>30</usPrice>
@@ -4275,7 +4275,7 @@
 		<ubClassIndex>366</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>451</ubGraphicNum>
-		<ubWeight>3</ubWeight>
+		<ubWeight>4</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>66</ItemSize>
 		<usPrice>60</usPrice>
@@ -11291,7 +11291,7 @@
 		<ubClassIndex>368</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>741</ubGraphicNum>
-		<ubWeight>3</ubWeight>
+		<ubWeight>4</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>66</ItemSize>
 		<usPrice>240</usPrice>
@@ -13806,7 +13806,7 @@
 		<ubClassIndex>596</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>683</ubGraphicNum>
-		<ubWeight>4</ubWeight>
+		<ubWeight>6</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>77</ItemSize>
 		<usPrice>100</usPrice>
@@ -13962,7 +13962,7 @@
 		<ubClassIndex>597</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>684</ubGraphicNum>
-		<ubWeight>4</ubWeight>
+		<ubWeight>6</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>77</ItemSize>
 		<usPrice>150</usPrice>
@@ -14437,7 +14437,7 @@
 		<ubClassIndex>370</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>452</ubGraphicNum>
-		<ubWeight>3</ubWeight>
+		<ubWeight>4</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>66</ItemSize>
 		<usPrice>27</usPrice>
@@ -14466,7 +14466,7 @@
 		<ubClassIndex>369</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>453</ubGraphicNum>
-		<ubWeight>3</ubWeight>
+		<ubWeight>4</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>66</ItemSize>
 		<usPrice>54</usPrice>
@@ -17739,7 +17739,7 @@
 		<ubClassIndex>613</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>175</ubGraphicNum>
-		<ubWeight>41</ubWeight>
+		<ubWeight>38</ubWeight>
 		<ItemSize>22</ItemSize>
 		<usPrice>1373</usPrice>
 		<ubCoolness>3</ubCoolness>
@@ -46664,7 +46664,7 @@
 		<ubClassIndex>733</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>898</ubGraphicNum>
-		<ubWeight>4</ubWeight>
+		<ubWeight>3</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>77</ItemSize>
 		<usPrice>150</usPrice>
@@ -46687,7 +46687,7 @@
 		<ubClassIndex>599</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>884</ubGraphicNum>
-		<ubWeight>13</ubWeight>
+		<ubWeight>16</ubWeight>
 		<ubPerPocket>1</ubPerPocket>
 		<ItemSize>114</ItemSize>
 		<usPrice>500</usPrice>
@@ -46711,7 +46711,7 @@
 		<ubClassIndex>598</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>885</ubGraphicNum>
-		<ubWeight>13</ubWeight>
+		<ubWeight>16</ubWeight>
 		<ubPerPocket>1</ubPerPocket>
 		<ItemSize>114</ItemSize>
 		<usPrice>333</usPrice>
@@ -50040,7 +50040,7 @@
 		<ubClassIndex>732</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>899</ubGraphicNum>
-		<ubWeight>4</ubWeight>
+		<ubWeight>3</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>77</ItemSize>
 		<usPrice>100</usPrice>
@@ -68549,8 +68549,8 @@
 	<ITEM>
 		<uiIndex>2401</uiIndex>
 		<szItemName>AEK-919K</szItemName>
-		<szLongItemName>AEK-919K "Kashtan" Can be field repaired.</szLongItemName>
-		<szItemDesc>9x18mm Makarov SMG in use with Russian special forces and police.</szItemDesc>
+		<szLongItemName>AEK-919K "Kashtan"</szLongItemName>
+		<szItemDesc>9x18mm Makarov SMG in use with Russian special forces and police. Can be field repaired</szItemDesc>
 		<szBRName>AEK-919K "Kashtan"</szBRName>
 		<szBRDesc>Compact and solid SMG has an extending stock for faster draw time.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -74815,7 +74815,7 @@
 		<ubCursor>3</ubCursor>
 		<ubGraphicType>4</ubGraphicType>
 		<ubGraphicNum>152</ubGraphicNum>
-		<ubWeight>41</ubWeight>
+		<ubWeight>38</ubWeight>
 		<ItemSize>20</ItemSize>
 		<usPrice>1373</usPrice>
 		<ubCoolness>3</ubCoolness>

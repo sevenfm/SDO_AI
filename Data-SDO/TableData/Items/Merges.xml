@@ -1890,12 +1890,28 @@
 		<mergeType>5</mergeType>
 		<APCost>64</APCost>
 	</MERGE>
+	<MERGE>		<!-- Wire + Platinum Watch = Detonator -->
+		<firstItemIndex>316</firstItemIndex>
+		<secondItemIndex>264</secondItemIndex>
+		<firstResultingItemIndex>223</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>5</mergeType>
+		<APCost>64</APCost>
+	</MERGE>
 	<MERGE>
 		<firstItemIndex>316</firstItemIndex>
 		<secondItemIndex>1115</secondItemIndex>
 		<firstResultingItemIndex>145</firstResultingItemIndex>
 		<secondResultingItemIndex>0</secondResultingItemIndex>
 		<mergeType>9</mergeType>
+		<APCost>64</APCost>
+	</MERGE>
+	<MERGE>		<!-- Wire + Wrist Watch = Detonator -->
+		<firstItemIndex>316</firstItemIndex>
+		<secondItemIndex>1369</secondItemIndex>
+		<firstResultingItemIndex>223</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>5</mergeType>
 		<APCost>64</APCost>
 	</MERGE>
 	<MERGE>
