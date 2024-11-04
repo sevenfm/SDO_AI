@@ -51500,7 +51500,7 @@
 		<ubWeight>85</ubWeight>
 		<ItemSize>124</ItemSize>
 		<usPrice>1500</usPrice>
-		<ubCoolness>4</ubCoolness>
+		<ubCoolness>2</ubCoolness>
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -65990,7 +65990,7 @@
 		<ubWeight>60</ubWeight>
 		<ItemSize>124</ItemSize>
 		<usPrice>3000</usPrice>
-		<ubCoolness>8</ubCoolness>
+		<ubCoolness>6</ubCoolness>
 		<bReliability>1</bReliability>		
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>

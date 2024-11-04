@@ -620,7 +620,7 @@
 		<uiIndex>88</uiIndex>
 		<ubCalibre>3</ubCalibre>
 		<ubMagSize>7</ubMagSize>
-		<ubAmmoType>33</ubAmmoType>
+		<ubAmmoType>74</ubAmmoType>
 		<ubMagType>0</ubMagType>
 	</MAGAZINE>
 	<MAGAZINE>
@@ -634,7 +634,7 @@
 		<uiIndex>90</uiIndex>
 		<ubCalibre>3</ubCalibre>
 		<ubMagSize>7</ubMagSize>
-		<ubAmmoType>34</ubAmmoType>
+		<ubAmmoType>75</ubAmmoType>
 		<ubMagType>0</ubMagType>
 	</MAGAZINE>
 	<MAGAZINE>
@@ -655,14 +655,14 @@
 		<uiIndex>93</uiIndex>
 		<ubCalibre>3</ubCalibre>
 		<ubMagSize>7</ubMagSize>
-		<ubAmmoType>35</ubAmmoType>
+		<ubAmmoType>76</ubAmmoType>
 		<ubMagType>0</ubMagType>
 	</MAGAZINE>
 	<MAGAZINE>
 		<uiIndex>94</uiIndex>
 		<ubCalibre>3</ubCalibre>
 		<ubMagSize>14</ubMagSize>
-		<ubAmmoType>33</ubAmmoType>
+		<ubAmmoType>74</ubAmmoType>
 		<ubMagType>0</ubMagType>
 	</MAGAZINE>
 	<MAGAZINE>
@@ -676,7 +676,7 @@
 		<uiIndex>96</uiIndex>
 		<ubCalibre>3</ubCalibre>
 		<ubMagSize>14</ubMagSize>
-		<ubAmmoType>34</ubAmmoType>
+		<ubAmmoType>75</ubAmmoType>
 		<ubMagType>0</ubMagType>
 	</MAGAZINE>
 	<MAGAZINE>
@@ -697,14 +697,14 @@
 		<uiIndex>99</uiIndex>
 		<ubCalibre>3</ubCalibre>
 		<ubMagSize>14</ubMagSize>
-		<ubAmmoType>35</ubAmmoType>
+		<ubAmmoType>76</ubAmmoType>
 		<ubMagType>0</ubMagType>
 	</MAGAZINE>
 	<MAGAZINE>
 		<uiIndex>100</uiIndex>
 		<ubCalibre>3</ubCalibre>
 		<ubMagSize>30</ubMagSize>
-		<ubAmmoType>33</ubAmmoType>
+		<ubAmmoType>74</ubAmmoType>
 		<ubMagType>0</ubMagType>
 	</MAGAZINE>
 	<MAGAZINE>
@@ -718,7 +718,7 @@
 		<uiIndex>102</uiIndex>
 		<ubCalibre>3</ubCalibre>
 		<ubMagSize>30</ubMagSize>
-		<ubAmmoType>34</ubAmmoType>
+		<ubAmmoType>75</ubAmmoType>
 		<ubMagType>0</ubMagType>
 	</MAGAZINE>
 	<MAGAZINE>
@@ -739,21 +739,21 @@
 		<uiIndex>105</uiIndex>
 		<ubCalibre>3</ubCalibre>
 		<ubMagSize>30</ubMagSize>
-		<ubAmmoType>35</ubAmmoType>
+		<ubAmmoType>76</ubAmmoType>
 		<ubMagType>0</ubMagType>
 	</MAGAZINE>
 	<MAGAZINE>
 		<uiIndex>106</uiIndex>
 		<ubCalibre>3</ubCalibre>
 		<ubMagSize>50</ubMagSize>
-		<ubAmmoType>33</ubAmmoType>
+		<ubAmmoType>74</ubAmmoType>
 		<ubMagType>0</ubMagType>
 	</MAGAZINE>
 	<MAGAZINE>
 		<uiIndex>107</uiIndex>
 		<ubCalibre>3</ubCalibre>
 		<ubMagSize>100</ubMagSize>
-		<ubAmmoType>33</ubAmmoType>
+		<ubAmmoType>74</ubAmmoType>
 		<ubMagType>2</ubMagType>
 	</MAGAZINE>
 	<MAGAZINE>
@@ -774,14 +774,14 @@
 		<uiIndex>110</uiIndex>
 		<ubCalibre>3</ubCalibre>
 		<ubMagSize>50</ubMagSize>
-		<ubAmmoType>34</ubAmmoType>
+		<ubAmmoType>75</ubAmmoType>
 		<ubMagType>0</ubMagType>
 	</MAGAZINE>
 	<MAGAZINE>
 		<uiIndex>111</uiIndex>
 		<ubCalibre>3</ubCalibre>
 		<ubMagSize>100</ubMagSize>
-		<ubAmmoType>34</ubAmmoType>
+		<ubAmmoType>75</ubAmmoType>
 		<ubMagType>2</ubMagType>
 	</MAGAZINE>
 	<MAGAZINE>
@@ -816,21 +816,21 @@
 		<uiIndex>116</uiIndex>
 		<ubCalibre>3</ubCalibre>
 		<ubMagSize>50</ubMagSize>
-		<ubAmmoType>35</ubAmmoType>
+		<ubAmmoType>76</ubAmmoType>
 		<ubMagType>0</ubMagType>
 	</MAGAZINE>
 	<MAGAZINE>
 		<uiIndex>117</uiIndex>
 		<ubCalibre>3</ubCalibre>
 		<ubMagSize>100</ubMagSize>
-		<ubAmmoType>35</ubAmmoType>
+		<ubAmmoType>76</ubAmmoType>
 		<ubMagType>2</ubMagType>
 	</MAGAZINE>
 	<MAGAZINE>
 		<uiIndex>118</uiIndex>
 		<ubCalibre>3</ubCalibre>
 		<ubMagSize>2500</ubMagSize>
-		<ubAmmoType>33</ubAmmoType>
+		<ubAmmoType>74</ubAmmoType>
 		<ubMagType>3</ubMagType>
 	</MAGAZINE>
 	<MAGAZINE>
@@ -844,7 +844,7 @@
 		<uiIndex>120</uiIndex>
 		<ubCalibre>3</ubCalibre>
 		<ubMagSize>2500</ubMagSize>
-		<ubAmmoType>34</ubAmmoType>
+		<ubAmmoType>75</ubAmmoType>
 		<ubMagType>3</ubMagType>
 	</MAGAZINE>
 	<MAGAZINE>
@@ -865,7 +865,7 @@
 		<uiIndex>123</uiIndex>
 		<ubCalibre>3</ubCalibre>
 		<ubMagSize>2500</ubMagSize>
-		<ubAmmoType>35</ubAmmoType>
+		<ubAmmoType>76</ubAmmoType>
 		<ubMagType>3</ubMagType>
 	</MAGAZINE>
 	<MAGAZINE>

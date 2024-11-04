@@ -45,19 +45,18 @@
 		<usAttachment1>316</usAttachment1>
 		<usResult>317</usResult>
 	</ATTACHMENTCOMBOMERGE>
-<!--	<ATTACHMENTCOMBOMERGE>
+	<ATTACHMENTCOMBOMERGE>		<!-- unused -->
 		<uiIndex>4</uiIndex>
 		<usItem>264</usItem>
 		<usAttachment1>316</usAttachment1>
 		<usResult>223</usResult>
-	</ATTACHMENTCOMBOMERGE>	-->
-<!--	<ATTACHMENTCOMBOMERGE>
+	</ATTACHMENTCOMBOMERGE>
+	<ATTACHMENTCOMBOMERGE>		<!-- unused -->
 		<uiIndex>5</uiIndex>
 		<usItem>1360</usItem>
-		<usAttachment1>1360</usAttachment1>
-		<usAttachment2>1360</usAttachment2>
-		<usResult>1360</usResult>
-	</ATTACHMENTCOMBOMERGE>	-->
+		<usAttachment1>316</usAttachment1>
+		<usResult>223</usResult>
+	</ATTACHMENTCOMBOMERGE>
 	<ATTACHMENTCOMBOMERGE>
 		<uiIndex>6</uiIndex>
 		<usItem>754</usItem>
