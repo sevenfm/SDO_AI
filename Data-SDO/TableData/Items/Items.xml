@@ -17810,7 +17810,7 @@
 		<szItemName>AKM-63</szItemName>
 		<szLongItemName>AKM-63</szLongItemName>
 		<szItemDesc>This AK copy is not the most stable firing platform, but the forward grip gives you some extra control when it's time to rock and roll. Can be field repaired.</szItemDesc>
-		<szBRName>AMD-65M</szBRName>
+		<szBRName>AKM-63</szBRName>
 		<szBRDesc>Despite being devoid of the trademark wood, this gun begs the question: "Does the world really need another Kalashnikov knockoff?" Our answer is an emphatic "Yes".</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<AttachmentClass>128</AttachmentClass>	
@@ -21513,7 +21513,7 @@
 		<ubWeight>36</ubWeight>
 		<ItemSize>39</ItemSize>
 		<usPrice>1230</usPrice>
-		<ubCoolness>4</ubCoolness>
+		<ubCoolness>3</ubCoolness>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -24218,7 +24218,7 @@
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
-		<TwoHanded>1</TwoHanded>
+		<TwoHanded>0</TwoHanded>
 		<BigGunList>1</BigGunList>
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
@@ -24263,7 +24263,7 @@
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
-		<TwoHanded>1</TwoHanded>
+		<TwoHanded>0</TwoHanded>
 		<BigGunList>1</BigGunList>
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
@@ -34148,7 +34148,7 @@
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
-	<ITEM>
+	<ITEM>	<!-- make it droppable from enemy as a set of useful equipment -->
 		<uiIndex>1063</uiIndex>
 		<szItemName>1st Resp. Kit</szItemName>
 		<szLongItemName>First Response Kit</szLongItemName>
@@ -36692,12 +36692,12 @@
 		<ubPerPocket>1</ubPerPocket>
 		<ItemSize>117</ItemSize>
 		<usPrice>1000</usPrice>
-		<ubCoolness>4</ubCoolness>
+		<ubCoolness>2</ubCoolness>
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<BigGunList>1</BigGunList>
 		<NotInEditor>1</NotInEditor>
-		<BR_NewInventory>0</BR_NewInventory>
+		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
