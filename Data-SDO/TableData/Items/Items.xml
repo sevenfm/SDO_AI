@@ -36396,7 +36396,7 @@
 		<CamoBonus>12</CamoBonus>
 		<UrbanCamoBonus>0</UrbanCamoBonus>
 		<DesertCamoBonus>12</DesertCamoBonus>
-		<StealthBonus>18</StealthBonus>
+		<StealthBonus>6</StealthBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS />
