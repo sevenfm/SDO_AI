@@ -9119,52 +9119,51 @@
 	<szBRDesc>KRISS Super V это PDW нового поколения с очень высокой скорострельностью, им очень легко управлять благодаря новой системе отдачи. Super V изготовлен из авиационного алюминия и стреляет старыми добрыми патронами .45 ACP.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1140</uiIndex>
-    <szItemName>Жилет Р Т-Ж</szItemName>
-    <szLongItemName>Жилет разведчика Тварон, покрытый желе</szLongItemName>
-    <szItemDesc>Этот камуфлированный жилет из волокон Тварона лучший выбор для любых разведывательных операций. Покрыта желе королевы рептионов для повышения класса брони.</szItemDesc>
-    <szBRName>Жилет Р Т-Ж</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1140</uiIndex>
+	<szItemName>Штаны пустыня</szItemName>
+	<szLongItemName>Штаны пустыня</szLongItemName>
+	<szItemDesc>These Battle Dress Uniform pants in desert camouflage will protect your lower limbs from minor cuts and bruises, and will fit under most leg armor systems.</szItemDesc>
+	<szBRName>Desert BDU Pants</szBRName>
+	<szBRDesc>Battle Dress Uniform pants, available in various desert and arid camouflage patterns. 30 percent off, for a limited time only!</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1141</uiIndex>
-    <szItemName>Брюки Р К-Ж</szItemName>
-    <szLongItemName>Брюки разведчика Кевлар, покрытые желе</szLongItemName>
-    <szItemDesc>Удобные камуфлированные кевларовые брюки созданы в основном для разведывательных операций. Покрыты желе королевы рептионов для повышения класса брони.</szItemDesc>
-    <szBRName>Брюки Р К-Ж</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1141</uiIndex>
+	<szItemName>Штаны город</szItemName>
+	<szLongItemName>Штаны город</szLongItemName>
+	<szItemDesc>These Battle Dress Uniform pants in urban camouflage will protect your lower limbs from minor cuts and bruises, and will fit under most leg armor systems.</szItemDesc>
+	<szBRName>Urban BDU Pants</szBRName>
+	<szBRDesc>Battle Dress Uniform pants, available in several different urban camouflage patterns. 30 percent off, for a limited time only!</szBRDesc>  </ITEM>
+  <ITEM>
+	<uiIndex>1142</uiIndex>
+	<szItemName>Униформа пустыня</szItemName>
+	<szLongItemName>Униформа пустыня</szLongItemName>
+	<szItemDesc>A Battle Dress Uniform jacket, in desert camouflage. Fits snugly under most body armor vests.</szItemDesc>
+	<szBRName>Desert BDU Jacket</szBRName>
+	<szBRDesc>This Battle Dress Uniform jacket, available in a number of desert camouflage patterns, is the right choice for tours of duty in the Middle East and anywhere else with lots of sand.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1142</uiIndex>
-    <szItemName>Брюки Р Т-Ж</szItemName>
-    <szLongItemName>Брюки разведчика Тварон, покрытые желе</szLongItemName>
-    <szItemDesc>Удобные камуфлированные брюки из волокна Тварон созданы в основном для разведывательных операций. Покрыты желе королевы рептионов для повышения класса брони.</szItemDesc>
-    <szBRName>Брюки Р Т-Ж</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1143</uiIndex>
+	<szItemName>Униформа город</szItemName>
+	<szLongItemName>Униформа город</szLongItemName>
+	<szItemDesc>A Battle Dress Uniform jacket, in urban camouflage. Fits snugly under most body armor vests.</szItemDesc>
+	<szBRName>Urban BDU Jacket</szBRName>
+	<szBRDesc>Every self-respecting street warrior should own one of these stylish BDU jackets. Our selection includes a wide variety of camouflage patterns specifically designed for urban environments.</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1143</uiIndex>
-    <szItemName>Меджилет К-Ж</szItemName>
-    <szLongItemName>Медицинский жилет Кевлар, желе</szLongItemName>
-    <szItemDesc>Такие бронежилеты обычно используют медики в полевых условиях. На жилете есть дополнительные карманы для медицинских инструментов и медикаментов. Покрыт желе королевы рептионов для повышения класса брони.</szItemDesc>
-    <szBRName>Меджилет К-Ж</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1144</uiIndex>
+	<szItemName>Берет</szItemName>
+	<szLongItemName>Зеленый берет</szLongItemName>
+	<szItemDesc>Simply wearing this green beret doesn't make you an actual Green Beret, but it might still help you channel your inner unconventional warfare specialist.</szItemDesc>
+	<szBRName>Зеленый берет</szBRName>
+	<szBRDesc>Start your own special forces team with this green military-style beret!</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1144</uiIndex>
-    <szItemName>Меджилет О-Ж</szItemName>
-    <szLongItemName>Медицинский жилет Гардиан, желе</szLongItemName>
-    <szItemDesc>Такие бронежилеты обычно используют медики в полевых условиях. На жилете есть дополнительные карманы для медицинских инструментов и медикаментов. Покрыт желе королевы рептионов для повышения класса брони.</szItemDesc>
-    <szBRName>Меджилет О-Ж</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
-  </ITEM>
-  <ITEM>
-    <uiIndex>1145</uiIndex>
-    <szItemName>Меджилет Т-Ж</szItemName>
-    <szLongItemName>Медицинский жилет Тварон, желе</szLongItemName>
-    <szItemDesc>Такие бронежилеты обычно используют медики в полевых условиях. На жилете есть дополнительные карманы для медицинских инструментов и медикаментов. Покрыт желе королевы рептионов для повышения класса брони.</szItemDesc>
-    <szBRName>Меджилет Т-Ж</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1145</uiIndex>
+	<szItemName>Берет</szItemName>
+	<szLongItemName>Голубой берет</szLongItemName>
+	<szItemDesc>With this fancy beret in United Nations blue, you too can keep the peace with style and panache. Or break it, if that's more your thing.</szItemDesc>
+	<szBRName>Голубой берет</szBRName>
+	<szBRDesc>Start your own special forces team with this light blue military-style beret!</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1146</uiIndex>

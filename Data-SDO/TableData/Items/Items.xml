@@ -36771,96 +36771,196 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1140</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName></szLongItemName>
-		<szItemDesc>Index </szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>BDU Pants</szItemName>
+		<szLongItemName>Desert BDU Pants</szLongItemName>
+		<szItemDesc>These Battle Dress Uniform pants in desert camouflage will protect your lower limbs from minor cuts and bruises, and will fit under most leg armor systems.</szItemDesc>
+		<szBRName>Desert BDU Pants</szBRName>
+		<szBRDesc>Battle Dress Uniform pants, available in various desert and arid camouflage patterns. 30 percent off, for a limited time only!</szBRDesc>
+		<usItemClass>2048</usItemClass>
+		<nasAttachmentClass>1</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ubClassIndex>212</ubClassIndex>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>297</ubGraphicNum>
+		<ubWeight>6</ubWeight>
+		<ubPerPocket>1</ubPerPocket>
+		<ItemSize>71</ItemSize>
+		<usPrice>130</usPrice>
+		<ubCoolness>3</ubCoolness>
+		<BR_NewInventory>3</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
+		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
+		<CamoBonus>3</CamoBonus>
+		<DesertCamoBonus>10</DesertCamoBonus>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Sinks>1</Sinks>
+		<ShowStatus>1</ShowStatus>
+		<Attachment>1</Attachment>
+		<BigGunList>1</BigGunList>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1141</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Coated Recon Kevlar Leggings</szLongItemName>
-		<szItemDesc>Index 1141</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>BDU Pants</szItemName>
+		<szLongItemName>Urban BDU Pants</szLongItemName>
+		<szItemDesc>These Battle Dress Uniform pants in urban camouflage will protect your lower limbs from minor cuts and bruises, and will fit under most leg armor systems.</szItemDesc>
+		<szBRName>Urban BDU Pants</szBRName>
+		<szBRDesc>Battle Dress Uniform pants, available in several different urban camouflage patterns. 30 percent off, for a limited time only!</szBRDesc>
+		<usItemClass>2048</usItemClass>
+		<nasAttachmentClass>1</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ubClassIndex>213</ubClassIndex>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>298</ubGraphicNum>
+		<ubWeight>6</ubWeight>
+		<ubPerPocket>1</ubPerPocket>
+		<ItemSize>71</ItemSize>
+		<usPrice>130</usPrice>
+		<ubCoolness>3</ubCoolness>
+		<BR_NewInventory>3</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
+		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
+		<UrbanCamoBonus>10</UrbanCamoBonus>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Sinks>1</Sinks>
+		<ShowStatus>1</ShowStatus>
+		<Attachment>1</Attachment>
+		<BigGunList>1</BigGunList>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1142</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Coated Recon Twaron Leggings</szLongItemName>
-		<szItemDesc>Index 1142</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>BDU Jacket</szItemName>
+		<szLongItemName>Desert BDU Jacket</szLongItemName>
+		<szItemDesc>A Battle Dress Uniform jacket, in desert camouflage. Fits snugly under most body armor vests.</szItemDesc>
+		<szBRName>Desert BDU Jacket</szBRName>
+		<szBRDesc>This Battle Dress Uniform jacket, available in a number of desert camouflage patterns, is the right choice for tours of duty in the Middle East and anywhere else with lots of sand.</szBRDesc>
+		<usItemClass>2048</usItemClass>
+		<nasAttachmentClass>1</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS />
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<ubClassIndex>214</ubClassIndex>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>299</ubGraphicNum>
+		<ubWeight>8</ubWeight>
+		<ItemSize>71</ItemSize>
+		<usPrice>250</usPrice>
+		<ubCoolness>2</ubCoolness>
+		<bReliability>-1</bReliability>
+		<bRepairEase>-3</bRepairEase>
+		<BR_NewInventory>3</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
+		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
+		<CamoBonus>5</CamoBonus>
+		<DesertCamoBonus>15</DesertCamoBonus>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Sinks>1</Sinks>
+		<ShowStatus>1</ShowStatus>
+		<BigGunList>1</BigGunList>
+		<ProvidesRobotCamo>1</ProvidesRobotCamo>
+		<STAND_MODIFIERS>
+		</STAND_MODIFIERS>
+		<CROUCH_MODIFIERS>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>1143</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Coated Medic Kevlar Vest</szLongItemName>
-		<szItemDesc>Index 1143</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>BDU Jacket</szItemName>
+		<szLongItemName>Urban BDU Jacket</szLongItemName>
+		<szItemDesc>A Battle Dress Uniform jacket, in urban camouflage. Fits snugly under most body armor vests.</szItemDesc>
+		<szBRName>Urban BDU Jacket</szBRName>
+		<szBRDesc>Every self-respecting street warrior should own one of these stylish BDU jackets. Our selection includes a wide variety of camouflage patterns specifically designed for urban environments.</szBRDesc>
+		<usItemClass>2048</usItemClass>
+		<nasAttachmentClass>1</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS />
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
+		<ubClassIndex>215</ubClassIndex>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>300</ubGraphicNum>
+		<ubWeight>8</ubWeight>
+		<ItemSize>71</ItemSize>
+		<usPrice>250</usPrice>
+		<ubCoolness>2</ubCoolness>
+		<bReliability>-1</bReliability>
+		<bRepairEase>-3</bRepairEase>
+		<BR_NewInventory>3</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
+		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
+		<UrbanCamoBonus>15</UrbanCamoBonus>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Sinks>1</Sinks>
+		<ShowStatus>1</ShowStatus>
+		<BigGunList>1</BigGunList>
+		<ProvidesRobotCamo>1</ProvidesRobotCamo>
+		<STAND_MODIFIERS>
+		</STAND_MODIFIERS>
+		<CROUCH_MODIFIERS>
+		</CROUCH_MODIFIERS>
+		<PRONE_MODIFIERS>
+		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>
 		<uiIndex>1144</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Coated Medic Guardian Vest</szLongItemName>
-		<szItemDesc>Index 1144</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Beret</szItemName>
+		<szLongItemName>Green Beret</szLongItemName>
+		<szItemDesc>Simply wearing this green beret doesn't make you an actual Green Beret, but it might still help you channel your inner unconventional warfare specialist.</szItemDesc>
+		<szBRName>Green Beret</szBRName>
+		<szBRDesc>Start your own special forces team with this green military-style beret!</szBRDesc>
+		<usItemClass>2048</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ubClassIndex>216</ubClassIndex>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>301</ubGraphicNum>
+		<ubWeight>3</ubWeight>
+		<ubPerPocket>1</ubPerPocket>
+		<ItemSize>83</ItemSize>
+		<usPrice>30</usPrice>
+		<ubCoolness>1</ubCoolness>
+		<BR_NewInventory>5</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
+		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Sinks>1</Sinks>
+		<ShowStatus>1</ShowStatus>
+		<BigGunList>1</BigGunList>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>1145</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Coated Medic Twaron Vest</szLongItemName>
-		<szItemDesc>Index 1145</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>
-		<usItemClass>1</usItemClass>
+		<szItemName>Beret</szItemName>
+		<szLongItemName>Blue Beret</szLongItemName>
+		<szItemDesc>With this fancy beret in United Nations blue, you too can keep the peace with style and panache. Or break it, if that's more your thing.</szItemDesc>
+		<szBRName>Blue Beret</szBRName>
+		<szBRDesc>Start your own special forces team with this light blue military-style beret!</szBRDesc>
+		<usItemClass>2048</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<ubClassIndex>217</ubClassIndex>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>302</ubGraphicNum>
+		<ubWeight>3</ubWeight>
+		<ubPerPocket>1</ubPerPocket>
+		<ItemSize>83</ItemSize>
+		<usPrice>30</usPrice>
+		<ubCoolness>1</ubCoolness>
+		<BR_NewInventory>5</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
+		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<Sinks>1</Sinks>
+		<ShowStatus>1</ShowStatus>
+		<BigGunList>1</BigGunList>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
