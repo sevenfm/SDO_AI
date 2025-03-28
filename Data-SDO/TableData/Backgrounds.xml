@@ -81,6 +81,7 @@
 	        <cth_vs_creatures>0</cth_vs_creatures>            <!-- +- cth with firearms when aiming at creatures, -10 to 10 -->
 	        <insurance>0</insurance>                          <!-- +- % insurance cost, -50 to 200 -->
 	        <spotter>0</spotter>                              <!-- +- % spotter skill effectiveness, -30 to 30 -->
+		<fetish_item>0</fetish_item>                      <!-- refuses to take off this item, 0 to 16001 -->
 	
 		<!-- on/off properties: 1 for on, 0 for off -->      
 		<druguse>0</druguse>                              <!-- might use drugs from inventory (the 'Larry'-behaviour) -->
@@ -2147,6 +2148,7 @@
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 		<wood_camo>1</wood_camo>
+		<fetish_item>1146</fetish_item>
 	</BACKGROUND>
 	<!-- Biggins -->
 	<BACKGROUND>

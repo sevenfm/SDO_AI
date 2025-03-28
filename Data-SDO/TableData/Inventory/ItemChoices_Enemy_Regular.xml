@@ -113,7 +113,7 @@
 	<ENEMYITEMCHOICES>
 		<uiIndex>2</uiIndex>
 		<name>Leggings</name>
-		<ubChoices>29</ubChoices>
+		<ubChoices>27</ubChoices>
 		<bItemNo1>170</bItemNo1>
 		<bItemNo2>170</bItemNo2>
 		<bItemNo3>811</bItemNo3>
@@ -141,8 +141,8 @@
 		<bItemNo25>282</bItemNo25>
 		<bItemNo26>282</bItemNo26>
 		<bItemNo27>2276</bItemNo27>
-		<bItemNo28>2283</bItemNo28>
-		<bItemNo29>2283</bItemNo29>
+		<bItemNo28>0</bItemNo28>
+		<bItemNo29>0</bItemNo29>
 		<bItemNo30>0</bItemNo30>
 		<bItemNo31>0</bItemNo31>
 		<bItemNo32>0</bItemNo32>
@@ -612,7 +612,7 @@
 		<bItemNo1>838</bItemNo1>
 		<bItemNo2>885</bItemNo2>
 		<bItemNo3>886</bItemNo3>
-		<bItemNo4>1184</bItemNo4>
+		<bItemNo4>2275</bItemNo4>
 		<bItemNo5>0</bItemNo5>
 		<bItemNo6>0</bItemNo6>
 		<bItemNo7>0</bItemNo7>

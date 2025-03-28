@@ -19391,7 +19391,7 @@
 			<mPriceMod>25</mPriceMod>
 			<mGearKitName>Vanilla 1.12</mGearKitName>
 			<mAbsolutePrice>-1</mAbsolutePrice>
-			<mHelmet>0</mHelmet>
+			<mHelmet>1146</mHelmet>
 			<mHelmetDrop>0</mHelmetDrop>
 			<mHelmetStatus>0</mHelmetStatus>
 			<mVest>164</mVest>
@@ -19458,7 +19458,7 @@
 			<mPriceMod>25</mPriceMod>
 			<mGearKitName>Armour 1</mGearKitName>
 			<mAbsolutePrice>-1</mAbsolutePrice>
-			<mHelmet>285</mHelmet>
+			<mHelmet>1146</mHelmet>
 			<mHelmetStatus>96</mHelmetStatus>
 			<mVest>284</mVest>
 			<mVestStatus>95</mVestStatus>
@@ -19487,7 +19487,7 @@
 			<mPriceMod>25</mPriceMod>
 			<mGearKitName>Armour 2</mGearKitName>
 			<mAbsolutePrice>-1</mAbsolutePrice>
-			<mHelmet>285</mHelmet>
+			<mHelmet>1146</mHelmet>
 			<mHelmetStatus>96</mHelmetStatus>
 			<mVest>161</mVest>
 			<mVestStatus>95</mVestStatus>
@@ -19519,7 +19519,7 @@
 			<mPriceMod>25</mPriceMod>
 			<mGearKitName>Low Cost</mGearKitName>
 			<mAbsolutePrice>-1</mAbsolutePrice>
-			<mHelmet>285</mHelmet>
+			<mHelmet>1146</mHelmet>
 			<mHelmetStatus>96</mHelmetStatus>
 			<mVest>188</mVest>
 			<mVestStatus>95</mVestStatus>
@@ -19540,7 +19540,7 @@
 			<mPriceMod>35</mPriceMod>
 			<mGearKitName>High Cost</mGearKitName>
 			<mAbsolutePrice>-1</mAbsolutePrice>
-			<mHelmet>177</mHelmet>
+			<mHelmet>1146</mHelmet>
 			<mHelmetStatus>96</mHelmetStatus>
 			<mVest>284</mVest>
 			<mVestStatus>95</mVestStatus>

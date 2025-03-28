@@ -9166,12 +9166,12 @@
 	<szBRDesc>Start your own special forces team with this light blue military-style beret!</szBRDesc>
   </ITEM>
   <ITEM>
-    <uiIndex>1146</uiIndex>
-    <szItemName>Меджилет С-Ж</szItemName>
-    <szLongItemName>Медицинский жилет Спектра, желе</szLongItemName>
-    <szItemDesc>Такие бронежилеты обычно используют медики в полевых условиях. На жилете есть дополнительные карманы для медицинских инструментов и медикаментов. Покрыт желе королевы рептионов для повышения класса брони.</szItemDesc>
-    <szBRName>Меджилет С-Ж</szBRName>
-    <szBRDesc>А няма.</szBRDesc>
+	<uiIndex>1146</uiIndex>
+	<szItemName>Шляпа</szItemName>
+	<szLongItemName>Ковбойская шляпа</szLongItemName>
+	<szItemDesc>A wide-brimmed cowboy hat. This is the headwear of choice for dealing with rustlers and outlaws.</szItemDesc>
+	<szBRName>Ковбойская шляпа</szBRName>
+	<szBRDesc>Look as calm, cool and collected as Cordell Walker with one of these limited-edition western style hats. Comes with a reproduction Texas Ranger badge signed by Chuck Norris himself.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>1147</uiIndex>
