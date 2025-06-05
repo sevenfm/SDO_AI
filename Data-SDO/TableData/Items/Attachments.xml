@@ -712,8 +712,18 @@
 	</ATTACHMENT>
 	<ATTACHMENT>
 		<attachmentIndex>838</attachmentIndex>
+		<itemIndex>1140</itemIndex>
+		<APCost>32</APCost>
+	</ATTACHMENT>
+	<ATTACHMENT>
+		<attachmentIndex>838</attachmentIndex>
+		<itemIndex>1141</itemIndex>
+		<APCost>32</APCost>
+	</ATTACHMENT>
+	<ATTACHMENT>
+		<attachmentIndex>838</attachmentIndex>
 		<itemIndex>2276</itemIndex>
-		<APCost>8</APCost>
+		<APCost>32</APCost>
 	</ATTACHMENT>
 	<ATTACHMENT>
 		<attachmentIndex>838</attachmentIndex>

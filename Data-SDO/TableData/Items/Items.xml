@@ -6251,14 +6251,15 @@
 		<szBRDesc>This high quality ballistic vest is manufactured from 36 piles of Kevlar by Guardian Armories, Inc.  Also available in tuxedo style for those especially dangerous formal occasions.</szBRDesc>
 		<usItemClass>2048</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>432345564227567616</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>	-->
 		<ubClassIndex>35</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>496</ubGraphicNum>
 		<ubWeight>32</ubWeight>
 		<ItemSize>119</ItemSize>
 		<usPrice>2000</usPrice>
-		<ubCoolness>9</ubCoolness>
+		<ubCoolness>8</ubCoolness>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -8503,7 +8504,7 @@
 		<ubWeight>35</ubWeight>
 		<ItemSize>116</ItemSize>
 		<usPrice>1800</usPrice>
-		<ubCoolness>9</ubCoolness>
+		<ubCoolness>7</ubCoolness>
 		<bReliability>-2</bReliability>
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
@@ -8537,7 +8538,7 @@
 		<ubWeight>30</ubWeight>
 		<ItemSize>119</ItemSize>
 		<usPrice>2000</usPrice>
-		<ubCoolness>9</ubCoolness>
+		<ubCoolness>7</ubCoolness>
 		<bReliability>-2</bReliability>
 		<bRepairEase>-3</bRepairEase>
 		<Damageable>1</Damageable>
@@ -8845,7 +8846,7 @@
 		<ubWeight>14</ubWeight>
 		<ItemSize>101</ItemSize>
 		<usPrice>900</usPrice>
-		<ubCoolness>7</ubCoolness>
+		<ubCoolness>6</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -8881,7 +8882,7 @@
 		<ubWeight>39</ubWeight>
 		<ItemSize>116</ItemSize>
 		<usPrice>1600</usPrice>
-		<ubCoolness>7</ubCoolness>
+		<ubCoolness>6</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -8916,7 +8917,7 @@
 		<ubWeight>33</ubWeight>
 		<ItemSize>119</ItemSize>
 		<usPrice>1800</usPrice>
-		<ubCoolness>7</ubCoolness>
+		<ubCoolness>6</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<Sinks>1</Sinks>
@@ -9108,7 +9109,7 @@
 		<usItemClass>4</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<ubClassIndex>301</ubClassIndex>
-		<ItemFlag>16384</ItemFlag>		
+		<ItemFlag>16384</ItemFlag>
 		<ubCursor>4</ubCursor>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>196</ubGraphicNum>
@@ -25805,7 +25806,7 @@
 		<ubWeight>10</ubWeight>
 		<ItemSize>101</ItemSize>
 		<usPrice>1000</usPrice>
-		<ubCoolness>9</ubCoolness>
+		<ubCoolness>8</ubCoolness>
 		<bReliability>3</bReliability>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
@@ -25838,7 +25839,7 @@
 		<ubWeight>30</ubWeight>
 		<ItemSize>116</ItemSize>
 		<usPrice>1800</usPrice>
-		<ubCoolness>9</ubCoolness>
+		<ubCoolness>8</ubCoolness>
 		<bReliability>3</bReliability>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
@@ -25872,7 +25873,7 @@
 		<ubWeight>20</ubWeight>
 		<ItemSize>119</ItemSize>
 		<usPrice>2000</usPrice>
-		<ubCoolness>9</ubCoolness>
+		<ubCoolness>8</ubCoolness>
 		<bReliability>3</bReliability>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
@@ -27064,7 +27065,7 @@
 		<ubClassIndex>92</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>237</ubGraphicNum>
-		<ubWeight>10</ubWeight>
+		<ubWeight>6</ubWeight>
 		<ubPerPocket>2</ubPerPocket>
 		<ItemSize>84</ItemSize>
 		<usPrice>400</usPrice>
@@ -59784,7 +59785,7 @@
 			<AimLevels>1</AimLevels>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
-			<PercentHandling>10</PercentHandling>		
+			<PercentHandling>10</PercentHandling>
 			<PercentDropCompensation>10</PercentDropCompensation>
 			<PercentCounterForceAccuracy>-40</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
@@ -65240,7 +65241,7 @@
 		<ubWeight>39</ubWeight>
 		<ItemSize>116</ItemSize>
 		<usPrice>1600</usPrice>
-		<ubCoolness>9</ubCoolness>
+		<ubCoolness>8</ubCoolness>
 		<bReliability>1</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
