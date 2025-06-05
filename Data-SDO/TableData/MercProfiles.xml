@@ -456,8 +456,8 @@
 		<bEvolution>0</bEvolution>
 		<bOldSkillTrait>3</bOldSkillTrait>
 		<bOldSkillTrait2>4</bOldSkillTrait2>
-		<bNewSkillTrait1>17</bNewSkillTrait1>
-		<bNewSkillTrait2>19</bNewSkillTrait2>
+		<bNewSkillTrait1>3</bNewSkillTrait1>
+		<bNewSkillTrait2>3</bNewSkillTrait2>
 		<bNewSkillTrait3>13</bNewSkillTrait3>
 		<bBuddy1>18</bBuddy1>
 		<bBuddy2>255</bBuddy2>
@@ -5866,7 +5866,7 @@
 		<bWisdom>83</bWisdom>
 		<bMarksmanship>55</bMarksmanship>
 		<bExplosive>2</bExplosive>
-		<bLeadership>14</bLeadership>
+		<bLeadership>24</bLeadership>	<!-- sevenfm: increased 14-> 24 to allow militia training !-->
 		<bMedical>40</bMedical>
 		<bMechanical>8</bMechanical>
 		<bExpLevel>2</bExpLevel>
