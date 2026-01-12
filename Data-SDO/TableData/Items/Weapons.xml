@@ -6625,7 +6625,7 @@
 		<uiIndex>681</uiIndex>
 		<szWeaponName>Jati-Matic GG-95 PDW</szWeaponName>
 		<ubWeaponClass>2</ubWeaponClass>
-		<ubWeaponType>3</ubWeaponType>
+		<ubWeaponType>2</ubWeaponType>	<!-- sevenfm: changed 3->2 for LOBOT compatibility -->
 		<ubCalibre>2</ubCalibre>
 		<ubReadyTime>6</ubReadyTime>
 		<ubShotsPer4Turns>14.53</ubShotsPer4Turns>

@@ -2982,11 +2982,11 @@
 			<FILTER>HasPistolOrMPistolInLeftHand</FILTER>
 		</AND>
 	</Filter>
-<Filter name="HasJatimaticMPInHand">
+	<Filter name="HasJatimaticMPInHand">
 		<AND>
 			<HANDPOS op="in">681</HANDPOS>
 		</AND>
-	</Filter>
+	</Filter>	
 	<Filter name="HasJatimaticMPInLeftHand">
 		<AND>
 			<SECONDHANDPOS op="in">681</SECONDHANDPOS>
