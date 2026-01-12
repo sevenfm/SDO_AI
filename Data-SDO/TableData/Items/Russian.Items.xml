@@ -7385,11 +7385,11 @@
   </ITEM>
   <ITEM>
     <uiIndex>923</uiIndex>
-    <szItemName>Nada</szItemName>
-    <szLongItemName>Nothing</szLongItemName>
-    <szItemDesc>Index 923</szItemDesc>
-    <szBRName>Nothing</szBRName>
-    <szBRDesc>Nothing</szBRDesc>
+    <szItemName>Napalm Bomb</szItemName>
+    <szLongItemName>Napalm Bomb</szLongItemName>
+    <szItemDesc>A red hot surprise for your enemies, home made of course. You better take cover for this one and be ready for a barbecue!</szItemDesc>
+    <szBRName>Napalm Bomb</szBRName>
+    <szBRDesc>Not for sale through BR.</szBRDesc>
   </ITEM>
   <ITEM>
     <uiIndex>924</uiIndex>
