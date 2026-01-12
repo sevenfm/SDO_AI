@@ -1908,7 +1908,7 @@
 	</MERGE>
 	<MERGE>		<!-- Wire + Wrist Watch = Detonator -->
 		<firstItemIndex>316</firstItemIndex>
-		<secondItemIndex>1369</secondItemIndex>
+		<secondItemIndex>1360</secondItemIndex>
 		<firstResultingItemIndex>223</firstResultingItemIndex>
 		<secondResultingItemIndex>0</secondResultingItemIndex>
 		<mergeType>5</mergeType>
