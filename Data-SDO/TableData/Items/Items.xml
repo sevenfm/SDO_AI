@@ -6860,7 +6860,7 @@
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>-15</ToHitBonus>
-		<APBonus>-4</APBonus>
+		<APBonus>-8</APBonus>
 		<VisionRangeBonus>-10</VisionRangeBonus>
 		<PercentTunnelVision>20</PercentTunnelVision>
 		<GasMask>1</GasMask>
@@ -28356,6 +28356,7 @@
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
 		<AvailableAttachmentPoint>524307</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>8589934592</AvailableAttachmentPoint>
 		<ubClassIndex>888</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>356</ubGraphicNum>
@@ -28604,6 +28605,7 @@
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
 		<AvailableAttachmentPoint>524307</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>8589934592</AvailableAttachmentPoint>
 		<ubClassIndex>894</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>350</ubGraphicNum>
