@@ -173,8 +173,8 @@
 			<mBig2>510</mBig2>
 			<mBig2Status>100</mBig2Status>
 			<mBig2Quantity>4</mBig2Quantity>
-			<mBig3>214</mBig3>
-			<mBig3Status>100</mBig3Status>
+			<mBig3>2000</mBig3>
+			<mBig3Status>83</mBig3Status>
 			<mSmall0>204</mSmall0>
 			<mSmall0Status>100</mSmall0Status>
 			<mSmall0Quantity>1</mSmall0Quantity>
@@ -347,6 +347,9 @@
 			<mBig2Quantity>1</mBig2Quantity>
 			<mBig3>1054</mBig3>
 			<mBig3Quantity>1</mBig3Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<mSmall1>214</mSmall1>
 			<mSmall2>201</mSmall2>
 			<mSmall3>1548</mSmall3>
@@ -659,6 +662,9 @@
 			<mBig1>64</mBig1>
 			<mBig1Status>98</mBig1Status>
 			<mBig1Quantity>1</mBig1Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<lVest>1090</lVest>
 			<lVestStatus>100</lVestStatus>
 			<lRightThigh>1093</lRightThigh>
@@ -1490,6 +1496,9 @@
 			<mBig1>1544</mBig1>
 			<mBig1Status>100</mBig1Status>
 			<mBig1Quantity>3</mBig1Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<lVest>1087</lVest>
 			<lVestStatus>99</lVestStatus>
 		</GEARKIT>
@@ -1830,6 +1839,9 @@
 			<mSmall0>214</mSmall0>
 			<mSmall0Status>86</mSmall0Status>
 			<mSmall0Quantity>1</mSmall0Quantity>
+			<mSmall1>2000</mSmall1>
+			<mSmall1Status>78</mSmall1Status>
+			<mSmall1Quantity>1</mSmall1Quantity>
 			<lVest>1086</lVest>
 			<lVestStatus>98</lVestStatus>
 			<lBPackStatus>92</lBPackStatus>
@@ -2285,6 +2297,9 @@
 			<mBig3>214</mBig3>
 			<mBig3Status>100</mBig3Status>
 			<mBig3Quantity>1</mBig3Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<lVest>1083</lVest>
 			<lVestStatus>100</lVestStatus>
 		</GEARKIT>
@@ -2661,6 +2676,9 @@
 			<mBig3>1023</mBig3>
 			<mBig3Status>80</mBig3Status>
 			<mBig3Quantity>1</mBig3Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<lVest>2273</lVest>
 			<lVestStatus>100</lVestStatus>
 			<lCPack>2300</lCPack>
@@ -3296,6 +3314,9 @@
 			<mBig3>1545</mBig3>
 			<mBig3Status>100</mBig3Status>
 			<mBig3Quantity>1</mBig3Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<lVest>2301</lVest>
 			<lVestStatus>100</lVestStatus>
 			<lBPack>1099</lBPack>
@@ -3610,6 +3631,9 @@
 			<mBig0>72</mBig0>
 			<mBig0Status>100</mBig0Status>
 			<mBig0Quantity>3</mBig0Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<lVest>1083</lVest>
 			<lVestStatus>100</lVestStatus>
 			<lBPack>1098</lBPack>
@@ -4098,6 +4122,9 @@
 			<mBig1>49</mBig1>
 			<mBig1Status>92</mBig1Status>
 			<mBig1Quantity>1</mBig1Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<lVest>1083</lVest>
 			<lVestStatus>98</lVestStatus>
 		</GEARKIT>
@@ -4268,6 +4295,9 @@
 			<mBig1>134</mBig1>
 			<mBig1Status>90</mBig1Status>
 			<mBig1Quantity>1</mBig1Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<lVest>1083</lVest>
 			<lVestStatus>100</lVestStatus>
 			<lRightThigh>1093</lRightThigh>
@@ -4396,6 +4426,9 @@
 			<mBig1>1546</mBig1>
 			<mBig1Status>100</mBig1Status>
 			<mBig1Quantity>1</mBig1Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<lVest>1079</lVest>
 			<lVestStatus>98</lVestStatus>
 		</GEARKIT>
@@ -5055,6 +5088,9 @@
 			<mBig3>1554</mBig3>
 			<mBig3Status>100</mBig3Status>
 			<mBig3Quantity>1</mBig3Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<lVest>1176</lVest>
 			<lVestStatus>100</lVestStatus>
 		</GEARKIT>
@@ -5567,6 +5603,9 @@
 			<mSmall1>2307</mSmall1>
 			<mSmall1Status>100</mSmall1Status>
 			<mSmall1Quantity>1</mSmall1Quantity>
+			<mSmall2>2000</mSmall2>
+			<mSmall2Status>78</mSmall2Status>
+			<mSmall2Quantity>1</mSmall2Quantity>
 			<lVest>1089</lVest>
 			<lVestStatus>100</lVestStatus>
 			<lCPack>2294</lCPack>
@@ -6201,6 +6240,9 @@
 			<mBig1>37</mBig1>
 			<mBig1Status>92</mBig1Status>
 			<mBig1Quantity>1</mBig1Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<lVest>1083</lVest>
 			<lVestStatus>94</lVestStatus>
 		</GEARKIT>
@@ -6641,6 +6683,9 @@
 			<mSmall0>1545</mSmall0>
 			<mSmall0Status>100</mSmall0Status>
 			<mSmall0Quantity>1</mSmall0Quantity>
+			<mSmall1>2000</mSmall1>
+			<mSmall1Status>78</mSmall1Status>
+			<mSmall1Quantity>1</mSmall1Quantity>
 			<lVest>1090</lVest>
 			<lVestStatus>94</lVestStatus>
 			<lCPack>2296</lCPack>
@@ -7523,6 +7568,9 @@
 			<mBig1>512</mBig1>
 			<mBig1Status>100</mBig1Status>
 			<mBig1Quantity>4</mBig1Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<lVest>1090</lVest>
 			<lVestStatus>98</lVestStatus>
 			<lLeftThigh>1092</lLeftThigh>
@@ -7824,6 +7872,9 @@
 			<mBig1>301</mBig1>
 			<mBig1Status>92</mBig1Status>
 			<mBig1Quantity>1</mBig1Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<lVest>1176</lVest>
 			<lVestStatus>52</lVestStatus>
 		</GEARKIT>
@@ -7967,6 +8018,9 @@
 			<mBig1>1576</mBig1>
 			<mBig1Status>42</mBig1Status>
 			<mBig1Quantity>1</mBig1Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<lVest>1090</lVest>
 			<lVestStatus>91</lVestStatus>
 		</GEARKIT>
@@ -8623,6 +8677,9 @@
 			<mBig2>223</mBig2>
 			<mBig2Status>90</mBig2Status>
 			<mBig2Quantity>1</mBig2Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<lVest>1090</lVest>
 			<lVestStatus>90</lVestStatus>
 		</GEARKIT>
@@ -9134,6 +9191,9 @@
 			<mSmall1>1548</mSmall1>
 			<mSmall1Status>100</mSmall1Status>
 			<mSmall1Quantity>1</mSmall1Quantity>
+			<mSmall2>2000</mSmall2>
+			<mSmall2Status>78</mSmall2Status>
+			<mSmall2Quantity>1</mSmall2Quantity>
 			<lVest>1090</lVest>
 			<lVestStatus>90</lVestStatus>
 			<lRightThigh>1093</lRightThigh>
@@ -9937,9 +9997,9 @@
 			<mBig3Status>0</mBig3Status>
 			<mBig3Quantity>0</mBig3Quantity>
 			<mBig3Drop>0</mBig3Drop>
-			<mSmall0>0</mSmall0>
-			<mSmall0Status>0</mSmall0Status>
-			<mSmall0Quantity>0</mSmall0Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<mSmall1>0</mSmall1>
 			<mSmall1Status>0</mSmall1Status>
 			<mSmall1Quantity>0</mSmall1Quantity>
@@ -10020,9 +10080,9 @@
 			<mBig3Status>0</mBig3Status>
 			<mBig3Quantity>0</mBig3Quantity>
 			<mBig3Drop>0</mBig3Drop>
-			<mSmall0>0</mSmall0>
-			<mSmall0Status>0</mSmall0Status>
-			<mSmall0Quantity>0</mSmall0Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<mSmall1>0</mSmall1>
 			<mSmall1Status>0</mSmall1Status>
 			<mSmall1Quantity>0</mSmall1Quantity>
@@ -10767,9 +10827,9 @@
 			<mBig3Status>0</mBig3Status>
 			<mBig3Quantity>0</mBig3Quantity>
 			<mBig3Drop>0</mBig3Drop>
-			<mSmall0>0</mSmall0>
-			<mSmall0Status>0</mSmall0Status>
-			<mSmall0Quantity>0</mSmall0Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<mSmall1>0</mSmall1>
 			<mSmall1Status>0</mSmall1Status>
 			<mSmall1Quantity>0</mSmall1Quantity>
@@ -11182,9 +11242,9 @@
 			<mBig3Status>0</mBig3Status>
 			<mBig3Quantity>0</mBig3Quantity>
 			<mBig3Drop>0</mBig3Drop>
-			<mSmall0>0</mSmall0>
-			<mSmall0Status>0</mSmall0Status>
-			<mSmall0Quantity>0</mSmall0Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<mSmall1>0</mSmall1>
 			<mSmall1Status>0</mSmall1Status>
 			<mSmall1Quantity>0</mSmall1Quantity>
@@ -12925,9 +12985,9 @@
 			<mBig3Status>0</mBig3Status>
 			<mBig3Quantity>0</mBig3Quantity>
 			<mBig3Drop>0</mBig3Drop>
-			<mSmall0>0</mSmall0>
-			<mSmall0Status>0</mSmall0Status>
-			<mSmall0Quantity>0</mSmall0Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<mSmall1>0</mSmall1>
 			<mSmall1Status>0</mSmall1Status>
 			<mSmall1Quantity>0</mSmall1Quantity>
@@ -18969,6 +19029,9 @@
 			<mSmall2>1184</mSmall2>
 			<mSmall2Status>100</mSmall2Status>
 			<mSmall2Quantity>1</mSmall2Quantity>
+			<mSmall3>2000</mSmall3>
+			<mSmall3Status>78</mSmall3Status>
+			<mSmall3Quantity>1</mSmall3Quantity>
 			<lVest>2274</lVest>
 			<lVestStatus>97</lVestStatus>
 			<lBPack>1099</lBPack>
@@ -19216,6 +19279,9 @@
 			<mSmall4>1658</mSmall4>
 			<mSmall4Status>96</mSmall4Status>
 			<mSmall4Quantity>1</mSmall4Quantity>
+			<mSmall5>2000</mSmall5>
+			<mSmall5Status>78</mSmall5Status>
+			<mSmall5Quantity>1</mSmall5Quantity>
 			<lVest>1084</lVest>
 			<lVestStatus>99</lVestStatus>
 			<lRightThigh>1649</lRightThigh>
@@ -20686,6 +20752,9 @@
 			<mSmall3>2213</mSmall3>
 			<mSmall3Status>98</mSmall3Status>
 			<mSmall3Quantity>1</mSmall3Quantity>
+			<mSmall4>2000</mSmall4>
+			<mSmall4Status>78</mSmall4Status>
+			<mSmall4Quantity>1</mSmall4Quantity>
 			<lVest>2289</lVest>
 			<lVestStatus>99</lVestStatus>
 			<lCPack>2298</lCPack>
@@ -21570,6 +21639,9 @@
 			<mSmall1>1184</mSmall1>
 			<mSmall1Status>97</mSmall1Status>
 			<mSmall1Quantity>1</mSmall1Quantity>
+			<mSmall2>2000</mSmall2>
+			<mSmall2Status>78</mSmall2Status>
+			<mSmall2Quantity>1</mSmall2Quantity>
 			<lVest>1085</lVest>
 			<lVestStatus>97</lVestStatus>
 			<lBPack>1099</lBPack>
@@ -21750,6 +21822,9 @@
 			<mSmall1>115</mSmall1>
 			<mSmall1Status>100</mSmall1Status>
 			<mSmall1Quantity>2</mSmall1Quantity>
+			<mSmall2>2000</mSmall2>
+			<mSmall2Status>78</mSmall2Status>
+			<mSmall2Quantity>1</mSmall2Quantity>
 			<lRightThigh>1091</lRightThigh>
 			<lRightThighStatus>73</lRightThighStatus>
 			<lBPack>0</lBPack>
@@ -21924,6 +21999,9 @@
 			<mSmall0Quantity>2</mSmall0Quantity>
 			<mSmall1>132</mSmall1>
 			<mSmall1Status>90</mSmall1Status>
+			<mSmall2>2000</mSmall2>
+			<mSmall2Status>78</mSmall2Status>
+			<mSmall2Quantity>1</mSmall2Quantity>
 			<lVest>1090</lVest>
 			<lVestStatus>90</lVestStatus>
 			<lLeftThigh>1092</lLeftThigh>
@@ -22254,6 +22332,9 @@
 			<mSmall0Quantity>3</mSmall0Quantity>
 			<mSmall1>213</mSmall1>
 			<mSmall1Status>96</mSmall1Status>
+			<mSmall2>2000</mSmall2>
+			<mSmall2Status>78</mSmall2Status>
+			<mSmall2Quantity>1</mSmall2Quantity>
 			<lVest>1090</lVest>
 			<lVestStatus>98</lVestStatus>
 			<lBPack>1098</lBPack>
@@ -22400,6 +22481,9 @@
 			<mSmall0>107</mSmall0>
 			<mSmall0Status>100</mSmall0Status>
 			<mSmall0Quantity>3</mSmall0Quantity>
+			<mSmall1>2000</mSmall1>
+			<mSmall1Status>78</mSmall1Status>
+			<mSmall1Quantity>1</mSmall1Quantity>
 			<lVest>1090</lVest>
 			<lVestStatus>97</lVestStatus>
 		</GEARKIT>
@@ -23099,6 +23183,9 @@
 			<mBig0>523</mBig0>
 			<mBig0Status>100</mBig0Status>
 			<mBig0Quantity>3</mBig0Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<lVest>1090</lVest>
 			<lVestStatus>100</lVestStatus>
 			<lBPack>1098</lBPack>
@@ -23455,6 +23542,9 @@
 			<mSmall1>309</mSmall1>
 			<mSmall1Status>90</mSmall1Status>
 			<mSmall1Quantity>1</mSmall1Quantity>
+			<mSmall2>2000</mSmall2>
+			<mSmall2Status>78</mSmall2Status>
+			<mSmall2Quantity>1</mSmall2Quantity>
 		</GEARKIT>
 		<GEARKIT>
 			<mPriceMod>35</mPriceMod>
@@ -26550,6 +26640,9 @@
 			<mBig1>1638</mBig1>
 			<mBig1Status>100</mBig1Status>
 			<mBig1Quantity>1</mBig1Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<lVest>1090</lVest>
 			<lVestStatus>100</lVestStatus>
 			<lCPack>2291</lCPack>
@@ -26837,6 +26930,9 @@
 			<mSmall0>269</mSmall0>
 			<mSmall0Status>99</mSmall0Status>
 			<mSmall0Quantity>1</mSmall0Quantity>
+			<mSmall1>2000</mSmall1>
+			<mSmall1Status>78</mSmall1Status>
+			<mSmall1Quantity>1</mSmall1Quantity>
 			<lVest>1083</lVest>
 			<lVestStatus>100</lVestStatus>
 		</GEARKIT>
@@ -28149,6 +28245,9 @@
 			<mSmall0>1545</mSmall0>
 			<mSmall0Status>100</mSmall0Status>
 			<mSmall0Quantity>1</mSmall0Quantity>
+			<mSmall1>2000</mSmall1>
+			<mSmall1Status>78</mSmall1Status>
+			<mSmall1Quantity>1</mSmall1Quantity>
 			<lVest>2315</lVest>
 			<lVestStatus>97</lVestStatus>
 			<lBPack>1098</lBPack>
@@ -28971,6 +29070,9 @@
 			<mBig3>204</mBig3>
 			<mBig3Status>99</mBig3Status>
 			<mBig3Quantity>1</mBig3Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<lVest>1090</lVest>
 			<lVestStatus>97</lVestStatus>
 			<lBPack>1098</lBPack>
@@ -29179,6 +29281,9 @@
 			<mBig3>212</mBig3>
 			<mBig3Status>99</mBig3Status>
 			<mBig3Quantity>1</mBig3Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<lVest>1090</lVest>
 			<lVestStatus>97</lVestStatus>
 	</GEARKIT>
@@ -29738,6 +29843,9 @@
 			<mBig3>204</mBig3>
 			<mBig3Status>98</mBig3Status>
 			<mBig3Quantity>1</mBig3Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<lVest>1083</lVest>
 			<lVestStatus>97</lVestStatus>
 			<lBPack>1098</lBPack>
@@ -29853,6 +29961,9 @@
 			<mBig2>223</mBig2>
 			<mBig2Status>95</mBig2Status>
 			<mBig2Quantity>1</mBig2Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<lVest>1090</lVest>
 			<lVestStatus>97</lVestStatus>
 		</GEARKIT>
@@ -30187,6 +30298,9 @@
 			<mBig3>131</mBig3>
 			<mBig3Status>99</mBig3Status>
 			<mBig3Quantity>1</mBig3Quantity>
+			<mSmall0>2000</mSmall0>
+			<mSmall0Status>78</mSmall0Status>
+			<mSmall0Quantity>1</mSmall0Quantity>
 			<lVest>1090</lVest>
 			<lVestStatus>97</lVestStatus>
 			<lRightThigh>1093</lRightThigh>
@@ -31075,6 +31189,9 @@
 			<mSmall1Quantity>1</mSmall1Quantity>
 			<mSmall2>214</mSmall2>
 			<mSmall2Status>100</mSmall2Status>
+			<mSmall3>2000</mSmall3>
+			<mSmall3Status>78</mSmall3Status>
+			<mSmall3Quantity>1</mSmall3Quantity>
 			<lVest>1083</lVest>
 			<lVestStatus>95</lVestStatus>
 		</GEARKIT>
@@ -31941,6 +32058,9 @@
 			<mSmall2>242</mSmall2>
 			<mSmall2Status>100</mSmall2Status>
 			<mSmall2Quantity>1</mSmall2Quantity>
+			<mSmall3>2000</mSmall3>
+			<mSmall3Status>78</mSmall3Status>
+			<mSmall3Quantity>1</mSmall3Quantity>
 			<lVest>1090</lVest>
 			<lVestStatus>94</lVestStatus>
 			<lBPack>1098</lBPack>

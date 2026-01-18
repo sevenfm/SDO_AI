@@ -1771,7 +1771,7 @@
 		<DamageChance>8</DamageChance>
 		<DirtIncreaseFactor>60.0</DirtIncreaseFactor>
 		<STAND_MODIFIERS>
-			<PercentCap>20</PercentCap>	
+<!--			<PercentCap>20</PercentCap>	-->
 			<PercentCounterForceAccuracy>-50</PercentCounterForceAccuracy>			
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -20909,7 +20909,7 @@
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>45.0</DirtIncreaseFactor>
 		<STAND_MODIFIERS>
-			<PercentCap>20</PercentCap>	
+<!--			<PercentCap>20</PercentCap>	-->
 			<PercentCounterForceAccuracy>-50</PercentCounterForceAccuracy>			
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -33204,19 +33204,19 @@
 		<BlockIronSight>0</BlockIronSight>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
-			<PercentCap>0</PercentCap>
+			<PercentCap>5</PercentCap>
 			<PercentHandling>20</PercentHandling>
 			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS>
-			<PercentCap>0</PercentCap>
+			<PercentCap>5</PercentCap>
 			<PercentHandling>10</PercentHandling>
 			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
-			<PercentCap>0</PercentCap>
+			<PercentCap>5</PercentCap>
 			<PercentHandling>0</PercentHandling>
 			<PercentCounterForceAccuracy>-20</PercentCounterForceAccuracy>
 			<AimLevels>1</AimLevels>
@@ -56650,16 +56650,24 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>2000</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Nothing</szLongItemName>
-		<szItemDesc>Index 2000</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>		
-		<usItemClass>1</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
-		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<szItemName>Zippo Lighter</szItemName>
+		<szLongItemName>H&amp;B Zippo Lighter</szLongItemName>
+		<szItemDesc>Common sense is the most limited of all natural resources, good thing petroleum is in abundance. Need a light?</szItemDesc>
+		<szBRName>Zippo Lighter</szBRName>
+		<szBRDesc>Not for sale through BR.</szBRDesc>
+		<usItemClass>268435456</usItemClass>
+		<ubGraphicType>7</ubGraphicType>
+		<ubGraphicNum>60</ubGraphicNum>
+		<ubWeight>2</ubWeight>
+		<ubPerPocket>8</ubPerPocket>
+		<ItemSize>64</ItemSize>
+		<usPrice>40</usPrice>
+		<ubCoolness>1</ubCoolness>
+		<Damageable>1</Damageable>
+		<Metal>1</Metal>
+		<Sinks>1</Sinks>
+		<ShowStatus>1</ShowStatus>
+		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -60158,16 +60166,19 @@
 		<ToHitBonus>-5</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
+			<PercentCap>2</PercentCap>
 			<PercentHandling>15</PercentHandling>
 			<PercentBase>10</PercentBase>			
 			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>			
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS>
+			<PercentCap>2</PercentCap>
 			<PercentHandling>7</PercentHandling>
 			<PercentBase>10</PercentBase>			
 			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>			
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
+			<PercentCap>2</PercentCap>
 			<PercentHandling>0</PercentHandling>
 			<PercentBase>10</PercentBase>			
 			<PercentCounterForceAccuracy>-15</PercentCounterForceAccuracy>			
@@ -62185,9 +62196,10 @@
 		<PercentReadyTimeAPReduction>-10</PercentReadyTimeAPReduction>		
 		<PercentTunnelVision>40</PercentTunnelVision>
 		<ScopeMagFactor>2.0</ScopeMagFactor>
-<!--		<ToHitBonus>-4</ToHitBonus>	-->
+		<ToHitBonus>-4</ToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
+			<PercentCap>5</PercentCap>
 			<PercentHandling>20</PercentHandling>
 			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>15</PercentDropCompensation>
@@ -62195,6 +62207,7 @@
 			<AimLevels>1</AimLevels>			
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS>
+			<PercentCap>5</PercentCap>
 			<PercentHandling>10</PercentHandling>
 			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>15</PercentDropCompensation>
@@ -62202,6 +62215,7 @@
 			<AimLevels>1</AimLevels>			
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
+			<PercentCap>5</PercentCap>
 			<PercentHandling>0</PercentHandling>
 			<PercentTargetTrackingSpeed>40</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>15</PercentDropCompensation>
@@ -67539,7 +67553,7 @@
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>45.0</DirtIncreaseFactor>
 		<STAND_MODIFIERS>
-			<PercentCap>20</PercentCap>	
+<!--			<PercentCap>20</PercentCap>	-->
 			<PercentCounterForceAccuracy>-50</PercentCounterForceAccuracy>			
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -67631,7 +67645,7 @@
 		<DamageChance>8</DamageChance>
 		<DirtIncreaseFactor>60.0</DirtIncreaseFactor>
 		<STAND_MODIFIERS>
-			<PercentCap>20</PercentCap>	
+<!--			<PercentCap>20</PercentCap>	-->
 			<PercentCounterForceAccuracy>-50</PercentCounterForceAccuracy>			
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />

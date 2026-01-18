@@ -13055,7 +13055,7 @@
 		<SilencedSound>157</SilencedSound>
 		<bBurstAP>20</bBurstAP>
 		<APsToReload>26</APsToReload>
-		<SwapClips>0</SwapClips>
+		<SwapClips>1</SwapClips>
 		<MaxDistForMessyDeath>1000</MaxDistForMessyDeath>
 		<EasyUnjam>1</EasyUnjam>
 <!--		<APsToReloadManually>12</APsToReloadManually>	-->
