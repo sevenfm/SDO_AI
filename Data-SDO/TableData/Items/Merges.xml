@@ -1964,6 +1964,16 @@
 		<APCost>64</APCost>
 	</MERGE>
 	<MERGE>
+		<firstItemIndex>327</firstItemIndex>
+		<secondItemIndex>2000</secondItemIndex>
+		<firstResultingItemIndex>2000</firstResultingItemIndex>
+		<secondResultingItemIndex>327</secondResultingItemIndex>
+		<PointsUsed>1</PointsUsed>
+		<PointsAdded>100</PointsAdded>
+		<mergeType>1</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
+	<MERGE>
 		<firstItemIndex>593</firstItemIndex>
 		<secondItemIndex>194</secondItemIndex>
 		<firstResultingItemIndex>1022</firstResultingItemIndex>

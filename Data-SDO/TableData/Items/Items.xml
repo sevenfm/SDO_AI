@@ -26105,6 +26105,7 @@
 		<Attachment>1</Attachment>
 <!--		<HiddenAddon>1</HiddenAddon>	-->
 		<NotBuyable>1</NotBuyable>
+<!--		<NeedsZippo>1</NeedsZippo>	-->
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -29802,6 +29803,7 @@
 		<Sinks>1</Sinks>
 		<NotBuyable>1</NotBuyable>
 		<Attachment>1</Attachment>
+<!--		<NeedsZippo>1</NeedsZippo>	-->
 		<BR_NewInventory>0</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -31447,6 +31449,7 @@
 		<Damageable>1</Damageable>
 <!--		<HiddenAddon>1</HiddenAddon>	-->
 		<Attachment>1</Attachment>
+		<NeedsZippo>1</NeedsZippo>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -35829,6 +35832,7 @@
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
 		<HiddenAddon>1</HiddenAddon>
+		<NeedsZippo>1</NeedsZippo>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -35859,6 +35863,7 @@
 		<Sinks>1</Sinks>
 		<Attachment>1</Attachment>
 		<HiddenAddon>1</HiddenAddon>
+		<NeedsZippo>1</NeedsZippo>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -56667,6 +56672,9 @@
 		<Metal>1</Metal>
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
+		<Zippo>1</Zippo>
+		<BR_NewInventory>0</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
@@ -85316,6 +85324,38 @@
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>	
+	<ITEM>
+		<uiIndex>2898</uiIndex>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>Nothing</szLongItemName>
+		<szItemDesc>Index 6500</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
+		<nasLayoutClass>1</nasLayoutClass>
+		<ItemSize>135</ItemSize>
+		<NotBuyable>1</NotBuyable>
+		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
+	</ITEM>
+	<ITEM>
+		<uiIndex>2899</uiIndex>
+		<szItemName>Nada</szItemName>
+		<szLongItemName>Nothing</szLongItemName>
+		<szItemDesc>Index 6500</szItemDesc>
+		<szBRName>Nothing</szBRName>
+		<szBRDesc>Nothing</szBRDesc>
+		<usItemClass>1</usItemClass>
+		<nasLayoutClass>1</nasLayoutClass>
+		<ItemSize>135</ItemSize>
+		<NotBuyable>1</NotBuyable>
+		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
+		<STAND_MODIFIERS />
+		<CROUCH_MODIFIERS />
+		<PRONE_MODIFIERS />
+	</ITEM>
 	<ITEM>
 		<uiIndex>2900</uiIndex>
 		<szItemName>Rnd Item 71</szItemName>
