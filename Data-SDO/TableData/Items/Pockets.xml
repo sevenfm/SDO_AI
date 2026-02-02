@@ -1046,7 +1046,7 @@
 		<ItemCapacityPerSize67>4</ItemCapacityPerSize67>
 		<ItemCapacityPerSize68>6</ItemCapacityPerSize68>		
 		<ItemCapacityPerSize69>4</ItemCapacityPerSize69>
-		<ItemCapacityPerSize70>4</ItemCapacityPerSize70>
+		<ItemCapacityPerSize70>6</ItemCapacityPerSize70>
 		<ItemCapacityPerSize71>4</ItemCapacityPerSize71>
 		<ItemCapacityPerSize72>4</ItemCapacityPerSize72>
 		<ItemCapacityPerSize73>4</ItemCapacityPerSize73>
@@ -1507,16 +1507,19 @@
 		<pVolume>6</pVolume>
 		<ItemCapacityPerSize60>10</ItemCapacityPerSize60>	
 		<ItemCapacityPerSize69>2</ItemCapacityPerSize69>
-		<ItemCapacityPerSize70>6</ItemCapacityPerSize70>
-		<ItemCapacityPerSize74>4</ItemCapacityPerSize74>		
+		<ItemCapacityPerSize70>4</ItemCapacityPerSize70>
+		<ItemCapacityPerSize74>4</ItemCapacityPerSize74>
+		<ItemCapacityPerSize77>4</ItemCapacityPerSize77>
 		<ItemCapacityPerSize84>3</ItemCapacityPerSize84>	
 		<ItemCapacityPerSize89>3</ItemCapacityPerSize89>	
-		<ItemCapacityPerSize91>1</ItemCapacityPerSize91>		
+		<ItemCapacityPerSize91>2</ItemCapacityPerSize91>		
 		<ItemCapacityPerSize93>2</ItemCapacityPerSize93>	
 		<ItemCapacityPerSize94>2</ItemCapacityPerSize94>		
 		<ItemCapacityPerSize96>1</ItemCapacityPerSize96>	
-		<ItemCapacityPerSize97>2</ItemCapacityPerSize97>	
-		<ItemCapacityPerSize110>3</ItemCapacityPerSize110>			
+		<ItemCapacityPerSize97>1</ItemCapacityPerSize97>
+		<ItemCapacityPerSize100>3</ItemCapacityPerSize100>
+		<ItemCapacityPerSize110>3</ItemCapacityPerSize110>
+		<ItemCapacityPerSize114>1</ItemCapacityPerSize114>
 	</POCKET>	
 	<POCKET>
 		<pIndex>61</pIndex>

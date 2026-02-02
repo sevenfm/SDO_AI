@@ -23098,8 +23098,8 @@
 			<mSmall7Quantity>1</mSmall7Quantity>
 			<lVest>2271</lVest>
 			<lVestStatus>96</lVestStatus>
-			<lCPack>2272</lCPack>
-			<lCPackStatus>94</lCPackStatus>
+			<lBPack>2272</lBPack>
+			<lBPackStatus>94</lBPackStatus>
 	</GEARKIT>
 	</MERCGEAR>
 	<MERCGEAR>
@@ -28099,10 +28099,10 @@
 			<lLeftThighStatus>0</lLeftThighStatus>
 			<lRightThigh>0</lRightThigh>
 			<lRightThighStatus>0</lRightThighStatus>
-			<lCPack>2272</lCPack>
-			<lCPackStatus>93</lCPackStatus>
-			<lBPack>0</lBPack>
-			<lBPackStatus>0</lBPackStatus>
+			<lCPack>0</lCPack>
+			<lCPackStatus>0</lCPackStatus>
+			<lBPack>2272</lBPack>
+			<lBPackStatus>93</lBPackStatus>
 		</GEARKIT>
 		<GEARKIT>
 			<mAbsolutePrice>-1</mAbsolutePrice>
