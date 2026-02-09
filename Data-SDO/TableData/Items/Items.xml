@@ -6284,7 +6284,8 @@
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>2048</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>432345564227567616</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>	-->
 		<ubClassIndex>36</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>623</ubGraphicNum>
@@ -6314,7 +6315,8 @@
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>2048</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
-		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>
+		<AvailableAttachmentPoint>432345564227567616</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>144115188075855872</AvailableAttachmentPoint>	-->
 		<ubClassIndex>37</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>658</ubGraphicNum>
