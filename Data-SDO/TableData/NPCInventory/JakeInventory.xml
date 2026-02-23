@@ -338,4 +338,9 @@
 		<sItemIndex>1632</sItemIndex>
 		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>
+	<INVENTORY>
+		<uiIndex>68</uiIndex>
+		<sItemIndex>2000</sItemIndex>	<!-- Zippo lighter -->
+		<ubOptimalNumber>1</ubOptimalNumber>
+	</INVENTORY>
 </INVENTORYLIST>
