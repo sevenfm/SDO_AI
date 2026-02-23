@@ -66252,6 +66252,7 @@
 		<BR_NewInventory>5</BR_NewInventory>
 		<Hardware>1</Hardware>
 		<Canteen>1</Canteen>
+		<HydrationBladder>1</HydrationBladder>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<FoodType>39</FoodType>
 		<STAND_MODIFIERS />
