@@ -2167,11 +2167,12 @@
 		<pName>Water Reservoir</pName>
 		<pSilhouette>91</pSilhouette>
 		<pType>1</pType>
-		<pRestriction>268436224</pRestriction>	
-		<ItemCapacityPerSize89>1</ItemCapacityPerSize89>	
+		<pRestriction>268436224</pRestriction>
+		<pHydrationBladder>1</pHydrationBladder>
+		<ItemCapacityPerSize89>1</ItemCapacityPerSize89>
 		<ItemCapacityPerSize90>1</ItemCapacityPerSize90>
 		<ItemCapacityPerSize91>1</ItemCapacityPerSize91>
-		<ItemCapacityPerSize102>1</ItemCapacityPerSize102>		
+		<ItemCapacityPerSize102>1</ItemCapacityPerSize102>
 	</POCKET>	
 	<POCKET>
 		<pIndex>92</pIndex>
