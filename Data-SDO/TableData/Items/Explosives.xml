@@ -2536,9 +2536,9 @@
 		<ubRadius>1</ubRadius>
 		<ubVolume>15</ubVolume>
 		<ubVolatility>1</ubVolatility>
-		<ubAnimationID>10</ubAnimationID>
+		<ubAnimationID>30</ubAnimationID>
 		<ubDuration>1</ubDuration>
-		<ubStartRadius>0</ubStartRadius>
+		<ubStartRadius>1</ubStartRadius>
 		<ubMagSize>1</ubMagSize>
 		<fExplodeOnImpact>0</fExplodeOnImpact>
 		<usNumFragments>0</usNumFragments>

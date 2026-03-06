@@ -106,6 +106,11 @@
 		<APCost>8</APCost>
 	</ATTACHMENT>	-->
 	<ATTACHMENT>
+		<attachmentIndex>241</attachmentIndex>
+		<itemIndex>63</itemIndex>
+		<APCost>32</APCost>
+	</ATTACHMENT>
+	<ATTACHMENT>
 		<attachmentIndex>246</attachmentIndex>
 		<itemIndex>2280</itemIndex>
 		<APCost>10</APCost>

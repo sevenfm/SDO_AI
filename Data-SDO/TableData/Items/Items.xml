@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+	<ubLaserType>
+	LASER_TYPE_NORMAL = 0
+	LASER_TYPE_GREEN = 1
+	LASER_TYPE_IR = 2
+	LASER_TYPE_WHITE = 3
+-->
 <ITEMLIST>
 	<ITEM>
 		<uiIndex>0</uiIndex>
@@ -2556,6 +2563,8 @@
 		<szBRDesc>If you need to start a barbecue, set the jungle on fire or clean out bunkers, nothing is better suited to get the job done than this flamethrower.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<nasLayoutClass>1</nasLayoutClass>
+<!--		<AvailableAttachmentPoint>39321607</AvailableAttachmentPoint>	-->
+<!--		<AvailablleAttachmentPoint>524289</AvailablleAttachmentPoint>	-->
 		<ubClassIndex>63</ubClassIndex>
 		<ubCursor>3</ubCursor>
 		<ubGraphicNum>48</ubGraphicNum>
@@ -7520,7 +7529,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>64</ItemSize>
 		<usPrice>750</usPrice>
-		<ubCoolness>4</ubCoolness>
+		<ubCoolness>2</ubCoolness>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -20252,7 +20261,7 @@
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
 		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>
-		<AvailableAttachmentPoint>2097152</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>2097152</AvailableAttachmentPoint>	-->
 		<AvailableAttachmentPoint>4194304</AvailableAttachmentPoint>		
 		<AvailableAttachmentPoint>33554432</AvailableAttachmentPoint>	
 		<AvailableAttachmentPoint>2147483648</AvailableAttachmentPoint>		
@@ -30420,7 +30429,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>84</ItemSize>
 		<usPrice>2500</usPrice>
-		<ubCoolness>8</ubCoolness>
+		<ubCoolness>6</ubCoolness>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -30514,7 +30523,7 @@
 		<ubWeight>10</ubWeight>
 		<ItemSize>115</ItemSize>
 		<usPrice>1500</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<ubCoolness>3</ubCoolness>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -30557,7 +30566,7 @@
 		<ubPerPocket>2</ubPerPocket>
 		<ItemSize>97</ItemSize>
 		<usPrice>2100</usPrice>
-		<ubCoolness>6</ubCoolness>
+		<ubCoolness>4</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -30597,7 +30606,7 @@
 		<ubPerPocket>2</ubPerPocket>
 		<ItemSize>97</ItemSize>
 		<usPrice>2450</usPrice>
-		<ubCoolness>8</ubCoolness>
+		<ubCoolness>6</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -32395,7 +32404,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>83</ItemSize>
 		<usPrice>1400</usPrice>
-		<ubCoolness>7</ubCoolness>
+		<ubCoolness>5</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -36242,7 +36251,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>64</ItemSize>
 		<usPrice>1250</usPrice>
-		<ubCoolness>6</ubCoolness>
+		<ubCoolness>4</ubCoolness>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -36283,7 +36292,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>83</ItemSize>
 		<usPrice>1400</usPrice>
-		<ubCoolness>7</ubCoolness>
+		<ubCoolness>5</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -49943,7 +49952,7 @@
 		<uiIndex>1635</uiIndex>
 		<szItemName>Twin Beam</szItemName>
 		<szLongItemName>Twin Beam Green</szLongItemName>
-		<szItemDesc>This Twin Beam Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types. Requires NVG to operate.</szItemDesc>
+		<szItemDesc>This Twin Beam Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types.</szItemDesc>
 		<szBRName>Twin Beam Target Laser</szBRName>
 		<szBRDesc>This Twin Beam Laser Aiming Module is meant to fit on modern rifle rail interface systems. Though larger and heavier, it has a longer useful range than (Pistol) Trigger Guard mounted types.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
@@ -49958,7 +49967,7 @@
 		<ubPerPocket>2</ubPerPocket>
 		<ItemSize>97</ItemSize>
 		<usPrice>2450</usPrice>
-		<ubCoolness>8</ubCoolness>
+		<ubCoolness>6</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -60212,7 +60221,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>84</ItemSize>
 		<usPrice>2750</usPrice>
-		<ubCoolness>8</ubCoolness>
+		<ubCoolness>6</ubCoolness>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -60598,7 +60607,7 @@
 		<ubPerPocket>5</ubPerPocket>
 		<ItemSize>97</ItemSize>
 		<usPrice>1500</usPrice>
-		<ubCoolness>6</ubCoolness>
+		<ubCoolness>4</ubCoolness>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
 		<WaterDamages>1</WaterDamages>
@@ -60978,7 +60987,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>84</ItemSize>
 		<usPrice>1800</usPrice>
-		<ubCoolness>6</ubCoolness>
+		<ubCoolness>4</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -71298,7 +71307,7 @@
 		<AttachmentClass>128</AttachmentClass>	
 		<nasLayoutClass>1</nasLayoutClass>
 		<AvailableAttachmentPoint>1</AvailableAttachmentPoint>
-		<AvailableAttachmentPoint>2097152</AvailableAttachmentPoint>
+<!--		<AvailableAttachmentPoint>2097152</AvailableAttachmentPoint>	-->
 		<AvailableAttachmentPoint>4194304</AvailableAttachmentPoint>
 		<AvailableAttachmentPoint>33554432</AvailableAttachmentPoint>	
 		<AvailableAttachmentPoint>2147483648</AvailableAttachmentPoint>		
