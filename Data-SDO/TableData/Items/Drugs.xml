@@ -20,9 +20,9 @@ You can now select several drug components and build your own drugs from them.
 How do you make a drug?
 - Simply create a new Item in the Items.xml with the following values set:
 
-	<usItemClass>268435456</usItemClass>     // always set this to 268435456
-	<Medical>1</Medical>                     // always set this to 1
-	<DrugType>30824</DrugType>				 // Set the drug type effect here. List below:
+	<usItemClass>268435456</usItemClass>    // always set this to 268435456
+	<Medical>1</Medical>                    // always set this to 1
+	<DrugType>30824</DrugType>		// Set the drug type effect here. List below:
 
 <DrugType> effect Flag in Items.xml:
 

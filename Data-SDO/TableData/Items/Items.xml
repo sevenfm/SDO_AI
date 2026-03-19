@@ -32263,7 +32263,7 @@
 		<ItemSize>84</ItemSize>
 		<ItemSizeBonus>21</ItemSizeBonus>
 		<usPrice>1000</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<ubCoolness>4</ubCoolness>
 		<bReliability>-2</bReliability>
 		<bRepairEase>-1</bRepairEase>
 		<Damageable>1</Damageable>
@@ -51909,7 +51909,8 @@
 		<ubGraphicType>2</ubGraphicType>
 		<ubGraphicNum>223</ubGraphicNum>		
 		<ubWeight>13</ubWeight>
-		<ItemSize>116</ItemSize>
+<!--		<ItemSize>116</ItemSize>	-->
+		<ItemSize>118</ItemSize>	<!-- allow sleeping bag on gunsling pocket -->
 		<usPrice>35</usPrice>		
 		<ubCoolness>3</ubCoolness>
 		<Damageable>1</Damageable>
