@@ -5900,7 +5900,7 @@
 		<ubPerPocket>2</ubPerPocket>
 		<ItemSize>118</ItemSize>
 		<usPrice>1000</usPrice>
-		<ubCoolness>7</ubCoolness>
+		<ubCoolness>5</ubCoolness>
 		<bRepairEase>-4</bRepairEase>
 		<Repairable>0</Repairable>
 		<Damageable>1</Damageable>
@@ -27036,7 +27036,7 @@
 		<ubPerPocket>1</ubPerPocket>
 		<ItemSize>118</ItemSize>
 		<usPrice>750</usPrice>
-		<ubCoolness>5</ubCoolness>
+		<ubCoolness>3</ubCoolness>
 		<bRepairEase>-4</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>0</Repairable>

@@ -608,18 +608,18 @@
 	<ENEMYITEMCHOICES>
 		<uiIndex>11</uiIndex>
 		<name>Armour Attachments</name>
-		<ubChoices>5</ubChoices>
-		<bItemNo1>838</bItemNo1>
-		<bItemNo2>885</bItemNo2>
-		<bItemNo3>886</bItemNo3>
-		<bItemNo4>1142</bItemNo4>
-		<bItemNo5>2275</bItemNo5>
-		<bItemNo6>0</bItemNo6>
-		<bItemNo7>0</bItemNo7>
-		<bItemNo8>0</bItemNo8>
-		<bItemNo9>0</bItemNo9>
-		<bItemNo10>0</bItemNo10>
-		<bItemNo11>0</bItemNo11>
+		<ubChoices>11</ubChoices>
+		<bItemNo1>838</bItemNo1>	<!-- Leg Protectors -->
+		<bItemNo2>885</bItemNo2>	<!-- Desert Helmet Cover -->
+		<bItemNo3>886</bItemNo3>	<!-- Wood Helmet Cover -->
+		<bItemNo4>1142</bItemNo4>	<!-- Desert Jacket -->
+		<bItemNo5>2275</bItemNo5>	<!-- Camo Uniform -->
+		<bItemNo6>837</bItemNo6>	<!-- Titanium Plating -->
+		<bItemNo7>837</bItemNo7>	<!-- Titanium Plating -->
+		<bItemNo8>183</bItemNo8>	<!-- Ceramic Plates -->
+		<bItemNo9>183</bItemNo9>	<!-- Ceramic Plates -->
+		<bItemNo10>183</bItemNo10>	<!-- Ceramic Plates -->
+		<bItemNo11>2268</bItemNo11>	<!-- Ballistic Face Mask -->
 		<bItemNo12>0</bItemNo12>
 		<bItemNo13>0</bItemNo13>
 		<bItemNo14>0</bItemNo14>

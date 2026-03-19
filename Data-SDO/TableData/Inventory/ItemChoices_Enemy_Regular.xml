@@ -608,14 +608,14 @@
 	<ENEMYITEMCHOICES>
 		<uiIndex>11</uiIndex>
 		<name>Armour Attachments</name>
-		<ubChoices>4</ubChoices>
-		<bItemNo1>838</bItemNo1>
-		<bItemNo2>885</bItemNo2>
-		<bItemNo3>886</bItemNo3>
-		<bItemNo4>2275</bItemNo4>
-		<bItemNo5>0</bItemNo5>
-		<bItemNo6>0</bItemNo6>
-		<bItemNo7>0</bItemNo7>
+		<ubChoices>7</ubChoices>
+		<bItemNo1>838</bItemNo1>	<!-- Leg Protectors -->
+		<bItemNo2>885</bItemNo2>	<!-- Desert Helmet Cover -->
+		<bItemNo3>886</bItemNo3>	<!-- Wood Helmet Cover -->
+		<bItemNo4>2275</bItemNo4>	<!-- Camo Uniform -->
+		<bItemNo5>837</bItemNo5>	<!-- Titanium Plating -->
+		<bItemNo6>837</bItemNo6>	<!-- Titanium Plating -->
+		<bItemNo7>837</bItemNo7>	<!-- Titanium Plating -->
 		<bItemNo8>0</bItemNo8>
 		<bItemNo9>0</bItemNo9>
 		<bItemNo10>0</bItemNo10>
