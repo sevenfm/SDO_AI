@@ -606,7 +606,7 @@
 		<bItemNo50>0</bItemNo50>
 	</ENEMYITEMCHOICES>
 	<ENEMYITEMCHOICES>
-		<uiIndex>11</uiIndex>
+		<uiIndex>12</uiIndex>
 		<name>Armour Attachments</name>
 		<ubChoices>11</ubChoices>
 		<bItemNo1>838</bItemNo1>	<!-- Leg Protectors -->
@@ -614,13 +614,13 @@
 		<bItemNo3>886</bItemNo3>	<!-- Wood Helmet Cover -->
 		<bItemNo4>1142</bItemNo4>	<!-- Desert Jacket -->
 		<bItemNo5>2275</bItemNo5>	<!-- Camo Uniform -->
-		<bItemNo6>837</bItemNo6>	<!-- Titanium Plating -->
+		<bItemNo6>1143</bItemNo6>	<!-- Urban Jacket -->
 		<bItemNo7>837</bItemNo7>	<!-- Titanium Plating -->
-		<bItemNo8>183</bItemNo8>	<!-- Ceramic Plates -->
+		<bItemNo8>837</bItemNo8>	<!-- Titanium Plating -->
 		<bItemNo9>183</bItemNo9>	<!-- Ceramic Plates -->
 		<bItemNo10>183</bItemNo10>	<!-- Ceramic Plates -->
-		<bItemNo11>2268</bItemNo11>	<!-- Ballistic Face Mask -->
-		<bItemNo12>0</bItemNo12>
+		<bItemNo11>183</bItemNo11>	<!-- Ceramic Plates -->
+		<bItemNo12>2268</bItemNo12>	<!-- Ballistic Face Mask -->
 		<bItemNo13>0</bItemNo13>
 		<bItemNo14>0</bItemNo14>
 		<bItemNo15>0</bItemNo15>

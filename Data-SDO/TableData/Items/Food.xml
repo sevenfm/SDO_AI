@@ -21,7 +21,7 @@
 		<uiIndex>2</uiIndex>
 		<szName>Alcohol</szName>
 		<bFoodPoints>0</bFoodPoints>
-		<bDrinkPoints>6000</bDrinkPoints>
+		<bDrinkPoints>800</bDrinkPoints>
 		<ubPortionSize>10</ubPortionSize>
 		<bMoraleMod>2</bMoraleMod>
 		<usDecayRate>0</usDecayRate>
@@ -30,8 +30,8 @@
 		<uiIndex>3</uiIndex>
 		<szName>Beer</szName>
 		<bFoodPoints>0</bFoodPoints>
-		<bDrinkPoints>2200</bDrinkPoints>
-		<ubPortionSize>100</ubPortionSize>
+		<bDrinkPoints>600</bDrinkPoints>
+		<ubPortionSize>50</ubPortionSize>
 		<bMoraleMod>3</bMoraleMod>
 		<usDecayRate>0</usDecayRate>
 	</FOOD>
@@ -39,7 +39,7 @@
 		<uiIndex>4</uiIndex>
 		<szName>Wine</szName>
 		<bFoodPoints>0</bFoodPoints>
-		<bDrinkPoints>4400</bDrinkPoints>
+		<bDrinkPoints>1200</bDrinkPoints>
 		<ubPortionSize>20</ubPortionSize>
 		<bMoraleMod>2</bMoraleMod>
 		<usDecayRate>0</usDecayRate>
@@ -291,7 +291,7 @@
 		<uiIndex>32</uiIndex>
 		<szName>Vegetable juice</szName>
 		<bFoodPoints>60</bFoodPoints>
-		<bDrinkPoints>2000</bDrinkPoints>
+		<bDrinkPoints>1600</bDrinkPoints>
 		<ubPortionSize>20</ubPortionSize>
 		<bMoraleMod>1</bMoraleMod>
 		<usDecayRate>1.2</usDecayRate>
@@ -300,7 +300,7 @@
 		<uiIndex>33</uiIndex>
 		<szName>Milk</szName>
 		<bFoodPoints>10</bFoodPoints>
-		<bDrinkPoints>2000</bDrinkPoints>
+		<bDrinkPoints>1600</bDrinkPoints>
 		<ubPortionSize>20</ubPortionSize>
 		<bMoraleMod>1</bMoraleMod>
 		<usDecayRate>1.8</usDecayRate>
@@ -309,7 +309,7 @@
 		<uiIndex>34</uiIndex>
 		<szName>Energy drink</szName>
 		<bFoodPoints>0</bFoodPoints>
-		<bDrinkPoints>800</bDrinkPoints>
+		<bDrinkPoints>200</bDrinkPoints>
 		<ubPortionSize>100</ubPortionSize>
 		<bMoraleMod>0</bMoraleMod>
 		<usDecayRate>0</usDecayRate>
@@ -318,7 +318,7 @@
 		<uiIndex>35</uiIndex>
 		<szName>Energy drink 2</szName>
 		<bFoodPoints>0</bFoodPoints>
-		<bDrinkPoints>700</bDrinkPoints>
+		<bDrinkPoints>150</bDrinkPoints>
 		<ubPortionSize>100</ubPortionSize>
 		<bMoraleMod>0</bMoraleMod>
 		<usDecayRate>0</usDecayRate>
@@ -327,7 +327,7 @@
 		<uiIndex>36</uiIndex>
 		<szName>Coffee</szName>
 		<bFoodPoints>0</bFoodPoints>
-		<bDrinkPoints>600</bDrinkPoints>
+		<bDrinkPoints>120</bDrinkPoints>
 		<ubPortionSize>100</ubPortionSize>
 		<bMoraleMod>2</bMoraleMod>
 		<usDecayRate>0.2</usDecayRate>
@@ -354,7 +354,7 @@
 		<uiIndex>39</uiIndex>
 		<szName>Hydration Bladder</szName>
 		<bFoodPoints>0</bFoodPoints>
-		<bDrinkPoints>2000</bDrinkPoints>
+		<bDrinkPoints>6000</bDrinkPoints>
 		<ubPortionSize>7</ubPortionSize>
 		<bMoraleMod>0</bMoraleMod>		
 		<usDecayRate>0</usDecayRate>

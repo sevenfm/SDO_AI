@@ -609,10 +609,10 @@
 		<uiIndex>11</uiIndex>
 		<name>Armour Attachments</name>
 		<ubChoices>7</ubChoices>
-		<bItemNo1>838</bItemNo1>	<!-- Leg Protectors -->
-		<bItemNo2>885</bItemNo2>	<!-- Desert Helmet Cover -->
-		<bItemNo3>886</bItemNo3>	<!-- Wood Helmet Cover -->
-		<bItemNo4>2275</bItemNo4>	<!-- Camo Uniform -->
+		<bItemNo1>886</bItemNo1>	<!-- Wood Helmet Cover -->
+		<bItemNo2>2275</bItemNo2>	<!-- Camo Uniform -->
+		<bItemNo3>837</bItemNo3>	<!-- Titanium Plating -->
+		<bItemNo4>837</bItemNo4>	<!-- Titanium Plating -->
 		<bItemNo5>837</bItemNo5>	<!-- Titanium Plating -->
 		<bItemNo6>837</bItemNo6>	<!-- Titanium Plating -->
 		<bItemNo7>837</bItemNo7>	<!-- Titanium Plating -->
