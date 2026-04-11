@@ -20286,7 +20286,7 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>620</BR_ROF>
 		<DefaultAttachment>2103</DefaultAttachment>
-		<DefaultAttachment>945</DefaultAttachment>
+<!--		<DefaultAttachment>945</DefaultAttachment>	-->
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>45.0</DirtIncreaseFactor>
@@ -71332,7 +71332,7 @@
 		<NotBuyable>1</NotBuyable>
 		<BR_ROF>620</BR_ROF>
 		<DefaultAttachment>2103</DefaultAttachment>
-		<DefaultAttachment>945</DefaultAttachment>
+<!--		<DefaultAttachment>945</DefaultAttachment>	-->
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<DamageChance>10</DamageChance>
 		<DirtIncreaseFactor>45.0</DirtIncreaseFactor>
