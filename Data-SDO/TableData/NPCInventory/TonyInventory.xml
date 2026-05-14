@@ -6733,4 +6733,9 @@
 		<uiIndex>1563</uiIndex>
 		<sItemIndex>352</sItemIndex>
 	</INVENTORY>
+	<INVENTORY>
+		<uiIndex>1564</uiIndex>
+		<sItemIndex>1646</sItemIndex>
+		<ubOptimalNumber>1</ubOptimalNumber>
+	</INVENTORY>
 </INVENTORYLIST>

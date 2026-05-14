@@ -50346,17 +50346,44 @@
 	</ITEM>
 	<ITEM>
 		<uiIndex>1646</uiIndex>
-		<szItemName>Nada</szItemName>
-		<szLongItemName>Nothing</szLongItemName>
-		<szItemDesc>Index 1646</szItemDesc>
-		<szBRName>Nothing</szBRName>
-		<szBRDesc>Nothing</szBRDesc>		
-		<usItemClass>1</usItemClass>
-		<nasLayoutClass>1</nasLayoutClass>
-		<ItemSize>135</ItemSize>
-		<NotBuyable>1</NotBuyable>
+		<szItemName>Green Laser</szItemName>
+		<szLongItemName>Green Laser Sight</szLongItemName>
+		<szItemDesc>The Universal Laser projects a highly visible green spot at a rather significant range. In a stainless steel housing, it fits onto the trigger guard of most sub-machine guns and pistols.</szItemDesc>
+		<szBRName>Laser Sight</szBRName>
+		<szBRDesc>You won't lose sight of your target when using one of these. The Universal Laser projects a highly visible green spot upt to 90m at night. In a stainless steel housing, it fits onto the trigger guard of most weapons.</szBRDesc>
+		<usItemClass>268435456</usItemClass>
+<!--		<AttachmentClass>4</AttachmentClass>	-->
+		<AttachmentClass>4194304</AttachmentClass>
+		<nasAttachmentClass>4</nasAttachmentClass>
+		<AttachmentPoint>524288</AttachmentPoint>
+		<AttachToPointAPCost>64</AttachToPointAPCost>
+		<ubGraphicType>1</ubGraphicType>
+		<ubGraphicNum>51</ubGraphicNum>
+		<ubWeight>1</ubWeight>
+		<ubPerPocket>4</ubPerPocket>
+		<ItemSize>64</ItemSize>
+		<usPrice>950</usPrice>
+		<ubCoolness>3</ubCoolness>
+		<bRepairEase>-1</bRepairEase>
+		<Damageable>1</Damageable>
+		<Repairable>1</Repairable>
+		<WaterDamages>1</WaterDamages>		
+		<Metal>1</Metal>
+		<Attachment>1</Attachment>
+		<Electronic>1</Electronic>
+		<BR_NewInventory>2</BR_NewInventory>
+		<BR_UsedInventory>1</BR_UsedInventory>
+		<ToHitBonus>20</ToHitBonus>
+		<BestLaserRange>120</BestLaserRange>
+		<ubLaserType>1</ubLaserType>
+<!--		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>
+		<PercentAPReduction>20</PercentAPReduction>	-->
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<STAND_MODIFIERS />
+		<STAND_MODIFIERS>
+			<PercentTargetTrackingSpeed>-50</PercentTargetTrackingSpeed>
+			<PercentDropCompensation>-30</PercentDropCompensation>
+			<PercentCounterForceAccuracy>-30</PercentCounterForceAccuracy>
+		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
 	</ITEM>
