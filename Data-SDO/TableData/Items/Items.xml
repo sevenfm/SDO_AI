@@ -2473,6 +2473,12 @@
 		<NotBuyable>1</NotBuyable>
 		<NotInEditor>1</NotInEditor>
 		<DefaultUndroppable>1</DefaultUndroppable>
+		<AimBonus>12</AimBonus>
+		<MinRangeForAimBonus>60</MinRangeForAimBonus>	
+		<ScopeMagFactor>4.0</ScopeMagFactor>
+<!--		<DayVisionRangeBonus>100</DayVisionRangeBonus>
+		<BrightLightVisionRangeBonus>100</BrightLightVisionRangeBonus>	
+		<NightVisionRangeBonus>100</NightVisionRangeBonus>	-->
 		<BR_ROF>16</BR_ROF>
 		<Cannon>1</Cannon>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -30578,6 +30584,7 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>20</ToHitBonus>
 		<BestLaserRange>250</BestLaserRange>
+		<ubLaserType>0</ubLaserType>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentTargetTrackingSpeed>-50</PercentTargetTrackingSpeed>
@@ -49978,7 +49985,7 @@
 		<HiddenAttachment>1</HiddenAttachment>	
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
-		<ToHitBonus>20</ToHitBonus>
+		<ToHitBonus>15</ToHitBonus>
 		<BestLaserRange>200</BestLaserRange>
 		<ubLaserType>1</ubLaserType>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
@@ -50357,8 +50364,8 @@
 		<nasAttachmentClass>4</nasAttachmentClass>
 		<AttachmentPoint>524288</AttachmentPoint>
 		<AttachToPointAPCost>64</AttachToPointAPCost>
-		<ubGraphicType>1</ubGraphicType>
-		<ubGraphicNum>51</ubGraphicNum>
+		<ubGraphicType>6</ubGraphicType>
+		<ubGraphicNum>304</ubGraphicNum>
 		<ubWeight>1</ubWeight>
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>64</ItemSize>
@@ -50373,8 +50380,8 @@
 		<Electronic>1</Electronic>
 		<BR_NewInventory>2</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
-		<ToHitBonus>20</ToHitBonus>
-		<BestLaserRange>120</BestLaserRange>
+		<ToHitBonus>15</ToHitBonus>
+		<BestLaserRange>90</BestLaserRange>
 		<ubLaserType>1</ubLaserType>
 <!--		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>
 		<PercentAPReduction>20</PercentAPReduction>	-->
@@ -60265,6 +60272,7 @@
 		<ToHitBonus>25</ToHitBonus>
 		<AimBonus>5</AimBonus>
 		<BestLaserRange>220</BestLaserRange>
+		<ubLaserType>0</ubLaserType>
 <!--		<PercentReadyTimeAPReduction>15</PercentReadyTimeAPReduction>		-->
 		<PercentAPReduction>20</PercentAPReduction>
 		<PercentTunnelVision>10</PercentTunnelVision>
@@ -60646,6 +60654,7 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>20</ToHitBonus>
 		<BestLaserRange>200</BestLaserRange>
+		<ubLaserType>0</ubLaserType>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentTargetTrackingSpeed>-50</PercentTargetTrackingSpeed>
@@ -60817,7 +60826,7 @@
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS>
 			<PercentCap>0</PercentCap>
-		    	<PercentHandling>-50</PercentHandling>
+		    	<PercentHandling>-35</PercentHandling>
 			<PercentTargetTrackingSpeed>-25</PercentTargetTrackingSpeed>
 			<PercentMaxCounterForce>70</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>35</PercentCounterForceAccuracy>
@@ -61028,6 +61037,7 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>20</ToHitBonus>
 		<BestLaserRange>160</BestLaserRange>
+		<ubLaserType>0</ubLaserType>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<ItemChoiceTimeSetting>2</ItemChoiceTimeSetting>		
 		<STAND_MODIFIERS>
@@ -61071,6 +61081,7 @@
 		<Electronic>1</Electronic>
 		<ToHitBonus>20</ToHitBonus>
 		<BestLaserRange>160</BestLaserRange>
+		<ubLaserType>0</ubLaserType>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<FlashLightRange>14</FlashLightRange>		
 		<STAND_MODIFIERS>
