@@ -30540,7 +30540,7 @@
 		<BR_NewInventory>1</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<ToHitBonus>25</ToHitBonus>
-		<BestLaserRange>180</BestLaserRange>
+		<BestLaserRange>140</BestLaserRange>
 		<ubLaserType>3</ubLaserType>
 <!--		<PercentReadyTimeAPReduction>20</PercentReadyTimeAPReduction>		-->
 		<PercentAPReduction>10</PercentAPReduction>
@@ -30549,6 +30549,7 @@
 		<STAND_MODIFIERS>		
 			<PercentTargetTrackingSpeed>15</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>-15</PercentDropCompensation>
+			<PercentCap>-10</PercentCap>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -32066,7 +32067,7 @@
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>10</PercentBase>
-			<PercentCap>2</PercentCap>
+			<PercentCap>-5</PercentCap>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -32471,7 +32472,7 @@
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>10</PercentBase>
-			<PercentCap>2</PercentCap>
+			<PercentCap>-5</PercentCap>
 			<PercentTargetTrackingSpeed>10</PercentTargetTrackingSpeed>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -36320,6 +36321,7 @@
 		<STAND_MODIFIERS>
 			<PercentTargetTrackingSpeed>15</PercentTargetTrackingSpeed>
 			<PercentDropCompensation>-15</PercentDropCompensation>
+			<PercentCap>-10</PercentCap>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -59658,7 +59660,7 @@
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>10</PercentBase>
-			<PercentCap>2</PercentCap>			
+			<PercentCap>-5</PercentCap>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -59951,7 +59953,7 @@
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>10</PercentBase>
-			<PercentCap>2</PercentCap>
+			<PercentCap>-5</PercentCap>
 			<PercentTargetTrackingSpeed>10</PercentTargetTrackingSpeed>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -60045,7 +60047,7 @@
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>10</PercentBase>
-			<PercentCap>2</PercentCap>
+			<PercentCap>-5</PercentCap>
 			<PercentTargetTrackingSpeed>10</PercentTargetTrackingSpeed>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -60323,7 +60325,8 @@
 		<ScopeMagFactor>1.0</ScopeMagFactor>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
-			<PercentBase>10</PercentBase>		
+			<PercentBase>10</PercentBase>
+			<PercentCap>-5</PercentCap>
 			<PercentTargetTrackingSpeed>15</PercentTargetTrackingSpeed>			
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -62427,7 +62430,7 @@
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>10</PercentBase>
-			<PercentCap>2</PercentCap>
+			<PercentCap>-5</PercentCap>
 			<PercentTargetTrackingSpeed>10</PercentTargetTrackingSpeed>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -62467,7 +62470,7 @@
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>10</PercentBase>		
-<!--			<PercentCap>-5</PercentCap>			-->
+			<PercentCap>-5</PercentCap>
 			<PercentTargetTrackingSpeed>10</PercentTargetTrackingSpeed>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -62510,7 +62513,7 @@
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
 			<PercentBase>10</PercentBase>
-			<PercentCap>2</PercentCap>
+			<PercentCap>-5</PercentCap>
 			<PercentTargetTrackingSpeed>10</PercentTargetTrackingSpeed>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
