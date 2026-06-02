@@ -2624,7 +2624,7 @@
 		<Crowbar>1</Crowbar>
 		<Hardware>1</Hardware>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
-		<CrowbarModifier>25</CrowbarModifier>
+		<CrowbarModifier>20</CrowbarModifier>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
@@ -9035,7 +9035,7 @@
 		<Sinks>1</Sinks>
 		<ShowStatus>1</ShowStatus>
 		<Attachment>1</Attachment>
-		<Crowbar>1</Crowbar>
+<!--		<Crowbar>1</Crowbar>	-->
 		<BR_NewInventory>4</BR_NewInventory>
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>26</BR_ROF>
@@ -10689,7 +10689,7 @@
 		<ubWeight>39</ubWeight>
 		<ItemSize>22</ItemSize>
 		<usPrice>1052</usPrice>
-		<ubCoolness>2</ubCoolness>
+		<ubCoolness>4</ubCoolness>
 		<bReliability>4</bReliability>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
@@ -17227,6 +17227,7 @@
 		<BR_UsedInventory>1</BR_UsedInventory>
 		<BR_ROF>24</BR_ROF>
 		<Crowbar>1</Crowbar>
+		<CrowbarModifier>10</CrowbarModifier>
 		<Hardware>1</Hardware>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS />
@@ -22604,7 +22605,7 @@
 		<ubWeight>33</ubWeight>
 		<ItemSize>12</ItemSize>
 		<usPrice>1410</usPrice>
-		<ubCoolness>3</ubCoolness>
+		<ubCoolness>4</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>
 		<Repairable>1</Repairable>
@@ -38638,7 +38639,7 @@
 		<ubWeight>39</ubWeight>
 		<ItemSize>22</ItemSize>
 		<usPrice>1800</usPrice>
-		<ubCoolness>3</ubCoolness>
+		<ubCoolness>5</ubCoolness>
 		<bReliability>4</bReliability>
 		<bRepairEase>-2</bRepairEase>
 		<Damageable>1</Damageable>

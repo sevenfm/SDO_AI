@@ -5968,9 +5968,9 @@
 		<bEvolution>0</bEvolution>
 		<bOldSkillTrait>5</bOldSkillTrait>
 		<bOldSkillTrait2>5</bOldSkillTrait2>
-		<bNewSkillTrait1>12</bNewSkillTrait1>
-		<bNewSkillTrait2>17</bNewSkillTrait2>
-		<bNewSkillTrait3>0</bNewSkillTrait3>
+		<bNewSkillTrait1>11</bNewSkillTrait1>
+		<bNewSkillTrait2>12</bNewSkillTrait2>
+		<bNewSkillTrait3>14</bNewSkillTrait3>
 		<bBuddy1>57</bBuddy1>
 		<bBuddy2>58</bBuddy2>
 		<bBuddy3>255</bBuddy3>
@@ -16976,8 +16976,8 @@
 		<bLifeMax>78</bLifeMax>
 		<bLife>78</bLife>
 		<bStrength>67</bStrength>
-		<bAgility>76</bAgility>
-		<bDexterity>77</bDexterity>
+		<bAgility>86</bAgility>
+		<bDexterity>87</bDexterity>
 		<bWisdom>82</bWisdom>
 		<bMarksmanship>69</bMarksmanship>
 		<bExplosive>16</bExplosive>
@@ -22000,7 +22000,7 @@
 		<bEvolution>0</bEvolution>
 		<bOldSkillTrait>9</bOldSkillTrait>
 		<bOldSkillTrait2>9</bOldSkillTrait2>
-		<bNewSkillTrait1>20</bNewSkillTrait1>
+		<bNewSkillTrait1>4</bNewSkillTrait1>
 		<bNewSkillTrait2>14</bNewSkillTrait2>
 		<bNewSkillTrait3>19</bNewSkillTrait3>
 		<bBuddy1>59</bBuddy1>
