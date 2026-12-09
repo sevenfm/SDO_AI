@@ -87,7 +87,7 @@ Note: The regeneration drug has no entries - that is intended, because this effe
 		<ubType>2</ubType>
 		<name>Alcohol</name>
 		<ubDrugTravelRate>2</ubDrugTravelRate>
-		<ubDrugWearoffRate>2</ubDrugWearoffRate>
+		<ubDrugWearoffRate>4</ubDrugWearoffRate>
 		<ubDrugEffect>8</ubDrugEffect>
 		<ubDrugSideEffect>10</ubDrugSideEffect>
 		<ubDrugSideEffectRate>1</ubDrugSideEffectRate>

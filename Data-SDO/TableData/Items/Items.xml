@@ -194,7 +194,7 @@
 		<ubJamChance>0</ubJamChance>
 		<ubDifficulty>0</ubDifficulty>
 		<bDifficultyBonus>0</bDifficultyBonus>
-		<usLaserType>0</usLaserType>
+		<ubLaserType>0</ubLaserType>
 		<STAND_MODIFIERS>
 			<FlatBase>0</FlatBase>
 			<PercentBase>0</PercentBase>
@@ -30501,9 +30501,10 @@
 		<PercentReadyTimeAPReduction>5</PercentReadyTimeAPReduction>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
-			<PercentHandling>-5</PercentHandling>
-			<PercentMaxCounterForce>30</PercentMaxCounterForce>
-			<PercentCounterForceAccuracy>30</PercentCounterForceAccuracy>
+<!--			<PercentHandling>-5</PercentHandling>		-->
+			<PercentCap>-5</PercentCap>
+<!--			<PercentMaxCounterForce>30</PercentMaxCounterForce>	-->
+			<PercentCounterForceAccuracy>25</PercentCounterForceAccuracy>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS>
@@ -32636,8 +32637,9 @@
 		<AutoFireToHitBonus>5</AutoFireToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
-			<PercentHandling>-10</PercentHandling>
-			<PercentMaxCounterForce>35</PercentMaxCounterForce>
+<!--			<PercentHandling>-10</PercentHandling>	-->
+			<PercentCap>-5</PercentCap>
+<!--			<PercentMaxCounterForce>35</PercentMaxCounterForce>	-->
 			<PercentCounterForceAccuracy>30</PercentCounterForceAccuracy>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -32678,8 +32680,9 @@
 <!--		<PercentReadyTimeAPReduction>5</PercentReadyTimeAPReduction>	-->
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
-			<PercentHandling>-10</PercentHandling>
-			<PercentMaxCounterForce>35</PercentMaxCounterForce>
+<!--			<PercentHandling>-10</PercentHandling>		-->
+			<PercentCap>-5</PercentCap>
+<!--			<PercentMaxCounterForce>35</PercentMaxCounterForce>	-->
 			<PercentCounterForceAccuracy>30</PercentCounterForceAccuracy>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -60908,8 +60911,9 @@
 		<AutoFireToHitBonus>5</AutoFireToHitBonus>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
-			<PercentHandling>-10</PercentHandling>
-			<PercentMaxCounterForce>35</PercentMaxCounterForce>
+<!--			<PercentHandling>-10</PercentHandling>	-->
+			<PercentCap>-5</PercentCap>
+<!--			<PercentMaxCounterForce>35</PercentMaxCounterForce>	-->
 			<PercentCounterForceAccuracy>30</PercentCounterForceAccuracy>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -60951,8 +60955,9 @@
 		<PercentReadyTimeAPReduction>5</PercentReadyTimeAPReduction>
 		<usOverheatingCooldownFactor>100.0</usOverheatingCooldownFactor>
 		<STAND_MODIFIERS>
-			<PercentHandling>-10</PercentHandling>
-			<PercentMaxCounterForce>35</PercentMaxCounterForce>
+<!--			<PercentHandling>-10</PercentHandling>		-->
+			<PercentCap>-5</PercentCap>
+<!--			<PercentMaxCounterForce>35</PercentMaxCounterForce>	-->
 			<PercentCounterForceAccuracy>30</PercentCounterForceAccuracy>
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
@@ -61620,10 +61625,15 @@
 		</STAND_MODIFIERS>
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS>
-			<PercentHandling>-25</PercentHandling>
+<!--			<PercentHandling>-25</PercentHandling>
 			<PercentTargetTrackingSpeed>-35</PercentTargetTrackingSpeed>			
 			<PercentMaxCounterForce>55</PercentMaxCounterForce>
-			<PercentCounterForceAccuracy>35</PercentCounterForceAccuracy>
+			<PercentCounterForceAccuracy>35</PercentCounterForceAccuracy>	-->
+
+			<PercentHandling>-15</PercentHandling>
+			<PercentTargetTrackingSpeed>-35</PercentTargetTrackingSpeed>			
+			<PercentMaxCounterForce>35</PercentMaxCounterForce>
+			<PercentCounterForceAccuracy>25</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
 	</ITEM>
 	<ITEM>

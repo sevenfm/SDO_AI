@@ -11,38 +11,6 @@
 <!-- (5) Vehicle 									-->
 <!-- (6) IMP 										-->
 
-<!-- Original Attitude -->
-
-<!-- (0) Normal										-->
-<!-- (1) Friendly									-->
-<!-- (2) Loner										-->
-<!-- (3) Optimist									-->
-<!-- (4) Pessimist									-->
-<!-- (5) Aggressive									-->
-<!-- (6) Arrogant									-->
-<!-- (7) Big Shot									-->
-<!-- (8) Asshole									-->
-<!-- (9) Coward										-->
-
-<!-- Original Skill List -->
-
-<!-- (0) None			 							-->
-<!-- (1) Lock Picking								-->
-<!-- (2) Hand-to-Hand								-->
-<!-- (3) Electronics								-->
-<!-- (4) Night Ops									-->
-<!-- (5) Throwing									-->
-<!-- (6) Teaching		 							-->
-<!-- (7) Heavy Weapons								-->
-<!-- (8) Auto Weapons								-->
-<!-- (9) Stealthy									-->
-<!-- (10) Ambidexterous								-->
-<!-- (11) Thiefing (not used)						-->
-<!-- (12) Martial Arts								-->
-<!-- (13) Knifing									-->
-<!-- (14) Rooftop Sniping							-->
-<!-- (15) Camouflaged								-->
-
 <!-- STOMP Skill List -->
 
 <!-- major Skill (1)	Auto Weapons/Machinegunner 	-->
